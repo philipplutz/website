@@ -56,7 +56,7 @@ European citizens want a fairer distribution of refugees across the EU, yet pref
   Abstract: How should asylum seekers be distributed across EU member states? And can EU citizens agree on the principles underlying such distribution? While scholars have proposed various fairness principles – such as allocation based on population size, wealth, or past intake – we know little about which principles citizens support. Using an original population survey in six EU member states, this study examines public preferences for distributive fairness in asylum governance. We find widespread dissatisfaction with the status quo of large asymmetries in refugee numbers and broad support for European responsibility sharing based on fair distribution. However, there are significant differences between member states in the principles that citizens support, and these preferences are also affected by the principles that would keep the number of refugees in their own country at a minimum. These findings suggest that while there is a transnational consensus on the need to move to a fairer distribution of refugees in the EU, its practical operationalisation reveals the deeper political divides on the matter.
 - **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, OnlineFirst.
 Public perceptions of the political divide on immigration are distorted by egocentrism, conservatism and false polarisation, in ways that mirror the underlying cleavage structure.
-[PDF](https://philipplutz.org/publications/lutz_does2026.pdf) · [DOI](https://doi.org/10.1007/s11109-026-10181-4) · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11109-026-10181-4/MediaObjects/11109_2026_10181_MOESM1_ESM.docx) · [Replication files](https://doi.org/10.7910/DVN/WIMUVL)
+[PDF](https://philipplutz.org/publications/lutz_does2026.pdf) · [DOI](https://doi.org/10.1007/s11109-026-10181-4) · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11109-026-10181-4/MediaObjects/11109_2026_10181_MOESM1_ESM.docx) · [Replication files](https://doi.org/10.7910/DVN/WIMUVL) · [Self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
   Abstract: Citizens’ perceptions of political divides shape democratic processes, yet we know little about how these divides are mentally represented. This article develops a conceptual framework that integrates cleavage theory with the study of meta-perceptions—individuals’ beliefs about the attitudes of social groups—to examine how people cognitively map political cleavages. We argue that these perceptions are systematically distorted by cognitive biases, which operate in three distinct ways: egocentrism (projecting one’s own views onto others), conservatism (assuming others hold more conservative attitudes than they actually do), and false polarization (overestimating attitudinal differences between groups). Using original survey data from Germany and focusing on immigration as a prominent contemporary cleavage issue, we measure cleavage perceptions and introduce a novel method to decompose perceptual errors into three distinct biases. The results provide robust evidence for the presence of all three biases and show that they interact asymmetrically across the cleavage spectrum, producing structured misperceptions that mirror underlying political divides. These findings illuminate the cognitive foundations of political cleavages and suggest that psychological mechanisms embedded in social structures can systematically distort citizens’ understanding of societal divisions, with implications for democratic deliberation and political behavior.
 - **Lutz, P.**, Trauner, F., & Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. *European Union Politics*, 27(3): 533–556.
@@ -349,9 +349,13 @@ Interactive dashboard on Dublin transfers across EU member states, accompanying 
 
 ### Migration, Trade and Technology: Responsibility Attribution in a Global Economy
 
-Funding: nccr – on the move, collaborative project grant (since 2024); OECD
+Funding: nccr – on the move, collaborative project grant (since 2024); Organisation for Economic Co-operation and Development (OECD)
 
-Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia Gandelberger
+Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
+
+Project description
+
+How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.
 
 ### Perceptions and Misperceptions about Immigration
 
@@ -359,11 +363,15 @@ Funding: nccr – on the move, collaborative project grant “Putting the Genie 
 
 Team & collaborators: Marco Bitschnau, Serena Does
 
-[Publications](https://philipplutz.org/publications.html#project=misperceptions)
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer)
 
 Project description
 
 Issues of immigration are central political challenges for European democracies, with public views often shaped by perceptions rather than reality. Consequently, they tend to fall victim to misperceptions, ranging from innumeracy (i.e., the overestimation of the immigrant share in one’s country) to highly complex conspiracy theories. Both perceptions and misperceptions have been identified as crucial puzzle pieces in explaining policy preferences and political behaviour. In particular, they may foster polarisation and undermine the public’s ability to engage in deliberative decision-making. Still, only in recent years have scholars begun to pay attention to these phenomena, and many major questions regarding their nature and drivers remain insufficiently answered so far. This research agenda seeks to advance our understanding of (mis-)perceptions on a conceptual, theoretical and empirical level. How accurate are public perceptions about immigration? How can we measure them and what methodological pitfalls should be avoided? Are those who hold misperceptions really misinformed or only uninformed? What are the motivations and drivers of particular issue-specific perceptions? What consequences do perceptions have for political preferences and behaviour? To what extent can misperceptions be corrected?
+
+The Bias Explorer
+Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
+[Open the self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
 ### Migration Governance through Trade Mobilities
 
@@ -397,7 +405,7 @@ Migration is an evident consequence of globalisation and at the same time the ma
 
 ## Data
 
-A central component of my research is the development of new data resources that facilitate the systematic study of government policies, public opinion and political outcomes. This page provides access to the datasets, codebooks, and related documentation produced through these projects for scholars, policymakers, and interested members of the public.
+A central component of my research is the development of new data resources that facilitate the systematic study of government policies, public opinion and political outcomes. This page provides access to the datasets, codebooks, and related documentation produced through these projects for scholars, policymakers, and interested members of the public. If you use these data or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
 ### Policy datasets
 
@@ -441,7 +449,7 @@ DOI: [10.5281/zenodo.20692494](https://doi.org/10.5281/zenodo.20692494)
 
 Downloads: 1,552 on Zenodo, all versions (November 2026)
 
-[Data (dta)](https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1) · [Codebook](https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1) · [Dataset article](https://doi.org/10.1007/s11558-023-09493-5)
+[Data (dta)](https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1) · [Codebook](https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1) · [Dataset article](https://doi.org/10.1007/s11558-023-09493-5) · [MITA Explorer](https://philipplutz.org/#mita-explorer)
 
 Publications using the data (7)
 
@@ -452,10 +460,6 @@ Publications using the data (7)
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [The limits of EU market power in migration externalization: Explaining migration control provisions in EU preferential trade agreements](https://doi.org/10.1111/jcms.13563). *Journal of Common Market Studies*, 62(5): 1351–1378.
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [Migration governance through trade agreements: A two-level analysis](https://philipplutz.org/publications/mita_twolevel.pdf). In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.
 - Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2023) [Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex](https://doi.org/10.17645/pag.v11i2.6341). *Politics and Governance*, 11(2): 49–61.
-
-The MITA Explorer
-Interactive dashboard to explore the MITA dataset.
-[Open the app](https://philipplutz.shinyapps.io/MITA/)
 
 #### Refugee Dispersal Policy (RDP) Dataset
 Bartl, W., & Lutz, P. (2025)
@@ -481,7 +485,7 @@ Publications using the data (1)
 #### RESET-OECD Dataset
 Lutz, P., & Portmann, L. (2021)
 
-The RESET-OECD dataset provides quantitative indicators of the refugee resettlement policies of OECD countries from 1980 to 2019. The indicators trace over four decades how these countries admit refugees from countries of first asylum.
+The RESET-OECD dataset provides quantitative indicators of the refugee resettlement policies of the member countries of the Organisation for Economic Co-operation and Development (OECD) from 1980 to 2019. The indicators trace over four decades how these countries admit refugees from countries of first asylum.
 
 Coverage: OECD countries, 1980–2019
 
@@ -519,6 +523,20 @@ Publications using the data (3)
 - **Lutz, P.** (2019) [Variation in policy success: Radical right populism and migration policy](https://doi.org/10.1080/01402382.2018.1504509). *West European Politics*, 42(3): 517–544.
 - **Lutz, P.** (2021) [Reassessing the gap-hypothesis: Tough talk and weak action in migration policy?](https://doi.org/10.1177/1354068819840776). *Party Politics*, 27(1): 174–186.
 - **Lutz, P.** (2019) [The Radical-Right in Power: A Comparative Analysis Of Their Migration Policy Influence](https://philipplutz.org/publications/RRPP2019.pdf). In: Biard, Benjamin/Bernhard, Laurent/Betz, Hans-Georg (Hrsg.): Do they make a difference? The policy influence of radical right populist parties in Western Europe. ECPR-Press.
+
+### Interactive tools
+
+The MITA Explorer
+Interactive dashboard to explore the MITA dataset.
+[Open the app](https://philipplutz.shinyapps.io/MITA/)
+
+The Dublin Explorer
+Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
+[Open the app](https://philipplutz.shinyapps.io/dublin_app/)
+
+The Bias Explorer
+Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
+[Open the self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
 ### Survey data
 
