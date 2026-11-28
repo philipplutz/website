@@ -83,17 +83,29 @@ States struggle to cooperate on migration at the multilateral level, yet they in
 :::
 
 
+::: {.agenda-row .home-extra}
+<a class="agenda-tile tile-glyph" href="teaching.html" tabindex="-1" aria-hidden="true" title="Teaching"><span class="tile-pending"><i class="bi bi-mortarboard"></i></span></a>
+
+::: {.agenda-body}
 ## Teaching {.home-section}
 
 I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German, and I am happy to supervise theses on the politics of migration, public opinion and European integration.
 
 <p class="agenda-links"><i class="bi bi-easel"></i><a href="teaching.html">Courses</a> <span class="sep">·</span> <i class="bi bi-mortarboard"></i><a href="teaching.html#theses">Thesis supervision</a></p>
+:::
+:::
 
+::: {.agenda-row .home-extra}
+<a class="agenda-tile tile-glyph" href="engagement.html" tabindex="-1" aria-hidden="true" title="Public engagement"><span class="tile-pending"><i class="bi bi-megaphone"></i></span></a>
+
+::: {.agenda-body}
 ## Public engagement {.home-section}
 
 My research engages with public and policy debates on migration, asylum and European integration through public talks, think-tank work, policy advocacy and media commentary.
 
 <p class="agenda-links"><i class="bi bi-file-earmark-text"></i><a href="engagement.html#policy-papers">Policy papers</a> <span class="sep">·</span> <i class="bi bi-bank"></i><a href="engagement.html#policy-uptake">Policy uptake</a> <span class="sep">·</span> <i class="bi bi-newspaper"></i><a href="engagement.html#recent-media">Media</a></p>
+:::
+:::
 
 :::
 
@@ -103,7 +115,7 @@ My research engages with public and policy debates on migration, asylum and Euro
 ![](prof_pic.jpg){.home-portrait fig-alt="Portrait of Philipp Lutz"}
 
 ::: {.side-block}
-#### Upcoming
+### Upcoming
 
 <div class="side-item">
 <span class="side-date">1–2 Feb 2027</span>
@@ -113,7 +125,7 @@ Annual Conference of the Swiss Political Science Association<br>
 :::
 
 ::: {.side-block}
-#### News
+### News
 
 <div id="news-latest" class="news-latest"></div>
 
@@ -121,7 +133,7 @@ Annual Conference of the Swiss Political Science Association<br>
 :::
 
 ::: {.side-block .side-contact}
-#### Contact
+### Contact
 
 <div class="side-item">
 Vrije Universiteit Amsterdam<br>

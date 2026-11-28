@@ -7,7 +7,9 @@ image-alt: "Portrait of Philipp Lutz"
 
 <p class="proj-intro">I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German.</p>
 
-<!-- GAP (optional): two or three sentences on how you teach, written by Philipp -->
+<p class="teach-vision">Being the first in my family to go to university, I see higher education as a promise of emancipation: a place where people of all backgrounds learn to think for themselves. In my classroom, curiosity comes first: students ask their own questions, test their ideas against data and work through the dilemmas and paradoxes of democratic politics, where good arguments collide and no easy answer exists. Engaging with perspectives as diverse as the students themselves, they become what I hope every graduate will be: critical, open-minded and ready to take part in public life.</p>
+
+<p class="teach-utq"><i class="bi bi-patch-check" aria-hidden="true"></i>University Teaching Qualification (UTQ), Vrije Universiteit Amsterdam, 2023</p>
 
 ## Thesis supervision {#theses}
 
@@ -18,7 +20,7 @@ I am happy to supervise theses on the politics of migration, public opinion and 
 ### Vrije Universiteit Amsterdam {.teach-inst}
 
 ::: {.teach-list}
-- <span class="teach-title">Comparative Politics: Democracies and Other Regimes</span><span class="teach-years">2025–2026</span><span class="teach-meta">Lecture for BA and pre-master students, with Juliana Chueri (2025) and Loes Aaldering (2026)</span>
+- <span class="teach-title"><a href="https://research.vu.nl/en/courses/comparative-politics-democracies-and-other-regimes-2/">Comparative Politics: Democracies and Other Regimes</a></span><span class="teach-years">2025–2026</span><span class="teach-meta">Lecture for BA and pre-master students, with Juliana Chueri (2025) and Loes Aaldering (2026)</span>
 - <span class="teach-title">Research Colloquium in Political Science</span><span class="teach-years">2023, 2026</span><span class="teach-meta">Applied research course for BA honours students, with Walter Bartl (2023)</span>
 - <span class="teach-title">State, Power, Conflict</span><span class="teach-years">2022–2024</span><span class="teach-meta">Lecture introducing concepts of comparative and European politics, with Hortense Jongen</span>
 - <span class="teach-title">Political Analysis</span><span class="teach-years">2023</span><span class="teach-meta">Lecture and tutorials on research design, with Boris Slijper</span>
