@@ -16,7 +16,7 @@ include-in-header: person-ld.html
 
 <div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="prof_pic.jpg" alt="Portrait of Philipp Lutz" width="88" height="88">Philipp Lutz</div>
 
-<p class="home-lead">I am a political scientist at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
+<p class="home-lead">Welcome! I'm a political scientist at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
 Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international level. My work combines original datasets, comparative analysis and survey experiments.
 
@@ -32,9 +32,9 @@ Feel free to [get in touch](mailto:p.lutz@vu.nl).
 ::: {.agenda-body}
 ### Migration policy-making
 
-<p class="agenda-q">How do liberal democracies balance openness and closure in their migration policies?</p>
+<p class="agenda-q">How do liberal democracies balance openness and closure?</p>
 
-Migration policies decide who may enter a country and on what terms immigrants may stay. I explain why some countries are more open than others, how they combine instruments in their policy mix, and how parties and ideology shape these choices.
+Through migration policies, states decide who may enter, under which conditions and with which rights. I explain why some countries are more open than others, how they combine instruments in their policy mix, and how political parties and ideology shape these choices.
 
 <p class="agenda-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-ag="policy" href="publications.html#agenda=policy">Publications</a> <span class="sep">·</span> <i class="bi bi-folder2-open"></i><a href="projects.html#phd">PhD project</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#policy-datasets">Policy datasets</a></p>
 :::
@@ -46,7 +46,7 @@ Migration policies decide who may enter a country and on what terms immigrants m
 ::: {.agenda-body}
 ### Public opinion and perceptions
 
-<p class="agenda-q">What do citizens want and believe about immigration, and why does it matter for democracy?</p>
+<p class="agenda-q">What shapes public preferences and perceptions on immigration?</p>
 
 Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form these attitudes and perceptions on immigration and European integration, including how they perceive each other's views.
 
@@ -60,7 +60,7 @@ Public opinion on immigration rests on preferences shaped by conflicting pressur
 ::: {.agenda-body}
 ### European migration governance
 
-<p class="agenda-q">How can European states cooperate on migration in ways that are effective and fair?</p>
+<p class="agenda-q">How do European states cooperate on migration?</p>
 
 Open borders within Europe and exposure to external immigration require collective governance. I study how the EU combines internal free movement with external border control and how states share responsibility for refugee protection under functional interdependence and domestic contestation.
 
@@ -74,7 +74,7 @@ Open borders within Europe and exposure to external immigration require collecti
 ::: {.agenda-body}
 ### Migration in trade agreements
 
-<p class="agenda-q">Why do states govern migration through trade agreements?</p>
+<p class="agenda-q">How do states use trade agreements to govern migration?</p>
 
 States struggle to cooperate on migration at the multilateral level, yet they increasingly include migration provisions in trade agreements to facilitate mobility, control migration or protect migrant rights. I map these provisions, explain why states adopt them and study their role in broader migration governance.
 
