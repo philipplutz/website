@@ -73,12 +73,18 @@ The research design combines a quantitative-comparative analysis of policy outco
 ## Migration, Trade and Technology: Responsibility Attribution in a Global Economy {#trade-technology}
 
 <dl class="proj-meta">
-<dt>Funding</dt><dd>nccr – on the move, collaborative project grant (since 2024)<br>OECD</dd>
-<dt>Team &amp; collaborators</dt><dd>Juliana Chueri, Anna-Lena Nadler, Mia Gandelberger</dd>
+<dt>Funding</dt><dd>nccr – on the move, collaborative project grant (since 2024)<br>Organisation for Economic Co-operation and Development (OECD)</dd>
+<dt>Team &amp; collaborators</dt><dd>Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger</dd>
 </dl>
-<!-- GAP: one sentence on the project (question and design), to be written by Philipp; leave out if not wanted. -->
 
 
+
+<details>
+<summary>Project description</summary>
+
+How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.
+
+</details>
 :::
 :::
 
@@ -93,12 +99,21 @@ The research design combines a quantitative-comparative analysis of policy outco
 <dt>Team &amp; collaborators</dt><dd>Marco Bitschnau, Serena Does</dd>
 </dl>
 
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a></p>
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a></p>
 
 <details>
 <summary>Project description</summary>
 
 Issues of immigration are central political challenges for European democracies, with public views often shaped by perceptions rather than reality. Consequently, they tend to fall victim to misperceptions, ranging from innumeracy (i.e., the overestimation of the immigrant share in one’s country) to highly complex conspiracy theories. Both perceptions and misperceptions have been identified as crucial puzzle pieces in explaining policy preferences and political behaviour. In particular, they may foster polarisation and undermine the public’s ability to engage in deliberative decision-making. Still, only in recent years have scholars begun to pay attention to these phenomena, and many major questions regarding their nature and drivers remain insufficiently answered so far. This research agenda seeks to advance our understanding of (mis-)perceptions on a conceptual, theoretical and empirical level. How accurate are public perceptions about immigration? How can we measure them and what methodological pitfalls should be avoided? Are those who hold misperceptions really misinformed or only uninformed? What are the motivations and drivers of particular issue-specific perceptions? What consequences do perceptions have for political preferences and behaviour? To what extent can misperceptions be corrected?
+
+<div class="app-card" id="bias-explorer">
+<i class="bi bi-people app-icon" aria-hidden="true"></i>
+<div class="app-text">
+<p class="app-title">The Bias Explorer</p>
+<p>Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in <em>Political Behavior</em>; in English and German.</p>
+<p class="app-actions"><a class="app-open" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the self-test</a></p>
+</div>
+</div>
 
 </details>
 :::
