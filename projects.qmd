@@ -15,14 +15,6 @@ image-alt: "Portrait of Philipp Lutz"
 
 <p class="proj-summary">Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.</p>
 
-<dl class="proj-meta">
-<dt>Funding</dt><dd>Dutch Research Council (NWO), Open Competition XS (2026–2027)<br>nccr – on the move, collaborative project grant “Contested Liberalism in Diverse Societies: Migration, Diversity and Support for Liberal Values” (2020)</dd>
-<dt>Role</dt><dd>Principal investigator, Vrije Universiteit Amsterdam</dd>
-<dt>Team &amp; collaborators</dt><dd>Guido Priem, Stefan Manser-Egli</dd>
-</dl>
-
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="nwo" href="publications.html#project=nwo">Publications</a></p>
-
 <details>
 <summary>Full abstract</summary>
 
@@ -31,6 +23,14 @@ Beyond formal rights and obligations, debates on immigration revolve around unwr
 The project asks how normative expectations differ for immigrants compared with the population in general, and how this differentiation shapes policy preferences. A survey experiment in the Netherlands, a country with a long-standing integration debate and a strong civic integration regime, randomly assigns respondents to evaluate norms either for immigrants or for people in general, across civic, cultural and social domains. A vignette experiment tests whether identical behaviours are judged differently when performed by an immigrant. Comparing personal beliefs with perceived norms shows whether people see society as stricter than it actually is.
 
 </details>
+
+<dl class="proj-meta">
+<dt>Funding</dt><dd>Dutch Research Council (NWO), Open Competition XS (2026–2027)<br>nccr – on the move, collaborative project grant “Contested Liberalism in Diverse Societies: Migration, Diversity and Support for Liberal Values” (2020)</dd>
+<dt>Role</dt><dd>Principal investigator, Vrije Universiteit Amsterdam</dd>
+<dt>Team &amp; collaborators</dt><dd>Guido Priem, Stefan Manser-Egli</dd>
+</dl>
+
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="nwo" href="publications.html#project=nwo">Publications</a></p>
 :::
 :::
 
@@ -41,14 +41,6 @@ The project asks how normative expectations differ for immigrants compared with 
 ## Connecting countries and dividing people: The politics of burden-sharing in European migration governance {#ambizione}
 
 <p class="proj-summary">European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.</p>
-
-<dl class="proj-meta">
-<dt>Funding</dt><dd>Swiss National Science Foundation, Ambizione grant (2023–2027)</dd>
-<dt>Role</dt><dd>Principal investigator, University of Geneva</dd>
-<dt>Team &amp; collaborators</dt><dd>Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz</dd>
-</dl>
-
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#uraf">Datasets</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></p>
 
 <details>
 <summary>Full abstract</summary>
@@ -69,6 +61,14 @@ The research design combines a quantitative-comparative analysis of policy outco
 </div>
 
 </details>
+
+<dl class="proj-meta">
+<dt>Funding</dt><dd>Swiss National Science Foundation, Ambizione grant (2023–2027)</dd>
+<dt>Role</dt><dd>Principal investigator, University of Geneva</dd>
+<dt>Team &amp; collaborators</dt><dd>Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz</dd>
+</dl>
+
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#uraf">Datasets</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></p>
 :::
 :::
 
@@ -80,11 +80,11 @@ The research design combines a quantitative-comparative analysis of policy outco
 
 <p class="proj-summary">How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.</p>
 
+
 <dl class="proj-meta">
 <dt>Funding</dt><dd>nccr – on the move, collaborative project grant (since 2024)<br>Organisation for Economic Co-operation and Development (OECD)</dd>
 <dt>Team &amp; collaborators</dt><dd>Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger</dd>
 </dl>
-
 
 
 :::
@@ -97,13 +97,6 @@ The research design combines a quantitative-comparative analysis of policy outco
 ## Perceptions and Misperceptions about Immigration {#misperceptions}
 
 <p class="proj-summary">Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.</p>
-
-<dl class="proj-meta">
-<dt>Funding</dt><dd>nccr – on the move, collaborative project grant “Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration Preferences” (2021)<br>FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module (2023)</dd>
-<dt>Team &amp; collaborators</dt><dd>Marco Bitschnau, Serena Does</dd>
-</dl>
-
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a></p>
 
 <details>
 <summary>Full abstract</summary>
@@ -120,6 +113,13 @@ Issues of immigration are central political challenges for European democracies,
 </div>
 
 </details>
+
+<dl class="proj-meta">
+<dt>Funding</dt><dd>nccr – on the move, collaborative project grant “Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration Preferences” (2021)<br>FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module (2023)</dd>
+<dt>Team &amp; collaborators</dt><dd>Marco Bitschnau, Serena Does</dd>
+</dl>
+
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a></p>
 :::
 :::
 
@@ -131,6 +131,13 @@ Issues of immigration are central political challenges for European democracies,
 
 <p class="proj-summary">States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.</p>
 
+<details>
+<summary>Full abstract</summary>
+
+International trade and migration are two important facets of an increasingly interconnected world, yet the links between trade and migration policies remain little researched. States have progressively used trade agreements to govern different aspects of international migration, such as facilitating international mobility, strengthening migration control, or protecting migrant rights. Firstly, we study the drivers and configuration of migration provisions in trade agreements worldwide. For this purpose, we compile a comprehensive database of migration-related content in preferential trade agreements since 1960. Secondly, our project assesses how migration provisions in trade agreements are implemented in national immigration regimes and how they create privileges or disadvantages for different migrants and people on the move through case studies. We focus on four developed economies, two of which belong to a regional economic community and two in the same region which do not: Germany (EU), Switzerland, Singapore (ASEAN), and Japan.
+
+</details>
+
 <dl class="proj-meta">
 <dt>Funding</dt><dd>Swiss National Science Foundation, nccr – on the move (2019–2022)</dd>
 <dt>Role</dt><dd>Postdoctoral researcher, University of Geneva</dd>
@@ -138,13 +145,6 @@ Issues of immigration are central political challenges for European democracies,
 </dl>
 
 <p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mita">MITA dataset</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="https://philipplutz.shinyapps.io/MITA/" target="_blank" rel="noopener">MITA Explorer</a> <span class="sep">·</span> <i class="bi bi-file-earmark-pdf"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></p>
-
-<details>
-<summary>Full abstract</summary>
-
-International trade and migration are two important facets of an increasingly interconnected world, yet the links between trade and migration policies remain little researched. States have progressively used trade agreements to govern different aspects of international migration, such as facilitating international mobility, strengthening migration control, or protecting migrant rights. Firstly, we study the drivers and configuration of migration provisions in trade agreements worldwide. For this purpose, we compile a comprehensive database of migration-related content in preferential trade agreements since 1960. Secondly, our project assesses how migration provisions in trade agreements are implemented in national immigration regimes and how they create privileges or disadvantages for different migrants and people on the move through case studies. We focus on four developed economies, two of which belong to a regional economic community and two in the same region which do not: Germany (EU), Switzerland, Singapore (ASEAN), and Japan.
-
-</details>
 :::
 :::
 
@@ -156,6 +156,13 @@ International trade and migration are two important facets of an increasingly in
 
 <p class="proj-summary">Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off, combining theories of democratic representation, political economy and party politics.</p>
 
+<details>
+<summary>Full abstract</summary>
+
+Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. This research agenda tackles the dilemma for national governments striving for democratic legitimacy between competing policy imperatives of openness and closure. Thereby, I combine theoretical approaches of democratic representation, political economy and party politics to study policy trade-offs on immigration and to contribute to a better understanding of migration policy-making in the context of contested globalisation.
+
+</details>
+
 <dl class="proj-meta">
 <dt>Funding</dt><dd>FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module with Klaus Armingeon (2017)</dd>
 <dt>Role</dt><dd>Doctoral researcher, University of Bern (2015–2019)</dd>
@@ -164,12 +171,5 @@ International trade and migration are two important facets of an increasingly in
 </dl>
 
 <p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="phd" href="publications.html#project=phd">Publications</a> <span class="sep">·</span> <i class="bi bi-mortarboard"></i><a href="https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e" target="_blank" rel="noopener">PhD thesis</a></p>
-
-<details>
-<summary>Full abstract</summary>
-
-Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. This research agenda tackles the dilemma for national governments striving for democratic legitimacy between competing policy imperatives of openness and closure. Thereby, I combine theoretical approaches of democratic representation, political economy and party politics to study policy trade-offs on immigration and to contribute to a better understanding of migration policy-making in the context of contested globalisation.
-
-</details>
 :::
 :::
