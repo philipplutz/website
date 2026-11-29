@@ -685,3 +685,6 @@ body:not(.quarto-dark) .news-type { color: #1d64b8; }
 .teach-vision { margin-top: 1.1rem; }
 .teach-list + details, details + h2 { margin-top: 1rem; }
 p.teach-inst { font-family: "Source Serif 4", Georgia, "Times New Roman", serif; font-weight: 600; line-height: 1.2; margin-bottom: 0.5rem; }
+/* Data page: replication files that contain original survey data */
+.rep-tag { display: block; margin-top: 0.15rem; font-size: 0.85rem; color: var(--bs-secondary-color, #4b5563); }
+.rep-tag .bi { margin-right: 0.35rem; }
