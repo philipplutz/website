@@ -676,17 +676,6 @@ body:not(.quarto-dark) .news-type { color: #1d64b8; }
 .tile-icon.tile-colour { background: var(--tile-bg); border-color: var(--tile-bg); }
 .tile-icon.tile-colour .tile-pending, .quarto-dark .tile-icon.tile-colour .tile-pending { color: #fff; }
 .tile-icon.tile-colour:hover { border-color: var(--tile-bg); }
-
-/* Landing page: icon tiles for teaching and public engagement, linked like the research tiles */
-.agenda-row.home-extra { margin-top: 2.2rem; }
-.tile-glyph .tile-pending { color: var(--bs-link-color, #2761e3); font-size: 2.6rem; }
-.quarto-dark .tile-glyph .tile-pending { color: #9fc0ff; }
-@media (max-width: 1179.98px) { .tile-glyph .tile-pending { font-size: 1.3rem; } }
-@media (max-width: 1179.98px) {
-  .home-extra .agenda-body > h2:first-child { padding-bottom: 0; border-bottom: 0; }
-  .home-extra .agenda-tile { align-self: center; margin-bottom: 0; }
-  .home-extra .agenda-body > h2:first-child + * { margin-top: 0.7rem; }
-}
 /* Teaching page: course titles that link to the official course page */
 .teach-title a { color: inherit; font-weight: inherit; text-decoration: none; border-bottom: 1px solid rgba(128, 128, 128, 0.45); }
 .teach-title a:hover { color: var(--bs-link-color, #2761e3); border-bottom-color: currentColor; }

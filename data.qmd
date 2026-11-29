@@ -223,7 +223,7 @@ The DEMIG Policy Government Extension assigns each migration policy change recor
 <i class="bi bi-bar-chart-line app-icon" aria-hidden="true"></i>
 <div class="app-text">
 <p class="app-title">The MITA Explorer</p>
-<p>Interactive dashboard to explore the MITA dataset.</p>
+<p>Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.</p>
 <p class="app-actions"><a class="app-open" href="https://philipplutz.shinyapps.io/MITA/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a><button type="button" class="app-load" data-src="https://philipplutz.shinyapps.io/MITA/" data-title="The MITA Explorer" data-h="1100"><i class="bi bi-window"></i>Load it here</button></p>
 </div>
 </div>
