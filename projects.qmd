@@ -13,7 +13,7 @@ image-alt: "Portrait of Philipp Lutz"
 ::: {.agenda-body}
 ## The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies {#nwo}
 
-<p class="proj-summary">Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave, but we lack systematic evidence on these rules. Do people expect more from immigrants than from others? Do they think society is stricter than it actually is? This research surveys 2,500 Dutch residents to map these expectations across everyday behaviours such as civic participation, cultural practices and social interactions. By comparing what people personally believe with what they think others expect, and examining whether identical behaviours are judged differently depending on who performs them, the study traces how informal expectations shape integration debates and policy preferences in diverse societies.</p>
+<p class="proj-summary">Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.</p>
 
 <dl class="proj-meta">
 <dt>Funding</dt><dd>Dutch Research Council (NWO), Open Competition XS (2026–2027)<br>nccr – on the move, collaborative project grant “Contested Liberalism in Diverse Societies: Migration, Diversity and Support for Liberal Values” (2020)</dd>
@@ -23,6 +23,14 @@ image-alt: "Portrait of Philipp Lutz"
 
 <p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="nwo" href="publications.html#project=nwo">Publications</a></p>
 
+<details>
+<summary>Full abstract</summary>
+
+Beyond formal rights and obligations, debates on immigration revolve around unwritten rules about how immigrants should behave. Research has shown that normative expectations vary by gender, age and social status, yet systematic evidence on expectations towards immigrants is scarce. The project develops the concept of a normative integration regime, the system of informal behavioural expectations that structures integration, and distinguishes four components: personal normative beliefs, perceived social norms, evaluations of concrete behaviour and preferences for enforcement.
+
+The project asks how normative expectations differ for immigrants compared with the population in general, and how this differentiation shapes policy preferences. A survey experiment in the Netherlands, a country with a long-standing integration debate and a strong civic integration regime, randomly assigns respondents to evaluate norms either for immigrants or for people in general, across civic, cultural and social domains. A vignette experiment tests whether identical behaviours are judged differently when performed by an immigrant. Comparing personal beliefs with perceived norms shows whether people see society as stricter than it actually is.
+
+</details>
 :::
 :::
 
