@@ -14,13 +14,16 @@ project:
     - llms.txt
     - llms-full.txt
     - robots.txt
+    - favicon.svg
+    - favicon.ico
+    - apple-touch-icon.png
 
 website:
   title: "Philipp Lutz"
   description: "Political scientist studying migration and European integration."
   image: prof_pic.jpg
   open-graph: true
-  favicon: icon3.png
+  favicon: favicon-96x96.png
   site-url: https://philipplutz.org
   page-footer:
     left: "© 2026 Philipp Lutz. Built with [Quarto](https://quarto.org)."
@@ -77,3 +80,5 @@ format:
     include-in-header:
       - text: |
           <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
+          <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+          <link rel="apple-touch-icon" href="/apple-touch-icon.png">

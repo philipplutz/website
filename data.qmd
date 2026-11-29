@@ -190,7 +190,7 @@ The RESET-OECD dataset provides quantitative indicators of the refugee resettlem
 
 ::: {.agenda-body}
 ### DEMIG Policy Government Extension {#demig-government}
-<p class="data-byline"><strong>Lutz, P.</strong></p>
+<p class="data-byline"><strong>Lutz, P.</strong> (2019)</p>
 
 The DEMIG Policy Government Extension assigns each migration policy change recorded in the DEMIG Policy dataset to the cabinet in charge, covering 18 West European countries from 1980 to 2014. The data allow analyses of how governments shape migration policy output.
 
