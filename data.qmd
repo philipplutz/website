@@ -6,7 +6,7 @@ image-alt: "Portrait of Philipp Lutz"
 include-in-header: data-ld.html
 ---
 
-A central component of my research is the development of new data resources that facilitate the systematic study of government policies, public opinion and political outcomes. This page provides access to the datasets, codebooks, and related documentation produced through these projects for scholars, policymakers, and interested members of the public. If you use these data or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
+Much of my research relies on original data on government policies and public opinion. This page provides access to these datasets, with codebooks and documentation, for scholars, policymakers and the wider public. If you use these data or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
 ## Policy datasets
 

@@ -18,9 +18,7 @@ include-in-header: person-ld.html
 
 <p class="home-lead">Welcome! I'm a political scientist at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
-Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international level. My work combines original datasets, comparative analysis and survey experiments.
-
-Through my research, teaching and public engagement, I seek to advance our understanding of contemporary challenges to liberal democracies, to equip students with critical analytical skills for a complex world, and to inform policy-making and public debate.
+Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.
 
 Feel free to [get in touch](mailto:p.lutz@vu.nl).
 
@@ -48,7 +46,7 @@ Through migration policies, states decide who may enter, under which conditions 
 
 <p class="agenda-q">What shapes public preferences and perceptions on immigration?</p>
 
-Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form these attitudes and perceptions on immigration and European integration, including how they perceive each other's views.
+Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form preferences and perceptions on immigration and European integration.
 
 <p class="agenda-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-ag="opinion" href="publications.html#agenda=opinion">Publications</a> <span class="sep">·</span> <i class="bi bi-folder2-open"></i><a href="projects.html#nwo">NWO project</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mosaich-2023">Survey data</a></p>
 :::
@@ -62,7 +60,7 @@ Public opinion on immigration rests on preferences shaped by conflicting pressur
 
 <p class="agenda-q">How do European states cooperate on migration?</p>
 
-Open borders within Europe and exposure to external immigration require collective governance. I study how the EU combines internal free movement with external border control and how states share responsibility for refugee protection under functional interdependence and domestic contestation.
+European integration has deepened the interdependence of national migration policies and created a common governance framework. I study how the EU combines internal free movement with external borders and how states share responsibility for refugee protection and migration control.
 
 <p class="agenda-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-ag="sharing" href="publications.html#agenda=sharing">Publications</a> <span class="sep">·</span> <i class="bi bi-folder2-open"></i><a href="projects.html#ambizione">Ambizione project</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a></p>
 :::
@@ -76,7 +74,7 @@ Open borders within Europe and exposure to external immigration require collecti
 
 <p class="agenda-q">How do states use trade agreements to govern migration?</p>
 
-States struggle to cooperate on migration at the multilateral level, yet they increasingly include migration provisions in trade agreements to facilitate mobility, control migration or protect migrant rights. I map these provisions, explain why states adopt them and study their role in broader migration governance.
+States guard their sovereignty over borders and admission, yet they increasingly include migration provisions in trade agreements to facilitate mobility, control migration or protect migrant rights. I map these provisions, explain why states adopt them and study their role in broader migration governance.
 
 <p class="agenda-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-ag="trade" href="publications.html#agenda=trade">Publications</a> <span class="sep">·</span> <i class="bi bi-folder2-open"></i><a href="projects.html#trade-mobilities">nccr project</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="https://philipplutz.shinyapps.io/MITA/">MITA Explorer</a></p>
 :::
@@ -85,13 +83,13 @@ States struggle to cooperate on migration at the multilateral level, yet they in
 
 ## Teaching {.home-section}
 
-I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German, and I am happy to supervise theses on the politics of migration, public opinion and European integration.
+I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German, and I am happy to supervise theses in these fields.
 
 <p class="agenda-links"><i class="bi bi-easel"></i><a href="teaching.html">Courses</a> <span class="sep">·</span> <i class="bi bi-mortarboard"></i><a href="teaching.html#theses">Thesis supervision</a></p>
 
 ## Public engagement {.home-section}
 
-My research engages with public and policy debates on migration, asylum and European integration through public talks, think-tank work, policy advocacy and media commentary.
+My research engages with public and policy debates on migration, asylum and European integration through public talks, think-tank work, policy advice and media commentary.
 
 <p class="agenda-links"><i class="bi bi-file-earmark-text"></i><a href="engagement.html#policy-papers">Policy papers</a> <span class="sep">·</span> <i class="bi bi-bank"></i><a href="engagement.html#policy-uptake">Policy uptake</a> <span class="sep">·</span> <i class="bi bi-newspaper"></i><a href="engagement.html#recent-media">Media</a></p>
 
