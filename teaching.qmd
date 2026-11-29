@@ -7,51 +7,58 @@ image-alt: "Portrait of Philipp Lutz"
 
 <p class="proj-intro">I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German.</p>
 
-<p class="teach-vision">Being the first in my family to go to university, I see higher education as a promise of emancipation: a place where people of all backgrounds gain the tools to understand the world and form their own judgement. In my classroom, curiosity comes first: students ask their own questions, test their ideas against data and work through the dilemmas and paradoxes of democratic politics, navigating complexity, uncertainty and ambivalence. Along the way, they learn what I hope every graduate takes from university: to be critical, open-minded and ready to take part in public life.</p>
+<p class="teach-vision">Being the first in my family to go to university, I see higher education as a promise of emancipation: a place where people of all backgrounds gain the tools to understand the world and form their own judgement. In my classroom, curiosity comes first: students ask their own questions, test their ideas against data and work through the dilemmas and paradoxes of democratic politics, navigating complexity, uncertainty and ambivalence. Along the way, they learn what I hope every graduate takes from university: to be critical, open-minded and ready to take on responsibility, in their careers and in public life.</p>
 
 <p class="teach-utq"><i class="bi bi-patch-check" aria-hidden="true"></i>University Teaching Qualification (UTQ), Vrije Universiteit Amsterdam, 2023</p>
 
 ## Thesis supervision {#theses}
 
-I am happy to supervise theses on the politics of migration, public opinion and European integration, and I particularly welcome theses with a quantitative-comparative design. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+I have supervised MA theses at the Vrije Universiteit Amsterdam, the University of Geneva and the Zurich University of Applied Sciences, and BA theses at the University of Bern and the Vrije Universiteit Amsterdam. I am happy to supervise theses on the politics of migration, public opinion and European integration, and I particularly welcome theses with a quantitative-comparative design. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
 
 ## Courses
 
-### Vrije Universiteit Amsterdam {.teach-inst}
+My courses go beyond the textbook: I bring current research, including my own, and contemporary political events into the classroom.
+
+### Current courses {.teach-inst}
 
 ::: {.teach-list}
-- <span class="teach-title"><a href="https://research.vu.nl/en/courses/comparative-politics-democracies-and-other-regimes-2/">Comparative Politics: Democracies and Other Regimes</a></span><span class="teach-years">2025–2026</span><span class="teach-meta">Lecture for BA and pre-master students, with Juliana Chueri (2025) and Loes Aaldering (2026)</span>
-- <span class="teach-title">Research Colloquium in Political Science</span><span class="teach-years">2023, 2026</span><span class="teach-meta">Applied research course for BA honours students, with Walter Bartl (2023)</span>
+- <span class="teach-title"><a href="https://research.vu.nl/en/courses/comparative-politics-democracies-and-other-regimes-2/">Comparative Politics: Democracies and Other Regimes</a></span><span class="teach-years">2025–2026</span><span class="teach-meta">Introduction to comparative politics for BA and pre-master students at the Vrije Universiteit Amsterdam: from power, legitimacy and democracy to regimes, electoral and party systems, and contemporary issues such as globalisation and populism. With Juliana Chueri (2025) and Loes Aaldering (2026).</span>
+- <span class="teach-title">Research Colloquium in Political Science</span><span class="teach-years">2023, 2026</span><span class="teach-meta">Applied research course at the Vrije Universiteit Amsterdam in which BA honours students take part in an ongoing research project. With Walter Bartl (2023).</span>
+:::
+
+<details>
+<summary>Earlier courses</summary>
+
+<p class="teach-inst" role="heading" aria-level="4">Vrije Universiteit Amsterdam</p>
+
+::: {.teach-list}
 - <span class="teach-title">State, Power, Conflict</span><span class="teach-years">2022–2024</span><span class="teach-meta">Lecture introducing concepts of comparative and European politics, with Hortense Jongen</span>
 - <span class="teach-title">Political Analysis</span><span class="teach-years">2023</span><span class="teach-meta">Lecture and tutorials on research design, with Boris Slijper</span>
 - <span class="teach-title">Academic Writing</span><span class="teach-years">2023</span><span class="teach-meta">Tutorials for pre-master students</span>
 - <span class="teach-title">Academic Skills</span><span class="teach-years">2022</span><span class="teach-meta">Tutorials for pre-master students</span>
 :::
 
-### University of Geneva {.teach-inst}
+<p class="teach-inst" role="heading" aria-level="4">University of Geneva</p>
 
 ::: {.teach-list}
 - <span class="teach-title">Séminaire d'encadrement du projet de recherche en science politique</span><span class="teach-years">2021–2022</span><span class="teach-meta">Two-semester research seminar (in French)</span>
 - <span class="teach-title">Migration and Asylum Policies: Measurement and Indices</span><span class="teach-years">2019–2021</span><span class="teach-meta">MA seminar “Global Migration Governance” (2019, 2021) and Geneva Summer School “Global and Regional Migration Governance” (2019)</span>
 :::
 
-### University of Bern {.teach-inst}
+<p class="teach-inst" role="heading" aria-level="4">University of Bern</p>
 
 ::: {.teach-list}
 - <span class="teach-title">Vergleichende Migrationspolitik in Europa</span><span class="teach-years">2016–2018</span><span class="teach-meta">BA seminar on comparative migration policy in Europe (in German)</span>
 - <span class="teach-title">Europäische Demokratie in der Krise?</span><span class="teach-years">2017</span><span class="teach-meta">BA seminar on European democracy in crisis (in German), with David Weisstanner</span>
 :::
 
-## Supervision and mentoring
+</details>
 
-::: {.teach-list}
-- <span class="teach-title">Postdoctoral researcher: Guido Priem</span><span class="teach-years">since 2026</span><span class="teach-meta">NWO project “The Normative Integration Regime”, Vrije Universiteit Amsterdam</span>
-- <span class="teach-title">Doctoral researcher: Maud Bachelet</span><span class="teach-years">since 2023</span><span class="teach-meta">SNSF Ambizione project, University of Geneva</span>
-- <span class="teach-title">PhD mentoring: Stefan Manser-Egli</span><span class="teach-years">2020–2022</span><span class="teach-meta">nccr – on the move, University of Neuchâtel</span>
-- <span class="teach-title">MA theses</span><span class="teach-years">since 2019</span><span class="teach-meta">Vrije Universiteit Amsterdam (2024–2026), University of Geneva, Zurich University of Applied Sciences (2019)</span>
-- <span class="teach-title">BA theses</span><span class="teach-years">2018, 2023</span><span class="teach-meta">University of Bern (2018), Vrije Universiteit Amsterdam (2023)</span>
-- <span class="teach-title">Visiting researchers hosted</span><span class="teach-meta">Philipp Stutz, Judith Sijstermans, Jacob Alabab-Moser (Vrije Universiteit Amsterdam); Walter Bartl (University of Geneva)</span>
-:::
+## Research team and mentoring
+
+I currently supervise a postdoctoral researcher, Guido Priem (NWO project “The Normative Integration Regime”, Vrije Universiteit Amsterdam, since 2026), and a doctoral researcher, Maud Bachelet (SNSF Ambizione project, University of Geneva, since 2023). From 2020 to 2022, I mentored Stefan Manser-Egli during his PhD at nccr – on the move. I also work closely with junior colleagues, as research and teaching assistants and as co-authors, and mentor them along the way.
+
+At the Vrije Universiteit Amsterdam, I have hosted Philipp Stutz and Jacob Alabab-Moser as visiting researchers and Judith Sijstermans as a visiting lecturer; at the University of Geneva, I hosted Walter Bartl as a visiting researcher.
 
 ## Workshops and guest lectures
 
