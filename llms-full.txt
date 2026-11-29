@@ -335,6 +335,12 @@ The funded projects behind my [research agendas](https://philipplutz.org/index.h
 
 Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.
 
+Full abstract
+
+Beyond formal rights and obligations, debates on immigration revolve around unwritten rules about how immigrants should behave. Research has shown that normative expectations vary by gender, age and social status, yet systematic evidence on expectations towards immigrants is scarce. The project develops the concept of a normative integration regime, the system of informal behavioural expectations that structures integration, and distinguishes four components: personal normative beliefs, perceived social norms, evaluations of concrete behaviour and preferences for enforcement.
+
+The project asks how normative expectations differ for immigrants compared with the population in general, and how this differentiation shapes policy preferences. A survey experiment in the Netherlands, a country with a long-standing integration debate and a strong civic integration regime, randomly assigns respondents to evaluate norms either for immigrants or for people in general, across civic, cultural and social domains. A vignette experiment tests whether identical behaviours are judged differently when performed by an immigrant. Comparing personal beliefs with perceived norms shows whether people see society as stricter than it actually is.
+
 Funding: Dutch Research Council (NWO), Open Competition XS (2026–2027); nccr – on the move, collaborative project grant “Contested Liberalism in Diverse Societies: Migration, Diversity and Support for Liberal Values” (2020)
 
 Role: Principal investigator, Vrije Universiteit Amsterdam
@@ -343,23 +349,9 @@ Team & collaborators: Guido Priem, Stefan Manser-Egli
 
 [Publications](https://philipplutz.org/publications.html#project=nwo)
 
-Full abstract
-
-Beyond formal rights and obligations, debates on immigration revolve around unwritten rules about how immigrants should behave. Research has shown that normative expectations vary by gender, age and social status, yet systematic evidence on expectations towards immigrants is scarce. The project develops the concept of a normative integration regime, the system of informal behavioural expectations that structures integration, and distinguishes four components: personal normative beliefs, perceived social norms, evaluations of concrete behaviour and preferences for enforcement.
-
-The project asks how normative expectations differ for immigrants compared with the population in general, and how this differentiation shapes policy preferences. A survey experiment in the Netherlands, a country with a long-standing integration debate and a strong civic integration regime, randomly assigns respondents to evaluate norms either for immigrants or for people in general, across civic, cultural and social domains. A vignette experiment tests whether identical behaviours are judged differently when performed by an immigrant. Comparing personal beliefs with perceived norms shows whether people see society as stricter than it actually is.
-
 ### Connecting countries and dividing people: The politics of burden-sharing in European migration governance
 
 European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.
-
-Funding: Swiss National Science Foundation, Ambizione grant (2023–2027)
-
-Role: Principal investigator, University of Geneva
-
-Team & collaborators: Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz
-
-[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [Datasets](https://philipplutz.org/data.html#uraf) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
 
 Full abstract
 
@@ -373,6 +365,14 @@ The Dublin Explorer
 Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
 [Open the app](https://philipplutz.shinyapps.io/dublin_app/)
 
+Funding: Swiss National Science Foundation, Ambizione grant (2023–2027)
+
+Role: Principal investigator, University of Geneva
+
+Team & collaborators: Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz
+
+[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [Datasets](https://philipplutz.org/data.html#uraf) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
+
 ### Migration, Trade and Technology: Responsibility Attribution in a Global Economy
 
 How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.
@@ -385,12 +385,6 @@ Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
 
 Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
 
-Funding: nccr – on the move, collaborative project grant “Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration Preferences” (2021); FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module (2023)
-
-Team & collaborators: Marco Bitschnau, Serena Does
-
-[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer)
-
 Full abstract
 
 Issues of immigration are central political challenges for European democracies, with public views often shaped by perceptions rather than reality. Consequently, they tend to fall victim to misperceptions, ranging from innumeracy (i.e., the overestimation of the immigrant share in one’s country) to highly complex conspiracy theories. Both perceptions and misperceptions have been identified as crucial puzzle pieces in explaining policy preferences and political behaviour. In particular, they may foster polarisation and undermine the public’s ability to engage in deliberative decision-making. Still, only in recent years have scholars begun to pay attention to these phenomena, and many major questions regarding their nature and drivers remain insufficiently answered so far. This research agenda seeks to advance our understanding of (mis-)perceptions on a conceptual, theoretical and empirical level. How accurate are public perceptions about immigration? How can we measure them and what methodological pitfalls should be avoided? Are those who hold misperceptions really misinformed or only uninformed? What are the motivations and drivers of particular issue-specific perceptions? What consequences do perceptions have for political preferences and behaviour? To what extent can misperceptions be corrected?
@@ -399,9 +393,19 @@ The Bias Explorer
 Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
 [Open the self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
+Funding: nccr – on the move, collaborative project grant “Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration Preferences” (2021); FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module (2023)
+
+Team & collaborators: Marco Bitschnau, Serena Does
+
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer)
+
 ### Migration Governance through Trade Mobilities
 
 States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.
+
+Full abstract
+
+International trade and migration are two important facets of an increasingly interconnected world, yet the links between trade and migration policies remain little researched. States have progressively used trade agreements to govern different aspects of international migration, such as facilitating international mobility, strengthening migration control, or protecting migrant rights. Firstly, we study the drivers and configuration of migration provisions in trade agreements worldwide. For this purpose, we compile a comprehensive database of migration-related content in preferential trade agreements since 1960. Secondly, our project assesses how migration provisions in trade agreements are implemented in national immigration regimes and how they create privileges or disadvantages for different migrants and people on the move through case studies. We focus on four developed economies, two of which belong to a regional economic community and two in the same region which do not: Germany (EU), Switzerland, Singapore (ASEAN), and Japan.
 
 Funding: Swiss National Science Foundation, nccr – on the move (2019–2022)
 
@@ -411,13 +415,13 @@ Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado,
 
 [Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [MITA Explorer](https://philipplutz.shinyapps.io/MITA/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
-Full abstract
-
-International trade and migration are two important facets of an increasingly interconnected world, yet the links between trade and migration policies remain little researched. States have progressively used trade agreements to govern different aspects of international migration, such as facilitating international mobility, strengthening migration control, or protecting migrant rights. Firstly, we study the drivers and configuration of migration provisions in trade agreements worldwide. For this purpose, we compile a comprehensive database of migration-related content in preferential trade agreements since 1960. Secondly, our project assesses how migration provisions in trade agreements are implemented in national immigration regimes and how they create privileges or disadvantages for different migrants and people on the move through case studies. We focus on four developed economies, two of which belong to a regional economic community and two in the same region which do not: Germany (EU), Switzerland, Singapore (ASEAN), and Japan.
-
 ### Inside the Migration State: The Quest for Democratic Legitimacy
 
 Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off, combining theories of democratic representation, political economy and party politics.
+
+Full abstract
+
+Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. This research agenda tackles the dilemma for national governments striving for democratic legitimacy between competing policy imperatives of openness and closure. Thereby, I combine theoretical approaches of democratic representation, political economy and party politics to study policy trade-offs on immigration and to contribute to a better understanding of migration policy-making in the context of contested globalisation.
 
 Funding: FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module with Klaus Armingeon (2017)
 
@@ -428,10 +432,6 @@ Advisors: Klaus Armingeon, Marc Helbling
 Team & collaborators: Caroline Schultz, Stephan Simon
 
 [Publications](https://philipplutz.org/publications.html#project=phd) · [PhD thesis](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e)
-
-Full abstract
-
-Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. This research agenda tackles the dilemma for national governments striving for democratic legitimacy between competing policy imperatives of openness and closure. Thereby, I combine theoretical approaches of democratic representation, political economy and party politics to study policy trade-offs on immigration and to contribute to a better understanding of migration policy-making in the context of contested globalisation.
 
 ## Data
 
