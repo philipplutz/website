@@ -6,7 +6,7 @@ Source: https://philipplutz.org (generated from the site's pages at each build)
 
 Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens form attitudes and perceptions on immigration, and how European states cooperate on migration. His work has appeared in journals such as the European Journal of Political Research, the Journal of European Public Policy, West European Politics, the British Journal of Political Science and Political Science Research and Methods. He holds a PhD in political science from the University of Bern.
 
-Philipp Lutz is a political scientist at the [University of Geneva](https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz) (SNSF Ambizione Fellow) and the [Vrije Universiteit Amsterdam](https://research.vu.nl/en/persons/philipp-lutz/) (Senior Assistant Professor).
+Philipp Lutz is a political scientist working in Switzerland and the Netherlands, at the [University of Geneva](https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz) (SNSF Ambizione Fellow) and the [Vrije Universiteit Amsterdam](https://research.vu.nl/en/persons/philipp-lutz/) (Senior Assistant Professor).
 
 Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.
 
@@ -51,11 +51,11 @@ University of Lucerne (CH)
 ### Contact
 
 Vrije Universiteit Amsterdam
-Department of Political Science and Public AdministrationDe Boelelaan 1105, 1081 HV Amsterdam
+Department of Political Science and Public AdministrationDe Boelelaan 11051081 HV Amsterdam, Netherlands
 [p.lutz@vu.nl](mailto:p.lutz@vu.nl)
 
 University of Geneva
-Department of Political Science and International RelationsBoulevard du Pont d'Arve 40, 1205 Geneva
+Department of Political Science and International RelationsBoulevard du Pont d'Arve 401205 Geneva, Switzerland
 [philipp.lutz@unige.ch](mailto:philipp.lutz@unige.ch)
 
 ## Publications
