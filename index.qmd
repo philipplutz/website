@@ -16,7 +16,7 @@ include-in-header: person-ld.html
 
 <div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="prof_pic.jpg" alt="Portrait of Philipp Lutz" width="88" height="88">Philipp Lutz</div>
 
-<p class="home-lead">Welcome! I'm a political scientist at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
+<p class="home-lead">Welcome! I'm a political scientist working in Switzerland and the Netherlands, at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
 Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.
 
@@ -123,13 +123,13 @@ Annual Conference of the Swiss Political Science Association<br>
 
 <div class="side-item">
 Vrije Universiteit Amsterdam<br>
-<span class="side-meta">Department of Political Science and Public Administration<br>De Boelelaan 1105, 1081 HV Amsterdam</span><br>
+<span class="side-meta">Department of Political Science and Public Administration<br>De Boelelaan 1105<br>1081 HV Amsterdam, Netherlands</span><br>
 <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>
 </div>
 
 <div class="side-item">
 University of Geneva<br>
-<span class="side-meta">Department of Political Science and International Relations<br>Boulevard du Pont d'Arve 40, 1205 Geneva</span><br>
+<span class="side-meta">Department of Political Science and International Relations<br>Boulevard du Pont d'Arve 40<br>1205 Geneva, Switzerland</span><br>
 <a href="mailto:philipp.lutz@unige.ch">philipp.lutz@unige.ch</a>
 </div>
 :::

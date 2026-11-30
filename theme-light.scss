@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+// Navy accent, matching the PL icon and the research tiles
+$primary: #22508f;
+$link-color: #22508f;
+$link-hover-color: #163a6b;
+// keep the light navbar (Quarto would otherwise paint it in $primary)
+$navbar-bg: #f8f9fa;
+$navbar-fg: #545555;
+$navbar-hl: #22508f;
