@@ -6,9 +6,9 @@ title: "CV"
 [Download CV (PDF)](cv.pdf){.pub-btn}
 
 <details class="bio-details" id="bio">
-<summary>Short bio (English, Deutsch, Français)</summary>
+<summary>Short bio and portrait photo</summary>
 
-For programmes and announcements. Feel free to use and shorten.
+For programmes, announcements and media, in English, German and French. Feel free to use and shorten the bio.
 
 ::: {.panel-tabset .bio-tabs}
 
@@ -31,6 +31,8 @@ For programmes and announcements. Feel free to use and shorten.
 <button type="button" class="pub-btn bio-copy"><i class="bi bi-clipboard" aria-hidden="true"></i>Copy</button>
 
 :::
+
+<p class="bio-photo"><img class="bio-thumb" src="prof_pic.jpg" alt="Portrait of Philipp Lutz" width="64" height="80" loading="lazy"><a class="pub-btn" href="prof_pic.jpg" download="prof_pic.jpg"><i class="bi bi-download" aria-hidden="true"></i>Download portrait photo (high resolution)</a> <em>Photo: Peter Gerritsen.</em></p>
 
 </details>
 
