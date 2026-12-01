@@ -454,7 +454,11 @@ body.pub-timeline section.level3 > ul > li::before {
 .mentions li { margin-bottom: 0.55rem; }
 
 /* Homepage: the name is the page heading, so hide the duplicate in the navigation bar (space kept so the menu does not shift) */
-body.home .navbar-brand { visibility: hidden; }
+/* Landing page: the name stands large on the page, so the top bar shows the PL monogram instead (still a home link with its name for screen readers) */
+body.home .navbar-brand { position: relative; }
+body.home .navbar-brand .navbar-title { color: transparent; }   /* keeps its width, so the menu stays where it is on every page */
+body.home .navbar-brand::before { content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 30px; height: 30px;
+  background: url(favicon.svg) center / contain no-repeat; }
 
 /* Line drawing of Amsterdam canal houses, a lake and the Swiss Alps, above the footer on every page */
 footer.footer { position: relative; margin-top: calc(clamp(70px, 9vw, 135px) + 1.5rem); }
@@ -708,3 +712,8 @@ a:hover { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
 .home-lead a:hover, .home-subtitle a:hover, .publication-links a:hover, .reception a:hover,
 .scholar-stats a:hover, .teach-title a:hover, .cite-actions a:hover {
   border-bottom-color: #d4951f; box-shadow: 0 1px 0 #d4951f; }
+
+/* CV page: portrait photo download next to the short bio */
+.bio-photo { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem 0.8rem; margin: 0.9rem 0 0.2rem; }
+.bio-thumb { width: 64px; height: 80px; object-fit: cover; border-radius: 6px; border: 1px solid var(--bs-border-color, #e5e7eb); }
+.bio-photo em { color: var(--bs-secondary-color, #6b7280); font-size: 0.9rem; }
