@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "source": "Google Scholar (via SerpApi)",
  "profile": "https://scholar.google.com/citations?user=Ml32muAAAAAJ",
  "totals": {
-  "citations": 955,
+  "citations": 957,
   "h_index": 14,
   "i10_index": 20
  },
@@ -26,7 +26,7 @@
   ],
   [
    2022,
-   88
+   89
   ],
   [
    2023,
@@ -34,7 +34,7 @@
   ],
   [
    2024,
-   148
+   147
   ],
   [
    2025,
@@ -42,7 +42,7 @@
   ],
   [
    2026,
-   225
+   227
   ]
  ],
  "items": [
@@ -55,7 +55,7 @@
   {
    "doi": "10.1017/s0007123422000084",
    "key": "",
-   "cites": 108,
+   "cites": 109,
    "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12923830470139784208"
   },
   {
@@ -173,16 +173,16 @@
    "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8613743514717749329"
   },
   {
+   "doi": "10.1017/s1755773924000183",
+   "key": "",
+   "cites": 7,
+   "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16790830396592718932"
+  },
+  {
    "doi": "10.1057/s41295-022-00306-4",
    "key": "",
    "cites": 7,
    "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10341640078516075887"
-  },
-  {
-   "doi": "10.1017/s1755773924000183",
-   "key": "",
-   "cites": 6,
-   "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16790830396592718932"
   },
   {
    "doi": "10.1186/s40878-025-00483-7",
@@ -287,8 +287,8 @@
    "link": ""
   },
   {
-   "doi": "",
-   "key": "migrationgovernancethroughtradeagreementsatwolevelanalysis",
+   "doi": "10.1553/978oeaw95559",
+   "key": "",
    "cites": 0,
    "link": ""
   },
