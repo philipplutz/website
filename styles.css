@@ -701,3 +701,10 @@ p.teach-inst { font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 .navbar .navbar-nav a.nav-link[href*="orcid.org"]:is(:hover, :focus-visible) { color: #a6ce39; }
 .navbar .navbar-nav a.nav-link[href*="bsky.app"]:is(:hover, :focus-visible) { color: #1185fe; }
 .navbar .navbar-nav a.nav-link[href*="linkedin.com"]:is(:hover, :focus-visible) { color: #0a66c2; }
+
+/* Link hover: text stays navy, the underline turns gold and slightly thicker (matches the tile palette) */
+a { transition: text-decoration-color .15s, border-color .15s, box-shadow .15s; }
+a:hover { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
+.home-lead a:hover, .home-subtitle a:hover, .publication-links a:hover, .reception a:hover,
+.scholar-stats a:hover, .teach-title a:hover, .cite-actions a:hover {
+  border-bottom-color: #d4951f; box-shadow: 0 1px 0 #d4951f; }
