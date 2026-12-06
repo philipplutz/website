@@ -1016,7 +1016,7 @@ Publications using the data (1)
 <p class="data-byline">
 Armingeon, K., &amp; <strong>Lutz, P.</strong> (2017)
 </p>
-<p>Our questionnaire in MOSAiCH 2017, the biennial population survey of social attitudes in Switzerland run by FORS, covers citizens’ responses to the implementation of the initiative on mass immigration. The items include trade-off preferences, party cues and values.</p>
+<p>Our questionnaire in MOSAiCH 2017, the biennial population survey of social attitudes in Switzerland run by FORS, covers citizens’ responses to the implementation of the initiative on mass immigration. The items include trade-off preferences, party cues and values. A companion dataset contains claims on the initiative from four Swiss newspapers (Neue Zürcher Zeitung, Blick, Le Temps and Le Matin).</p>
 <dl class="proj-meta">
 <dt>
 Survey
@@ -1032,7 +1032,7 @@ FORS data service (SWISSUbase)
 </dd>
 </dl>
 <div class="data-links">
-<p><a href="https://www.swissubase.ch/en/catalogue/studies/13087/latest" class="pub-btn">Data (SWISSUbase)</a></p>
+<p><a href="https://www.swissubase.ch/en/catalogue/studies/13087/latest" class="pub-btn">Survey data (SWISSUbase)</a> · <a href="https://doi.org/10.48573/xymv-6712" class="pub-btn">Media data (SWISSUbase)</a></p>
 </div>
 <details>
 <summary>
@@ -1085,7 +1085,7 @@ Publications using the data (2)
 </section>
 <section id="replication" class="level2">
 <h2 class="anchored" data-anchor-id="replication">Replication files</h2>
-<p>Replication packages for 11 publications. Each publication with its abstract is listed on the <a href="publications.html">publications page</a>.</p>
+<p>Replication packages for 12 publications. Each publication with its abstract is listed on the <a href="publications.html">publications page</a>.</p>
 <div class="replication-list">
 <ul>
 <li><strong>Lutz, P.</strong>, Lavenex, S., &amp; Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. <em>The Review of International Organizations</em>, FirstView. <a href="https://zenodo.org/records/22900298" class="pub-btn">Replication files</a> <span class="rep-tag"><i class="bi bi-database" aria-hidden="true"></i>Original policy data: <a href="#mita">MITA dataset</a></span></li>
@@ -1098,6 +1098,7 @@ Publications using the data (2)
 <li><strong>Lutz, P.</strong> (2025) Do immigrants at bay keep the xenophobes away? Post-entry rights and public opposition to immigrant admission. <em>European Political Science Review</em>, 17(1): 128–142. <a href="replication_files_EPSR_LUTZ2025.zip" class="pub-btn">Replication files</a> <span class="rep-tag"><i class="bi bi-clipboard-data" aria-hidden="true"></i>Original survey experiment: Switzerland and United States, 2021, N = 896</span></li>
 <li><strong>Lutz, P.</strong> (2024) Between common responsibility and national interest: When do Europeans support a common European migration policy? <em>European Union Politics</em>, 25(2): 313–332. <a href="Lutz2024_replication.zip" class="pub-btn">Replication files</a></li>
 <li>Lavenex, S., <strong>Lutz, P.</strong>, &amp; Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. <em>The Review of International Organizations</em>, 19(1): 147–173. <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip" class="pub-btn">Replication files</a> <span class="rep-tag"><i class="bi bi-database" aria-hidden="true"></i>Original policy data: <a href="#mita">MITA dataset</a></span></li>
+<li><strong>Lutz, P.</strong> &amp; Portmann, L. (2022) Why do states admit refugees? A comparative analysis of resettlement policies in OECD countries. <em>Journal of Ethnic and Migration Studies</em>, 48(11): 2515–2539. <a href="https://doi.org/10.7910/DVN/F8OKBF" class="pub-btn">Replication files</a> <span class="rep-tag"><i class="bi bi-database" aria-hidden="true"></i>Original policy data: <a href="#reset">RESET-OECD dataset</a></span></li>
 <li>Schultz, C., <strong>Lutz, P.</strong>, &amp; Simon, S. (2021) Explaining the immigration policy mix: Countries’ relative openness to asylum and labour migration. <em>European Journal of Political Research</em>, 60(4): 763–784. <a href="Schultz2021_replication.zip" class="pub-btn">Replication files</a></li>
 </ul>
 </div>
@@ -1123,7 +1124,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/op-?ed|nzz/i,                        "bi-newspaper"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
     [/codebook/i,                          "bi-journal-text"],
-    [/^data|dataset/i,                     "bi-table"],
+    [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
     [/download/i,                          "bi-download"],
     [/video|talk/i,                        "bi-play-circle"],
