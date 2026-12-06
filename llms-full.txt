@@ -178,7 +178,7 @@ Citizens responded to the failed implementation of the Swiss vote to curb EU imm
 
 - **Lutz, P.** & Portmann, L. (2022) Why do states admit refugees? A comparative analysis of resettlement policies in OECD countries. *Journal of Ethnic and Migration Studies*, 48(11): 2515–2539.
 States expand refugee resettlement and tighten asylum and border control, a combination that preserves their humanitarian credentials while curtailing refugees' overall access to asylum.
-[PDF](https://access.archive-ouverte.unige.ch/access/metadata/621a7669-0163-4431-824b-523c6d67b127/download) · [DOI](https://doi.org/10.1080/1369183X.2021.1999222) · [Dataset](https://zenodo.org/records/5762158) · [Blog post](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/)
+[PDF](https://access.archive-ouverte.unige.ch/access/metadata/621a7669-0163-4431-824b-523c6d67b127/download) · [DOI](https://doi.org/10.1080/1369183X.2021.1999222) · [Dataset](https://zenodo.org/records/5762158) · [Replication files](https://doi.org/10.7910/DVN/F8OKBF) · [Blog post](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/)
 
   Abstract: Many refugee-receiving countries have restricted their asylum policies and stepped up their border control policies to prevent asylum seekers from reaching their territories. At the same time, the resettlement of refugees has gained popularity. Many states have introduced resettlement schemes or have increased the number of refugees they resettle. Why do states voluntarily admit refugees by expanding resettlement? This article develops a comprehensive theoretical account of countries’ resettlement choices and identifies the determinants of their openness to refugee resettlement through an empirical analysis of 33 OECD countries between 1980 and 2019. We find that the supply-side factor of wealth best predicts whether a country engages in refugee resettlement. The number of effective resettlement admissions tends to fluctuate with the demand-side factor of humanitarian need. Nevertheless, the expansion of resettlement policies has not resulted in a subsequent expansion of humanitarian protection. Instead, states combine resettlement policies with restrictive border control policies which allows them to preserve their humanitarian credentials while curtailing refugees’ overall access to asylum. These findings provide important insights into the policy-making of refugee resettlement and the strategic considerations in the asylum governance of liberal democracies.
 
@@ -220,7 +220,7 @@ States and refugees both benefit from a functioning European asylum system, yet 
   Abstract: The surge of refugees arriving in Europe has accentuated the malfunctioning of the common European asylum system: the lack of coordination between nation states and failure in the common protection of refugees were the main outcomes of the so-called refugee crisis. This article builds on the literature on public goods and policy compliance in order to explain the failure of European countries to provide humanitarian protection to refugees. A sequential game-theoretical model serves to demonstrate the strategic interaction between states and refugees in European asylum policy. The analysis demonstrates that although both groups of actors benefit from a functioning European asylum system, they also have few incentives to contribute to the public good. States aim to reduce their individual refugee burden and refugees seek protection in their preferred destination country. The findings suggest that an effective provision of refugee protection requires both member states and refugees to contribute mutually to the public good.
 - Armingeon, K. & **Lutz, P.** (2020) Muddling between responsiveness and responsibility: The Swiss case of a non-implementation of a constitutional rule. *Comparative European Politics*, 18(2): 256–280.
 Facing a dilemma between responsiveness and responsibility, politicians avoid a decision as long as possible, then opt for responsibility and shift the blame to external scapegoats.
-[PDF](https://philipplutz.org/publications/Armingeon_Lutz_2020_preprint.pdf) · [DOI](https://doi.org/10.1057/s41295-019-00185-2) · [Supplementary material](https://philipplutz.org/publications/armingeon_lutz2020_supplementary.pdf)
+[PDF](https://philipplutz.org/publications/Armingeon_Lutz_2020_preprint.pdf) · [DOI](https://doi.org/10.1057/s41295-019-00185-2) · [Supplementary material](https://philipplutz.org/publications/armingeon_lutz2020_supplementary.pdf) · [Media data](https://doi.org/10.48573/xymv-6712)
 
   Abstract: The tensions between responsible and responsive government have increased in the age of populism. How do politicians deal with this challenge? Do they give priority to short-term voter demands or are their strategies guided by the Weberian ethics of responsibility? We study this dilemma in the case of the Swiss popular vote establishing a constitutional amendment to cap immigration. This cap went against treaties with the European Union, which are of utmost economic importance to the Swiss people. We argue that politicians try to avoid a decision when facing a dilemma between responsibility and responsiveness to the people. If forced to take a stance, they may opt for responsibility, while shifting blame for being unresponsive to external scapegoats. Hence, politicians try to be responsive as long as possible before turning responsible and externalizing blame to minimize the electoral costs of non-responsiveness. This is a policy of muddling-through. Our findings bear important implications for representative democracy in times of external constraints.
 
@@ -588,13 +588,13 @@ Publications using the data (1)
 #### Mass immigration initiative questionnaire, MOSAiCH 2017
 Armingeon, K., & Lutz, P. (2017)
 
-Our questionnaire in MOSAiCH 2017, the biennial population survey of social attitudes in Switzerland run by FORS, covers citizens' responses to the implementation of the initiative on mass immigration. The items include trade-off preferences, party cues and values.
+Our questionnaire in MOSAiCH 2017, the biennial population survey of social attitudes in Switzerland run by FORS, covers citizens' responses to the implementation of the initiative on mass immigration. The items include trade-off preferences, party cues and values. A companion dataset contains claims on the initiative from four Swiss newspapers (Neue Zürcher Zeitung, Blick, Le Temps and Le Matin).
 
 Survey: MOSAiCH 2017, representative sample of the population of Switzerland
 
 Access: FORS data service (SWISSUbase)
 
-[Data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/13087/latest)
+[Survey data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/13087/latest) · [Media data (SWISSUbase)](https://doi.org/10.48573/xymv-6712)
 
 Publications using the data (2)
 
@@ -619,7 +619,7 @@ Publications using the data (2)
 
 ### Replication files
 
-Replication packages for 11 publications. Each publication with its abstract is listed on the [publications page](https://philipplutz.org/publications.html).
+Replication packages for 12 publications. Each publication with its abstract is listed on the [publications page](https://philipplutz.org/publications.html).
 
 - **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, FirstView. [Replication files](https://zenodo.org/records/22900298) Original policy data: [MITA dataset](https://philipplutz.org/#mita)
 - **Lutz, P.**, & Crum, B. (2026) Fair enough? Citizens’ preferences on refugee distribution in the EU. *European Journal of Political Research*, FirstView. [Replication files](https://philipplutz.org/publications/Lutz_Crum_EJPR_replication_files.zip) Original survey: six EU countries, 2024, N = 10,200
@@ -631,6 +631,7 @@ Replication packages for 11 publications. Each publication with its abstract is 
 - **Lutz, P.** (2025) Do immigrants at bay keep the xenophobes away? Post-entry rights and public opposition to immigrant admission. *European Political Science Review*, 17(1): 128–142. [Replication files](https://philipplutz.org/replication_files_EPSR_LUTZ2025.zip) Original survey experiment: Switzerland and United States, 2021, N = 896
 - **Lutz, P.** (2024) Between common responsibility and national interest: When do Europeans support a common European migration policy? *European Union Politics*, 25(2): 313–332. [Replication files](https://philipplutz.org/Lutz2024_replication.zip)
 - Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. *The Review of International Organizations*, 19(1): 147–173. [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip) Original policy data: [MITA dataset](https://philipplutz.org/#mita)
+- **Lutz, P.** & Portmann, L. (2022) Why do states admit refugees? A comparative analysis of resettlement policies in OECD countries. *Journal of Ethnic and Migration Studies*, 48(11): 2515–2539. [Replication files](https://doi.org/10.7910/DVN/F8OKBF) Original policy data: [RESET-OECD dataset](https://philipplutz.org/#reset)
 - Schultz, C., **Lutz, P.**, & Simon, S. (2021) Explaining the immigration policy mix: Countries’ relative openness to asylum and labour migration. *European Journal of Political Research*, 60(4): 763–784. [Replication files](https://philipplutz.org/Schultz2021_replication.zip)
 
 ## Teaching

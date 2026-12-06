@@ -284,7 +284,7 @@ Our module in MOSAiCH 2023, the biennial population survey of social attitudes i
 <p class="data-byline">Armingeon, K., & <strong>Lutz, P.</strong> (2017)</p>
 
 
-Our questionnaire in MOSAiCH 2017, the biennial population survey of social attitudes in Switzerland run by FORS, covers citizens' responses to the implementation of the initiative on mass immigration. The items include trade-off preferences, party cues and values.
+Our questionnaire in MOSAiCH 2017, the biennial population survey of social attitudes in Switzerland run by FORS, covers citizens' responses to the implementation of the initiative on mass immigration. The items include trade-off preferences, party cues and values. A companion dataset contains claims on the initiative from four Swiss newspapers (Neue Zürcher Zeitung, Blick, Le Temps and Le Matin).
 
 <dl class="proj-meta">
 <dt>Survey</dt><dd>MOSAiCH 2017, representative sample of the population of Switzerland</dd>
@@ -292,7 +292,7 @@ Our questionnaire in MOSAiCH 2017, the biennial population survey of social atti
 </dl>
 
 ::: {.data-links}
-[Data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/13087/latest){.pub-btn}
+[Survey data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/13087/latest){.pub-btn} · [Media data (SWISSUbase)](https://doi.org/10.48573/xymv-6712){.pub-btn}
 :::
 
 <details>
@@ -336,7 +336,7 @@ Our items on business migration are part of the Migration-Mobility Survey, the n
 
 ## Replication files {#replication}
 
-Replication packages for 11 publications. Each publication with its abstract is listed on the [publications page](publications.html).
+Replication packages for 12 publications. Each publication with its abstract is listed on the [publications page](publications.html).
 
 ::: {.replication-list}
 - **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, FirstView. [Replication files](https://zenodo.org/records/22900298){.pub-btn} <span class="rep-tag"><i class="bi bi-database" aria-hidden="true"></i>Original policy data: <a href="#mita">MITA dataset</a></span>
@@ -349,5 +349,6 @@ Replication packages for 11 publications. Each publication with its abstract is 
 - **Lutz, P.** (2025) Do immigrants at bay keep the xenophobes away? Post-entry rights and public opposition to immigrant admission. *European Political Science Review*, 17(1): 128–142. [Replication files](replication_files_EPSR_LUTZ2025.zip){.pub-btn} <span class="rep-tag"><i class="bi bi-clipboard-data" aria-hidden="true"></i>Original survey experiment: Switzerland and United States, 2021, N = 896</span>
 - **Lutz, P.** (2024) Between common responsibility and national interest: When do Europeans support a common European migration policy? *European Union Politics*, 25(2): 313–332. [Replication files](Lutz2024_replication.zip){.pub-btn}
 - Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. *The Review of International Organizations*, 19(1): 147–173. [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip){.pub-btn} <span class="rep-tag"><i class="bi bi-database" aria-hidden="true"></i>Original policy data: <a href="#mita">MITA dataset</a></span>
+- **Lutz, P.** & Portmann, L. (2022) Why do states admit refugees? A comparative analysis of resettlement policies in OECD countries. *Journal of Ethnic and Migration Studies*, 48(11): 2515–2539. [Replication files](https://doi.org/10.7910/DVN/F8OKBF){.pub-btn} <span class="rep-tag"><i class="bi bi-database" aria-hidden="true"></i>Original policy data: <a href="#reset">RESET-OECD dataset</a></span>
 - Schultz, C., **Lutz, P.**, & Simon, S. (2021) Explaining the immigration policy mix: Countries’ relative openness to asylum and labour migration. *European Journal of Political Research*, 60(4): 763–784. [Replication files](Schultz2021_replication.zip){.pub-btn}
 :::
