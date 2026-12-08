@@ -1502,7 +1502,7 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
 <h3 class="anchored" data-anchor-id="section">2026</h3>
 <ul>
 <li><span class="ag" data-ag="trade" data-pr="mobilities"></span> <strong>Lutz, P.</strong>, Lavenex, S., &amp; Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. <em>The Review of International Organizations</em>, FirstView.<br>
-<span class="pub-takeaway">Mobility provisions in trade agreements follow a trade logic of economic interdependence, not a migration control logic.</span> <a href="https://rdcu.be/TfLEyduaBCPa" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1007/s11558-026-09654-2" class="pub-btn">DOI</a> · <a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs11558-026-09654-2/MediaObjects/11558_2026_9654_MOESM1_ESM.pdf" class="pub-btn">Supplementary material</a> · <a href="https://zenodo.org/records/22900298" class="pub-btn">Replication files</a>
+<span class="pub-takeaway">The proliferation of provisions facilitating labour mobility in preferential trade agreements follows a trade logic of economic interdependence, not a migration control logic.</span> <a href="https://rdcu.be/TfLEyduaBCPa" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1007/s11558-026-09654-2" class="pub-btn">DOI</a> · <a href="https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs11558-026-09654-2/MediaObjects/11558_2026_9654_MOESM1_ESM.pdf" class="pub-btn">Supplementary material</a> · <a href="https://zenodo.org/records/22900298" class="pub-btn">Replication files</a>
 <details>
 <summary>
 Abstract
@@ -2405,7 +2405,8 @@ document.addEventListener("DOMContentLoaded", function () {
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
           '<span class="ss ss-src"><a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
-          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") + "</span>");
+          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") +
+          '<a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i>Email alerts</a>' + "</span>");
       }
       if (pol) {
         var prows = rows.filter(function (r) {

@@ -761,3 +761,9 @@ a:hover { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
 .side-block h3 .side-rss { float: right; font-family: var(--bs-body-font-family); font-size: 0.8rem; font-weight: 400; line-height: 2; color: var(--bs-primary); text-decoration: none; border: 0; box-shadow: none; }
 .side-block h3 .side-rss:hover { color: #d4951f; }
 .quarto-dark .side-block h3 .side-rss:hover { color: #e3aa45; }
+/* Publications page: Google Scholar email alerts, under the Google Scholar source line */
+.scholar-stats .ss-src { position: relative; }
+.scholar-stats a.ss-alert { position: absolute; left: 0; bottom: 100%; margin-bottom: 0.35rem; white-space: nowrap; color: var(--bs-primary); border-bottom: 0; }
+.scholar-stats a.ss-alert:hover { color: #d4951f; }
+.quarto-dark .scholar-stats a.ss-alert:hover { color: #e3aa45; }
+.scholar-stats .ss-alert .bi { color: inherit; margin-right: 0.25rem; }

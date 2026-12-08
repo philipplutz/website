@@ -826,7 +826,8 @@ document.addEventListener("DOMContentLoaded", function () {
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
           '<span class="ss ss-src"><a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
-          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") + "</span>");
+          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") +
+          '<a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i>Email alerts</a>' + "</span>");
       }
       if (pol) {
         var prows = rows.filter(function (r) {
