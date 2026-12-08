@@ -111,7 +111,7 @@ Annual Conference of the Swiss Political Science Association<br>
 :::
 
 ::: {.side-block}
-### News
+### News <a class="side-rss" href="news.xml" title="Subscribe to news via RSS" aria-label="Subscribe to news via RSS"><i class="bi bi-rss" aria-hidden="true"></i> Subscribe</a> {#news}
 
 <div id="news-latest" class="news-latest"></div>
 
