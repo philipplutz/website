@@ -14,7 +14,7 @@ include-in-header: person-ld.html
 <!-- ===================== main column ===================== -->
 ::: {.g-col-12 .g-col-lg-8}
 
-<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="prof_pic.jpg" alt="Portrait of Philipp Lutz" width="88" height="88">Philipp Lutz</div>
+<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="prof_pic_web.webp" alt="Portrait of Philipp Lutz" width="88" height="88">Philipp Lutz</div>
 
 <p class="home-lead">Welcome! I'm a political scientist working in Switzerland and the Netherlands, at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
@@ -98,7 +98,7 @@ My research engages with public and policy debates on migration, asylum and Euro
 <!-- ===================== side column ===================== -->
 ::: {.g-col-12 .g-col-lg-4 .home-side}
 
-![](prof_pic.jpg){.home-portrait fig-alt="Portrait of Philipp Lutz"}
+![](prof_pic_web.webp){.home-portrait fig-alt="Portrait of Philipp Lutz" width="600" height="750"}
 
 ::: {.side-block}
 ### Upcoming

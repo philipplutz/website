@@ -17,6 +17,8 @@ project:
     - favicon.svg
     - favicon.ico
     - apple-touch-icon.png
+    - news.xml
+    - prof_pic_web.webp
 
 website:
   title: "Philipp Lutz"
@@ -67,7 +69,7 @@ format:
   html:
     theme:
       light: [cosmo, theme-light.scss]
-      dark: cyborg
+      dark: [cosmo, theme-dark.scss]
     css: styles.css
     toc: false
     link-external-newwindow: true
@@ -79,6 +81,8 @@ format:
     include-after-body: pub-icons.html
     include-in-header:
       - text: |
-          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
+          <link rel="preload" href="/fonts/SourceSans3.woff2" as="font" type="font/woff2" crossorigin>
+          <link rel="preload" href="/fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
+          <link rel="alternate" type="application/rss+xml" title="Philipp Lutz: News" href="/news.xml">
           <link rel="icon" href="/favicon.svg" type="image/svg+xml">
           <link rel="apple-touch-icon" href="/apple-touch-icon.png">

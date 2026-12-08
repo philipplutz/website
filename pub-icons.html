@@ -1,4 +1,11 @@
 <script>
+/* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
+window.plAfterLoad = function (fn) {
+  var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
+  if (document.readyState === "complete") run(); else window.addEventListener("load", run);
+};
+</script>
+<script>
 /* Adds a small icon to every .pub-btn link, chosen by its label.
    New buttons get an icon automatically; unknown labels get a generic one. */
 document.addEventListener("DOMContentLoaded", function () {
@@ -130,7 +137,7 @@ document.addEventListener("DOMContentLoaded", function () {
       fromHash();
     }
     var links = document.querySelectorAll("a.agenda-pubs[data-ag], a.agenda-pubs[data-pr]");
-    if (links.length) {
+    if (links.length) plAfterLoad(function () {
       fetch("publications.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
         if (!html) return;
         var doc = new DOMParser().parseFromString(html, "text/html");
@@ -141,7 +148,7 @@ document.addEventListener("DOMContentLoaded", function () {
           if (n) a.textContent = "Publications (" + n + ")";
         });
       }).catch(function () {});
-    }
+    });
   });
 })();
 </script>
@@ -511,7 +518,7 @@ document.addEventListener("click", function (e) {
 document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("news-latest");
   if (!box) return;
-  fetch("news.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+  plAfterLoad(function () { fetch("news.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
     if (!html) return;
     var doc = new DOMParser().parseFromString(html, "text/html");
     var items = doc.querySelectorAll(".news-list li");
@@ -529,7 +536,7 @@ document.addEventListener("DOMContentLoaded", function () {
       var p = document.createElement("p"); p.innerHTML = li.innerHTML.trim();
       div.appendChild(head); div.appendChild(p); box.appendChild(div);
     }
-  }).catch(function () {});
+  }).catch(function () {}); });
 });
 </script>
 

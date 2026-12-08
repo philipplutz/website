@@ -32,7 +32,7 @@ For programmes, announcements and media, in English, German and French. Feel fre
 
 :::
 
-<p class="bio-photo"><img class="bio-thumb" src="prof_pic.jpg" alt="Portrait of Philipp Lutz" width="64" height="80" loading="lazy"><a class="pub-btn" href="prof_pic.jpg" download="prof_pic.jpg"><i class="bi bi-download" aria-hidden="true"></i>Download portrait photo (high resolution)</a> <em>Photo: Peter Gerritsen.</em></p>
+<p class="bio-photo"><img class="bio-thumb" src="prof_pic_web.webp" alt="Portrait of Philipp Lutz" width="64" height="80" loading="lazy"><a class="pub-btn" href="prof_pic.jpg" download="prof_pic.jpg"><i class="bi bi-download" aria-hidden="true"></i>Download portrait photo (high resolution)</a> <em>Photo: Peter Gerritsen.</em></p>
 
 </details>
 

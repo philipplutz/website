@@ -1,0 +1,48 @@
+/*-- scss:defaults --*/
+// Dark mode in the site palette: deep navy background, light-navy links, gold accents
+$web-font-path: false;
+$font-family-sans-serif: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+$body-bg: #111a28;
+$body-color: #dce3ec;
+$headings-color: #f2f5f9;
+$text-muted: #a3afc0;
+$secondary: #a3afc0;
+$light: #19253a;
+$border-color: #2b3a52;
+$hr-border-color: #2b3a52;
+
+$primary: #8fb6ec;
+$link-color: #8fb6ec;
+$link-hover-color: #e3aa45;
+
+$navbar-bg: #0c1320;
+$navbar-fg: #c3ccd8;
+$navbar-hl: #e3aa45;
+$footer-bg: #0c1320;
+$footer-fg: #a3afc0;
+
+$code-bg: #19253a;
+$code-color: #f0c879;
+$code-block-bg: #19253a;
+$input-bg: #19253a;
+$input-color: #dce3ec;
+$input-border-color: #2b3a52;
+$dropdown-bg: #19253a;
+$dropdown-link-color: #dce3ec;
+$dropdown-link-hover-bg: #22314a;
+$dropdown-link-hover-color: #f2f5f9;
+$card-bg: #19253a;
+$table-color: #dce3ec;
+$table-border-color: #2b3a52;
+$popover-bg: #19253a;
+$tooltip-bg: #22314a;
+$tooltip-color: #f2f5f9;
+$callout-color-note: #8fb6ec;
+
+// Bootstrap's secondary and tertiary surfaces (abstract boxes, panels) in the dark palette
+$body-secondary-bg: #19253a;
+$body-tertiary-bg: #19253a;
+$body-emphasis-color: #f2f5f9;
+$body-secondary-color: #a3afc0;
+$body-tertiary-color: #a3afc0;

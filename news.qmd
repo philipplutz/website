@@ -3,6 +3,8 @@ description: "News on publications, projects and grants of Philipp Lutz."
 title: "News"
 ---
 
+<p class="news-subscribe"><a class="pub-btn" href="news.xml"><i class="bi bi-rss"></i>Subscribe via RSS</a> New entries appear in your feed reader.</p>
+
 ::: {.news-list}
 - <span class="news-date">2 Nov 2026</span><span class="news-type">Team</span><span class="news-text">Guido Priem joins my NWO project on social norms in immigrant societies at VU Amsterdam as a postdoctoral researcher. <span class="news-links">[Project](projects.qmd#nwo)</span></span>
 - <span class="news-date">24 Oct 2026</span><span class="news-type">Article</span><span class="news-text">“Trading migration? Explaining mobility provisions in preferential trade agreements”, with Sandra Lavenex and Paula Hoffmeyer-Zlotnik, is out in *The Review of International Organizations*: economic interdependence and the design of earlier agreements explain why most new trade agreements facilitate business mobility. <span class="news-links">[Article](https://doi.org/10.1007/s11558-026-09654-2)</span></span>
