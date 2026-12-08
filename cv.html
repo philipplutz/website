@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-db0f5b8677406a739f8e5a379d322a72.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-bdee7f7ba7ce3de9d6c7348142b0e203.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-db0f5b8677406a739f8e5a379d322a72.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -88,7 +88,9 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
 </script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css">
+<link rel="preload" href="./fonts/SourceSans3.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="./fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="alternate" type="application/rss+xml" title="Philipp Lutz: News" href="./news.xml">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 
@@ -96,11 +98,9 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="CV – Philipp Lutz">
 <meta property="og:description" content="Curriculum vitae of Philipp Lutz, political scientist at the University of Geneva and the Vrije Universiteit Amsterdam.">
-<meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
+<meta property="og:image" content="https://philipplutz.org/prof_pic_web.webp">
 <meta property="og:site_name" content="Philipp Lutz">
 <meta property="og:image:alt" content="Portrait of Philipp Lutz">
-<meta property="og:image:height" content="1500">
-<meta property="og:image:width" content="1200">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -424,7 +424,7 @@ Philipp Lutz est politologue à l’Université de Genève (Suisse), où il est 
 </div>
 </div>
 <p class="bio-photo">
-<img class="bio-thumb" src="prof_pic.jpg" alt="Portrait of Philipp Lutz" width="64" height="80" loading="lazy"><a class="pub-btn" href="prof_pic.jpg" download="prof_pic.jpg"><i class="bi bi-download" aria-hidden="true"></i>Download portrait photo (high resolution)</a> <em>Photo: Peter Gerritsen.</em>
+<img class="bio-thumb" src="prof_pic_web.webp" alt="Portrait of Philipp Lutz" width="64" height="80" loading="lazy"><a class="pub-btn" href="prof_pic.jpg" download="prof_pic.jpg"><i class="bi bi-download" aria-hidden="true"></i>Download portrait photo (high resolution)</a> <em>Photo: Peter Gerritsen.</em>
 </p>
 </details>
 <iframe class="cv-frame" src="cv.pdf" width="100%" height="1100" style="border: 1px solid #ddd;" title="Curriculum vitae of Philipp Lutz">
@@ -433,6 +433,13 @@ Philipp Lutz est politologue à l’Université de Genève (Suisse), où il est 
 
 
 </main> <!-- /main -->
+<script>
+/* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
+window.plAfterLoad = function (fn) {
+  var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
+  if (document.readyState === "complete") run(); else window.addEventListener("load", run);
+};
+</script>
 <script>
 /* Adds a small icon to every .pub-btn link, chosen by its label.
    New buttons get an icon automatically; unknown labels get a generic one. */
@@ -565,7 +572,7 @@ document.addEventListener("DOMContentLoaded", function () {
       fromHash();
     }
     var links = document.querySelectorAll("a.agenda-pubs[data-ag], a.agenda-pubs[data-pr]");
-    if (links.length) {
+    if (links.length) plAfterLoad(function () {
       fetch("publications.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
         if (!html) return;
         var doc = new DOMParser().parseFromString(html, "text/html");
@@ -576,7 +583,7 @@ document.addEventListener("DOMContentLoaded", function () {
           if (n) a.textContent = "Publications (" + n + ")";
         });
       }).catch(function () {});
-    }
+    });
   });
 })();
 </script>
@@ -946,7 +953,7 @@ document.addEventListener("click", function (e) {
 document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("news-latest");
   if (!box) return;
-  fetch("news.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+  plAfterLoad(function () { fetch("news.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
     if (!html) return;
     var doc = new DOMParser().parseFromString(html, "text/html");
     var items = doc.querySelectorAll(".news-list li");
@@ -964,7 +971,7 @@ document.addEventListener("DOMContentLoaded", function () {
       var p = document.createElement("p"); p.innerHTML = li.innerHTML.trim();
       div.appendChild(head); div.appendChild(p); box.appendChild(div);
     }
-  }).catch(function () {});
+  }).catch(function () {}); });
 });
 </script>
 
