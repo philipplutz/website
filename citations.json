@@ -1322,6 +1322,10 @@
   "key": "Lutz2019inside",
   "bibtex": "@phdthesis{Lutz2019inside,\n  author = {Lutz, Philipp},\n  title = {Inside the Migration State: The Quest for Democratic Legitimacy},\n  school = {Institute of Political Science, University of Bern},\n  year = {2019},\n  type = {Doctoral dissertation},\n  doi = {10.48549/4882},\n  url = {https://doi.org/10.48549/4882}\n}"
  },
+ "key:Lutzforthcomingpoliticised": {
+  "key": "Lutzforthcomingpoliticised",
+  "bibtex": "@incollection{Lutzforthcomingpoliticised,\n  author = {Lutz, Philipp and Chueri, Juliana},\n  title = {When is immigration politicised as a labour market issue? An analysis of party manifestos},\n  booktitle = {Immigration in Western Europe},\n  editor = {Odmalm, Pontus},\n  publisher = {Edinburgh University Press},\n  address = {Edinburgh},\n  year = {forthcoming}\n}"
+ },
  "key:Lutz2026warum": {
   "key": "Lutz2026warum",
   "bibtex": "@incollection{Lutz2026warum,\n  author = {Lutz, Philipp},\n  title = {{Warum das Migrationsland Schweiz eine (neue) Erzählung braucht}},\n  booktitle = {{Migrationsland Schweiz – Mythen, Realitäten und Perspektiven}},\n  editor = {Ameti, Sanija and Mazzone, Lisa and Mosimann, Nadja and Wermuth, Cédric and Zwicky, Pascal},\n  publisher = {edition 8},\n  address = {Zürich},\n  year = {2026},\n  pages = {39--50},\n  language = {german}\n}"
