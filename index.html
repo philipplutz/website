@@ -968,11 +968,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 /* App cards (Projects, Data, Engagement): apps and videos load only on request, so the pages stay light.
-   The Shiny apps sleep on their free server and need time to wake up, so a status panel covers the frame
-   until the app has loaded, and the server is woken as soon as a visitor points at the buttons. */
+   The Shiny apps run on a server that has to start before they appear, so a status panel shows until the app
+   is ready. Apps whose button carries data-ready="message" tell the page themselves when they are ready
+   (postMessage "pl-app-ready"); for all others the panel goes when the frame has loaded. */
 (function () {
   var woken = {};
-  function wake(src) {                       // start the sleeping Shiny server early (no-cors: we only need the request to arrive)
+  function wake(src) {                       // start the Shiny server early (no-cors: the request only has to arrive)
     if (!src || woken[src] || src.indexOf("shinyapps.io") < 0) return;
     woken[src] = true;
     try { fetch(src, { mode: "no-cors", cache: "no-store" }).catch(function () {}); } catch (e) {}
@@ -988,6 +989,15 @@ document.addEventListener("DOMContentLoaded", function () {
     }, { passive: true });
   });
 
+  var pending = [];                          // frames waiting for their app's "ready" message
+  window.addEventListener("message", function (e) {
+    if (e.data !== "pl-app-ready") return;
+    pending = pending.filter(function (p) {
+      if (p.frame.contentWindow === e.source) { p.done(); return false; }
+      return true;
+    });
+  });
+
   document.addEventListener("click", function (e) {
     var b = e.target.closest && e.target.closest("button.app-load");
     if (!b) return;
@@ -996,7 +1006,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (open) { open.remove(); b.innerHTML = b.dataset.label || '<i class="bi bi-window"></i>Load it here'; b.setAttribute("aria-expanded", "false"); return; }
     b.dataset.label = b.innerHTML;
     var isApp = !b.dataset.ratio, wrap = document.createElement("div");
-    wrap.className = "app-frame";
+    wrap.className = "app-frame is-loading";
     var f = document.createElement("iframe");
     f.title = b.dataset.title || "Interactive app";
     if (b.dataset.ratio) { f.style.aspectRatio = b.dataset.ratio; f.style.height = "auto";
@@ -1006,17 +1016,23 @@ document.addEventListener("DOMContentLoaded", function () {
     wait.className = "app-wait"; wait.setAttribute("role", "status");
     var link = card.querySelector(".app-open");
     wait.innerHTML = '<span class="app-spinner" aria-hidden="true"></span>' +
-      '<p class="app-wait-msg">' + (isApp ? "Starting the app\u2026 This can take up to a minute when nobody has used it for a while."
-                                          : "Loading\u2026") + '</p>' +
+      '<p class="app-wait-msg">' + (isApp ? "Loading the app\u2026" : "Loading\u2026") + '</p>' +
       (isApp && link ? '<p class="app-wait-alt">Or <a href="' + link.getAttribute("href") + '" target="_blank" rel="noopener">open it in a new tab</a>.</p>' : "");
-    var done = function () { wait.remove(); f.classList.add("is-loaded"); };
-    var slow = setTimeout(function () {
+    var finished = false, slow, cap;
+    var done = function () {
+      if (finished) return; finished = true;
+      clearTimeout(slow); clearTimeout(cap);
+      wait.remove(); wrap.classList.remove("is-loading"); f.classList.add("is-loaded");
+    };
+    slow = setTimeout(function () {
       var m = wait.querySelector(".app-wait-msg");
-      if (m && isApp) m.textContent = "Still starting\u2026 The server wakes up after a quiet period; the app appears here as soon as it is ready.";
-    }, 15000);
+      if (m && isApp) m.textContent = "Still loading\u2026 The app appears here as soon as it is ready.";
+    }, 10000);
+    var viaMessage = isApp && b.dataset.ready === "message";
+    if (viaMessage) { pending.push({ frame: f, done: done }); cap = setTimeout(done, 90000); }
     wake(b.dataset.src);
     f.src = b.dataset.src;                    // set before the frame enters the page, so no blank-page load event fires first
-    f.addEventListener("load", function () { clearTimeout(slow); done(); });
+    if (!viaMessage) f.addEventListener("load", done);
     wrap.appendChild(f); wrap.appendChild(wait);
     card.appendChild(wrap);
     b.innerHTML = '<i class="bi bi-x-lg"></i>Close'; b.setAttribute("aria-expanded", "true");

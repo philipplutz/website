@@ -609,9 +609,12 @@ button.pub-btn { border: 0; font-family: inherit; line-height: inherit; cursor: 
 .app-card iframe { display: block; width: 100%; border: 1px solid var(--bs-border-color, #e5e7eb);
   border-radius: 6px; background: #fff; }
 /* Status panel over an app that is still loading */
+.app-card .app-frame.is-loading { max-height: 18rem; overflow: hidden; }
+.app-card .app-frame.is-loading iframe { opacity: 0; }   /* no tall empty frame while the app starts */
 .app-card .app-wait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
-  justify-content: flex-start; gap: 0.6rem; padding: 4rem 1.5rem 1.5rem; text-align: center;
-  background: var(--bs-body-bg, #fff); border: 1px solid var(--bs-border-color, #e5e7eb); border-radius: 6px; }
+  justify-content: center; gap: 0.6rem; padding: 1.5rem; text-align: center;
+  background: #f5f7fa; border: 1px solid var(--bs-border-color, #e5e7eb); border-radius: 6px; }
+.quarto-dark .app-card .app-wait { background: #19253a; border-color: #2b3a52; }
 .app-card .app-wait p { margin: 0; max-width: 32rem; }
 .app-card .app-wait-msg { color: var(--bs-body-color); }
 .app-card .app-wait-alt { font-size: 0.9rem; color: var(--bs-secondary-color, #6b7280); }
@@ -781,3 +784,5 @@ a:hover { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
 .scholar-stats a.ss-alert:hover { color: #d4951f; }
 .quarto-dark .scholar-stats a.ss-alert:hover { color: #e3aa45; }
 .scholar-stats .ss-alert .bi { color: inherit; margin-right: 0.25rem; }
+/* Italic correction: a gap after an italic title in a link (e.g. "System? foraus") */
+a > em:last-child { padding-right: 0.12em; }
