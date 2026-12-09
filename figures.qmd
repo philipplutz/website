@@ -1,5 +1,6 @@
 ---
 title: "Findings at a glance"
+draft: true
 description: "Key findings from the research of Philipp Lutz on migration policy, public opinion and European migration governance, one figure each."
 page-layout: full
 ---

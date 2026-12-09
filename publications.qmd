@@ -20,7 +20,6 @@ For the most up-to-date list and citation counts, see my [Google Scholar profile
 <div class="rp-item"><span class="rp-line">European migration governance</span><a href="#start-governance">Towards more fairness among states</a><span class="rp-subt">How Dublin transfers redistribute asylum responsibility</span><span class="rp-venue">European Union Politics, 2026</span></div>
 <div class="rp-item"><span class="rp-line">Migration in trade agreements</span><a href="#start-trade">Migration governance through trade agreements</a><span class="rp-subt">Insights from the MITA dataset</span><span class="rp-venue">Review of International Organizations, 2024</span></div>
 </div>
-<p class="rp-more"><a href="figures.html">Key findings at a glance, in figures</a></p>
 :::
 
 ::: {#agenda-filter .agenda-filter}
