@@ -825,9 +825,23 @@ document.addEventListener("DOMContentLoaded", function () {
           Number(t.citations).toLocaleString("en-US") + "</strong> citations</span>" +
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
-          '<span class="ss ss-src"><a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
-          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") +
-          '<a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i>Email alerts</a>' + "</span>");
+          '<span class="ss ss-src"><a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i>Follow for email alerts</a>' +
+          '<a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
+          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") + "</span>");
+        // The alerts link uses the empty space above "Google Scholar" when the year chart stands to its left
+        // on the same row (wide screens); otherwise it stays in the text flow as the first line of the block.
+        var al = box.querySelector(".ss-alert"), src = al && al.parentNode, chart = box.querySelector(".ss-chart");
+        var placeAlert = function () {
+          if (!src) return;
+          src.classList.remove("ss-src-up");
+          src.style.minWidth = Math.ceil(al.getBoundingClientRect().width) + "px";
+          if (!chart) return;
+          var c = chart.getBoundingClientRect(), r = src.getBoundingClientRect();
+          src.classList.toggle("ss-src-up", c.right <= r.left + 1 && c.bottom > r.top && c.top < r.bottom);
+        };
+        placeAlert();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeAlert);
+        var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(placeAlert, 120); });
       }
       if (pol) {
         var prows = rows.filter(function (r) {
@@ -931,23 +945,61 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* App cards (Projects, Data): the Shiny apps load only on request, so the page stays light
-   and nobody faces a blank frame while the free server wakes up. */
-document.addEventListener("click", function (e) {
-  var b = e.target.closest && e.target.closest("button.app-load");
-  if (!b) return;
-  var card = b.closest(".app-card");
-  var open = card.querySelector("iframe");
-  if (open) { open.remove(); b.innerHTML = b.dataset.label || '<i class="bi bi-window"></i>Load it here'; b.setAttribute("aria-expanded", "false"); return; }
-  b.dataset.label = b.innerHTML;
-  var f = document.createElement("iframe");
-  f.src = b.dataset.src; f.title = b.dataset.title || "Interactive app"; f.loading = "lazy";
-  if (b.dataset.ratio) { f.style.aspectRatio = b.dataset.ratio; f.style.height = "auto";
-                         f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true; }
-  else f.style.height = (b.dataset.h || 1200) + "px";
-  card.appendChild(f);
-  b.innerHTML = '<i class="bi bi-x-lg"></i>Close'; b.setAttribute("aria-expanded", "true");
-});
+/* App cards (Projects, Data, Engagement): apps and videos load only on request, so the pages stay light.
+   The Shiny apps sleep on their free server and need time to wake up, so a status panel covers the frame
+   until the app has loaded, and the server is woken as soon as a visitor points at the buttons. */
+(function () {
+  var woken = {};
+  function wake(src) {                       // start the sleeping Shiny server early (no-cors: we only need the request to arrive)
+    if (!src || woken[src] || src.indexOf("shinyapps.io") < 0) return;
+    woken[src] = true;
+    try { fetch(src, { mode: "no-cors", cache: "no-store" }).catch(function () {}); } catch (e) {}
+  }
+  function srcOf(el) {
+    var card = el.closest && el.closest(".app-card"), b = card && card.querySelector("button.app-load");
+    return b ? b.dataset.src : (el.getAttribute && el.getAttribute("href"));
+  }
+  ["pointerover", "focusin", "touchstart"].forEach(function (ev) {
+    document.addEventListener(ev, function (e) {
+      var t = e.target.closest && e.target.closest(".app-card .app-load, .app-card .app-open");
+      if (t) wake(srcOf(t));
+    }, { passive: true });
+  });
+
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("button.app-load");
+    if (!b) return;
+    var card = b.closest(".app-card");
+    var open = card.querySelector(".app-frame");
+    if (open) { open.remove(); b.innerHTML = b.dataset.label || '<i class="bi bi-window"></i>Load it here'; b.setAttribute("aria-expanded", "false"); return; }
+    b.dataset.label = b.innerHTML;
+    var isApp = !b.dataset.ratio, wrap = document.createElement("div");
+    wrap.className = "app-frame";
+    var f = document.createElement("iframe");
+    f.title = b.dataset.title || "Interactive app";
+    if (b.dataset.ratio) { f.style.aspectRatio = b.dataset.ratio; f.style.height = "auto";
+                           f.allow = "autoplay; fullscreen; picture-in-picture"; f.allowFullscreen = true; }
+    else f.style.height = (b.dataset.h || 1200) + "px";
+    var wait = document.createElement("div");
+    wait.className = "app-wait"; wait.setAttribute("role", "status");
+    var link = card.querySelector(".app-open");
+    wait.innerHTML = '<span class="app-spinner" aria-hidden="true"></span>' +
+      '<p class="app-wait-msg">' + (isApp ? "Starting the app\u2026 This can take up to a minute when nobody has used it for a while."
+                                          : "Loading\u2026") + '</p>' +
+      (isApp && link ? '<p class="app-wait-alt">Or <a href="' + link.getAttribute("href") + '" target="_blank" rel="noopener">open it in a new tab</a>.</p>' : "");
+    var done = function () { wait.remove(); f.classList.add("is-loaded"); };
+    var slow = setTimeout(function () {
+      var m = wait.querySelector(".app-wait-msg");
+      if (m && isApp) m.textContent = "Still starting\u2026 The server wakes up after a quiet period; the app appears here as soon as it is ready.";
+    }, 15000);
+    wake(b.dataset.src);
+    f.src = b.dataset.src;                    // set before the frame enters the page, so no blank-page load event fires first
+    f.addEventListener("load", function () { clearTimeout(slow); done(); });
+    wrap.appendChild(f); wrap.appendChild(wait);
+    card.appendChild(wrap);
+    b.innerHTML = '<i class="bi bi-x-lg"></i>Close'; b.setAttribute("aria-expanded", "true");
+  });
+})();
 </script>
 
 <script>
