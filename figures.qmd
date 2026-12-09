@@ -1,0 +1,44 @@
+---
+title: "Findings at a glance"
+description: "Key findings from the research of Philipp Lutz on migration policy, public opinion and European migration governance, one figure each."
+page-layout: full
+---
+
+Key findings from my research, one figure each. Click a figure to enlarge it.
+
+## Migration policy-making
+
+```{=html}
+<div class="fig-gallery">
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/bartl_lutz2025.webp"><img src="figures/bartl_lutz2025.webp" alt="Restrictiveness of refugee dispersal policy by country (map panel)." width="956" height="778" loading="lazy"></a><figcaption><p class="fg-tk">Most European countries disperse asylum seekers across their territory through binding allocation combined with incentives and local discretion, and disperse more restrictively where past arrivals were high and local autonomy strong.</p><p class="fg-cite"><a href="https://doi.org/10.1111/gove.70072">Bartl &amp; Lutz (2025), <em>Governance</em></a></p></figcaption></figure>
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/lutz2023.webp"><img src="figures/lutz2023.webp" alt="Distribution of the mobility preference across labour, asylum and family admission channels (box plots, data points and densities)." width="517" height="382" loading="lazy"></a><figcaption><p class="fg-tk">Most liberal democracies allow labour mobility while preventing permanent settlement, a preference that fades as countries become used to large-scale immigration.</p><p class="fg-cite"><a href="https://doi.org/10.1080/01402382.2023.2185852">Lutz (2024), <em>West European Politics</em></a></p></figcaption></figure>
+</div>
+```
+
+## Public opinion and perceptions
+
+```{=html}
+<div class="fig-gallery">
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/lutz_does2026.svg"><img src="figures/lutz_does2026.svg" alt="Decomposition of misperceived public attitudes into egocentric bias and conservatism bias." width="601" height="473" loading="lazy"></a><figcaption><p class="fg-tk">Public perceptions of the political divide on immigration are distorted by egocentrism, conservatism and false polarisation, in ways that mirror the underlying cleavage structure.</p><p class="fg-cite"><a href="https://doi.org/10.1007/s11109-026-10181-4">Lutz &amp; Does (2026), <em>Political Behavior</em></a></p></figcaption></figure>
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/lutz_bitschnau2025.webp"><img src="figures/lutz_bitschnau2025.webp" alt="LOESS curves of guessing and misperception scores across anti-immigration attitudes; misperception rises steeply among the most anti-immigration respondents." width="807" height="560" loading="lazy"></a><figcaption><p class="fg-tk">Much of what looks like public misperception about immigration is uninformed guessing, while genuine misperceptions concentrate among respondents with anti-immigration attitudes.</p><p class="fg-cite"><a href="https://doi.org/10.1017/psrm.2025.10055">Lutz &amp; Bitschnau (2026), <em>Political Science Research and Methods</em></a></p></figcaption></figure>
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/armingeon_lutz2023.svg"><img src="figures/armingeon_lutz2023.svg" alt="Preferences, knowledge, cues and values by vote intention." width="623" height="420" loading="lazy"></a><figcaption><p class="fg-tk">Citizens responded to the failed implementation of the Swiss vote to curb EU immigration by rationalising it along partisan lines, leaving their immigration preferences unchanged.</p><p class="fg-cite"><a href="https://doi.org/10.1057/s41295-022-00306-4">Armingeon &amp; Lutz (2023), <em>Comparative European Politics</em></a></p></figcaption></figure>
+</div>
+```
+
+## European migration governance
+
+```{=html}
+<div class="fig-gallery">
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/dublin_scatter.webp"><img src="figures/dublin_scatter.webp" alt="Countries’ deviation from their fair share and net Dublin transfers, 2008–2024 average." width="1316" height="904" loading="lazy"></a><figcaption><p class="fg-tk">Contrary to common perceptions, transfers of asylum seekers under the European Dublin system make the distribution of asylum responsibilities between member states modestly fairer.</p><p class="fg-cite"><a href="https://doi.org/10.1177/14651165261446534">Lutz et al. (2026), <em>European Union Politics</em></a></p></figcaption></figure>
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/lutz_crum2026.svg"><img src="figures/lutz_crum2026.svg" alt="Procedural fairness preferences by country." width="610" height="391" loading="lazy"></a><figcaption><p class="fg-tk">European citizens want a fairer distribution of refugees across the EU, yet lean towards fairness principles that would keep refugee numbers in their own country low.</p><p class="fg-cite"><a href="https://doi.org/10.1017/S1475676526101595">Lutz &amp; Crum (2026), <em>European Journal of Political Research</em></a></p></figcaption></figure>
+</div>
+```
+
+## Migration in trade agreements
+
+```{=html}
+<div class="fig-gallery">
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/lavenex_et_al2023.svg"><img src="figures/lavenex_et_al2023.svg" alt="New preferential trade agreements with mobility provisions per year, and cumulative numbers of agreements with mobility, rights and control provisions, 1960–2020." width="747" height="384" loading="lazy"></a><figcaption><p class="fg-tk">Trade agreements have become a venue for migration governance that perpetuates global divides, with mobility for the highly skilled between developed economies and migration control in North–South agreements.</p><p class="fg-cite"><a href="https://doi.org/10.1007/s11558-023-09493-5">Lavenex et al. (2024), <em>The Review of International Organizations</em></a></p></figcaption></figure>
+<figure class="fg-card"><a class="fig-zoom fg-img" href="figures/lutz_et_al2026_rio.svg"><img src="figures/lutz_et_al2026_rio.svg" alt="Absolute and relative frequency of mobility provisions in the trade agreements of each signing party, by OECD membership." width="727" height="616" loading="lazy"></a><figcaption><p class="fg-tk">The proliferation of provisions facilitating labour mobility in preferential trade agreements follows a trade logic of economic interdependence, not a migration control logic.</p><p class="fg-cite"><a href="https://doi.org/10.1007/s11558-026-09654-2">Lutz et al. (2026), <em>The Review of International Organizations</em></a></p></figcaption></figure>
+</div>
+```

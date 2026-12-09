@@ -64,7 +64,7 @@ The URAF dataset records the financial contributions of all 193 UN member states
 
 The MITA dataset codes the migration-related content of all preferential trade agreements signed between 1960 and 2024 whose text is publicly available. Provisions on mobility, migrant rights and migration control are coded across main texts, annexes and side letters.
 
-<div class="data-q"><p class="data-q-label">Questions to study with the data</p><div class="data-q-item">Which countries grant labour mobility in their trade agreements, and to whom?</div><div class="data-q-item">Do mobility provisions in trade agreements increase migration between the signatories?</div></div>
+<div class="data-q"><p class="data-q-label">Questions to study with the data</p><div class="data-q-item">Which countries grant labour mobility in their trade agreements, and to whom?</div><div class="data-q-item">Do mobility provisions in trade agreements increase migration between the countries that sign them?</div></div>
 
 <dl class="proj-meta">
 <dt>Coverage</dt><dd>Preferential trade agreements signed worldwide, 1960–2024</dd>
@@ -115,7 +115,7 @@ The MITA dataset codes the migration-related content of all preferential trade a
 
 The RDP dataset codes how 32 European countries allocate asylum seekers across their territory, based on their dispersal policies in 2020. The coded measures capture the varieties of responsibility-sharing for asylum seekers within European countries.
 
-<div class="data-q"><p class="data-q-label">Questions to study with the data</p><div class="data-q-item">Why do European countries differ in how they share asylum seekers across their territory?</div><div class="data-q-item">Do federal states disperse asylum seekers differently from centralised states?</div></div>
+<div class="data-q"><p class="data-q-label">Questions to study with the data</p><div class="data-q-item">Why do European countries differ in how they share asylum seekers across their territory?</div><div class="data-q-item">How do dispersal policies shape the long-term settlement patterns of refugees?</div></div>
 
 <dl class="proj-meta">
 <dt>Coverage</dt><dd>32 European countries, 2020</dd>
