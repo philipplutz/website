@@ -68,6 +68,10 @@ jobs:
       - name: Build llms.txt
         run: python3 _scripts/build_llms.py
 
+      # RSS feed of the News page (news.xml), rebuilt from news.qmd at every build.
+      - name: Build news feed
+        run: python3 _scripts/build_feed.py
+
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
