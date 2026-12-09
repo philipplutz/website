@@ -72,6 +72,10 @@ jobs:
       - name: Build news feed
         run: python3 _scripts/build_feed.py
 
+      # Figure gallery (figures.qmd), rebuilt from the figures and takeaways in publications.qmd.
+      - name: Build figure gallery
+        run: python3 _scripts/build_figures.py
+
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
