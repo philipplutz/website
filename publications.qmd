@@ -294,7 +294,9 @@ Die Schweiz ist ein Migrationsland, global vernetzt und mit einer erstaunlichen 
 
 :::
 
-## Book chapters (11)
+## Book chapters (12)
+
+- []{.cite data-key="Lutzforthcomingpoliticised"}[]{.ag data-ag="policy"} **Lutz, P.** & Chueri, J. (forthcoming) When is immigration politicised as a labour market issue? An analysis of party manifestos. In P. Odmalm (Ed.), *Immigration in Western Europe*. Edinburgh: Edinburgh University Press.
 
 - []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) Warum das Migrationsland Schweiz eine (neue) Erzählung braucht. In: Migrationsland Schweiz – Mythen, Realitäten und Perspektiven, herausgegeben durch Sanija Ameti, Lisa Mazzone, Nadja Mosimann, Cédric Wermuth, und Pascal Zwicky, Zürich, Verlag: edition 8, pp. 39-50.  
 [PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn} 
