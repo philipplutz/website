@@ -70,6 +70,7 @@ format:
     theme:
       light: [cosmo, theme-light.scss]
       dark: [cosmo, theme-dark.scss]
+    respect-user-color-scheme: true
     css: styles.css
     toc: false
     link-external-newwindow: true

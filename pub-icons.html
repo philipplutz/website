@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/press release/i,                     "bi-megaphone"],
     [/op-?ed|nzz/i,                        "bi-newspaper"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
+    [/report an error/i,                   "bi-flag"],
     [/codebook/i,                          "bi-journal-text"],
     [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
@@ -545,7 +546,9 @@ document.addEventListener("DOMContentLoaded", function () {
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "pub-btn cite-btn"; btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>Cite';
-    row.appendChild(document.createTextNode(" · ")); row.appendChild(btn);
+    var rep = row.querySelector("a.data-report");   /* keep "Report an error" last */
+    if (rep) { row.insertBefore(btn, rep); row.insertBefore(document.createTextNode(" · "), rep); }
+    else { row.appendChild(document.createTextNode(" · ")); row.appendChild(btn); }
     var box = null;
     btn.addEventListener("click", function () {
       if (box) { box.remove(); box = null; btn.setAttribute("aria-expanded", "false"); return; }

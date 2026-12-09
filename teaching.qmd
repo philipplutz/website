@@ -13,7 +13,7 @@ image-alt: "Portrait of Philipp Lutz"
 
 ## Thesis supervision {#theses}
 
-I have supervised MA theses at the Vrije Universiteit Amsterdam, the University of Geneva and the Zurich University of Applied Sciences, and BA theses at the University of Bern and the Vrije Universiteit Amsterdam. I am happy to supervise theses in comparative and European politics, including on migration and public opinion, and I particularly welcome theses with a quantitative-comparative design. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+I have supervised MA theses at the Vrije Universiteit Amsterdam, the University of Geneva and the Zurich University of Applied Sciences, and BA theses at the University of Bern and the Vrije Universiteit Amsterdam. I am happy to supervise theses in comparative and European politics, including on migration and public opinion, and I particularly welcome theses with a quantitative-comparative design. My [datasets](data.html) are open for thesis projects, with suggested questions for each. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
 
 ## Courses
 
