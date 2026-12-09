@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-bc9e1047b5b0f5d6130761cef71eec9b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1355,7 +1355,8 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -1369,6 +1370,15 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -1493,6 +1503,28 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
 <div id="scholar-stats" class="scholar-stats">
 <p>For the most up-to-date list and citation counts, see my <a href="https://scholar.google.com/citations?user=Ml32muAAAAAJ">Google Scholar profile</a>, where you can also follow my work to get an email for each new publication.</p>
 </div>
+<div class="read-path">
+<p class="rp-label">
+Where to start
+</p>
+<p class="rp-sub">
+One article for each line of my research.
+</p>
+<div class="rp-grid">
+<div class="rp-item">
+<span class="rp-line">Migration policy-making</span><a href="#start-policy">Variation in policy success</a><span class="rp-subt">Radical right populism and migration policy</span><span class="rp-venue">West European Politics, 2019</span>
+</div>
+<div class="rp-item">
+<span class="rp-line">Public opinion and perceptions</span><a href="#start-opinion">Misperceptions about immigration</a><span class="rp-subt">Reviewing their nature, motivations and determinants</span><span class="rp-venue">British Journal of Political Science, 2023</span>
+</div>
+<div class="rp-item">
+<span class="rp-line">European migration governance</span><a href="#start-governance">Towards more fairness among states</a><span class="rp-subt">How Dublin transfers redistribute asylum responsibility</span><span class="rp-venue">European Union Politics, 2026</span>
+</div>
+<div class="rp-item">
+<span class="rp-line">Migration in trade agreements</span><a href="#start-trade">Migration governance through trade agreements</a><span class="rp-subt">Insights from the MITA dataset</span><span class="rp-venue">Review of International Organizations, 2024</span>
+</div>
+</div>
+</div>
 <div id="agenda-filter" class="agenda-filter">
 
 </div>
@@ -1543,7 +1575,7 @@ Figure 2. Egocentric bias and conservatism bias (panel C: bias decomposition).
 </figcaption>
 </figure>
 </details></li>
-<li><span class="ag" data-ag="sharing" data-pr="ambizione"></span> <strong>Lutz, P.</strong>, Trauner, F., &amp; Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. <em>European Union Politics</em>, 27(3): 533–556.<br>
+<li><span id="start-governance" class="ag" data-ag="sharing" data-pr="ambizione"></span> <strong>Lutz, P.</strong>, Trauner, F., &amp; Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. <em>European Union Politics</em>, 27(3): 533–556.<br>
 <span class="pub-takeaway">Contrary to common perceptions, transfers of asylum seekers under the European Dublin system make the distribution of asylum responsibilities between member states modestly fairer.</span> <a href="publications/lutz_et_al2026_EUP.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1177/14651165261446534" class="pub-btn">DOI</a> · <a href="publications/lutz_et_al2026_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="EUP_replication_files.zip" class="pub-btn">Replication files</a> · <a href="https://philipplutz.shinyapps.io/dublin_app/" class="pub-btn">Data explorer</a> · <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" class="pub-btn">Blog post</a> · <a href="https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/" class="pub-btn">Policy brief</a> · <a href="https://vu.nl/en/news/2026/dublin-asylum-system-fairer-than-assumed-but-not-by-design" class="pub-btn">Press release</a> · <a href="https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/" class="pub-btn">Op-ed EUobserver</a>
 <details>
 <summary>
@@ -1707,7 +1739,7 @@ Figure 3. Mobility preference across admission channels (panel a).
 </figcaption>
 </figure>
 </details></li>
-<li><span class="ag" data-ag="trade" data-pr="mobilities"></span> Lavenex, S., <strong>Lutz, P.</strong>, &amp; Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. <em>The Review of International Organizations</em>, 19(1): 147–173.<br>
+<li><span id="start-trade" class="ag" data-ag="trade" data-pr="mobilities"></span> Lavenex, S., <strong>Lutz, P.</strong>, &amp; Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. <em>The Review of International Organizations</em>, 19(1): 147–173.<br>
 <span class="pub-takeaway">Trade agreements have become a venue for migration governance that perpetuates global divides, with mobility for the highly skilled between developed economies and migration control in North–South agreements.</span> <a href="publications/lavenex_et_al2023.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1007/s11558-023-09493-5" class="pub-btn">DOI</a> · <a href="https://zenodo.org/records/7837954" class="pub-btn">Dataset</a> · <a href="https://philipplutz.shinyapps.io/MITA/" class="pub-btn">Data explorer</a> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM1_ESM.docx" class="pub-btn">Supplementary material</a> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip" class="pub-btn">Replication files</a> · <a href="https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/" class="pub-btn">Blog post</a>
 <details>
 <summary>
@@ -1768,7 +1800,7 @@ Figure 1. The multi‐layered migration regime complex.
 </figcaption>
 </figure>
 </details></li>
-<li><span class="ag" data-ag="opinion" data-pr="misperceptions"></span> <strong>Lutz, P.</strong> &amp; Bitschnau, M. (2023) Misperceptions about immigration: Reviewing their nature, motivations and determinants. <em>British Journal of Political Science</em>, 53(2): 674–689.<br>
+<li><span id="start-opinion" class="ag" data-ag="opinion" data-pr="misperceptions"></span> <strong>Lutz, P.</strong> &amp; Bitschnau, M. (2023) Misperceptions about immigration: Reviewing their nature, motivations and determinants. <em>British Journal of Political Science</em>, 53(2): 674–689.<br>
 <span class="pub-takeaway">Misperceptions about immigration are ubiquitous and directional: driven by motivated reasoning, they paint immigration in darker colours than reality warrants.</span> <a href="publications/lutz_bitschnau2023.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1017/S0007123422000084" class="pub-btn">DOI</a> · <a href="https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S0007123422000084/resource/name/S0007123422000084sup001.docx" class="pub-btn">Supplementary material</a> · <a href="https://theloop.ecpr.eu/misperceptions-drive-immigration-politics-and-undermine-democracy/" class="pub-btn">Blog post</a>
 <details>
 <summary>
@@ -1910,7 +1942,7 @@ Figure 5. Responsive and responsible discourse before and after Brexit.
 <section id="section-7" class="level3">
 <h3 class="anchored" data-anchor-id="section-7">2019</h3>
 <ul>
-<li><span class="ag" data-ag="policy" data-pr="phd"></span> <strong>Lutz, P.</strong> (2019) Variation in policy success: Radical right populism and migration policy. <em>West European Politics</em>, 42(3): 517–544.<br>
+<li><span id="start-policy" class="ag" data-ag="policy" data-pr="phd"></span> <strong>Lutz, P.</strong> (2019) Variation in policy success: Radical right populism and migration policy. <em>West European Politics</em>, 42(3): 517–544.<br>
 <span class="pub-takeaway">Governments that include radical right parties curb immigrants’ rights, but not their numbers.</span> <a href="publications/lutz2018.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1080/01402382.2018.1504509" class="pub-btn">DOI</a> · <a href="https://ndownloader.figstatic.com/files/13638401" class="pub-btn">Supplementary material</a>
 <details>
 <summary>
@@ -2099,6 +2131,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/press release/i,                     "bi-megaphone"],
     [/op-?ed|nzz/i,                        "bi-newspaper"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
+    [/report an error/i,                   "bi-flag"],
     [/codebook/i,                          "bi-journal-text"],
     [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
@@ -2623,7 +2656,9 @@ document.addEventListener("DOMContentLoaded", function () {
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "pub-btn cite-btn"; btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>Cite';
-    row.appendChild(document.createTextNode(" · ")); row.appendChild(btn);
+    var rep = row.querySelector("a.data-report");   /* keep "Report an error" last */
+    if (rep) { row.insertBefore(btn, rep); row.insertBefore(document.createTextNode(" · "), rep); }
+    else { row.appendChild(document.createTextNode(" · ")); row.appendChild(btn); }
     var box = null;
     btn.addEventListener("click", function () {
       if (box) { box.remove(); box = null; btn.setAttribute("aria-expanded", "false"); return; }

@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-bc9e1047b5b0f5d6130761cef71eec9b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -473,7 +473,8 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
       }
     };
     const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
       document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
       document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
@@ -487,6 +488,15 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -619,6 +629,17 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
 Rausis, F., Bachelet, M., &amp; <strong>Lutz, P.</strong> (2026)
 </p>
 <p>The URAF dataset records the financial contributions of all 193 UN member states and the European Union to the UN refugee agencies UNHCR and UNRWA from 1990 to 2025. The data allow systematic cross-national comparisons of how states fund the two agencies.</p>
+<div class="data-q">
+<p class="data-q-label">
+Questions to study with the data
+</p>
+<div class="data-q-item">
+Which states carry the funding of international refugee protection, and how has the donor base changed since 1990?
+</div>
+<div class="data-q-item">
+Do contributions to UNHCR and UNRWA rise in response to displacement crises?
+</div>
+</div>
 <dl class="proj-meta">
 <dt>
 Coverage
@@ -658,7 +679,7 @@ Downloads
 </dd>
 </dl>
 <div class="data-links">
-<p><a href="https://zenodo.org/records/17983862/files/URAF_1.0_data.csv?download=1" class="pub-btn">Data (csv)</a> · <a href="https://zenodo.org/records/17983862/files/URAF_1.0_codebook.pdf?download=1" class="pub-btn">Codebook</a></p>
+<p><a href="https://zenodo.org/records/17983862/files/URAF_1.0_data.csv?download=1" class="pub-btn">Data (csv)</a> · <a href="https://zenodo.org/records/17983862/files/URAF_1.0_codebook.pdf?download=1" class="pub-btn">Codebook</a> · <a href="mailto:p.lutz@vu.nl?subject=UN%20Refugee%20Agencies%20Funding%20%28URAF%29%20Dataset%3A%20possible%20error" class="pub-btn data-report">Report an error</a></p>
 </div>
 <pre class="bibtex" hidden="">@misc{Rausis2026URAF,
   author = {Rausis, Frowin and Bachelet, Maud and Lutz, Philipp},
@@ -688,6 +709,17 @@ Publications using the data (1)
 Lavenex, S., <strong>Lutz, P.</strong>, &amp; Hoffmeyer-Zlotnik, P. (2026)
 </p>
 <p>The MITA dataset codes the migration-related content of all preferential trade agreements signed between 1960 and 2024 whose text is publicly available. Provisions on mobility, migrant rights and migration control are coded across main texts, annexes and side letters.</p>
+<div class="data-q">
+<p class="data-q-label">
+Questions to study with the data
+</p>
+<div class="data-q-item">
+Which countries grant labour mobility in their trade agreements, and to whom?
+</div>
+<div class="data-q-item">
+Do mobility provisions in trade agreements increase migration between the signatories?
+</div>
+</div>
 <dl class="proj-meta">
 <dt>
 Coverage
@@ -727,7 +759,7 @@ Downloads
 </dd>
 </dl>
 <div class="data-links">
-<p><a href="https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1" class="pub-btn">Data (dta)</a> · <a href="https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1" class="pub-btn">Codebook</a> · <a href="https://doi.org/10.1007/s11558-023-09493-5" class="pub-btn">Dataset article</a> · <a href="#mita-explorer" class="pub-btn">MITA Explorer</a></p>
+<p><a href="https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1" class="pub-btn">Data (dta)</a> · <a href="https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1" class="pub-btn">Codebook</a> · <a href="https://doi.org/10.1007/s11558-023-09493-5" class="pub-btn">Dataset article</a> · <a href="#mita-explorer" class="pub-btn">MITA Explorer</a> · <a href="mailto:p.lutz@vu.nl?subject=Migration%20Provisions%20in%20Preferential%20Trade%20Agreements%20%28MITA%29%20Dataset%3A%20possible%20error" class="pub-btn data-report">Report an error</a></p>
 </div>
 <pre class="bibtex" hidden="">@misc{Lavenex2026MITA,
   author = {Lavenex, Sandra and Lutz, Philipp and Hoffmeyer-Zlotnik, Paula},
@@ -763,6 +795,17 @@ Publications using the data (7)
 Bartl, W., &amp; <strong>Lutz, P.</strong> (2025)
 </p>
 <p>The RDP dataset codes how 32 European countries allocate asylum seekers across their territory, based on their dispersal policies in 2020. The coded measures capture the varieties of responsibility-sharing for asylum seekers within European countries.</p>
+<div class="data-q">
+<p class="data-q-label">
+Questions to study with the data
+</p>
+<div class="data-q-item">
+Why do European countries differ in how they share asylum seekers across their territory?
+</div>
+<div class="data-q-item">
+Do federal states disperse asylum seekers differently from centralised states?
+</div>
+</div>
 <dl class="proj-meta">
 <dt>
 Coverage
@@ -796,7 +839,7 @@ Downloads
 </dd>
 </dl>
 <div class="data-links">
-<p><a href="https://sadar.uni-halle.de/bitstream/1914118/19/1/RDP_dataset.csv" class="pub-btn">Data (csv)</a> · <a href="https://sadar.uni-halle.de/bitstream/1914118/19/2/technical_report.pdf" class="pub-btn">Technical report</a> · <a href="https://doi.org/10.1111/gove.70072" class="pub-btn">Dataset article</a></p>
+<p><a href="https://sadar.uni-halle.de/bitstream/1914118/19/1/RDP_dataset.csv" class="pub-btn">Data (csv)</a> · <a href="https://sadar.uni-halle.de/bitstream/1914118/19/2/technical_report.pdf" class="pub-btn">Technical report</a> · <a href="https://doi.org/10.1111/gove.70072" class="pub-btn">Dataset article</a> · <a href="mailto:p.lutz@vu.nl?subject=Refugee%20Dispersal%20Policy%20%28RDP%29%20Dataset%3A%20possible%20error" class="pub-btn data-report">Report an error</a></p>
 </div>
 <pre class="bibtex" hidden="">@misc{Bartl2025RDP,
   author = {Bartl, Walter and Lutz, Philipp},
@@ -824,6 +867,17 @@ Publications using the data (1)
 <strong>Lutz, P.</strong>, &amp; Portmann, L. (2021)
 </p>
 <p>The RESET-OECD dataset provides quantitative indicators of the refugee resettlement policies of the member countries of the Organisation for Economic Co-operation and Development (OECD) from 1980 to 2019. The indicators trace over four decades how these countries admit refugees from countries of first asylum.</p>
+<div class="data-q">
+<p class="data-q-label">
+Questions to study with the data
+</p>
+<div class="data-q-item">
+Why do some OECD countries resettle refugees while others do not?
+</div>
+<div class="data-q-item">
+Does the party composition of governments shape resettlement policies?
+</div>
+</div>
 <dl class="proj-meta">
 <dt>
 Coverage
@@ -863,7 +917,7 @@ Downloads
 </dd>
 </dl>
 <div class="data-links">
-<p><a href="https://zenodo.org/records/5762158/files/RESET_OECD.dta?download=1" class="pub-btn">Data (dta)</a> · <a href="https://zenodo.org/records/5762158/files/codebook_RESET_OECD.pdf?download=1" class="pub-btn">Codebook</a> · <a href="https://doi.org/10.1080/1369183X.2021.1999222" class="pub-btn">Dataset article</a></p>
+<p><a href="https://zenodo.org/records/5762158/files/RESET_OECD.dta?download=1" class="pub-btn">Data (dta)</a> · <a href="https://zenodo.org/records/5762158/files/codebook_RESET_OECD.pdf?download=1" class="pub-btn">Codebook</a> · <a href="https://doi.org/10.1080/1369183X.2021.1999222" class="pub-btn">Dataset article</a> · <a href="mailto:p.lutz@vu.nl?subject=RESET-OECD%20Dataset%3A%20possible%20error" class="pub-btn data-report">Report an error</a></p>
 </div>
 <pre class="bibtex" hidden="">@misc{Lutz2021RESETOECD,
   author = {Lutz, Philipp and Portmann, Lea},
@@ -893,6 +947,17 @@ Publications using the data (1)
 <strong>Lutz, P.</strong> (2019)
 </p>
 <p>The DEMIG Policy Government Extension assigns each migration policy change recorded in the DEMIG Policy dataset to the cabinet in charge, covering 18 West European countries from 1980 to 2014. The data allow analyses of how governments shape migration policy output.</p>
+<div class="data-q">
+<p class="data-q-label">
+Questions to study with the data
+</p>
+<div class="data-q-item">
+Do left- and right-wing governments make different migration policies?
+</div>
+<div class="data-q-item">
+How do coalition partners shape the migration policies of the governments they join?
+</div>
+</div>
 <dl class="proj-meta">
 <dt>
 Coverage
@@ -914,7 +979,7 @@ Available upon request
 </dd>
 </dl>
 <div class="data-links">
-<p><a href="mailto:p.lutz@vu.nl?subject=DEMIG%20Policy%20Government%20Extension" class="pub-btn">Request the data</a></p>
+<p><a href="mailto:p.lutz@vu.nl?subject=DEMIG%20Policy%20Government%20Extension" class="pub-btn">Request the data</a> · <a href="mailto:p.lutz@vu.nl?subject=DEMIG%20Policy%20Government%20Extension%3A%20possible%20error" class="pub-btn data-report">Report an error</a></p>
 </div>
 <details>
 <summary>
@@ -1132,6 +1197,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/press release/i,                     "bi-megaphone"],
     [/op-?ed|nzz/i,                        "bi-newspaper"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
+    [/report an error/i,                   "bi-flag"],
     [/codebook/i,                          "bi-journal-text"],
     [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
@@ -1656,7 +1722,9 @@ document.addEventListener("DOMContentLoaded", function () {
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "pub-btn cite-btn"; btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>Cite';
-    row.appendChild(document.createTextNode(" · ")); row.appendChild(btn);
+    var rep = row.querySelector("a.data-report");   /* keep "Report an error" last */
+    if (rep) { row.insertBefore(btn, rep); row.insertBefore(document.createTextNode(" · "), rep); }
+    else { row.appendChild(document.createTextNode(" · ")); row.appendChild(btn); }
     var box = null;
     btn.addEventListener("click", function () {
       if (box) { box.remove(); box = null; btn.setAttribute("aria-expanded", "false"); return; }
