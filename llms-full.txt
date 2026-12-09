@@ -471,7 +471,7 @@ Lavenex, S., Lutz, P., & Hoffmeyer-Zlotnik, P. (2026)
 
 The MITA dataset codes the migration-related content of all preferential trade agreements signed between 1960 and 2024 whose text is publicly available. Provisions on mobility, migrant rights and migration control are coded across main texts, annexes and side letters.
 
-Questions to study with the dataWhich countries grant labour mobility in their trade agreements, and to whom?Do mobility provisions in trade agreements increase migration between the signatories?
+Questions to study with the dataWhich countries grant labour mobility in their trade agreements, and to whom?Do mobility provisions in trade agreements increase migration between the countries that sign them?
 
 Coverage: Preferential trade agreements signed worldwide, 1960–2024
 
@@ -502,7 +502,7 @@ Bartl, W., & Lutz, P. (2025)
 
 The RDP dataset codes how 32 European countries allocate asylum seekers across their territory, based on their dispersal policies in 2020. The coded measures capture the varieties of responsibility-sharing for asylum seekers within European countries.
 
-Questions to study with the dataWhy do European countries differ in how they share asylum seekers across their territory?Do federal states disperse asylum seekers differently from centralised states?
+Questions to study with the dataWhy do European countries differ in how they share asylum seekers across their territory?How do dispersal policies shape the long-term settlement patterns of refugees?
 
 Coverage: 32 European countries, 2020
 
@@ -656,7 +656,7 @@ University Teaching Qualification (UTQ), Vrije Universiteit Amsterdam, 2023
 
 ### Thesis supervision
 
-I have supervised MA theses at the Vrije Universiteit Amsterdam, the University of Geneva and the Zurich University of Applied Sciences, and BA theses at the University of Bern and the Vrije Universiteit Amsterdam. I am happy to supervise theses in comparative and European politics, including on migration and public opinion, and I particularly welcome theses with a quantitative-comparative design. My [datasets](https://philipplutz.org/data.html) are open for thesis projects, with suggested questions for each. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+I have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise theses in comparative and European politics, including on migration and public opinion, and I particularly welcome theses with a quantitative-comparative design. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
 
 ### Courses
 
@@ -688,9 +688,11 @@ University of Bern
 
 ### Research team and mentoring
 
-I currently supervise a postdoctoral researcher, Guido Priem (NWO project “The Normative Integration Regime”, Vrije Universiteit Amsterdam, since 2026), and a doctoral researcher, Maud Bachelet (SNSF Ambizione project, University of Geneva, since 2023). From 2020 to 2022, I mentored Stefan Manser-Egli during his PhD at nccr – on the move. I also work closely with junior colleagues as research and teaching assistants, co-authors and mentees.
+- Guido Priem (since 2026). Postdoctoral researcher in the NWO project “The Normative Integration Regime”, Vrije Universiteit Amsterdam
+- Maud Bachelet (since 2023). Doctoral researcher in the SNSF Ambizione project, University of Geneva
+- Stefan Manser-Egli (2020–2022). PhD mentoring, nccr – on the move
 
-I have hosted Philipp Stutz and Jacob Alabab-Moser as visiting researchers and Judith Sijstermans as a visiting lecturer at the Vrije Universiteit Amsterdam, and Walter Bartl as a visiting researcher at the University of Geneva.
+I also host visiting researchers in Amsterdam and Geneva and work closely with junior colleagues as research and teaching assistants and co-authors.
 
 ### Workshops and guest lectures
 
