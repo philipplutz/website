@@ -560,6 +560,14 @@ footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bott
 
 /* CV page: embedded PDFs are awkward on phones; there the download button is enough */
 @media (max-width: 767.98px) { .cv-frame { display: none; } }
+/* Phones: preview of page 1 linking to the PDF, in place of the embedded CV (built by _scripts/build_cv_preview.py) */
+.cv-mobile { display: none; }
+@media (max-width: 767.98px) {
+  a.cv-mobile { display: block; position: relative; max-height: 26rem; overflow: hidden; margin-top: 1rem; border: 1px solid var(--bs-border-color, #ddd); border-radius: 6px; border-bottom: 1px solid var(--bs-border-color, #ddd); text-decoration: none; }
+  a.cv-mobile img { display: block; width: 100%; height: auto; }
+  a.cv-mobile::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 9rem; background: linear-gradient(to bottom, rgba(255,255,255,0), var(--bs-body-bg) 85%); }
+  a.cv-mobile .pub-btn { position: absolute; left: 50%; bottom: 1.1rem; transform: translateX(-50%); z-index: 1; white-space: nowrap; font-size: 0.95rem; padding: 0.45rem 0.9rem; }
+}
 
 /* Cite button and BibTeX box on the publications page */
 button.pub-btn { border: 0; font-family: inherit; line-height: inherit; cursor: pointer; }

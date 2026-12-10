@@ -37,3 +37,5 @@ For programmes, announcements and media, in English, German and French. Feel fre
 </details>
 
 <iframe class="cv-frame" src="cv.pdf" width="100%" height="1100" style="border: 1px solid #ddd;" title="Curriculum vitae of Philipp Lutz"></iframe>
+
+<a class="cv-mobile" href="cv.pdf"><img src="cv-preview.jpg" alt="First page of the CV of Philipp Lutz" width="720" height="764" loading="lazy"><span class="pub-btn"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i>Open the full CV (PDF)</span></a>

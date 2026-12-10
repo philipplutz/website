@@ -14,6 +14,7 @@ project:
     - llms.txt
     - llms-full.txt
     - robots.txt
+    - cv-preview.jpg
     - favicon.svg
     - favicon.ico
     - apple-touch-icon.png
