@@ -370,9 +370,11 @@ European states depend on each other to govern migration, yet responsibility-sha
 
 Key findings
 
-Dublin transfers make the distribution of asylum responsibility between member states modestly fairer, contrary to their reputation.
-Citizens want a fairer distribution of refugees across the EU, yet favour fairness principles that keep numbers in their own country low.
-Preferences on how to contribute follow the same pattern across member states, with refugee relocation least popular.
+Concept. Responsibility-sharing is multidimensional: states contribute through domestic policy, the common EU policy and cooperation with third countries, and by relocating refugees, paying or controlling borders.
+Theory. Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.
+Cooperation. Dublin transfers modestly reduce inequities between member states, and the principle of common but differentiated responsibilities from climate governance offers a template for fairer allocation.
+Policy-making. States expand refugee resettlement while tightening asylum and border control, and most disperse asylum seekers internally through binding allocation with incentives and local discretion.
+Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low, prefer money and border control to relocation, and respond to arrivals with both backlash and instrumental solidarity.
 
 Full abstract
 
@@ -392,7 +394,7 @@ Role: Principal investigator, University of Geneva
 
 Team & collaborators: Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz
 
-[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [Datasets](https://philipplutz.org/data.html#uraf) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
+[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [URAF dataset](https://philipplutz.org/data.html#uraf) · [RDP dataset](https://philipplutz.org/data.html#rdp) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
 
 ### Migration, Trade and Technology: Responsibility Attribution in a Global Economy
 
@@ -424,7 +426,7 @@ Funding: nccr – on the move, collaborative project grant “Putting the Genie 
 
 Team & collaborators: Marco Bitschnau, Serena Does
 
-[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer)
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
 
 ### Migration Governance through Trade Mobilities
 
@@ -432,9 +434,10 @@ States increasingly use trade agreements to facilitate mobility, control migrati
 
 Key findings
 
-Mobility provisions in trade agreements follow a trade logic of economic interdependence, not a migration control logic.
-Trade agreements perpetuate global divides: high-skilled mobility between developed economies, migration control in North–South agreements.
-Business migration, nearly half of regulated labour immigration into Switzerland, reconciles economic openness with political closure.
+Concept. Trade agreements govern migration in three ways, by facilitating mobility, controlling unauthorised migration and protecting migrant rights, and business migration forms a category of its own between labour and trade.
+Cooperation. With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
+Drivers. Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little; the EU’s control clauses follow its negotiating framework more than migration pressure and mostly depart from multilateral norms.
+National policy. Business migration is a high-skilled variant of the market model: temporary stays, restricted rights and quiet politics reconcile economic openness with political closure, and in Switzerland it makes up nearly half of regulated labour immigration.
 
 Full abstract
 
@@ -446,7 +449,7 @@ Role: Postdoctoral researcher, University of Geneva
 
 Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio
 
-[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [MITA Explorer](https://philipplutz.shinyapps.io/MITA/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
+[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.shinyapps.io/MITA/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
 ### Inside the Migration State: The Quest for Democratic Legitimacy
 
@@ -454,9 +457,10 @@ Liberal democracies face a tension between economic needs to remain open to migr
 
 Key findings
 
-Admission policies became more liberal regardless of who governed, as governments follow economic needs where their room for manoeuvre is narrow.
-Integration policies became more restrictive and partisan, as governments respond to political demands where they have more discretion.
-Radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.
+Argument. Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.
+Policy mix. Across OECD countries, immigration policy mixes converged on more liberal policies and mainly reflect governments’ limited room to manoeuvre between competing political pressures.
+Parties. Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties matter only in government, where they curb immigrants’ rights but not their numbers.
+Responsiveness. When a Swiss vote to curb EU immigration clashed with international obligations, politicians opted for responsibility and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.
 
 Full abstract
 
@@ -470,7 +474,7 @@ Advisors: Klaus Armingeon, Marc Helbling
 
 Team & collaborators: Caroline Schultz, Stephan Simon
 
-[Publications](https://philipplutz.org/publications.html#project=phd) · [PhD thesis](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e)
+[Publications](https://philipplutz.org/publications.html#project=phd) · [PhD thesis](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e) · [DEMIG government extension](https://philipplutz.org/data.html#demig-government) · [MOSAiCH 2017 questionnaire](https://philipplutz.org/data.html#mosaich-2017)
 
 ## Data
 
