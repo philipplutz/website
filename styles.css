@@ -718,8 +718,8 @@ body:not(.quarto-dark) .news-type { color: #22508f; }
 @media (max-width: 767.98px) { .pub-search { margin-left: 0; max-width: none; } }
 
 /* Publications: one-line takeaway under each journal article */
-.pub-takeaway { display: block; margin: 0.15rem 0 0.3rem; font-size: 0.93rem; line-height: 1.45; color: #4b5563; }
-.quarto-dark .pub-takeaway { color: #b8c2cf; }
+.pub-takeaway { display: block; margin: 0.35rem 0 0.45rem; padding-left: 0.6rem; border-left: 2px solid #d4951f; font-size: 0.93rem; line-height: 1.45; color: var(--bs-body-color); }   /* one-sentence summary: gold line sets it apart from the reference */
+.quarto-dark .pub-takeaway { border-left-color: #e3aa45; color: #dce3ec; }
 
 /* Publications: prize won by an article */
 .pub-award { display: block; width: fit-content; margin: 0.2rem 0 0.1rem; font-size: 0.85rem; font-weight: 500; color: #8a5a00; }
@@ -840,3 +840,10 @@ li:has(> .ag[id^="start-"]:target) { animation: rp-flash 2.4s ease-out; border-r
   body.pub-timeline main details { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
   body.pub-timeline main details summary { text-align: left; }
 }
+/* Projects: full abstracts justified with hyphenation on wider screens, as on the Publications page */
+@media (min-width: 768px) {
+  .proj-row details { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  .proj-row details summary { text-align: left; }
+}
+/* Engagement: space between entries of the blog list, as in the other lists on the page */
+#short-articles-blog-posts li { margin-bottom: 0.5rem; }
