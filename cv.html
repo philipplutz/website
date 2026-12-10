@@ -513,8 +513,8 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     return out;
   }
-  /* Languages other than English: items carry lang / hreflang (or data-langs="fr de" for versions without a link).
-     A small "Deutsch · Français · Nederlands" control filters to items available in that language. */
+  /* Languages other than English (engagement page): items carry lang / hreflang (or data-langs="fr de" for versions
+     without a link). A quiet line "All languages · Deutsch · Français · Nederlands" filters to items in that language. */
   var LANGS = { de: ["Deutsch", "German"], fr: ["Français", "French"], nl: ["Nederlands", "Dutch"] };
   function langsOf(el) {
     var out = [];
@@ -547,6 +547,11 @@ document.addEventListener("DOMContentLoaded", function () {
       btns.forEach(function (b) { var on = b.dataset.lang === (lang || ""); b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
     } };
   }
+  function markLang(root, lang) {   // while a language is chosen, outline the links to versions in that language (why an entry is listed)
+    root.querySelectorAll("a[hreflang]:not([lang])").forEach(function (a) {
+      a.classList.toggle("lang-hit", !!lang && a.getAttribute("hreflang").slice(0, 2) === lang && !a.closest(".reception"));
+    });
+  }
   function emptyNote(text) {
     var p = document.createElement("p");
     p.className = "proj-filter-note filter-empty"; p.hidden = true; p.textContent = text;
@@ -567,24 +572,20 @@ document.addEventListener("DOMContentLoaded", function () {
       search.placeholder = "Search publications";
       search.title = "Searches titles, authors, journals and abstracts";
       search.setAttribute("aria-label", "Search publications");
-      var cur = { k: "all", proj: null, lang: null };
-      var langBox = langControl(function (l) { apply(cur.k, cur.proj, l); writeHash(); });
+      var cur = { k: "all", proj: null };
       function writeHash() {
         var parts = [];
         if (cur.proj) parts.push("project=" + cur.proj); else if (cur.k && cur.k !== "all") parts.push("agenda=" + cur.k);
-        if (cur.lang) parts.push("lang=" + cur.lang);
         history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
       }
-      function apply(k, proj, lang) {
+      function apply(k, proj) {
         if (proj && !PROJECTS[proj]) proj = null;
         if (proj) k = null; else if (k !== "all" && !NAMES[k]) k = "all";
-        if (lang && !LANGS[lang]) lang = null;
-        cur = { k: k, proj: proj, lang: lang };
+        cur = { k: k, proj: proj };
         bar.querySelectorAll("button[data-ag]").forEach(function (b) { b.classList.toggle("active", b.dataset.ag === k); });
-        langBox.mark(lang);
         var q = search.value.trim().toLowerCase();
-        var hit = function (el) { return (!q || el.textContent.toLowerCase().indexOf(q) >= 0) && (!lang || langsOf(el).indexOf(lang) >= 0); };
-        var narrowed = q || lang;
+        var hit = function (el) { return !q || el.textContent.toLowerCase().indexOf(q) >= 0; };
+        var narrowed = q;
         var all = k === "all" && !narrowed;
         note.hidden = !proj;
         if (proj) note.innerHTML = 'Outputs of the project <a href="projects.html#' + (proj === "mobilities" ? "trade-mobilities" : proj) +
@@ -619,15 +620,14 @@ document.addEventListener("DOMContentLoaded", function () {
         b.type = "button"; b.dataset.ag = k; b.textContent = k === "all" ? "All" : SHORT[k];
         if (k !== "all") b.title = NAMES[k];
         b.addEventListener("click", function () {
-          if (k === "all" && readPath && !cur.lang) readPath.hidden = false;
-          apply(k, null, cur.lang); writeHash();
+          if (k === "all" && readPath) readPath.hidden = false;
+          apply(k, null); writeHash();
         });
         bar.appendChild(b);
       });
-      bar.appendChild(langBox.el);
       var statsRow = document.getElementById("scholar-stats");   // search sits at the right end of the citation line
       (statsRow || bar).appendChild(search);
-      search.addEventListener("input", function () { apply(cur.k, cur.proj, cur.lang); });
+      search.addEventListener("input", function () { apply(cur.k, cur.proj); });
       bar.appendChild(note);
       var empty = emptyNote("No publications match this selection.");
       bar.appendChild(empty);
@@ -635,9 +635,8 @@ document.addEventListener("DOMContentLoaded", function () {
       function fromHash() {
         var p = location.hash.match(/project=(\w+)/);
         var m = location.hash.match(/agenda=(\w+)/);
-        var g = location.hash.match(/lang=(\w+)/);
-        if (readPath) readPath.hidden = !!(p || m || g);
-        apply(m ? m[1] : "all", p ? p[1] : null, g ? g[1] : null);
+        if (readPath) readPath.hidden = !!(p || m);
+        apply(m ? m[1] : "all", p ? p[1] : null);
       }
       window.addEventListener("hashchange", fromHash);
       fromHash();
@@ -673,6 +672,7 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.style.display = (!lang || units.some(shown)) ? "" : "none";
         });
         eempty.hidden = esecs.some(function (s) { return s.style.display !== "none"; });
+        markLang(econtent, lang);
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);
