@@ -849,15 +849,14 @@ li:has(> .ag[id^="start-"]:target) { animation: rp-flash 2.4s ease-out; border-r
 /* Engagement: space between entries of the blog list, as in the other lists on the page */
 #short-articles-blog-posts li { margin-bottom: 0.5rem; }
 
-/* Language filter: a quiet text control at the end of the filter row (publications and engagement) */
-.agenda-filter .lang-filter { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 0.3rem; margin-left: auto;
+/* Language filter: a quiet line of its own under the filter buttons (publications and engagement) */
+.agenda-filter .lang-filter { display: inline-flex; align-items: center; flex-basis: 100%; flex-wrap: wrap; gap: 0 0.3rem;
   font-size: 0.85rem; color: var(--bs-secondary-color, #6b7280); }
 .agenda-filter .lang-filter .bi { font-size: 0.9rem; margin-right: 0.15rem; color: var(--bs-tertiary-color, #9aa3ae); }
 .agenda-filter .lang-filter button { border: 0; border-radius: 0; background: none; padding: 0.1rem 0; font-size: inherit;
-  color: inherit; text-decoration: none; text-underline-offset: 0.25em; }
-.agenda-filter .lang-filter button:hover { color: var(--bs-body-color); text-decoration: underline; text-decoration-color: currentColor; }
+  color: inherit; text-underline-offset: 0.25em; }
+.agenda-filter .lang-filter button:hover { color: var(--bs-body-color); text-decoration: underline; }
 .agenda-filter .lang-filter button.active { background: none; color: var(--bs-body-color); font-weight: 600;
   text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: #d4951f; }
 .quarto-dark .agenda-filter .lang-filter button.active { text-decoration-color: #e3aa45; }
 .agenda-filter .lang-filter .lf-sep { color: var(--bs-tertiary-color, #9aa3ae); }
-@media (max-width: 767.98px) { .agenda-filter .lang-filter { margin-left: 0; flex-basis: 100%; } }

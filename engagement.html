@@ -591,23 +591,24 @@ document.addEventListener("DOMContentLoaded", function () {
     });
     return out;
   }
-  function langControl(onPick) {
+  function langControl(onPick) {   // a quiet line under the filter buttons: All languages · Deutsch · Français · Nederlands
     var el = document.createElement("span");
     el.className = "lang-filter";
-    el.setAttribute("role", "group"); el.setAttribute("aria-label", "Show only items in another language");
+    el.setAttribute("role", "group"); el.setAttribute("aria-label", "Languages");
     el.innerHTML = '<i class="bi bi-translate" aria-hidden="true"></i>';
-    var btns = Object.keys(LANGS).map(function (l, i) {
+    var btns = [""].concat(Object.keys(LANGS)).map(function (l, i) {
       if (i) el.insertAdjacentHTML("beforeend", '<span class="lf-sep" aria-hidden="true">·</span>');
       var b = document.createElement("button");
-      b.type = "button"; b.lang = l; b.textContent = LANGS[l][0];
-      b.title = "Show only items in " + LANGS[l][1];
+      b.type = "button"; b.dataset.lang = l;
+      if (l) { b.lang = l; b.textContent = LANGS[l][0]; b.title = "Show only items in " + LANGS[l][1]; }
+      else { b.textContent = "All languages"; }
       b.setAttribute("aria-pressed", "false");
-      b.addEventListener("click", function () { onPick(l); });
+      b.addEventListener("click", function () { onPick(l || null); });
       el.appendChild(b);
       return b;
     });
     return { el: el, mark: function (lang) {
-      btns.forEach(function (b) { var on = b.lang === lang; b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
+      btns.forEach(function (b) { var on = b.dataset.lang === (lang || ""); b.classList.toggle("active", on); b.setAttribute("aria-pressed", on ? "true" : "false"); });
     } };
   }
   function emptyNote(text) {
@@ -631,9 +632,7 @@ document.addEventListener("DOMContentLoaded", function () {
       search.title = "Searches titles, authors, journals and abstracts";
       search.setAttribute("aria-label", "Search publications");
       var cur = { k: "all", proj: null, lang: null };
-      var langBox = langControl(function (l) {
-        apply(cur.k, cur.proj, cur.lang === l ? null : l); writeHash();
-      });
+      var langBox = langControl(function (l) { apply(cur.k, cur.proj, l); writeHash(); });
       function writeHash() {
         var parts = [];
         if (cur.proj) parts.push("project=" + cur.proj); else if (cur.k && cur.k !== "all") parts.push("agenda=" + cur.k);
@@ -707,26 +706,19 @@ document.addEventListener("DOMContentLoaded", function () {
       window.addEventListener("hashchange", fromHash);
       fromHash();
     }
-    var ebar = document.getElementById("eng-filter");   // engagement page: show one kind of item, or items in one language
+    var ebar = document.getElementById("eng-filter");   // engagement page: items in one language
     if (ebar) {
       var econtent = document.getElementById("quarto-document-content") || document.body;
       var esecs = [].slice.call(econtent.querySelectorAll("section.level2"));
-      var ESHORT = { "policy-papers": "Policy papers", "public-events": "Events", "short-articles-blog-posts": "Articles",
-                     "recent-media": "Media", "policy-uptake": "Policy uptake" };
-      var ecur = { t: null, lang: null };
-      var elang = langControl(function (l) { eapply(ecur.t, ecur.lang === l ? null : l); ehash(); });
-      var eempty = emptyNote("Nothing matches this selection.");
-      function ehash() {
-        var parts = [];
-        if (ecur.t) parts.push("type=" + ecur.t);
-        if (ecur.lang) parts.push("lang=" + ecur.lang);
-        history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
-      }
-      function eapply(t, lang) {
-        if (t && !esecs.some(function (s) { return s.id === t; })) t = null;
+      var elcur = null;
+      var elang = langControl(function (l) {
+        eapply(l);
+        history.replaceState(null, "", l ? "#lang=" + l : location.pathname);
+      });
+      var eempty = emptyNote("Nothing in this language yet.");
+      function eapply(lang) {
         if (lang && !LANGS[lang]) lang = null;
-        ecur = { t: t, lang: lang };
-        ebar.querySelectorAll("button[data-t]").forEach(function (b) { b.classList.toggle("active", (b.dataset.t || null) === t); });
+        elcur = lang;
         elang.mark(lang);
         esecs.forEach(function (sec) {
           var units = [].slice.call(sec.querySelectorAll("li, .eng-event"));
@@ -742,27 +734,19 @@ document.addEventListener("DOMContentLoaded", function () {
             var ul = h.nextElementSibling;
             h.style.display = (!lang || (ul && [].some.call(ul.children, shown))) ? "" : "none";
           });
-          var on = (!t || sec.id === t) && (!lang || units.some(shown));
-          sec.style.display = on ? "" : "none";
+          sec.style.display = (!lang || units.some(shown)) ? "" : "none";
         });
         eempty.hidden = esecs.some(function (s) { return s.style.display !== "none"; });
       }
-      [null].concat(esecs.map(function (s) { return s.id; })).forEach(function (id) {
-        var b = document.createElement("button");
-        b.type = "button"; b.dataset.t = id || "";
-        b.textContent = id ? (ESHORT[id] || id) : "All";
-        b.addEventListener("click", function () { eapply(id, ecur.lang); ehash(); });
-        ebar.appendChild(b);
-      });
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);
       function efromHash() {
-        var t = location.hash.match(/type=([\w-]+)/), g = location.hash.match(/lang=(\w+)/);
-        if (!t && !g && ecur.t === null && ecur.lang === null && document.readyState === "complete") return;   // a plain section anchor
-        eapply(t ? t[1] : null, g ? g[1] : null);
+        var g = location.hash.match(/lang=(\w+)/);
+        if (!g && !elcur && document.readyState === "complete") return;   // a plain section anchor
+        eapply(g ? g[1] : null);
       }
       window.addEventListener("hashchange", efromHash);
-      document.addEventListener("pl:mentions", function () { eapply(ecur.t, ecur.lang); });   // media and uptake lists arrive later
+      document.addEventListener("pl:mentions", function () { eapply(elcur); });   // media and uptake lists arrive later
       efromHash();
     }
     var links = document.querySelectorAll("a.agenda-pubs[data-ag], a.agenda-pubs[data-pr]");
