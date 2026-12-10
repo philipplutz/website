@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4c9901587bf86d09cbe1bfe5cbd1b2b2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-485011c95c75e9bec26b5be4abdf43fb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4c9901587bf86d09cbe1bfe5cbd1b2b2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -711,6 +711,12 @@ document.addEventListener("DOMContentLoaded", function () {
         if (lang && !LANGS[lang]) lang = null;
         elcur = lang;
         elang.mark(lang);
+        econtent.querySelectorAll(".pub-takeaway").forEach(function (t) {   // summaries of entries written in the chosen language switch to it
+          if (t.dataset.en === undefined) t.dataset.en = t.textContent;
+          var tr = lang && t.getAttribute("data-" + lang);
+          t.textContent = tr || t.dataset.en;
+          if (tr) t.setAttribute("lang", lang); else t.removeAttribute("lang");
+        });
         esecs.forEach(function (sec) {
           var units = [].slice.call(sec.querySelectorAll("li, .eng-event"));
           units.forEach(function (u) { u.style.display = (!lang || langsOf(u).indexOf(lang) >= 0) ? "" : "none"; });

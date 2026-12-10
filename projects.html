@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4c9901587bf86d09cbe1bfe5cbd1b2b2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-485011c95c75e9bec26b5be4abdf43fb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4c9901587bf86d09cbe1bfe5cbd1b2b2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -416,7 +416,7 @@ Key findings
 </p>
 <ul>
 <li>
-The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+<strong>Migration bias.</strong> The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
 </li>
 </ul>
 </div>
@@ -465,19 +465,16 @@ Key findings
 </p>
 <ul>
 <li>
-<strong>Concept.</strong> Responsibility-sharing is multidimensional: states contribute through domestic policy, the common EU policy and cooperation with third countries, and by relocating refugees, paying or controlling borders.
-</li>
-<li>
 <strong>Theory.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.
 </li>
 <li>
-<strong>Cooperation.</strong> Dublin transfers modestly reduce inequities between member states, and the principle of common but differentiated responsibilities from climate governance offers a template for fairer allocation.
+<strong>Dublin.</strong> Contrary to their reputation, Dublin transfers make the distribution of asylum responsibility between member states modestly fairer.
 </li>
 <li>
-<strong>Policy-making.</strong> States expand refugee resettlement while tightening asylum and border control, and most disperse asylum seekers internally through binding allocation with incentives and local discretion.
+<strong>Ways forward.</strong> Fairer responsibility-sharing needs binding and transparent fairness rules that differentiate states’ responsibilities, as the principle of common but differentiated responsibilities does in climate governance, with flexibility to contribute in different ways.
 </li>
 <li>
-<strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low, prefer money and border control to relocation, and respond to arrivals with both backlash and instrumental solidarity.
+<strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low and prefer money and border control to relocation.
 </li>
 </ul>
 </div>
@@ -626,13 +623,10 @@ Key findings
 </p>
 <ul>
 <li>
-<strong>Concept.</strong> Trade agreements govern migration in three ways, by facilitating mobility, controlling unauthorised migration and protecting migrant rights, and business migration forms a category of its own between labour and trade.
-</li>
-<li>
 <strong>Cooperation.</strong> With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
 </li>
 <li>
-<strong>Drivers.</strong> Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little; the EU’s control clauses follow its negotiating framework more than migration pressure and mostly depart from multilateral norms.
+<strong>Drivers.</strong> Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little.
 </li>
 <li>
 <strong>National policy.</strong> Business migration is a high-skilled variant of the market model: temporary stays, restricted rights and quiet politics reconcile economic openness with political closure, and in Switzerland it makes up nearly half of regulated labour immigration.
@@ -1002,6 +996,12 @@ document.addEventListener("DOMContentLoaded", function () {
         if (lang && !LANGS[lang]) lang = null;
         elcur = lang;
         elang.mark(lang);
+        econtent.querySelectorAll(".pub-takeaway").forEach(function (t) {   // summaries of entries written in the chosen language switch to it
+          if (t.dataset.en === undefined) t.dataset.en = t.textContent;
+          var tr = lang && t.getAttribute("data-" + lang);
+          t.textContent = tr || t.dataset.en;
+          if (tr) t.setAttribute("lang", lang); else t.removeAttribute("lang");
+        });
         esecs.forEach(function (sec) {
           var units = [].slice.call(sec.querySelectorAll("li, .eng-event"));
           units.forEach(function (u) { u.style.display = (!lang || langsOf(u).indexOf(lang) >= 0) ? "" : "none"; });

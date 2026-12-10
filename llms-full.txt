@@ -348,7 +348,7 @@ Beyond formal immigration policies, societies hold unwritten expectations about 
 
 Key findings
 
-The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+Migration bias. The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
 
 Full abstract
 
@@ -370,11 +370,10 @@ European states depend on each other to govern migration, yet responsibility-sha
 
 Key findings
 
-Concept. Responsibility-sharing is multidimensional: states contribute through domestic policy, the common EU policy and cooperation with third countries, and by relocating refugees, paying or controlling borders.
 Theory. Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.
-Cooperation. Dublin transfers modestly reduce inequities between member states, and the principle of common but differentiated responsibilities from climate governance offers a template for fairer allocation.
-Policy-making. States expand refugee resettlement while tightening asylum and border control, and most disperse asylum seekers internally through binding allocation with incentives and local discretion.
-Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low, prefer money and border control to relocation, and respond to arrivals with both backlash and instrumental solidarity.
+Dublin. Contrary to their reputation, Dublin transfers make the distribution of asylum responsibility between member states modestly fairer.
+Ways forward. Fairer responsibility-sharing needs binding and transparent fairness rules that differentiate states’ responsibilities, as the principle of common but differentiated responsibilities does in climate governance, with flexibility to contribute in different ways.
+Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low and prefer money and border control to relocation.
 
 Full abstract
 
@@ -434,9 +433,8 @@ States increasingly use trade agreements to facilitate mobility, control migrati
 
 Key findings
 
-Concept. Trade agreements govern migration in three ways, by facilitating mobility, controlling unauthorised migration and protecting migrant rights, and business migration forms a category of its own between labour and trade.
 Cooperation. With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
-Drivers. Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little; the EU’s control clauses follow its negotiating framework more than migration pressure and mostly depart from multilateral norms.
+Drivers. Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little.
 National policy. Business migration is a high-skilled variant of the market model: temporary stays, restricted rights and quiet politics reconcile economic openness with political closure, and in Switzerland it makes up nearly half of regulated labour immigration.
 
 Full abstract
