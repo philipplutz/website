@@ -860,3 +860,8 @@ li:has(> .ag[id^="start-"]:target) { animation: rp-flash 2.4s ease-out; border-r
   text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: #d4951f; }
 .quarto-dark .agenda-filter .lang-filter button.active { text-decoration-color: #e3aa45; }
 .agenda-filter .lang-filter .lf-sep { color: var(--bs-tertiary-color, #9aa3ae); }
+/* While a language is chosen: the version links in that language get a gold outline (pub buttons) or underline (text links) */
+a.pub-btn.lang-hit { box-shadow: inset 0 0 0 1.5px #d4951f; }
+.quarto-dark a.pub-btn.lang-hit { box-shadow: inset 0 0 0 1.5px #e3aa45; }
+a.lang-hit:not(.pub-btn) { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
+.quarto-dark a.lang-hit:not(.pub-btn) { text-decoration-color: #e3aa45; }

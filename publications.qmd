@@ -289,7 +289,7 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 :::
 
 ::: {.g-col-md-9}
-[]{.ag data-ag="policy"}**Lutz, P.** (Ed.) (2017) [Neuland – Schweizer Migrationspolitik im 21. Jahrhundert]{lang="de"}. Zurich: NZZ Libro.
+[]{.ag data-ag="policy"}**Lutz, P.** (Ed.) (2017) [Neuland – Schweizer Migrationspolitik im 21. Jahrhundert]{lang="de"}. Zurich: NZZ Libro. [In German]
 
 [Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn}  
   
@@ -310,7 +310,7 @@ Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
 
 - []{.cite data-key="Lutzforthcomingpoliticised"}[]{.ag data-ag="policy"} **Lutz, P.** & Chueri, J. (forthcoming) When is immigration politicised as a labour market issue? An analysis of party manifestos. In P. Odmalm (Ed.), *Immigration in Western Europe: Challenges, Contradictions and Opportunities*. Edinburgh: Edinburgh University Press.
 
-- []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In: [Migrationsland Schweiz – Mythen, Realitäten und Perspektiven]{lang="de"}, herausgegeben durch Sanija Ameti, Lisa Mazzone, Nadja Mosimann, Cédric Wermuth, und Pascal Zwicky, Zürich, Verlag: edition 8, pp. 39-50.  
+- []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In: [Migrationsland Schweiz – Mythen, Realitäten und Perspektiven]{lang="de"}, herausgegeben durch Sanija Ameti, Lisa Mazzone, Nadja Mosimann, Cédric Wermuth, und Pascal Zwicky, Zürich, Verlag: edition 8, pp. 39-50. [In German]  
 [PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn} 
 
 - []{.cite data-key="Lavenex2025mobility"}[]{.ag data-ag="trade" data-pr="mobilities"} Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.  
@@ -325,10 +325,10 @@ Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
 - []{.cite data-key="Lavenex2022conflicts"}[]{.ag data-ag="policy sharing"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2022) Migration: Conflicts between foreign and domestic policy. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *A Swiss foreign policy for the 21st century*. Zurich: NZZ Libro, pp. 205–219.  
 [PDF](publications/ch_foreign2021.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074){.pub-btn}
 
-- []{.cite data-key="Lavenex2021source"}[]{.ag data-ag="policy sharing" data-tr="1"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2021) [Migration: Une source de conflits entre les politiques extérieure et intérieure]{lang="fr"}. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *[La politique extérieure suisse au défi du XXIe siècle]{lang="fr"}*. Genève: Slatkine, pp. 185–198.  
+- []{.cite data-key="Lavenex2021source"}[]{.ag data-ag="policy sharing" data-tr="1"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2021) [Migration: Une source de conflits entre les politiques extérieure et intérieure]{lang="fr"}. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *[La politique extérieure suisse au défi du XXIe siècle]{lang="fr"}*. Genève: Slatkine, pp. 185–198. [In French]  
 [Website publisher](https://www.slatkine.com/fr/editions-slatkine/75232-book-07211088-9782832110881.html){.pub-btn}
 
-- []{.cite data-key="Lavenex2021konflikt"}[]{.ag data-ag="policy sharing" data-tr="1"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2021) [Migration: Im Konflikt zwischen Aussen- und Innenpolitik]{lang="de"}. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *[Eine Aussenpolitik für die Schweiz im 21. Jahrhundert]{lang="de"}*. Zurich: NZZ Libro.  
+- []{.cite data-key="Lavenex2021konflikt"}[]{.ag data-ag="policy sharing" data-tr="1"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2021) [Migration: Im Konflikt zwischen Aussen- und Innenpolitik]{lang="de"}. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *[Eine Aussenpolitik für die Schweiz im 21. Jahrhundert]{lang="de"}*. Zurich: NZZ Libro. [In German]  
 [PDF](publications/ch_migration2021.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/eine-aussenpolitik-fuer-die-schweiz-im-21-jahrhundert-9783907291580-t-14023){.pub-btn}
 
 - []{.cite data-key="Lutz2020welfare"}[]{.ag data-ag="policy"} **Lutz, P.** (2020) Welfare states, demographic transition and immigration policies. In R. Careja, P. Emmenegger, & N. Giger (Eds.), *The European social model under pressure*. Springer, pp. 331–347.  
@@ -357,10 +357,10 @@ of an ageing population. <figure class="pub-fig fig-narrow" style="max-width:480
 - []{.cite data-key="Lutz2019radical"}[]{.ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) The Radical-Right in Power: A Comparative Analysis Of Their Migration Policy Influence. In: Biard, Benjamin/Bernhard, Laurent/Betz, Hans-Georg (Hrsg.): Do they make a difference? The policy influence of radical right populist parties in Western Europe. ECPR-Press.  
 [PDF](publications/RRPP2019.pdf){.pub-btn} · [Website publisher](https://ecpr.eu/Shop/ShopProductInfo?productID=142){.pub-btn}
 
-- []{.cite data-key="Sager2017politische"}Sager, F, Künzler, J. & **Lutz, P.** (2017) [Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation]{lang="de"}. In: Fritz, Sager, Thomas Widmer, Andreas Balthasar, [Evaluation im politischen System der Schweiz Entwicklung, Bedeutung und Wechselwirkungen]{lang="de"}. Zürich: NZZ Libro.  
+- []{.cite data-key="Sager2017politische"}Sager, F, Künzler, J. & **Lutz, P.** (2017) [Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation]{lang="de"}. In: Fritz, Sager, Thomas Widmer, Andreas Balthasar, [Evaluation im politischen System der Schweiz Entwicklung, Bedeutung und Wechselwirkungen]{lang="de"}. Zürich: NZZ Libro. [In German]  
 [PDF](publications/sager_et_al2017.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/evaluation-im-politischen-system-der-schweiz-9783038103059-t-13624){.pub-btn}
 
-- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S, **Lutz, P.** & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In: [Migrationsland Schweiz]{lang="de"}. Zürich: Hier und Jetzt Verlag.  
+- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S, **Lutz, P.** & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In: [Migrationsland Schweiz]{lang="de"}. Zürich: Hier und Jetzt Verlag. [In German]  
 [PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
 
 ---
