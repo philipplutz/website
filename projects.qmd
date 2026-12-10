@@ -49,9 +49,11 @@ The project asks how normative expectations differ for immigrants compared with 
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li>Dublin transfers make the distribution of asylum responsibility between member states modestly fairer, contrary to their reputation.</li>
-<li>Citizens want a fairer distribution of refugees across the EU, yet favour fairness principles that keep numbers in their own country low.</li>
-<li>Preferences on how to contribute follow the same pattern across member states, with refugee relocation least popular.</li>
+<li><strong>Concept.</strong> Responsibility-sharing is multidimensional: states contribute through domestic policy, the common EU policy and cooperation with third countries, and by relocating refugees, paying or controlling borders.</li>
+<li><strong>Theory.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.</li>
+<li><strong>Cooperation.</strong> Dublin transfers modestly reduce inequities between member states, and the principle of common but differentiated responsibilities from climate governance offers a template for fairer allocation.</li>
+<li><strong>Policy-making.</strong> States expand refugee resettlement while tightening asylum and border control, and most disperse asylum seekers internally through binding allocation with incentives and local discretion.</li>
+<li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low, prefer money and border control to relocation, and respond to arrivals with both backlash and instrumental solidarity.</li>
 </ul></div>
 
 <details>
@@ -80,7 +82,7 @@ The research design combines a quantitative-comparative analysis of policy outco
 <dt>Team &amp; collaborators</dt><dd>Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz</dd>
 </dl>
 
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#uraf">Datasets</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></p>
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#uraf">URAF dataset</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#rdp">RDP dataset</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></p>
 :::
 :::
 
@@ -138,7 +140,7 @@ Issues of immigration are central political challenges for European democracies,
 <dt>Team &amp; collaborators</dt><dd>Marco Bitschnau, Serena Does</dd>
 </dl>
 
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a></p>
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mosaich-2023">MOSAiCH 2023 module</a></p>
 :::
 :::
 
@@ -152,9 +154,10 @@ Issues of immigration are central political challenges for European democracies,
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li>Mobility provisions in trade agreements follow a trade logic of economic interdependence, not a migration control logic.</li>
-<li>Trade agreements perpetuate global divides: high-skilled mobility between developed economies, migration control in North–South agreements.</li>
-<li>Business migration, nearly half of regulated labour immigration into Switzerland, reconciles economic openness with political closure.</li>
+<li><strong>Concept.</strong> Trade agreements govern migration in three ways, by facilitating mobility, controlling unauthorised migration and protecting migrant rights, and business migration forms a category of its own between labour and trade.</li>
+<li><strong>Cooperation.</strong> With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.</li>
+<li><strong>Drivers.</strong> Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little; the EU’s control clauses follow its negotiating framework more than migration pressure and mostly depart from multilateral norms.</li>
+<li><strong>National policy.</strong> Business migration is a high-skilled variant of the market model: temporary stays, restricted rights and quiet politics reconcile economic openness with political closure, and in Switzerland it makes up nearly half of regulated labour immigration.</li>
 </ul></div>
 
 <details>
@@ -170,7 +173,7 @@ International trade and migration are two important facets of an increasingly in
 <dt>Team &amp; collaborators</dt><dd>Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio</dd>
 </dl>
 
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mita">MITA dataset</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="https://philipplutz.shinyapps.io/MITA/" target="_blank" rel="noopener">MITA Explorer</a> <span class="sep">·</span> <i class="bi bi-file-earmark-pdf"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></p>
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mita">MITA dataset</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mms">Business migration survey items</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="https://philipplutz.shinyapps.io/MITA/" target="_blank" rel="noopener">MITA Explorer</a> <span class="sep">·</span> <i class="bi bi-file-earmark-pdf"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></p>
 :::
 :::
 
@@ -184,9 +187,10 @@ International trade and migration are two important facets of an increasingly in
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li>Admission policies became more liberal regardless of who governed, as governments follow economic needs where their room for manoeuvre is narrow.</li>
-<li>Integration policies became more restrictive and partisan, as governments respond to political demands where they have more discretion.</li>
-<li>Radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.</li>
+<li><strong>Argument.</strong> Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.</li>
+<li><strong>Policy mix.</strong> Across OECD countries, immigration policy mixes converged on more liberal policies and mainly reflect governments’ limited room to manoeuvre between competing political pressures.</li>
+<li><strong>Parties.</strong> Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties matter only in government, where they curb immigrants’ rights but not their numbers.</li>
+<li><strong>Responsiveness.</strong> When a Swiss vote to curb EU immigration clashed with international obligations, politicians opted for responsibility and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.</li>
 </ul></div>
 
 <details>
@@ -203,6 +207,6 @@ Migration is an evident consequence of globalisation and at the same time the ma
 <dt>Team &amp; collaborators</dt><dd>Caroline Schultz, Stephan Simon</dd>
 </dl>
 
-<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="phd" href="publications.html#project=phd">Publications</a> <span class="sep">·</span> <i class="bi bi-mortarboard"></i><a href="https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e" target="_blank" rel="noopener">PhD thesis</a></p>
+<p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="phd" href="publications.html#project=phd">Publications</a> <span class="sep">·</span> <i class="bi bi-mortarboard"></i><a href="https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e" target="_blank" rel="noopener">PhD thesis</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#demig-government">DEMIG government extension</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mosaich-2017">MOSAiCH 2017 questionnaire</a></p>
 :::
 :::
