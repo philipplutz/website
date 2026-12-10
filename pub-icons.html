@@ -263,6 +263,12 @@ document.addEventListener("DOMContentLoaded", function () {
         if (lang && !LANGS[lang]) lang = null;
         elcur = lang;
         elang.mark(lang);
+        econtent.querySelectorAll(".pub-takeaway").forEach(function (t) {   // summaries of entries written in the chosen language switch to it
+          if (t.dataset.en === undefined) t.dataset.en = t.textContent;
+          var tr = lang && t.getAttribute("data-" + lang);
+          t.textContent = tr || t.dataset.en;
+          if (tr) t.setAttribute("lang", lang); else t.removeAttribute("lang");
+        });
         esecs.forEach(function (sec) {
           var units = [].slice.call(sec.querySelectorAll("li, .eng-event"));
           units.forEach(function (u) { u.style.display = (!lang || langsOf(u).indexOf(lang) >= 0) ? "" : "none"; });
