@@ -835,3 +835,8 @@ li:has(> .ag[id^="start-"]:target) { animation: rp-flash 2.4s ease-out; border-r
 .fg-card .fg-cite { font-size: 0.8rem; margin: 0; color: var(--bs-secondary-color); }
 .fg-card .fg-cite a { color: inherit; }
 .read-path .rp-more { font-size: 0.88rem; margin: 0.1rem 0 0.5rem; }
+/* Publications: abstracts justified with hyphenation on wider screens; left-aligned on phones */
+@media (min-width: 768px) {
+  body.pub-timeline main details { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+  body.pub-timeline main details summary { text-align: left; }
+}

@@ -299,8 +299,9 @@ Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
 
 <details>
     <summary>Description</summary>
-Die Schweiz ist ein Migrationsland, global vernetzt und mit einer erstaunlichen gesellschaftlichen Vielfalt. Diese Modernität hat noch nicht Eingang gefunden ins helvetische Selbstverständnis. Noch wird Migration als ein zu lösendes Problem betrachtet statt als Taktgeberin, die längst unseren Alltag bestimmt. Der Think-Tank foraus – Forum Aussenpolitik liefert ein komplett neues Narrativ für die Schweiz. Seine Vision für die Schweiz der Zukunft legt faktenreich dar, dass Migration kein Störfaktor der helvetischen Gemütlichkeit darstellt, sondern Ausdruck ist einer erfolgreichen Schweiz, die ihren Bewohnerinnen und Bewohnern einzigartige Freiheiten und Perspektiven ermöglicht. Die Publikation wird abgerundet mit konkreten migrationspolitischen Reformideen, mit denen die Schweiz ein chancenreiches Land wird, das sich nicht vor der Welt fürchtet.
-  </details>
+<span lang="de">Die Schweiz ist ein Migrationsland, global vernetzt und mit einer erstaunlichen gesellschaftlichen Vielfalt. Diese Modernität hat noch nicht Eingang gefunden ins helvetische Selbstverständnis. Noch wird Migration als ein zu lösendes Problem betrachtet statt als Taktgeberin, die längst unseren Alltag bestimmt. Der Think-Tank foraus – Forum Aussenpolitik liefert ein komplett neues Narrativ für die Schweiz. Seine Vision für die Schweiz der Zukunft legt faktenreich dar, dass Migration kein Störfaktor der helvetischen Gemütlichkeit darstellt, sondern Ausdruck ist einer erfolgreichen Schweiz, die ihren Bewohnerinnen und Bewohnern einzigartige Freiheiten und Perspektiven ermöglicht. Die Publikation wird abgerundet mit konkreten migrationspolitischen Reformideen, mit denen die Schweiz ein chancenreiches Land wird, das sich nicht vor der Welt fürchtet.
+  </span>
+</details>
 :::
 
 :::
