@@ -15,6 +15,11 @@ image-alt: "Portrait of Philipp Lutz"
 
 <p class="proj-summary">Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.</p>
 
+<div class="proj-findings"><p class="pf-label">Key findings</p>
+<ul>
+<li>The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.</li>
+</ul></div>
+
 <details>
 <summary>Full abstract</summary>
 
@@ -41,6 +46,13 @@ The project asks how normative expectations differ for immigrants compared with 
 ## Connecting countries and dividing people: The politics of burden-sharing in European migration governance {#ambizione}
 
 <p class="proj-summary">European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.</p>
+
+<div class="proj-findings"><p class="pf-label">Key findings</p>
+<ul>
+<li>Dublin transfers make the distribution of asylum responsibility between member states modestly fairer, contrary to their reputation.</li>
+<li>Citizens want a fairer distribution of refugees across the EU, yet favour fairness principles that keep numbers in their own country low.</li>
+<li>Preferences on how to contribute follow the same pattern across member states, with refugee relocation least popular.</li>
+</ul></div>
 
 <details>
 <summary>Full abstract</summary>
@@ -91,12 +103,19 @@ The research design combines a quantitative-comparative analysis of policy outco
 :::
 
 ::: {.agenda-row .proj-row}
-<a class="agenda-tile" href="publications.html#project=misperceptions" tabindex="-1" aria-hidden="true" title="Misperception and guessing scores by anti-immigration attitudes (Lutz &amp; Bitschnau 2026)"><img src="figures/tile_misperceptions.svg" alt="" loading="lazy" width="120" height="120"></a>
+<a class="agenda-tile" href="publications.html#project=misperceptions" tabindex="-1" aria-hidden="true" title="Own vs. perceived public immigration attitudes of survey respondents, with egocentric and conservatism bias (Lutz &amp; Does 2026)"><img src="figures/tile_opinion.webp" alt="" loading="lazy" width="120" height="120"></a>
 
 ::: {.agenda-body}
 ## Perceptions and Misperceptions about Immigration {#misperceptions}
 
 <p class="proj-summary">Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.</p>
+
+<div class="proj-findings"><p class="pf-label">Key findings</p>
+<ul>
+<li>Misperceptions about immigration are widespread and paint immigration in darker colours than reality warrants.</li>
+<li>Much apparent misperception is uninformed guessing; genuine misperceptions concentrate among respondents with anti-immigration attitudes.</li>
+<li>Perceptions of the immigration divide are distorted by egocentrism, conservatism and false polarisation.</li>
+</ul></div>
 
 <details>
 <summary>Full abstract</summary>
@@ -131,6 +150,13 @@ Issues of immigration are central political challenges for European democracies,
 
 <p class="proj-summary">States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.</p>
 
+<div class="proj-findings"><p class="pf-label">Key findings</p>
+<ul>
+<li>Mobility provisions in trade agreements follow a trade logic of economic interdependence, not a migration control logic.</li>
+<li>Trade agreements perpetuate global divides: high-skilled mobility between developed economies, migration control in North–South agreements.</li>
+<li>Business migration, nearly half of regulated labour immigration into Switzerland, reconciles economic openness with political closure.</li>
+</ul></div>
+
 <details>
 <summary>Full abstract</summary>
 
@@ -155,6 +181,13 @@ International trade and migration are two important facets of an increasingly in
 ## Inside the Migration State: The Quest for Democratic Legitimacy {#phd}
 
 <p class="proj-summary">Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off, combining theories of democratic representation, political economy and party politics.</p>
+
+<div class="proj-findings"><p class="pf-label">Key findings</p>
+<ul>
+<li>Admission policies became more liberal regardless of who governed, as governments follow economic needs where their room for manoeuvre is narrow.</li>
+<li>Integration policies became more restrictive and partisan, as governments respond to political demands where they have more discretion.</li>
+<li>Radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.</li>
+</ul></div>
 
 <details>
 <summary>Full abstract</summary>
