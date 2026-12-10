@@ -76,6 +76,13 @@ jobs:
       - name: Build figure gallery
         run: python3 _scripts/build_figures.py
 
+      # Preview of the first CV page for phones (cv-preview.jpg), rebuilt from cv.pdf. If it fails, the committed preview stays.
+      - name: Build CV preview
+        continue-on-error: true
+        run: |
+          python3 -m pip install --quiet pymupdf || python3 -m pip install --quiet --break-system-packages pymupdf
+          python3 _scripts/build_cv_preview.py
+
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
