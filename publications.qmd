@@ -56,7 +56,7 @@ Citizens’ perceptions of political divides shape democratic processes, yet we 
     Solidarity and fairness in allocating refugee protection responsibilities is a central challenge in European asylum governance. The Dublin Regulation, assigning responsibility primarily to first countries of entry, has been criticised for exacerbating unequal burdens to member states. Yet systematic evidence on how Dublin transfers affect the distribution of responsibilities remains scarce. This article analyses Dublin statistics from 2008 to 2024 using a distribution key based on member states’ size and wealth as normative benchmark. We assess whether Dublin transfers reduce or exacerbate asymmetries between member states. Contrary to common perceptions, Dublin transfers modestly reduce inequitable distribution of asylum responsibilities, resulting from geographic arrival patterns paired with partial implementation. These findings challenge prevailing critiques and offer insights for evaluating the EU's solidarity mechanism. <figure class="pub-fig"><a class="fig-zoom" href="figures/dublin_scatter.webp"><img src="figures/dublin_scatter.webp" alt="Countries’ deviation from their fair share and net Dublin transfers, 2008–2024 average." loading="lazy" width="1316" height="904"></a><figcaption>Countries’ deviation from their fair share and net Dublin transfers, 2008–2024 average. From the <a href="https://philipplutz.shinyapps.io/dublin_app/">Dublin Explorer</a>.</figcaption></figure>
     </details>
 - []{.ag data-ag="sharing opinion" data-pr="ambizione"} **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, FirstView.  
-<span class="pub-takeaway">Preferences on how to contribute to European migration policy follow the same pattern across member states, with refugee relocation the least popular, leaving little room for national specialisation.</span>
+<span class="pub-takeaway">Preferences on contributions to European migration policy follow the same pattern across member states, with relocation least popular, leaving little room for national specialisation.</span>
 [PDF](publications/lutz_bachelet2026.pdf){.pub-btn} · [DOI](https://doi.org/10.1080/13501763.2026.2636284){.pub-btn} · [Supplementary material](publications/lutz_bachelet2026_supplementary.pdf){.pub-btn} · [Pre-registration](https://osf.io/7x9nm/overview?view_only=50230b81235849889502c9799d6a66fc){.pub-btn} · [Replication files](lutz_bachelet2026_replication.zip){.pub-btn} · [Policy brief](publications/lutz_bachelet_policybrief.pdf){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -87,7 +87,7 @@ Public perceptions of immigration are often inaccurate, yet research lacks conce
 ### 2025
 
 - []{.ag data-ag="policy" data-pr="ambizione"} Bartl, W. & **Lutz, P.** (2025) Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe. *Governance*, 38(4): e70072.  
-<span class="pub-takeaway">Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; countries with high past arrivals and strong local autonomy disperse more restrictively.</span>
+<span class="pub-takeaway">Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; those with high past arrivals and strong local autonomy are more restrictive.</span>
 [PDF](publications/bartl_lutz2025.pdf){.pub-btn} · [DOI](https://doi.org/10.1111/gove.70072){.pub-btn} · [Supplementary material](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fgove.70072&file=gove70072-sup-0001-suppl-data.docx){.pub-btn} · [Dataset & Replication](http://dx.doi.org/10.25673/1914118-10.2){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -132,7 +132,7 @@ The European Union has progressively communitarised its migration policy. The fo
 Western democracies have an economic interest in admitting immigrants but at the same time they fear the political costs of doing so. A recurring idea to help reconcile this tension is to allow for temporary mobility of immigrants while restricting their permanent settlement. Trying to shed light on this matter, this article studies whether and when liberal democracies design immigration policies that prioritise (temporary) mobility over (permanent) migration. First, the underlying rationale of states for such a mobility preference is identified, before conceptualising the temporal design of immigration policies based on the combination of entry and stay regulations. Second, three theoretical explanations for the variation of countries’ mobility preference are developed: liberal constraints, institutional path-dependence and domestic politics. Third, a comparative analysis tests the arguments by studying the combination of entry and stay regulations in the immigration policies of 33 OECD countries between 1980 and 2010. The results confirm that most liberal democracies have a mobility preference in their immigration policies, but largely confined to labour migration and to a declining degree over the past decades. The temporal design of immigration policies is path-dependent on historical immigration regimes with a tendency towards a lower mobility preference the more countries become familiar with large-scale immigration. <figure class="pub-fig fig-narrow" style="max-width:500px"><a class="fig-zoom" href="figures/lutz2023.webp"><img src="figures/lutz2023.webp" alt="Distribution of the mobility preference across labour, asylum and family admission channels (box plots, data points and densities)." loading="lazy" width="517" height="382"></a><figcaption>Figure 3. Mobility preference across admission channels (panel a).</figcaption></figure>
   </details>
 - []{#start-trade .ag data-ag="trade" data-pr="mobilities"} Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. *The Review of International Organizations*, 19(1): 147–173.  
-<span class="pub-takeaway">Trade agreements have become a venue for migration governance that perpetuates global divides, with high-skilled mobility between developed economies and migration control in North–South agreements.</span>
+<span class="pub-takeaway">Migration governance through trade agreements perpetuates global divides, with high-skilled mobility between developed economies and migration control in North–South agreements.</span>
 [PDF](publications/lavenex_et_al2023.pdf){.pub-btn} · [DOI](https://doi.org/10.1007/s11558-023-09493-5){.pub-btn} · [Dataset](https://zenodo.org/records/7837954){.pub-btn} · [Data explorer](https://philipplutz.shinyapps.io/MITA/){.pub-btn} · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM1_ESM.docx){.pub-btn} · [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip){.pub-btn} · [Blog post](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -180,7 +180,7 @@ In times of contested globalization, democratic governments have increasing diff
 ### 2022
 
 - []{.ag data-ag="policy sharing"} **Lutz, P.** & Portmann, L. (2022) Why do states admit refugees? A comparative analysis of resettlement policies in OECD countries. *Journal of Ethnic and Migration Studies*, 48(11): 2515–2539.  
-<span class="pub-takeaway">States expand refugee resettlement and tighten asylum and border control, a combination that preserves their humanitarian credentials while curtailing refugees' overall access to asylum.</span>
+<span class="pub-takeaway">States expand refugee resettlement and tighten asylum and border control, a combination that preserves humanitarian credentials while curtailing refugees' overall access to asylum.</span>
 [PDF](https://access.archive-ouverte.unige.ch/access/metadata/621a7669-0163-4431-824b-523c6d67b127/download){.pub-btn} · [DOI](https://doi.org/10.1080/1369183X.2021.1999222){.pub-btn} · [Dataset](https://zenodo.org/records/5762158){.pub-btn} · [Replication files](https://doi.org/10.7910/DVN/F8OKBF){.pub-btn} · [Blog post](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -197,7 +197,7 @@ Many refugee-receiving countries have restricted their asylum policies and stepp
 Western democracies have developed complex policies to manage migration flows. Much of the scholarly literature and political discourse assume that countries have become increasingly selective and that they prioritise economic intakes. Despite clear efforts by policymakers to distinguish between refugees and migrant workers, we know surprisingly little about how countries combine different policy dimensions and which factors shape their relative openness to different target groups. In this article, we shed light on how countries combine two of the main admission channels, asylum and labour migration, by introducing the concept of the ‘immigration policy mix’. A comparative analysis of 33 OECD countries between 1980 and 2010 examines the pattern and drivers behind their immigration policy mix: Does the policy mix follow a pattern of convergence, is it subject to political dynamics or is it path dependent? The results reveal that despite a shift in political sympathies from asylum to labour migration, countries' immigration policy mixes have strongly converged into more liberal policies overall. The immigration policy mix primarily reflects governments’ limited room to manoeuvre due to competing political pressures. These insights demonstrate that the immigration policy mix serves to enhance our understanding of countries’ complex regulation of immigration. <figure class="pub-fig fig-narrow" style="max-width:640px"><a class="fig-zoom" href="figures/schultz_et_al2021.webp"><img src="figures/schultz_et_al2021.webp" alt="Immigration policy mix across countries." loading="lazy" width="1400" height="1294"></a><figcaption>Figure 1. Immigration policy mix across countries. Redrawn from the replication data.</figcaption></figure>
   </details>
 - []{.ag data-ag="sharing"} **Lutz, P.**, Stünzi, A., & Manser-Egli, S. (2021) Responsibility-sharing in refugee protection: Lessons from climate governance. *International Studies Quarterly*, 65(2): 476–487.  
-<span class="pub-takeaway">The principle of common but differentiated responsibilities from climate governance can guide how states share responsibility for refugee protection.</span>
+<span class="pub-takeaway">The climate principle of common but differentiated responsibilities can guide how states share responsibility for refugees, though any allocation mechanism involves trade-offs.</span>
 [PDF](https://access.archive-ouverte.unige.ch/access/metadata/e33e9018-2c17-4da0-93f0-5a1e870c941b/download){.pub-btn} · [DOI](https://doi.org/10.1093/isq/sqab016){.pub-btn} · [Blog post](https://www.rsc.ox.ac.uk/rethinking-refuge-blog/making-responsibility-sharing-operational-comparing-asylum-and-climate-governance){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -212,7 +212,7 @@ The idea that internal inclusion requires external exclusion features prominentl
   </details>
 - []{.ag data-ag="opinion sharing"} **Lutz, P.** (2021) Loved and feared: Citizens' ambivalence towards free movement in the European Union. *Journal of European Public Policy*, 28(2): 268–288.  
 <span class="pub-award"><i class="bi bi-award" aria-hidden="true"></i>ECSA Suisse Best Article Prize 2021</span>
-<span class="pub-takeaway">Many EU citizens are ambivalent about free movement: they value their own mobility rights and fear those of others.</span>
+<span class="pub-takeaway">Many EU citizens are ambivalent about free movement: they value their own mobility rights and fear that those of others bring immigration.</span>
 [PDF](publications/Lutz2021_prepring.pdf){.pub-btn} · [DOI](https://doi.org/10.1080/13501763.2020.1720782){.pub-btn} · [Supplementary material](https://ndownloader.figstatic.com/files/21711534){.pub-btn} · [Blog post (EN)](https://ukandeu.ac.uk/brexit-and-public-support-for-free-movement/){.pub-btn hreflang="en"} · [Blog post (DE)](https://nccr-onthemove.ch/blog/personenfreizugigkeit-in-der-krise/){.pub-btn hreflang="de"}
 <details>
     <summary>Abstract</summary>
@@ -229,7 +229,7 @@ Much of the literature on migration policy has proclaimed a gap between what par
 ### 2020
 
 - []{.ag data-ag="sharing"} **Lutz, P.**, Kaufmann, D., & Stünzi, A. (2020) Humanitarian protection as a European public good: The strategic role of states and refugees. *Journal of Common Market Studies*, 58(3): 757–775.  
-<span class="pub-takeaway">Refugees act strategically in European asylum just as states do: states seek to limit their share and refugees to reach their preferred destination, so protection works only if both contribute.</span>
+<span class="pub-takeaway">Refugees act strategically in European asylum as states do: states seek to limit their share and refugees to reach their preferred destination, so protection works only if both contribute.</span>
 [PDF](https://access.archive-ouverte.unige.ch/access/metadata/b700e179-1ce7-47ed-884b-f527f83aa2ba/download){.pub-btn} · [DOI](https://doi.org/10.1111/jcms.12974){.pub-btn} · [Supplementary material](publications/lutz_et_al2020_supplementary.pdf){.pub-btn} · [Blog post](https://jcms.ideasoneurope.eu/2020/02/27/why-european-asylum-policies-should-account-for-refugees-preferences/){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -266,7 +266,7 @@ Sustainable spatial planning strongly depends on efficient policy measures. A su
 ### 2017
 
 - []{.ag data-ag="policy"} **Lutz, P.** (2017) Two logics of policy intervention in immigrant integration: An institutionalist framework based on capabilities and aspirations. *Comparative Migration Studies*, 5(1): 19.  
-<span class="pub-takeaway">Treating integration outcomes as a function of capabilities and aspirations separates two policy logics: assimilation uses incentives to raise aspirations, multiculturalism opportunities to raise capabilities.</span>
+<span class="pub-takeaway">Integration policy follows two logics: assimilation uses incentives to raise immigrants' aspirations, multiculturalism opportunities to raise their capabilities.</span>
 [PDF](publications/lutz2017.pdf){.pub-btn} · [DOI](https://doi.org/10.1186/s40878-017-0064-0){.pub-btn} 
 <details>
     <summary>Abstract</summary>
@@ -311,18 +311,23 @@ Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
 - []{.cite data-key="Lutzforthcomingpoliticised"}[]{.ag data-ag="policy"} **Lutz, P.** & Chueri, J. (forthcoming) When is immigration politicised as a labour market issue? An analysis of party manifestos. In P. Odmalm (Ed.), *Immigration in Western Europe: Challenges, Contradictions and Opportunities*. Edinburgh: Edinburgh University Press.
 
 - []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In: [Migrationsland Schweiz – Mythen, Realitäten und Perspektiven]{lang="de"}, herausgegeben durch Sanija Ameti, Lisa Mazzone, Nadja Mosimann, Cédric Wermuth, und Pascal Zwicky, Zürich, Verlag: edition 8, pp. 39-50. [In German]  
+<span class="pub-takeaway">Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.</span>
 [PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn} 
 
 - []{.cite data-key="Lavenex2025mobility"}[]{.ag data-ag="trade" data-pr="mobilities"} Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.  
+<span class="pub-takeaway">Temporary migration with limited rights extends to the highly skilled: business migrants make up to 45 per cent of third-country labour migrants in Switzerland.</span>
 [PDF](publications/ilo_chapter.pdf){.pub-btn} · [Entire book](https://www.ilo.org/sites/default/files/2025-02/Temporary%20labour%20migration%20-%20towards%20social%20justice.pdf){.pub-btn}
 
 - []{.cite data-key="HoffmeyerZlotnik2024twolevel"}[]{.ag data-ag="trade" data-pr="mobilities"} Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) Migration governance through trade agreements: A two-level analysis. In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.  
+<span class="pub-takeaway">Trade agreements facilitate mobility mainly for highly skilled business migrants between rich countries; in two developed economies, implementation amplifies skill selectivity and privileges multinationals.</span>
 [PDF](publications/mita_twolevel.pdf){.pub-btn} · [Entire book](https://doi.org/10.1553/978OEAW95559){.pub-btn}
 
 - []{.cite data-key="Lutz2022legitimacy"}[]{.ag data-ag="opinion policy"} **Lutz, P.** & Knotz, C. (2022) The legitimacy of the welfare state in the age of migration. In B. Greve (Ed.), *De Gruyter Handbook of Contemporary Welfare States*. Berlin/Boston: De Gruyter, pp. 271–284.  
+<span class="pub-takeaway">Welfare states often need migration to remain fiscally sustainable, yet migration may erode the political support for inclusive welfare states; research on prejudice points to remedies.</span>
 [PDF](publications/lutz_knotz2022.pdf){.pub-btn} · [Website publisher](https://www.degruyterbrill.com/document/doi/10.1515/9783110721768/html){.pub-btn}
 
 - []{.cite data-key="Lavenex2022conflicts"}[]{.ag data-ag="policy sharing"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2022) Migration: Conflicts between foreign and domestic policy. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *A Swiss foreign policy for the 21st century*. Zurich: NZZ Libro, pp. 205–219.  
+<span class="pub-takeaway">Swiss foreign policy on migration pursues humanitarian goals multilaterally, economic and border interests with the EU and returns bilaterally, while domestic opposition narrows its room for action.</span>
 [PDF](publications/ch_foreign2021.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074){.pub-btn}
 
 - []{.cite data-key="Lavenex2021source"}[]{.ag data-ag="policy sharing" data-tr="1"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2021) [Migration: Une source de conflits entre les politiques extérieure et intérieure]{lang="fr"}. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *[La politique extérieure suisse au défi du XXIe siècle]{lang="fr"}*. Genève: Slatkine, pp. 185–198. [In French]  
@@ -332,6 +337,7 @@ Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
 [PDF](publications/ch_migration2021.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/eine-aussenpolitik-fuer-die-schweiz-im-21-jahrhundert-9783907291580-t-14023){.pub-btn}
 
 - []{.cite data-key="Lutz2020welfare"}[]{.ag data-ag="policy"} **Lutz, P.** (2020) Welfare states, demographic transition and immigration policies. In R. Careja, P. Emmenegger, & N. Giger (Eds.), *The European social model under pressure*. Springer, pp. 331–347.  
+<span class="pub-takeaway">Ageing societies liberalise labour immigration in liberal and conservative welfare states, while social-democratic welfare states expand female employment instead.</span>
 [PDF](publications/welfare2020.pdf){.pub-btn} · [Entire book](https://link.springer.com/content/pdf/10.1007/978-3-658-27043-8.pdf){.pub-btn} · [Website publisher](https://link.springer.com/book/10.1007/978-3-658-27043-8){.pub-btn}
 <details>
     <summary>Abstract</summary>
@@ -355,12 +361,15 @@ of an ageing population. <figure class="pub-fig fig-narrow" style="max-width:480
   </details>
 
 - []{.cite data-key="Lutz2019radical"}[]{.ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) The Radical-Right in Power: A Comparative Analysis Of Their Migration Policy Influence. In: Biard, Benjamin/Bernhard, Laurent/Betz, Hans-Georg (Hrsg.): Do they make a difference? The policy influence of radical right populist parties in Western Europe. ECPR-Press.  
+<span class="pub-takeaway">Governments with radical right support pass more migration reforms than mainstream-right governments and restrict integration policies, with no systematic difference in admission and control.</span>
 [PDF](publications/RRPP2019.pdf){.pub-btn} · [Website publisher](https://ecpr.eu/Shop/ShopProductInfo?productID=142){.pub-btn}
 
 - []{.cite data-key="Sager2017politische"}Sager, F, Künzler, J. & **Lutz, P.** (2017) [Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation]{lang="de"}. In: Fritz, Sager, Thomas Widmer, Andreas Balthasar, [Evaluation im politischen System der Schweiz Entwicklung, Bedeutung und Wechselwirkungen]{lang="de"}. Zürich: NZZ Libro. [In German]  
+<span class="pub-takeaway">Swiss direct democracy, federalism and consensus put weight on input legitimacy, which can sideline evidence; evaluations across the policy process help secure output legitimacy.</span>
 [PDF](publications/sager_et_al2017.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/evaluation-im-politischen-system-der-schweiz-9783038103059-t-13624){.pub-btn}
 
 - []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S, **Lutz, P.** & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In: [Migrationsland Schweiz]{lang="de"}. Zürich: Hier und Jetzt Verlag. [In German]  
+<span class="pub-takeaway">An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.</span>
 [PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
 
 ---
