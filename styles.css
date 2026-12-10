@@ -792,8 +792,9 @@ a:hover { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
 .scholar-stats a.ss-alert:hover { color: #d4951f; }
 .quarto-dark .scholar-stats a.ss-alert:hover { color: #e3aa45; }
 .scholar-stats .ss-alert .bi { color: inherit; margin-right: 0.25rem; }
-/* Italic correction: a gap after an italic title in a link (e.g. "System? foraus") */
-a > em:last-child { padding-right: 0.12em; }
+/* Italic correction: a little room after an italic link title when a space follows (e.g. "System? foraus");
+   before a full stop or comma no extra room. The class is set by pub-icons.html. */
+a > em.ital-gap { padding-right: 0.12em; }
 /* Data page: suggested research questions per dataset */
 .data-q { margin: 0.2rem 0 1rem; padding: 0.6rem 0.9rem 0.5rem; background: #f5f7fa; border-radius: 6px; }
 .quarto-dark .data-q { background: #19253a; }
@@ -847,3 +848,16 @@ li:has(> .ag[id^="start-"]:target) { animation: rp-flash 2.4s ease-out; border-r
 }
 /* Engagement: space between entries of the blog list, as in the other lists on the page */
 #short-articles-blog-posts li { margin-bottom: 0.5rem; }
+
+/* Language filter: a quiet text control at the end of the filter row (publications and engagement) */
+.agenda-filter .lang-filter { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 0.3rem; margin-left: auto;
+  font-size: 0.85rem; color: var(--bs-secondary-color, #6b7280); }
+.agenda-filter .lang-filter .bi { font-size: 0.9rem; margin-right: 0.15rem; color: var(--bs-tertiary-color, #9aa3ae); }
+.agenda-filter .lang-filter button { border: 0; border-radius: 0; background: none; padding: 0.1rem 0; font-size: inherit;
+  color: inherit; text-decoration: none; text-underline-offset: 0.25em; }
+.agenda-filter .lang-filter button:hover { color: var(--bs-body-color); text-decoration: underline; text-decoration-color: currentColor; }
+.agenda-filter .lang-filter button.active { background: none; color: var(--bs-body-color); font-weight: 600;
+  text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: #d4951f; }
+.quarto-dark .agenda-filter .lang-filter button.active { text-decoration-color: #e3aa45; }
+.agenda-filter .lang-filter .lf-sep { color: var(--bs-tertiary-color, #9aa3ae); }
+@media (max-width: 767.98px) { .agenda-filter .lang-filter { margin-left: 0; flex-basis: 100%; } }
