@@ -113,9 +113,9 @@ The research design combines a quantitative-comparative analysis of policy outco
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li>Misperceptions about immigration are widespread and paint immigration in darker colours than reality warrants.</li>
-<li>Much apparent misperception is uninformed guessing; genuine misperceptions concentrate among respondents with anti-immigration attitudes.</li>
-<li>Perceptions of the immigration divide are distorted by egocentrism, conservatism and false polarisation.</li>
+<li><strong>Prevalence.</strong> Misperceptions about immigration are widespread and paint immigration in darker colours than reality warrants.</li>
+<li><strong>Measurement.</strong> Much apparent misperception is uninformed guessing; genuine misperceptions concentrate among respondents with anti-immigration attitudes.</li>
+<li><strong>Perceived divides.</strong> Perceptions of the immigration divide are distorted by egocentrism, conservatism and false polarisation.</li>
 </ul></div>
 
 <details>
