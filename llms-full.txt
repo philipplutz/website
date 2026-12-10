@@ -346,6 +346,10 @@ The funded projects behind my [research agendas](https://philipplutz.org/index.h
 
 Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.
 
+Key findings
+
+The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+
 Full abstract
 
 Beyond formal rights and obligations, debates on immigration revolve around unwritten rules about how immigrants should behave. Research has shown that normative expectations vary by gender, age and social status, yet systematic evidence on expectations towards immigrants is scarce. The project develops the concept of a normative integration regime, the system of informal behavioural expectations that structures integration, and distinguishes four components: personal normative beliefs, perceived social norms, evaluations of concrete behaviour and preferences for enforcement.
@@ -363,6 +367,12 @@ Team & collaborators: Guido Priem, Stefan Manser-Egli
 ### Connecting countries and dividing people: The politics of burden-sharing in European migration governance
 
 European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.
+
+Key findings
+
+Dublin transfers make the distribution of asylum responsibility between member states modestly fairer, contrary to their reputation.
+Citizens want a fairer distribution of refugees across the EU, yet favour fairness principles that keep numbers in their own country low.
+Preferences on how to contribute follow the same pattern across member states, with refugee relocation least popular.
 
 Full abstract
 
@@ -396,6 +406,12 @@ Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
 
 Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
 
+Key findings
+
+Misperceptions about immigration are widespread and paint immigration in darker colours than reality warrants.
+Much apparent misperception is uninformed guessing; genuine misperceptions concentrate among respondents with anti-immigration attitudes.
+Perceptions of the immigration divide are distorted by egocentrism, conservatism and false polarisation.
+
 Full abstract
 
 Issues of immigration are central political challenges for European democracies, with public views often shaped by perceptions rather than reality. Consequently, they tend to fall victim to misperceptions, ranging from innumeracy (i.e., the overestimation of the immigrant share in one’s country) to highly complex conspiracy theories. Both perceptions and misperceptions have been identified as crucial puzzle pieces in explaining policy preferences and political behaviour. In particular, they may foster polarisation and undermine the public’s ability to engage in deliberative decision-making. Still, only in recent years have scholars begun to pay attention to these phenomena, and many major questions regarding their nature and drivers remain insufficiently answered so far. This research agenda seeks to advance our understanding of (mis-)perceptions on a conceptual, theoretical and empirical level. How accurate are public perceptions about immigration? How can we measure them and what methodological pitfalls should be avoided? Are those who hold misperceptions really misinformed or only uninformed? What are the motivations and drivers of particular issue-specific perceptions? What consequences do perceptions have for political preferences and behaviour? To what extent can misperceptions be corrected?
@@ -414,6 +430,12 @@ Team & collaborators: Marco Bitschnau, Serena Does
 
 States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.
 
+Key findings
+
+Mobility provisions in trade agreements follow a trade logic of economic interdependence, not a migration control logic.
+Trade agreements perpetuate global divides: high-skilled mobility between developed economies, migration control in North–South agreements.
+Business migration, nearly half of regulated labour immigration into Switzerland, reconciles economic openness with political closure.
+
 Full abstract
 
 International trade and migration are two important facets of an increasingly interconnected world, yet the links between trade and migration policies remain little researched. States have progressively used trade agreements to govern different aspects of international migration, such as facilitating international mobility, strengthening migration control, or protecting migrant rights. Firstly, we study the drivers and configuration of migration provisions in trade agreements worldwide. For this purpose, we compile a comprehensive database of migration-related content in preferential trade agreements since 1960. Secondly, our project assesses how migration provisions in trade agreements are implemented in national immigration regimes and how they create privileges or disadvantages for different migrants and people on the move through case studies. We focus on four developed economies, two of which belong to a regional economic community and two in the same region which do not: Germany (EU), Switzerland, Singapore (ASEAN), and Japan.
@@ -429,6 +451,12 @@ Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado,
 ### Inside the Migration State: The Quest for Democratic Legitimacy
 
 Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off, combining theories of democratic representation, political economy and party politics.
+
+Key findings
+
+Admission policies became more liberal regardless of who governed, as governments follow economic needs where their room for manoeuvre is narrow.
+Integration policies became more restrictive and partisan, as governments respond to political demands where they have more discretion.
+Radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.
 
 Full abstract
 
