@@ -468,7 +468,7 @@ Key findings
 <strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.
 </li>
 <li>
-<strong>Dublin.</strong> Contrary to their reputation, Dublin transfers make the distribution of asylum responsibility between member states modestly fairer.
+<strong>Dublin system.</strong> Contrary to their reputation, Dublin transfers make the distribution of asylum responsibility between member states modestly fairer.
 </li>
 <li>
 <strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low and prefer money and border control to relocation.
@@ -733,6 +733,15 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Button rows: the " · " between two buttons is dropped (the buttons have their own background),
+   so a row that wraps does not end in a stray dot. Separators next to plain text or links stay. */
+document.addEventListener("DOMContentLoaded", function () {
+  var isBtn = function (e) { return e && e.nodeType === 1 && e.classList.contains("pub-btn"); };
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), t, dots = [];
+  while ((t = walker.nextNode())) if (/^\s*·\s*$/.test(t.nodeValue)) dots.push(t);
+  dots.forEach(function (t) { if (isBtn(t.previousSibling) && isBtn(t.nextSibling)) t.nodeValue = " "; });
+});
+
 /* Adds a small icon to every .pub-btn link, chosen by its label.
    New buttons get an icon automatically; unknown labels get a generic one. */
 document.addEventListener("DOMContentLoaded", function () {
@@ -1301,7 +1310,7 @@ document.addEventListener("DOMContentLoaded", function () {
     btn.type = "button"; btn.className = "pub-btn cite-btn";
     btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>Cite';
-    if (after) after.after(document.createTextNode(" · "), btn);
+    if (after) after.after(document.createTextNode(" "), btn);
     else { var det = li.querySelector(":scope > details"); if (det) li.insertBefore(btn, det); else li.appendChild(btn); }
     var box = null;
     btn.addEventListener("click", function () {
@@ -1440,8 +1449,8 @@ document.addEventListener("DOMContentLoaded", function () {
     btn.type = "button"; btn.className = "pub-btn cite-btn"; btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>Cite';
     var rep = row.querySelector("a.data-report");   /* keep "Report an error" last */
-    if (rep) { row.insertBefore(btn, rep); row.insertBefore(document.createTextNode(" · "), rep); }
-    else { row.appendChild(document.createTextNode(" · ")); row.appendChild(btn); }
+    if (rep) { row.insertBefore(btn, rep); row.insertBefore(document.createTextNode(" "), rep); }
+    else { row.appendChild(document.createTextNode(" ")); row.appendChild(btn); }
     var box = null;
     btn.addEventListener("click", function () {
       if (box) { box.remove(); box = null; btn.setAttribute("aria-expanded", "false"); return; }
