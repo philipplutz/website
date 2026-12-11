@@ -477,7 +477,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/video|talk/i,                        "bi-play-circle"],
     [/german version|version/i,            "bi-translate"]
   ];
-  document.querySelectorAll("a.pub-btn").forEach(function (a) {
+  document.querySelectorAll("a.pub-btn, span.pub-multi").forEach(function (a) {   // span.pub-multi: one button with a link per language
     if (a.querySelector("i.bi")) return;
     var label = a.textContent.trim(), icon = "bi-box-arrow-up-right";
     for (var i = 0; i < rules.length; i++) {
