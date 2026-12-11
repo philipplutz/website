@@ -49,9 +49,8 @@ The project asks how normative expectations differ for immigrants compared with 
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Theory.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.</li>
+<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.</li>
 <li><strong>Dublin.</strong> Contrary to their reputation, Dublin transfers make the distribution of asylum responsibility between member states modestly fairer.</li>
-<li><strong>Ways forward.</strong> Fairer responsibility-sharing needs binding and transparent fairness rules that differentiate states’ responsibilities, as the principle of common but differentiated responsibilities does in climate governance, with flexibility to contribute in different ways.</li>
 <li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low and prefer money and border control to relocation.</li>
 </ul></div>
 
@@ -185,8 +184,7 @@ International trade and migration are two important facets of an increasingly in
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Argument.</strong> Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.</li>
-<li><strong>Policy mix.</strong> Across OECD countries, immigration policy mixes converged on more liberal policies and mainly reflect governments’ limited room to manoeuvre between competing political pressures.</li>
+<li><strong>Liberal paradox.</strong> Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.</li>
 <li><strong>Parties.</strong> Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties matter only in government, where they curb immigrants’ rights but not their numbers.</li>
 <li><strong>Responsiveness.</strong> When a Swiss vote to curb EU immigration clashed with international obligations, politicians opted for responsibility and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.</li>
 </ul></div>

@@ -879,3 +879,12 @@ a.lang-hit:not(.pub-btn) { text-decoration-color: #22508f; text-decoration-thick
 .proj-findings ul { margin: 0; padding-left: 1.1rem; }
 .proj-findings li { margin-bottom: 0.2rem; }
 .proj-findings + details { margin: 0 0 0.8rem; }
+
+/* One button for a blog post in several languages: the label, then a link per language (Publications) */
+span.pub-btn.pub-multi { cursor: default; }
+body:not(.quarto-dark) span.pub-btn.pub-multi:hover { color: #22508f; background-color: rgba(13, 110, 253, 0.08); }
+.quarto-dark span.pub-btn.pub-multi:hover { color: #8fb6ec; background-color: rgba(143, 182, 236, 0.10); }
+.pub-multi a { color: inherit; margin-left: 0.25rem; padding: 0 0.15rem; border-radius: 0.2rem;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.pub-multi a:hover { background-color: #22508f; color: #fff; text-decoration: none; }
+.quarto-dark .pub-multi a:hover { background-color: #8fb6ec; color: #0c1320; }
