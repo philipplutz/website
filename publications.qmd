@@ -15,10 +15,10 @@ For the most up-to-date list and citation counts, see my [Google Scholar profile
 <p class="rp-label">Where to start</p>
 <p class="rp-sub">One article for each line of my research.</p>
 <div class="rp-grid">
-<div class="rp-item"><span class="rp-line">Migration policy-making</span><a href="#start-policy">Variation in policy success</a><span class="rp-subt">Radical right populism and migration policy</span><span class="rp-venue">West European Politics, 2019</span></div>
-<div class="rp-item"><span class="rp-line">Public opinion and perceptions</span><a href="#start-opinion">Misperceptions about immigration</a><span class="rp-subt">Reviewing their nature, motivations and determinants</span><span class="rp-venue">British Journal of Political Science, 2023</span></div>
-<div class="rp-item"><span class="rp-line">European migration governance</span><a href="#start-governance">Towards more fairness among states</a><span class="rp-subt">How Dublin transfers redistribute asylum responsibility</span><span class="rp-venue">European Union Politics, 2026</span></div>
-<div class="rp-item"><span class="rp-line">Migration in trade agreements</span><a href="#start-trade">Migration governance through trade agreements</a><span class="rp-subt">Insights from the MITA dataset</span><span class="rp-venue">Review of International Organizations, 2024</span></div>
+<div class="rp-item"><span class="rp-line">Migration policy-making</span><a href="#start-policy">Variation in policy success</a><span class="rp-subt">Do radical right parties influence migration policy?</span><span class="rp-venue">West European Politics, 2019</span></div>
+<div class="rp-item"><span class="rp-line">Public opinion and perceptions</span><a href="#start-opinion">Misperceptions about immigration</a><span class="rp-subt">Why do people misperceive immigration?</span><span class="rp-venue">British Journal of Political Science, 2023</span></div>
+<div class="rp-item"><span class="rp-line">European migration governance</span><a href="#start-governance">Towards more fairness among states</a><span class="rp-subt">How do Dublin transfers shift asylum responsibilities?</span><span class="rp-venue">European Union Politics, 2026</span></div>
+<div class="rp-item"><span class="rp-line">Migration in trade agreements</span><a href="#start-trade">Migration governance through trade agreements</a><span class="rp-subt">How do trade agreements govern migration, and for whom?</span><span class="rp-venue">Review of International Organizations, 2024</span></div>
 </div>
 :::
 
