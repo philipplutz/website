@@ -19,6 +19,8 @@ anchor-sections: false   # no link icon after headings on the landing page
 
 <p class="home-lead">Welcome! I'm a political scientist working in Switzerland and the Netherlands, at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
+<p class="home-quick"><a href="cv.html"><i class="bi bi-file-earmark-person" aria-hidden="true"></i>CV</a><a href="mailto:p.lutz@vu.nl"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a><a href="https://scholar.google.com/citations?user=Ml32muAAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a><a href="https://orcid.org/0000-0003-2373-0180"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></p>
+
 Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.
 
 Feel free to [get in touch](mailto:p.lutz@vu.nl).
@@ -92,7 +94,7 @@ I teach comparative and European politics, research design and migration policy 
 
 My research engages with public and policy debates on migration, asylum and European integration through public talks, think-tank work, policy advice and media commentary.
 
-<p class="agenda-links"><i class="bi bi-file-earmark-text"></i><a href="engagement.html#policy-papers">Policy papers</a> <span class="sep">·</span> <i class="bi bi-bank"></i><a href="engagement.html#policy-uptake">Policy uptake</a> <span class="sep">·</span> <i class="bi bi-newspaper"></i><a href="engagement.html#recent-media">Media</a></p>
+<p class="agenda-links"><i class="bi bi-file-earmark-text"></i><a href="engagement.html#policy-papers">Policy papers</a> <span class="sep">·</span> <i class="bi bi-bank2"></i><a href="engagement.html#policy-uptake">Policy uptake</a> <span class="sep">·</span> <i class="bi bi-newspaper"></i><a href="engagement.html#recent-media">Media</a></p>
 
 :::
 

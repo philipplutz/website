@@ -25,7 +25,9 @@ For the most up-to-date list and citation counts, see my [Google Scholar profile
 ::: {#agenda-filter .agenda-filter}
 :::
 
-## Peer-reviewed journal articles (31)
+<nav class="pub-sections" aria-label="Sections of this page"><a href="#articles">Journal articles</a><a href="#thesis">PhD thesis</a><a href="#books">Books</a><a href="#chapters">Book chapters</a><a href="#work-in-progress">Work in progress</a></nav>
+
+## Peer-reviewed journal articles (31) {#articles}
 
 ### 2026
 
@@ -273,14 +275,14 @@ Sustainable spatial planning strongly depends on efficient policy measures. A su
 The effectiveness of immigrant integration policies has gained considerable attention across Western democracies dealing with ethnically and culturally diverse societies. However, the findings on what type of policy produces more favourable integration outcomes remain inconclusive. The conflation of normative and analytical assumptions on integration is a major challenge for causal analysis of integration policies. This article applies actor-centered institutionalism as a new framework for the analysis of immigrant integration outcomes in order to separate two different mechanisms of policy intervention. Conceptualising integration outcomes as a function of capabilities and aspirations allows separating assumptions on the policy intervention in assimilation and multiculturalism as the two main types of policy approaches. The article illustrates that assimilation is an incentive-based policy and primarily designed to increase immigrants’ aspirations, whereas multiculturalism is an opportunity-based policy and primarily designed to increase immigrants’ capabilities. Conceptualising causal mechanisms of policy intervention clarifies the link between normative concepts of immigrant integration and analytical concepts of policy effectiveness. <figure class="pub-fig fig-narrow" style="max-width:600px"><a class="fig-zoom" href="figures/lutz2017.webp"><img src="figures/lutz2017.webp" alt="Diagram of two overlapping sets, capabilities and aspirations: their overlap is successful integration; capabilities without aspirations mean voluntary exclusion or under-aspiration; aspirations without capabilities mean involuntary exclusion or under-capability." loading="lazy" width="1400" height="800"></a><figcaption>Figure 1. Capability-Aspiration-Framework for Integration Outcomes.</figcaption></figure>
   </details>
 
-## PhD thesis
+## PhD thesis {#thesis}
 
 - []{.no-cites}[]{.cite data-key="Lutz2019inside"}[]{.ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) *Inside the Migration State: The Quest for Democratic Legitimacy*. Doctoral dissertation, Institute of Political Science, University of Bern. DOI: 10.48549/4882  
 <span class="pub-takeaway">Studying immigration policy-making from the perspective of democratic legitimacy, the thesis asks how liberal democracies reconcile the economic imperative for open borders with the political imperative for closed borders. The argument is that governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and respond to political demands in integration policy, where they have more discretion. Across 18 West European democracies (1980–2014), admission policies became more liberal regardless of who governed, while integration policies became more restrictive and partisan. A case study of the 2014 Swiss referendum on immigration quotas shows the same logic: the clash with free movement was settled by strengthening the labour market integration of residents, a solution the public largely accepted.</span>
 Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).  
 [Full text](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e){.pub-btn} 
 
-## Books
+## Books {#books}
 
 ::: {.grid}
 
@@ -306,7 +308,7 @@ Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
 
 :::
 
-## Book chapters (10)
+## Book chapters (10) {#chapters}
 
 - []{.cite data-key="Lutzforthcomingpoliticised"}[]{.ag data-ag="policy"} **Lutz, P.** & Chueri, J. (forthcoming) When is immigration politicised as a labour market issue? An analysis of party manifestos. In P. Odmalm (Ed.), *Immigration in Western Europe: Challenges, Contradictions and Opportunities*. Edinburgh: Edinburgh University Press.
 

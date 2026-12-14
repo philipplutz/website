@@ -28,6 +28,7 @@ website:
   open-graph: true
   favicon: favicon-96x96.png
   site-url: https://philipplutz.org
+  back-to-top-navigation: true   # "Back to top" button on long pages
   page-footer:
     left: "© 2026 Philipp Lutz. Built with [Quarto](https://quarto.org)."
     right: "[Get in touch.](mailto:p.lutz@vu.nl)"
@@ -75,6 +76,7 @@ format:
     css: styles.css
     toc: false
     link-external-newwindow: true
+    anchor-sections: false   # no link icon after headings; links to sections still work
     page-layout: article
     grid:
       sidebar-width: 200px
