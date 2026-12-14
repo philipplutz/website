@@ -42,7 +42,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
@@ -445,7 +444,7 @@ Philipp Lutz est politologue à l’Université de Genève (Suisse), où il est 
 
 
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
 /* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
 window.plAfterLoad = function (fn) {
@@ -454,6 +453,22 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Smooth scrolling for jumps within a page, switched on once the page has loaded (see styles.css) */
+window.addEventListener("load", function () {
+  setTimeout(function () { document.documentElement.classList.add("smooth-scroll"); }, 400);
+});
+
+/* Links to other sites and to PDFs open in a new tab, on every page and also for links
+   that scripts add after loading (the site setting link-external-newwindow misses those). */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || a.target || a.hasAttribute("download")) return;
+  var u; try { u = new URL(a.href, location.href); } catch (err) { return; }
+  if ((/^https?:$/.test(u.protocol) && u.host !== location.host) || /\.pdf$/i.test(u.pathname)) {
+    a.target = "_blank"; a.rel = "noopener";
+  }
+}, true);
+
 /* Button rows: the " · " between two buttons is dropped (the buttons have their own background),
    so a row that wraps does not end in a stray dot. Separators next to plain text or links stay. */
 document.addEventListener("DOMContentLoaded", function () {
@@ -479,7 +494,8 @@ document.addEventListener("DOMContentLoaded", function () {
     [/op-?ed|nzz/i,                        "bi-newspaper"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
     [/report an error/i,                   "bi-flag"],
-    [/codebook/i,                          "bi-journal-text"],
+    [/codebook/i,                          "bi-book"],
+    [/^dataset$/i,                         "bi-database"],
     [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
     [/download/i,                          "bi-download"],
@@ -669,6 +685,10 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.style.display = (all || visible) ? "" : "none";
         });
         empty.hidden = [].some.call(content.querySelectorAll("section.level2"), function (sec) { return sec.style.display !== "none"; });
+        document.querySelectorAll(".pub-sections a").forEach(function (a) {
+          var sec = document.getElementById(a.hash.slice(1));   // Quarto turns these hrefs into full addresses
+          a.hidden = !sec || sec.style.display === "none";
+        });
         heads.forEach(function (o) {
           var n = [].filter.call(o.h.parentNode.querySelectorAll("li"), function (li) {   // tagged and untagged entries alike
             return !li.closest("details") && li.style.display !== "none"; }).length;
@@ -691,6 +711,7 @@ document.addEventListener("DOMContentLoaded", function () {
         bar.appendChild(b);
       });
       var statsRow = document.getElementById("scholar-stats");   // search sits at the right end of the citation line
+      if (statsRow) statsRow.classList.add("ss-loading");        // fallback sentence hidden while the citation figures load
       (statsRow || bar).appendChild(search);
       search.addEventListener("input", function () { apply(cur.k, cur.proj); });
       bar.appendChild(note);
@@ -878,7 +899,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>' + c.cites + (c.cites === 1 ? " citation" : " citations");
+      chip.innerHTML = '<i class="bi bi-graph-up" aria-hidden="true"></i>' + c.cites + (c.cites === 1 ? " citation" : " citations");
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // the count sits in the right margin, positioned against the entry
         chip.classList.add("cite-top"); li.insertBefore(chip, li.firstChild);
@@ -943,10 +964,11 @@ document.addEventListener("DOMContentLoaded", function () {
       try { sch = JSON.parse(res[1]) || {}; } catch (e) { sch = {}; }
       cites = sch.items || [];
       var box = document.getElementById("scholar-stats"), t = sch.totals || {};
+      if (box) box.classList.remove("ss-loading");               // figures missing: the fallback sentence shows again
       if (box && t.citations) {      // "954 citations · h-index 14 · bars · Google Scholar / November 2026 · search"
         var u = (sch.updated || "").split("-"), mo = parseInt(u[1], 10);
         box.querySelectorAll(":scope > p").forEach(function (n) { n.remove(); });   // drop the fallback sentence, keep the search field
-        box.insertAdjacentHTML("afterbegin", '<span class="ss"><i class="bi bi-quote" aria-hidden="true"></i><strong>' +
+        box.insertAdjacentHTML("afterbegin", '<span class="ss"><i class="bi bi-graph-up" aria-hidden="true"></i><strong>' +
           Number(t.citations).toLocaleString("en-US") + "</strong> citations</span>" +
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
@@ -1337,13 +1359,6 @@ document.addEventListener("DOMContentLoaded", function () {
       window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     

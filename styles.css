@@ -886,3 +886,37 @@ body:not(.quarto-dark) span.pub-btn.pub-multi:hover { color: #22508f; background
   text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 .pub-multi a:hover { background-color: #22508f; color: #fff; text-decoration: none; }
 .quarto-dark .pub-multi a:hover { background-color: #8fb6ec; color: #0c1320; }
+
+/* Publications: space for the stats line and the filter bar, which scripts fill after the page appears;
+   reserving their height stops the list from jumping down while loading (heights measured per width) */
+#scholar-stats { min-height: 73px; }
+.scholar-stats.ss-loading > p { display: none; }
+#agenda-filter { min-height: 34px; }
+@media (max-width: 991px) { #scholar-stats { min-height: 117px; } }
+@media (max-width: 640px) { #agenda-filter { min-height: 76px; } }
+@media (max-width: 639px) { #scholar-stats { min-height: 127px; } }
+@media (max-width: 429px) { #scholar-stats { min-height: 160px; } }
+@media (max-width: 374px) { #scholar-stats { min-height: 204px; } #agenda-filter { min-height: 117px; } }
+@media (max-width: 359px) { #agenda-filter { min-height: 159px; } }
+
+/* Publications: links to the sections below the filters; a link whose section a filter hides is hidden too */
+.pub-sections { font-size: 0.85rem; margin: -0.6rem 0 1.4rem; color: var(--bs-tertiary-color, #6b7280); }
+.pub-sections a { text-decoration: none; }
+.pub-sections a:hover { text-decoration: underline; }
+.pub-sections a:not([hidden]) ~ a:not([hidden])::before { content: "·"; display: inline-block; margin: 0 0.5em; color: var(--bs-tertiary-color, #6b7280); text-decoration: none; }
+
+/* Jumps within a page scroll smoothly (switched on after loading, so links from other pages land at once);
+   visitors who have reduced motion in their system settings keep instant jumps */
+@media (prefers-reduced-motion: no-preference) { html.smooth-scroll { scroll-behavior: smooth; } }
+
+/* Landing page on phones and tablets: the header links sit behind the menu button there,
+   so the key ones also appear under the intro (hidden on wide screens, where the header shows them) */
+.home-quick { display: none; }
+@media (max-width: 991.98px) {
+  .home-quick { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0.1rem 0 1.2rem; }
+  .home-quick a { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.85rem; line-height: 1.2;
+    padding: 0.3rem 0.7rem; border-radius: 999px; text-decoration: none; color: #22508f; background-color: rgba(13, 110, 253, 0.08); }
+  .home-quick a:hover { background-color: #22508f; color: #fff; }
+  .quarto-dark .home-quick a { color: #8fb6ec; background-color: rgba(143, 182, 236, 0.10); }
+  .quarto-dark .home-quick a:hover { background-color: #8fb6ec; color: #0c1320; }
+}

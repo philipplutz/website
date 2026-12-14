@@ -422,6 +422,9 @@ gtag('config', 'G-SWWYN9EBW3', { 'anonymize_ip': true});
 <p class="home-lead">
 Welcome! I’m a political scientist working in Switzerland and the Netherlands, at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).
 </p>
+<p class="home-quick">
+<a href="cv.html"><i class="bi bi-file-earmark-person" aria-hidden="true"></i>CV</a><a href="mailto:p.lutz@vu.nl"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a><a href="https://scholar.google.com/citations?user=Ml32muAAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a><a href="https://orcid.org/0000-0003-2373-0180"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a>
+</p>
 <p>Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.</p>
 <p>Feel free to <a href="mailto:p.lutz@vu.nl">get in touch</a>.</p>
 <section id="research" class="level2 home-section">
@@ -490,7 +493,7 @@ How do states use trade agreements to govern migration?
 <h2 class="home-section" data-anchor-id="public-engagement">Public engagement</h2>
 <p>My research engages with public and policy debates on migration, asylum and European integration through public talks, think-tank work, policy advice and media commentary.</p>
 <p class="agenda-links">
-<i class="bi bi-file-earmark-text"></i><a href="engagement.html#policy-papers">Policy papers</a> <span class="sep">·</span> <i class="bi bi-bank"></i><a href="engagement.html#policy-uptake">Policy uptake</a> <span class="sep">·</span> <i class="bi bi-newspaper"></i><a href="engagement.html#recent-media">Media</a>
+<i class="bi bi-file-earmark-text"></i><a href="engagement.html#policy-papers">Policy papers</a> <span class="sep">·</span> <i class="bi bi-bank2"></i><a href="engagement.html#policy-uptake">Policy uptake</a> <span class="sep">·</span> <i class="bi bi-newspaper"></i><a href="engagement.html#recent-media">Media</a>
 </p>
 </section>
 </div>
@@ -527,7 +530,7 @@ How do states use trade agreements to govern migration?
 
 
 
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
 /* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
 window.plAfterLoad = function (fn) {
@@ -536,6 +539,22 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Smooth scrolling for jumps within a page, switched on once the page has loaded (see styles.css) */
+window.addEventListener("load", function () {
+  setTimeout(function () { document.documentElement.classList.add("smooth-scroll"); }, 400);
+});
+
+/* Links to other sites and to PDFs open in a new tab, on every page and also for links
+   that scripts add after loading (the site setting link-external-newwindow misses those). */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]");
+  if (!a || a.target || a.hasAttribute("download")) return;
+  var u; try { u = new URL(a.href, location.href); } catch (err) { return; }
+  if ((/^https?:$/.test(u.protocol) && u.host !== location.host) || /\.pdf$/i.test(u.pathname)) {
+    a.target = "_blank"; a.rel = "noopener";
+  }
+}, true);
+
 /* Button rows: the " · " between two buttons is dropped (the buttons have their own background),
    so a row that wraps does not end in a stray dot. Separators next to plain text or links stay. */
 document.addEventListener("DOMContentLoaded", function () {
@@ -561,7 +580,8 @@ document.addEventListener("DOMContentLoaded", function () {
     [/op-?ed|nzz/i,                        "bi-newspaper"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
     [/report an error/i,                   "bi-flag"],
-    [/codebook/i,                          "bi-journal-text"],
+    [/codebook/i,                          "bi-book"],
+    [/^dataset$/i,                         "bi-database"],
     [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
     [/download/i,                          "bi-download"],
@@ -751,6 +771,10 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.style.display = (all || visible) ? "" : "none";
         });
         empty.hidden = [].some.call(content.querySelectorAll("section.level2"), function (sec) { return sec.style.display !== "none"; });
+        document.querySelectorAll(".pub-sections a").forEach(function (a) {
+          var sec = document.getElementById(a.hash.slice(1));   // Quarto turns these hrefs into full addresses
+          a.hidden = !sec || sec.style.display === "none";
+        });
         heads.forEach(function (o) {
           var n = [].filter.call(o.h.parentNode.querySelectorAll("li"), function (li) {   // tagged and untagged entries alike
             return !li.closest("details") && li.style.display !== "none"; }).length;
@@ -773,6 +797,7 @@ document.addEventListener("DOMContentLoaded", function () {
         bar.appendChild(b);
       });
       var statsRow = document.getElementById("scholar-stats");   // search sits at the right end of the citation line
+      if (statsRow) statsRow.classList.add("ss-loading");        // fallback sentence hidden while the citation figures load
       (statsRow || bar).appendChild(search);
       search.addEventListener("input", function () { apply(cur.k, cur.proj); });
       bar.appendChild(note);
@@ -960,7 +985,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>' + c.cites + (c.cites === 1 ? " citation" : " citations");
+      chip.innerHTML = '<i class="bi bi-graph-up" aria-hidden="true"></i>' + c.cites + (c.cites === 1 ? " citation" : " citations");
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // the count sits in the right margin, positioned against the entry
         chip.classList.add("cite-top"); li.insertBefore(chip, li.firstChild);
@@ -1025,10 +1050,11 @@ document.addEventListener("DOMContentLoaded", function () {
       try { sch = JSON.parse(res[1]) || {}; } catch (e) { sch = {}; }
       cites = sch.items || [];
       var box = document.getElementById("scholar-stats"), t = sch.totals || {};
+      if (box) box.classList.remove("ss-loading");               // figures missing: the fallback sentence shows again
       if (box && t.citations) {      // "954 citations · h-index 14 · bars · Google Scholar / November 2026 · search"
         var u = (sch.updated || "").split("-"), mo = parseInt(u[1], 10);
         box.querySelectorAll(":scope > p").forEach(function (n) { n.remove(); });   // drop the fallback sentence, keep the search field
-        box.insertAdjacentHTML("afterbegin", '<span class="ss"><i class="bi bi-quote" aria-hidden="true"></i><strong>' +
+        box.insertAdjacentHTML("afterbegin", '<span class="ss"><i class="bi bi-graph-up" aria-hidden="true"></i><strong>' +
           Number(t.citations).toLocaleString("en-US") + "</strong> citations</span>" +
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
