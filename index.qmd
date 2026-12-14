@@ -6,6 +6,7 @@ body-classes: home
 image: prof_pic.jpg
 image-alt: "Portrait of Philipp Lutz"
 include-in-header: person-ld.html
+anchor-sections: false   # no link icon after headings on the landing page
 ---
 
 ::: {.column-page}

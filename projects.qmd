@@ -3,6 +3,7 @@ description: "Funded research projects of Philipp Lutz on migration policy, publ
 title: "Projects"
 image: prof_pic.jpg
 image-alt: "Portrait of Philipp Lutz"
+anchor-sections: false   # no link icon after project headings; #ambizione etc. still work
 ---
 
 <p class="proj-intro">The funded projects behind my <a href="index.html#research">research agendas</a>, with their funding, people and outputs.</p>
