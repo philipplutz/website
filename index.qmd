@@ -108,7 +108,7 @@ My research engages with public and policy debates on migration, asylum and Euro
 
 <div class="side-item">
 <span class="side-date">1–2 Feb 2027</span>
-Annual Conference of the Swiss Political Science Association<br>
+<a href="https://www.svpw-assp.ch/spsa-annual-congress">Annual Congress of the Swiss Political Science Association</a><br>
 <span class="side-meta">University of Lucerne (CH)</span>
 </div>
 :::
