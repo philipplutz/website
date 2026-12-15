@@ -515,6 +515,12 @@ Team &amp; collaborators
 <dd>
 Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz
 </dd>
+<dt>
+Organised events
+</dt>
+<dd class="pm-list">
+<span>Symposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026</span><span>Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025</span>
+</dd>
 </dl>
 <p class="agenda-links proj-links">
 <i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#uraf">URAF dataset</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#rdp">RDP dataset</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a>
@@ -600,6 +606,12 @@ Team &amp; collaborators
 <dd>
 Marco Bitschnau, Serena Does
 </dd>
+<dt>
+Organised events
+</dt>
+<dd class="pm-list">
+<span>Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024</span>
+</dd>
 </dl>
 <p class="agenda-links proj-links">
 <i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mosaich-2023">MOSAiCH 2023 module</a>
@@ -653,6 +665,12 @@ Team &amp; collaborators
 </dt>
 <dd>
 Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio
+</dd>
+<dt>
+Organised events
+</dt>
+<dd class="pm-list">
+<span>Research workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021</span><span>Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020</span>
 </dd>
 </dl>
 <p class="agenda-links proj-links">
@@ -732,6 +750,101 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Projects page: policy papers, blog posts and public events from each project, read from the engagement page
+   (items there carry data-pr), in a box under the project like its publications. */
+document.addEventListener("DOMContentLoaded", function () {
+  var SECTION = { nwo: "nwo", ambizione: "ambizione", misperceptions: "misperceptions", mobilities: "trade-mobilities", phd: "phd" };
+  if (!document.getElementById("ambizione") || !document.querySelector(".proj-links")) return;
+  plAfterLoad(function () {
+    fetch("engagement.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+      if (!html) return;
+      var doc = new DOMParser().parseFromString(html, "text/html"), base = new URL("engagement.html", location.href);
+      var MONTHS = ["january|januar|janvier", "february|februar|février", "march|märz|mars", "april|avril", "may|mai", "june|juni|juin",
+                    "july|juli|juillet", "august|août", "september|septembre", "october|oktober|octobre", "november|novembre", "december|dezember|décembre"];
+      var year = function (el) {                                  // year, then month where the entry names one (newest first)
+        var t = el.textContent, m = t.match(/\b(19|20)\d{2}\b/), y = m ? +m[0] : 0, mo = 0;
+        MONTHS.forEach(function (re, i) { if (!mo && new RegExp("(^|[^A-Za-zÀ-ÿ])(" + re + ")(?![A-Za-zÀ-ÿ])", "i").test(t)) mo = i + 1; });
+        return y * 100 + mo;
+      };
+      Object.keys(SECTION).forEach(function (pr) {
+        var sec = document.getElementById(SECTION[pr]);
+        if (!sec) return;
+        var found = [].slice.call(doc.querySelectorAll('.pr-tag[data-pr~="' + pr + '"], .eng-event[data-pr~="' + pr + '"]'));
+        if (!found.length) return;
+        var entries = found.map(function (t, k) {
+          var li = document.createElement("li"), src;
+          if (t.classList.contains("eng-event")) {               // a public event: its heading, linked to the event
+            var h = t.querySelector("h3"), sect = h.closest("section[id]") || h;
+            var a = document.createElement("a"); a.href = new URL("#" + (h.id || sect.id), base).href; a.textContent = h.textContent.trim();
+            if (h.getAttribute("lang") || sect.getAttribute("lang")) a.lang = h.getAttribute("lang") || sect.getAttribute("lang");
+            li.appendChild(a); src = h;
+          } else {                                                // a paper or post: its citation line
+            src = t.closest("li");
+            var c = src.cloneNode(true);
+            c.querySelectorAll(".pr-tag, .pub-takeaway, a.pub-btn, .pub-multi, br").forEach(function (x) { x.remove(); });
+            c.querySelectorAll("[id]").forEach(function (x) { x.removeAttribute("id"); });
+            c.querySelectorAll("a[href]").forEach(function (x) { x.href = new URL(x.getAttribute("href"), base).href; });
+            var root = (c.children.length && c.children[0].tagName === "P") ? c.children[0] : c;
+            li.innerHTML = root.innerHTML.replace(/(\s|&nbsp;|\u00b7)+$/, "").trim();
+          }
+          return { li: li, y: year(src), k: k };
+        }).sort(function (x, y) { return y.y - x.y || x.k - y.k; });
+        var box = document.createElement("details"); box.className = "proj-pubs proj-outreach";
+        box.innerHTML = "<summary>Public engagement from the project (" + entries.length + ")</summary>";
+        var ul = document.createElement("ul"); entries.forEach(function (e) { ul.appendChild(e.li); }); box.appendChild(ul);
+        var more = document.createElement("p"); more.className = "proj-pubs-more";
+        more.innerHTML = '<a href="engagement.html">All public engagement, with summaries</a>'; box.appendChild(more);
+        sec.appendChild(box);
+      });
+    }).catch(function () {});
+  });
+});
+
+/* News: open calls disappear after their last day (data-until); the box hides when none is left */
+function plOpenCalls(root) {
+  var today = new Date(); today.setHours(0, 0, 0, 0);
+  return [].slice.call(root.querySelectorAll("#open-calls li")).filter(function (li) {
+    var u = li.querySelector("[data-until]");
+    return !u || new Date(u.getAttribute("data-until") + "T00:00:00") >= today;
+  });
+}
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.getElementById("open-calls");
+  if (!box) return;
+  var keep = plOpenCalls(document);
+  box.querySelectorAll("li").forEach(function (li) { if (keep.indexOf(li) < 0) li.remove(); });
+  if (!keep.length) box.hidden = true;
+});
+
+/* News: a heading per year; years before last year fold under their heading, so the page stays short.
+   The items stay one list in news.qmd (the feed and the landing page read them from there). */
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.querySelector(".news-list");
+  if (!box) return;
+  var items = [].slice.call(box.querySelectorAll("li"));
+  if (!items.length) return;
+  var open = new Date().getFullYear() - 1, groups = [], last = null;
+  items.forEach(function (li) {
+    var m = (li.querySelector(".news-date") || li).textContent.match(/(\d{4})\s*$/);
+    var y = m ? +m[1] : null;
+    if (!last || last.year !== y) { last = { year: y, items: [] }; groups.push(last); }
+    last.items.push(li);
+  });
+  box.innerHTML = "";
+  groups.forEach(function (g) {
+    var ul = document.createElement("ul");
+    g.items.forEach(function (li) { ul.appendChild(li); });
+    if (g.year !== null && g.year < open) {
+      var d = document.createElement("details"); d.className = "news-older";
+      var s = document.createElement("summary"); s.textContent = g.year + " (" + g.items.length + ")";
+      d.appendChild(s); d.appendChild(ul); box.appendChild(d);
+    } else {
+      var h = document.createElement("h2"); h.className = "news-year"; h.textContent = g.year !== null ? g.year : "Earlier";
+      box.appendChild(h); box.appendChild(ul);
+    }
+  });
+});
+
 /* Smooth scrolling for jumps within a page, switched on once the page has loaded (see styles.css) */
 window.addEventListener("load", function () {
   setTimeout(function () { document.documentElement.classList.add("smooth-scroll"); }, 400);
@@ -1517,13 +1630,16 @@ document.addEventListener("DOMContentLoaded", function () {
   plAfterLoad(function () { fetch("news.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
     if (!html) return;
     var doc = new DOMParser().parseFromString(html, "text/html");
-    var items = doc.querySelectorAll(".news-list li");
+    var calls = plOpenCalls(doc).slice(0, 2);                 // open calls first (at most two), then the latest news
+    var items = calls.concat([].slice.call(doc.querySelectorAll(".news-list li")));
     for (var i = 0; i < Math.min(4, items.length); i++) {
       var li = items[i].cloneNode(true);
-      var date = li.querySelector(".news-date"), type = li.querySelector(".news-type");
-      var div = document.createElement("div"); div.className = "side-item";
+      var date = li.querySelector(".news-date, .call-until"), type = li.querySelector(".news-type");
+      var div = document.createElement("div"); div.className = "side-item" + (i < calls.length ? " side-call" : "");
       var head = document.createElement("span"); head.className = "side-date";
-      head.textContent = (date ? date.textContent : "") + (type ? " · " + type.textContent : "");
+      head.textContent = (type ? type.textContent : "") && (i < calls.length)
+        ? type.textContent + " · " + (date ? date.textContent : "")
+        : (date ? date.textContent : "") + (type ? " · " + type.textContent : "");
       if (date) date.remove(); if (type) type.remove();
       li.querySelectorAll("a").forEach(function (a) {
         var h = a.getAttribute("href") || "";

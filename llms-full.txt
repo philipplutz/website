@@ -390,6 +390,8 @@ Role: Principal investigator, University of Geneva
 
 Team & collaborators: Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz
 
+Organised eventsSymposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025
+
 [Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [URAF dataset](https://philipplutz.org/data.html#uraf) · [RDP dataset](https://philipplutz.org/data.html#rdp) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
 
 ### Migration, Trade and Technology: Responsibility Attribution in a Global Economy
@@ -422,6 +424,8 @@ Funding: nccr – on the move, collaborative project grant “Putting the Genie 
 
 Team & collaborators: Marco Bitschnau, Serena Does
 
+Organised eventsLecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024
+
 [Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
 
 ### Migration Governance through Trade Mobilities
@@ -443,6 +447,8 @@ Funding: Swiss National Science Foundation, nccr – on the move (2019–2022)
 Role: Postdoctoral researcher, University of Geneva
 
 Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio
+
+Organised eventsResearch workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
 
 [Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.shinyapps.io/MITA/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
