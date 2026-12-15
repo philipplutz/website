@@ -320,13 +320,13 @@ Our questionnaire in MOSAiCH 2017, the biennial population survey of social atti
 
 ::: {.agenda-body}
 ### Business migration items, Migration-Mobility Survey {#mms}
-<p class="data-byline">Lavenex, S., Hoffmeyer-Zlotnik, P., & <strong>Lutz, P.</strong></p>
+<p class="data-byline">Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & <strong>Lutz, P.</strong></p>
 <!-- GAP: survey wave(s) with our items; add the year to the byline once known -->
 
-Our items on business migration are part of the Migration-Mobility Survey, the nccr – on the move survey of migrants in Switzerland conducted in biennial waves since 2016. The survey also covers migration trajectories, family composition, labour market participation and integration.
+Our items on business migration are part of the Migration-Mobility Survey, the “nccr – on the move” survey of migrants in Switzerland conducted in five biennial waves from 2016 to 2024. The survey also covers migration trajectories, family composition, labour market participation and integration.
 
 <dl class="proj-meta">
-<dt>Survey</dt><dd>Migration-Mobility Survey, migrants living in Switzerland, biennial waves since 2016</dd>
+<dt>Survey</dt><dd>Migration-Mobility Survey, migrants living in Switzerland, five biennial waves (2016–2024)</dd>
 <dt>Access</dt><dd>nccr – on the move (SWISSUbase), conditions apply</dd>
 </dl>
 
