@@ -718,8 +718,8 @@ body:not(.quarto-dark) .news-type { color: #22508f; }
 @media (max-width: 767.98px) { .pub-search { margin-left: 0; max-width: none; } }
 
 /* Publications: one-line takeaway under each journal article */
-.pub-takeaway { display: block; margin: 0.35rem 0 0.45rem; padding-left: 0.6rem; border-left: 2px solid #d4951f; font-size: 0.93rem; line-height: 1.45; color: var(--bs-body-color); }   /* one-sentence summary: gold line sets it apart from the reference */
-.quarto-dark .pub-takeaway { border-left-color: #e3aa45; color: #dce3ec; }
+.pub-takeaway { display: block; margin: 0.4rem 0 0.5rem; padding: 0.35rem 0.6rem; border-radius: 4px; background-color: rgba(212, 149, 31, 0.09); font-size: 0.93rem; line-height: 1.45; color: var(--bs-body-color); }   /* one-sentence summary: a light gold block sets it apart (a line would compete with the timeline) */
+.quarto-dark .pub-takeaway { background-color: rgba(227, 170, 69, 0.12); color: #dce3ec; }
 
 /* Publications: prize won by an article */
 .pub-award { display: block; width: fit-content; margin: 0.2rem 0 0.1rem; font-size: 0.85rem; font-weight: 500; color: #8a5a00; }
@@ -870,8 +870,8 @@ a.lang-hit:not(.pub-btn) { text-decoration-color: #22508f; text-decoration-thick
 .proj-pubs li { margin-bottom: 0.35rem; }
 .proj-pubs .proj-pubs-more { margin: 0.4rem 0 0; font-size: 0.88rem; }
 /* Projects page: key findings of each project, in the gold of the publication summaries */
-.proj-findings { margin: 0.5rem 0 0.8rem; padding-left: 0.75rem; border-left: 2px solid #d4951f; font-size: 0.95rem; line-height: 1.45; }
-.quarto-dark .proj-findings { border-left-color: #e3aa45; }
+.proj-findings { margin: 0.5rem 0 0.8rem; padding: 0.55rem 0.8rem 0.45rem; border-radius: 4px; background-color: rgba(212, 149, 31, 0.09); font-size: 0.95rem; line-height: 1.45; }   /* same gold tint as the publication summaries: gold marks findings */
+.quarto-dark .proj-findings { background-color: rgba(227, 170, 69, 0.12); }
 .proj-findings .pf-label { margin: 0 0 0.2rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #8a5a00; }
 .quarto-dark .proj-findings .pf-label { color: #e3aa45; }
 .proj-findings ul { margin: 0; padding-left: 1.1rem; }
@@ -945,3 +945,12 @@ body:not(.quarto-dark) .open-calls .oc-label { color: #22508f; }
 
 /* Engagement: space for the language filter, which a script fills after the page appears (no jump while loading) */
 #eng-filter { min-height: 27px; }
+
+/* "Back to top" in the bottom-right corner, where it does not cover the text column */
+#quarto-back-to-top { left: auto; right: 1.25rem; bottom: 1.25rem; transform: none; }
+
+/* List bullets: muted, so the dots do not compete with the text; gold in the key-findings boxes, like their label */
+main ul > li::marker { color: #9aa3ae; }
+.quarto-dark main ul > li::marker { color: #7a8597; }
+.proj-findings ul > li::marker { color: #b07a1a; }
+.quarto-dark .proj-findings ul > li::marker { color: #e3aa45; }
