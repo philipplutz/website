@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-bc9e1047b5b0f5d6130761cef71eec9b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -630,6 +630,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
     [/report an error/i,                   "bi-flag"],
     [/codebook/i,                          "bi-book"],
+    [/questionnaire/i,                     "bi-card-checklist"],
     [/^dataset$/i,                         "bi-database"],
     [/^data|dataset|^(survey|media) data/i, "bi-table"],
     [/analysis/i,                          "bi-graph-up"],
@@ -1189,6 +1190,23 @@ document.addEventListener("click", function (e) {
 document.addEventListener("DOMContentLoaded", function () {
   var content = document.getElementById("quarto-document-content");
   if (!content || !content.querySelector('li a.pub-btn[href*="doi.org/10."], li span.cite[data-key]')) return;
+  /* The reference as the entry shows it (authors, year, title, outlet), followed by its DOI link */
+  function reference(li) {
+    var STOP = ".pub-takeaway, .pub-btn, .pub-multi, details, .pub-award, .cite-box, .rc-policy, .pub-funding, figure, ul, ol";
+    var t = "", root = li.querySelector(":scope > p") || li;   // chapters: the entry text sits in a paragraph
+    for (var n = root.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 1) {
+        if (n.tagName === "BR" || n.matches(STOP)) { if (t.trim()) break; continue; }
+        if (n.matches(".cite-chip, .visually-hidden")) continue;
+        var k = n.cloneNode(true); k.querySelectorAll(".cite-chip, .visually-hidden").forEach(function (x) { x.remove(); });
+        t += k.textContent;
+      } else if (n.nodeType === 3) t += n.textContent;
+    }
+    t = t.replace(/\s+/g, " ").replace(/\s*\[In [A-Z][a-z]+\]/, "").trim();
+    var doi = [].slice.call(li.querySelectorAll('a.pub-btn[href*="doi.org/10."]')).filter(function (a) { return a.textContent.trim() === "DOI"; })[0];
+    if (doi && t.indexOf(doi.href) < 0) t += " " + doi.href;
+    return t;
+  }
   function addCite(li, c, after) {
     if (!c || !li || li.querySelector(".cite-btn")) return;
     var btn = document.createElement("button");
@@ -1202,11 +1220,19 @@ document.addEventListener("DOMContentLoaded", function () {
       if (box) { box.remove(); box = null; btn.setAttribute("aria-expanded", "false"); return; }
       box = document.createElement("div");
       box.className = "cite-box";
-      box.innerHTML = '<pre></pre><div class="cite-actions"><button type="button" class="cite-copy">' +
+      box.innerHTML = '<pre></pre><div class="cite-actions"><button type="button" class="cite-copy cite-ref">' +
+        '<i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy reference</span></button><button type="button" class="cite-copy cite-bib">' +
         '<i class="bi bi-clipboard" aria-hidden="true"></i>Copy BibTeX</button>' +
         '<a href="publications.bib" download><i class="bi bi-download" aria-hidden="true"></i>All publications (.bib)</a></div>';
       box.querySelector("pre").textContent = c.bibtex;
-      box.querySelector(".cite-copy").addEventListener("click", function (e) {
+      box.querySelector(".cite-ref").addEventListener("click", function (e) {
+        var lab = e.currentTarget.querySelector("span");
+        navigator.clipboard.writeText(reference(li)).then(function () {
+          lab.textContent = "Copied";
+          setTimeout(function () { lab.textContent = "Copy reference"; }, 1500);
+        });
+      });
+      box.querySelector(".cite-bib").addEventListener("click", function (e) {
         var b = e.currentTarget;
         navigator.clipboard.writeText(c.bibtex).then(function () {
           b.lastChild.textContent = "Copied";
@@ -1498,7 +1524,7 @@ document.addEventListener("DOMContentLoaded", function () {
     return "";
   }
   function visibleText(e) {
-    if (e.dataset.ctxLabel && e.getAttribute("aria-label") === e.dataset.ctxLabel) return clean(e.textContent);
+    if (e.dataset.ctxLabel && e.getAttribute("aria-label") === e.dataset.ctxLabel) return e.dataset.ctxBase || clean(e.textContent);
     return clean(e.getAttribute("aria-label") || e.textContent);
   }
   function run() {
@@ -1524,12 +1550,15 @@ document.addEventListener("DOMContentLoaded", function () {
         if (t && short.indexOf(t) !== short.lastIndexOf(t)) t = shorten(titles[k], true);   // two items share a short title: use the full one
         if (!t || t.toLowerCase() === n.toLowerCase()) return;
         var label = n.replace(/(\S)\(/g, "$1 (") + ": " + t;
-        if (e.getAttribute("aria-label") !== label) { e.setAttribute("aria-label", label); e.dataset.ctxLabel = label; }
+        if (e.getAttribute("aria-label") !== label) { e.dataset.ctxBase = n; e.setAttribute("aria-label", label); e.dataset.ctxLabel = label; }
         done.add(e);
       });
     });
     els.forEach(function (e) {   // a label added earlier but no longer needed (the visible text changed)
-      if (e.dataset.ctxLabel && !done.has(e)) { if (e.getAttribute("aria-label") === e.dataset.ctxLabel) e.removeAttribute("aria-label"); delete e.dataset.ctxLabel; }
+      if (e.dataset.ctxLabel && !done.has(e)) {
+        if (e.getAttribute("aria-label") === e.dataset.ctxLabel) { if (e.dataset.ctxBase && !clean(e.textContent)) e.setAttribute("aria-label", e.dataset.ctxBase); else e.removeAttribute("aria-label"); }
+        delete e.dataset.ctxLabel; delete e.dataset.ctxBase;
+      }
     });
   }
   var timer = null;
@@ -1540,7 +1569,59 @@ document.addEventListener("DOMContentLoaded", function () {
     new MutationObserver(later).observe(root, { childList: true, subtree: true });
   });
   window.plLinkContext = run;
+  window.plEntryTitle = function (li) { return clean(citeTitle(li)).replace(/[.]$/, ""); };
 })();
+</script>
+
+<script>
+/* Share: a small icon at the end of each publication's button row. It shares the publication itself (its DOI, or the
+   publisher's page for chapters without one). Phones and tablets open their own share menu; elsewhere a box offers
+   Copy link, Email, Bluesky and LinkedIn. */
+document.addEventListener("DOMContentLoaded", function () {
+  if (!document.getElementById("articles")) return;   // publications page only
+  var content = document.getElementById("quarto-document-content");
+  var native = !!navigator.share && window.matchMedia("(hover: none)").matches;
+  [].slice.call(content.querySelectorAll("section li")).forEach(function (li) {
+    if (li.parentElement.closest("li")) return;
+    var btns = [].slice.call(li.querySelectorAll(".pub-btn, .pub-multi")).filter(function (b) { return !b.closest("details, .cite-box, .pub-multi .pub-btn") && !b.parentElement.closest(".pub-multi"); });
+    var links = [].slice.call(li.querySelectorAll("a.pub-btn"));
+    var doi = links.filter(function (a) { return a.textContent.trim() === "DOI" && /doi\.org\/10\./.test(a.href); })[0];
+    var pub = links.filter(function (a) { return /publisher/i.test(a.textContent); })[0];
+    var any = links.filter(function (a) { return /doi\.org\/10\./.test(a.href); })[0];   // e.g. the DOI of the whole book
+    var link = doi || pub || any;
+    if (!link || !btns.length) return;
+    var url = link.href, title = window.plEntryTitle ? window.plEntryTitle(li) : document.title;
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "pub-btn share-btn"; btn.title = "Share";
+    btn.setAttribute("aria-label", "Share"); btn.setAttribute("aria-expanded", "false");
+    btn.innerHTML = '<i class="bi bi-share" aria-hidden="true"></i>';
+    btns[btns.length - 1].after(document.createTextNode(" "), btn);
+    var box = null;
+    btn.addEventListener("click", function () {
+      if (native) { navigator.share({ title: title, url: url }).catch(function () {}); return; }
+      if (box) { box.remove(); box = null; btn.setAttribute("aria-expanded", "false"); return; }
+      var text = encodeURIComponent(title + " " + url);
+      box = document.createElement("div");
+      box.className = "cite-box share-box";
+      box.innerHTML = '<p class="share-url"></p><div class="share-row">' +
+        '<button type="button" class="cite-copy"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>Copy link</span></button>' +
+        '<a class="cite-copy" href="mailto:?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(title + "\n" + url) + '"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a>' +
+        '<a class="cite-copy" href="https://bsky.app/intent/compose?text=' + text + '"><i class="bi bi-bluesky" aria-hidden="true"></i>Bluesky</a>' +
+        '<a class="cite-copy" href="https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url) + '"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></div>';
+      box.querySelector(".share-url").textContent = url;
+      box.querySelector("button.cite-copy").addEventListener("click", function (e) {
+        var lab = e.currentTarget.querySelector("span");
+        navigator.clipboard.writeText(url).then(function () {
+          lab.textContent = "Copied";
+          setTimeout(function () { lab.textContent = "Copy link"; }, 1500);
+        });
+      });
+      var det = li.querySelector(":scope > details"), cite = li.querySelector(":scope > .cite-box:not(.share-box)");
+      if (cite) cite.after(box); else if (det) li.insertBefore(box, det); else li.appendChild(box);
+      btn.setAttribute("aria-expanded", "true");
+    });
+  });
+});
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
