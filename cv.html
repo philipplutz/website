@@ -722,10 +722,13 @@ document.addEventListener("DOMContentLoaded", function () {
     more.innerHTML = '<a href="publications.html#project=' + pr + '">The same list on the publications page, with summaries and abstracts</a>';
     box.appendChild(more);
     row.parentNode.insertBefore(box, row.nextSibling);
-    var icon = link.previousElementSibling, sep = link.nextElementSibling;   // the row keeps the other links
+    var wrap = link.closest(".al") || link, icon = link.previousElementSibling, sep = wrap.nextElementSibling;   // the row keeps the other links
     if (icon && icon.matches("i.bi")) icon.remove();
-    if (sep && sep.matches(".sep")) sep.remove();
-    link.remove();
+    if (sep && sep.matches(".sep")) {
+      for (var t = wrap.nextSibling; t && t !== sep; ) { var nx = t.nextSibling; if (t.nodeType === 3) t.remove(); t = nx; }
+      sep.remove();
+    }
+    wrap.remove();
     if (!row.querySelector("a")) row.remove();
   }
   function emptyNote(text) {
@@ -998,7 +1001,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = '<i class="bi bi-graph-up" aria-hidden="true"></i>' + c.cites + (c.cites === 1 ? " citation" : " citations");
+      chip.textContent = c.cites + (c.cites === 1 ? " citation" : " citations");   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // the count sits in the right margin, positioned against the entry
         chip.classList.add("cite-top"); li.insertBefore(chip, li.firstChild);
@@ -1067,7 +1070,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (box && t.citations) {      // "954 citations · h-index 14 · bars · Google Scholar / November 2026 · search"
         var u = (sch.updated || "").split("-"), mo = parseInt(u[1], 10);
         box.querySelectorAll(":scope > p").forEach(function (n) { n.remove(); });   // drop the fallback sentence, keep the search field
-        box.insertAdjacentHTML("afterbegin", '<span class="ss"><i class="bi bi-graph-up" aria-hidden="true"></i><strong>' +
+        box.insertAdjacentHTML("afterbegin", '<span class="ss"><strong>' +
           Number(t.citations).toLocaleString("en-US") + "</strong> citations</span>" +
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
@@ -1409,6 +1412,94 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   window.addEventListener("load", function () { setTimeout(go, 50); });
   window.addEventListener("hashchange", go);
+})();
+</script>
+
+<script>
+/* Screen readers: links and buttons that repeat with the same visible text ("PDF", "Article", "Publications (12)")
+   get an accessible name that adds their item, e.g. "PDF: Loved and feared". The visible text stays unchanged. */
+(function () {
+  var SKIP = "nav, footer, #TOC, .agenda-filter, .pub-sections, .read-path";
+  var ITEM = "li, .side-item, .app-card, .eng-event, .data-entry, .proj-row, .agenda-row, section";
+  function clean(s) { return (s || "").replace(/\s+/g, " ").trim(); }
+  function shorten(t, full) {
+    t = clean(t).replace(/^[“"']+|[”"']+$/g, "");
+    var c = t.indexOf(": ");
+    if (!full && c > 0 && t.slice(0, c).split(" ").length >= 2) t = t.slice(0, c);
+    var w = t.split(" "); if (w.length > 12) t = w.slice(0, 12).join(" ") + "…";
+    return t.replace(/[\s.,;:]+$/, "");
+  }
+  function citeTitle(li) {
+    var s = "";
+    for (var n = li.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 1) {
+        if (n.matches(".pub-takeaway, .pub-btn, .pub-multi, details, .pub-award, ul, ol, figure, br")) { if (/\)\s*\S/.test(s)) break; continue; }
+        if (n.matches("em, i") && /\)\s*\S/.test(s)) break;
+        if (n.matches("a") && !n.classList.contains("pub-btn") && /\)\s*$/.test(s) && clean(n.textContent).length > 12) return clean(n.textContent);
+      }
+      s += n.textContent;
+    }
+    var m = s.match(/\([^()]*?(?:\d{4}[a-z]?|forthcoming|in press)\)\s*[.,]?\s*([\s\S]+)/i);
+    var t = clean(m ? m[1] : s);
+    var e = t.match(/^(.*?[.?!])(\s|$)/); if (e) t = e[1];
+    return t.replace(/\.$/, "");
+  }
+  function itemTitle(c) {
+    if (c.matches(".side-item") || c.closest(".news-list")) {
+      var txt = clean(c.textContent), q = txt.match(/“([^”]+)”/);
+      if (q) return q[1];
+      var body = c.querySelector(".news-text, p") || c;
+      var b = clean(body.textContent).replace(/^\d{1,2} \w{3} \d{4}( · \w+)?\s*/, "");
+      return b.split(" ").slice(0, 7).join(" ");
+    }
+    if (c.matches("li")) return citeTitle(c);
+    var h = c.querySelector(".app-title, h2, h3, h4");
+    if (h) { var hc = h.cloneNode(true); hc.querySelectorAll(".anchorjs-link, .side-rss, .visually-hidden").forEach(function (x) { x.remove(); }); return clean(hc.textContent); }
+    return "";
+  }
+  function visibleText(e) {
+    if (e.dataset.ctxLabel && e.getAttribute("aria-label") === e.dataset.ctxLabel) return clean(e.textContent);
+    return clean(e.getAttribute("aria-label") || e.textContent);
+  }
+  function run() {
+    var root = document.getElementById("quarto-content") || document.body;
+    var els = [].slice.call(root.querySelectorAll("a[href], button, summary")).filter(function (e) { return !e.closest(SKIP); });
+    var groups = {};
+    els.forEach(function (e) {
+      var n = visibleText(e); if (!n) return;
+      (groups[n] = groups[n] || []).push(e);
+    });
+    var done = new Set();
+    Object.keys(groups).forEach(function (n) {
+      var g = groups[n];
+      if (g.length < 2) return;
+      if (g[0].tagName === "A" && new Set(g.map(function (a) { return a.href; })).size < 2) return;
+      var titles = g.map(function (e) {   // the nearest item that has a title (a video card takes its event's heading)
+        for (var c = e.closest(ITEM); c; c = c.parentElement && c.parentElement.closest(ITEM)) { var t = itemTitle(c); if (t) return t; }
+        return "";
+      });
+      var short = titles.map(function (t) { return shorten(t); });
+      g.forEach(function (e, k) {
+        var t = short[k];
+        if (t && short.indexOf(t) !== short.lastIndexOf(t)) t = shorten(titles[k], true);   // two items share a short title: use the full one
+        if (!t || t.toLowerCase() === n.toLowerCase()) return;
+        var label = n.replace(/(\S)\(/g, "$1 (") + ": " + t;
+        if (e.getAttribute("aria-label") !== label) { e.setAttribute("aria-label", label); e.dataset.ctxLabel = label; }
+        done.add(e);
+      });
+    });
+    els.forEach(function (e) {   // a label added earlier but no longer needed (the visible text changed)
+      if (e.dataset.ctxLabel && !done.has(e)) { if (e.getAttribute("aria-label") === e.dataset.ctxLabel) e.removeAttribute("aria-label"); delete e.dataset.ctxLabel; }
+    });
+  }
+  var timer = null;
+  function later() { clearTimeout(timer); timer = setTimeout(run, 250); }
+  document.addEventListener("DOMContentLoaded", function () {
+    run();
+    var root = document.getElementById("quarto-content") || document.body;
+    new MutationObserver(later).observe(root, { childList: true, subtree: true });
+  });
+  window.plLinkContext = run;
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
