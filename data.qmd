@@ -274,7 +274,7 @@ Our module in MOSAiCH 2023, the biennial population survey of social attitudes i
 </dl>
 
 ::: {.data-links}
-[Data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/20527/latest){.pub-btn} · [DOI](https://doi.org/10.48573/ae9w-0w40){.pub-btn}
+[Data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/20527/latest){.pub-btn} · [Questionnaire](surveys/mosaich2023_questionnaire.pdf#page=41){.pub-btn} · [DOI](https://doi.org/10.48573/ae9w-0w40){.pub-btn}
 :::
 
 <details>
@@ -302,7 +302,7 @@ Our questionnaire in MOSAiCH 2017, the biennial population survey of social atti
 </dl>
 
 ::: {.data-links}
-[Survey data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/13087/latest){.pub-btn} · [Media data (SWISSUbase)](https://doi.org/10.48573/xymv-6712){.pub-btn}
+[Survey data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/13087/latest){.pub-btn} · [Questionnaire](surveys/mosaich2017_questionnaire.pdf#page=33){.pub-btn} · [Media data (SWISSUbase)](https://doi.org/10.48573/xymv-6712){.pub-btn}
 :::
 
 <details>
@@ -331,7 +331,7 @@ Our items on business migration are part of the Migration-Mobility Survey, the n
 </dl>
 
 ::: {.data-links}
-[Data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/12851/latest){.pub-btn}
+[Data (SWISSUbase)](https://www.swissubase.ch/en/catalogue/studies/12851/latest){.pub-btn} · [Questionnaire](surveys/mms2016_questionnaire_en.pdf){.pub-btn}
 :::
 
 <details>

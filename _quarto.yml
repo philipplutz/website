@@ -8,6 +8,7 @@ project:
     - zenodo.json
     - skyline.svg
     - figures/
+    - surveys/
     - citations.json
     - publications.bib
     - datasets.bib
