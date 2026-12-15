@@ -610,7 +610,7 @@ Marco Bitschnau, Serena Does
 Organised events
 </dt>
 <dd class="pm-list">
-<span>Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024</span>
+<span>Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024</span><span>Panel “Perceptions and Misperceptions about Immigration”, ECPR General Conference, Charles University, Prague, September 2023</span>
 </dd>
 </dl>
 <p class="agenda-links proj-links">
@@ -1156,6 +1156,10 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.style.display = (!lang || units.some(shown)) ? "" : "none";
         });
         eempty.hidden = esecs.some(function (s) { return s.style.display !== "none"; });
+        document.querySelectorAll(".pub-sections a").forEach(function (a) {   // section links follow the language filter
+          var sec = document.getElementById(a.hash.slice(1));
+          a.hidden = !sec || sec.style.display === "none";
+        });
         markLang(econtent, lang);
       }
       ebar.appendChild(elang.el);

@@ -942,3 +942,6 @@ body:not(.quarto-dark) .open-calls .oc-label { color: #22508f; }
 .open-calls .news-type { grid-column: 2; grid-row: 1; }
 .open-calls .news-text { grid-column: 2; grid-row: 2; }
 @media (max-width: 575.98px) { .open-calls li { grid-template-columns: 1fr; } .open-calls .call-until, .open-calls .news-type, .open-calls .news-text { grid-column: 1; grid-row: auto; } }
+
+/* Engagement: space for the language filter, which a script fills after the page appears (no jump while loading) */
+#eng-filter { min-height: 27px; }

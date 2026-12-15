@@ -859,6 +859,10 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.style.display = (!lang || units.some(shown)) ? "" : "none";
         });
         eempty.hidden = esecs.some(function (s) { return s.style.display !== "none"; });
+        document.querySelectorAll(".pub-sections a").forEach(function (a) {   // section links follow the language filter
+          var sec = document.getElementById(a.hash.slice(1));
+          a.hidden = !sec || sec.style.display === "none";
+        });
         markLang(econtent, lang);
       }
       ebar.appendChild(elang.el);
