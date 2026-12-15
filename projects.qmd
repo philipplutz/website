@@ -79,6 +79,7 @@ The research design combines a quantitative-comparative analysis of policy outco
 <dt>Funding</dt><dd>Swiss National Science Foundation, Ambizione grant (2023–2027)</dd>
 <dt>Role</dt><dd>Principal investigator, University of Geneva</dd>
 <dt>Team &amp; collaborators</dt><dd>Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz</dd>
+<dt>Organised events</dt><dd class="pm-list"><span>Symposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026</span><span>Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025</span></dd>
 </dl>
 
 <p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#uraf">URAF dataset</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#rdp">RDP dataset</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></p>
@@ -137,6 +138,7 @@ Issues of immigration are central political challenges for European democracies,
 <dl class="proj-meta">
 <dt>Funding</dt><dd>nccr – on the move, collaborative project grant “Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration Preferences” (2021)<br>FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module (2023)</dd>
 <dt>Team &amp; collaborators</dt><dd>Marco Bitschnau, Serena Does</dd>
+<dt>Organised events</dt><dd class="pm-list"><span>Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024</span></dd>
 </dl>
 
 <p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a> <span class="sep">·</span> <i class="bi bi-people"></i><a href="projects.html#bias-explorer">Bias Explorer</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mosaich-2023">MOSAiCH 2023 module</a></p>
@@ -169,6 +171,7 @@ International trade and migration are two important facets of an increasingly in
 <dt>Funding</dt><dd>Swiss National Science Foundation, nccr – on the move (2019–2022)</dd>
 <dt>Role</dt><dd>Postdoctoral researcher, University of Geneva</dd>
 <dt>Team &amp; collaborators</dt><dd>Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio</dd>
+<dt>Organised events</dt><dd class="pm-list"><span>Research workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021</span><span>Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020</span></dd>
 </dl>
 
 <p class="agenda-links proj-links"><i class="bi bi-journal-text"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mita">MITA dataset</a> <span class="sep">·</span> <i class="bi bi-database"></i><a href="data.html#mms">Business migration survey items</a> <span class="sep">·</span> <i class="bi bi-bar-chart-line"></i><a href="https://philipplutz.shinyapps.io/MITA/" target="_blank" rel="noopener">MITA Explorer</a> <span class="sep">·</span> <i class="bi bi-file-earmark-pdf"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a> <span class="sep">·</span> <i class="bi bi-box-arrow-up-right"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></p>

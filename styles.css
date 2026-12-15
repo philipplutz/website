@@ -818,10 +818,10 @@ a > em.ital-gap { padding-right: 0.12em; }
 @media (min-width: 1024px) {   /* wide screens: titles on one line; the question below wraps within its column */
   .read-path .rp-item a { white-space: nowrap; }
 }
-.ag[id^="start-"] { scroll-margin-top: 10px; }
-li:has(> .ag[id^="start-"]:target) { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
+.ag[id] { scroll-margin-top: 10px; }
+li:has(> .ag[id]:target) { animation: rp-flash 2.4s ease-out; border-radius: 4px; }   /* entry reached from "Where to start" or a News link */
 @keyframes rp-flash { 0%, 35% { background: rgba(212, 149, 31, 0.18); } 100% { background: transparent; } }
-@media (prefers-reduced-motion: reduce) { li:has(> .ag[id^="start-"]:target) { animation: none; } }
+@media (prefers-reduced-motion: reduce) { li:has(> .ag[id]:target) { animation: none; } }
 @media (max-width: 767px) { .read-path .rp-grid { grid-template-columns: 1fr; } }
 /* Figure gallery (figures.qmd, built by _scripts/build_figures.py) */
 .fig-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.1rem; margin: 0.6rem 0 1.8rem; align-items: start; }
@@ -920,3 +920,25 @@ body:not(.quarto-dark) span.pub-btn.pub-multi:hover { color: #22508f; background
   .quarto-dark .home-quick a { color: #8fb6ec; background-color: rgba(143, 182, 236, 0.10); }
   .quarto-dark .home-quick a:hover { background-color: #8fb6ec; color: #0c1320; }
 }
+
+/* News: one heading per year; years before last year are folded under their heading */
+.news-list h2.news-year { font-size: 1.15rem; margin: 1.6rem 0 0.2rem; padding-bottom: 0.2rem; border-bottom: 1px solid var(--bs-border-color, #dee2e6); }
+.news-list > h2.news-year:first-child { margin-top: 0.4rem; }
+.news-list details.news-older > summary { cursor: pointer; font-family: inherit; font-size: 1.15rem; font-weight: 500; margin: 1.6rem 0 0.2rem; }
+
+/* Projects: one block per entry in a details row with several items (Events) */
+.proj-meta dd.pm-list > span { display: block; }
+.proj-meta dd.pm-list > span + span { margin-top: 0.35rem; }
+
+/* News: open calls (vacancies, calls for papers) above the list; hidden while empty, expired calls removed by script */
+.open-calls { margin: 0.4rem 0 1.4rem; padding: 0.7rem 1rem 0.4rem; border-left: 3px solid #22508f; background: rgba(13, 110, 253, 0.05); border-radius: 0 6px 6px 0; }
+.quarto-dark .open-calls { border-left-color: #8fb6ec; background: rgba(143, 182, 236, 0.07); }
+.open-calls:not(:has(li)) { display: none; }
+.open-calls .oc-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 0.3rem; }
+body:not(.quarto-dark) .open-calls .oc-label { color: #22508f; }
+.open-calls ul { list-style: none; padding-left: 0; margin: 0; }
+.open-calls li { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 1rem; padding: 0.4rem 0; }
+.open-calls .call-until { grid-column: 1; grid-row: 1 / span 2; font-weight: 700; font-size: 0.85rem; color: var(--bs-secondary-color, #4b5563); padding-top: 0.15rem; }
+.open-calls .news-type { grid-column: 2; grid-row: 1; }
+.open-calls .news-text { grid-column: 2; grid-row: 2; }
+@media (max-width: 575.98px) { .open-calls li { grid-template-columns: 1fr; } .open-calls .call-until, .open-calls .news-type, .open-calls .news-text { grid-column: 1; grid-row: auto; } }
