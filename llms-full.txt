@@ -677,11 +677,11 @@ Publications using the data (2)
 - Armingeon, K. & **Lutz, P.** (2020) [Muddling between responsiveness and responsibility: The Swiss case of a non-implementation of a constitutional rule](https://doi.org/10.1057/s41295-019-00185-2). *Comparative European Politics*, 18(2): 256–280.
 
 #### Business migration items, Migration-Mobility Survey
-Lavenex, S., Hoffmeyer-Zlotnik, P., & Lutz, P.
+Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & Lutz, P.
 
-Our items on business migration are part of the Migration-Mobility Survey, the nccr – on the move survey of migrants in Switzerland conducted in biennial waves since 2016. The survey also covers migration trajectories, family composition, labour market participation and integration.
+Our items on business migration are part of the Migration-Mobility Survey, the “nccr – on the move” survey of migrants in Switzerland conducted in five biennial waves from 2016 to 2024. The survey also covers migration trajectories, family composition, labour market participation and integration.
 
-Survey: Migration-Mobility Survey, migrants living in Switzerland, biennial waves since 2016
+Survey: Migration-Mobility Survey, migrants living in Switzerland, five biennial waves (2016–2024)
 
 Access: nccr – on the move (SWISSUbase), conditions apply
 
