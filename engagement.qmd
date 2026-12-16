@@ -56,7 +56,6 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - **Lutz, P.**, Solenthaler, N., & Sutter, N. (October 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://foraus.ch/publication/die-zirkulaer-bewilligung-das-brachliegende-potenzial-der-drittstaatenmigration/){lang="de" hreflang="de"}. foraus policy brief. Zurich. [In German]
 <span class="pub-takeaway" data-de="Eine Zirkulär-Bewilligung mit flexiblerem Aufenthaltsstatus für Drittstaatsangehörige würde es der Schweiz, den Migrantinnen und Migranten und den Herkunftsländern ermöglichen, das Entwicklungspotenzial zirkulärer Migration zu nutzen.">A circular permit with a more flexible residence status for third-country migrants would let Switzerland, migrants and countries of origin use the development potential of circular migration.</span>
-[Press release (foraus)](https://web.archive.org/web/20260714095815/https://www.foraus.ch/wp-content/uploads/2020/10/20201008_Pressemitteilung_DE_FR.pdf){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -77,7 +76,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 </ul>
 </details>
 
-- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (2017) [*Prisoners of the Dublin Dilemma: How to reform the Common European Asylum System?*](https://web.archive.org/web/20240420155738/https://foraus.ch/wp-content/uploads/2017/08/foraus-Dublin_ENG.pdf) foraus Discussion Paper No. 32. Zurich/Geneva.
+- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (2017) [*Prisoners of the Dublin Dilemma: How to reform the Common European Asylum System?*](https://foraus.ch/wp-content/uploads/2026/05/foraus-Dublin_ENG.pdf) foraus Discussion Paper No. 32. Zurich/Geneva.
 <span class="pub-takeaway">Dublin invites circumvention by frontline states and asylum seekers; the paper proposes separating registration from processing, considering applicants' preferences and a compensated distribution key.</span>
 [German version](https://foraus.ch/wp-content/uploads/2026/05/foraus_Diskussionspapier-Dublin.pdf){.pub-btn hreflang="de"} · [Op-ed (NZZ)](publications/nzz_oped_dublin.pdf){.pub-btn hreflang="de"}
 <details class="pol-points">
