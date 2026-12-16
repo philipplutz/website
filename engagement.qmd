@@ -54,9 +54,9 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 </ul>
 </details>
 
-- **Lutz, P.**, Solenthaler, N., & Sutter, N. (October 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://www.foraus.ch/publications/die-zirkulaer-bewilligung/){lang="de" hreflang="de"}. foraus policy brief. Zurich. [In German]
+- **Lutz, P.**, Solenthaler, N., & Sutter, N. (October 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://foraus.ch/publication/die-zirkulaer-bewilligung-das-brachliegende-potenzial-der-drittstaatenmigration/){lang="de" hreflang="de"}. foraus policy brief. Zurich. [In German]
 <span class="pub-takeaway" data-de="Eine Zirkulär-Bewilligung mit flexiblerem Aufenthaltsstatus für Drittstaatsangehörige würde es der Schweiz, den Migrantinnen und Migranten und den Herkunftsländern ermöglichen, das Entwicklungspotenzial zirkulärer Migration zu nutzen.">A circular permit with a more flexible residence status for third-country migrants would let Switzerland, migrants and countries of origin use the development potential of circular migration.</span>
-[Press release (foraus)](https://www.foraus.ch/wp-content/uploads/2020/10/20201008_Pressemitteilung_DE_FR.pdf){.pub-btn hreflang="de"}
+[Press release (foraus)](https://web.archive.org/web/20260714095815/https://www.foraus.ch/wp-content/uploads/2020/10/20201008_Pressemitteilung_DE_FR.pdf){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -66,7 +66,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 </ul>
 </details>
 
-- Brantschen, S., Faoro, N., **Lutz, P.**, Portmann, L., & Wäspi, F. (February 2019) [*Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen*](https://www.foraus.ch/wp-content/uploads/2019/02/foraus_Swiss-Refugee-Partnership.pdf){lang="de" hreflang="de"}. foraus Discussion Paper No. 38. Zurich/Geneva. [In German]
+- Brantschen, S., Faoro, N., **Lutz, P.**, Portmann, L., & Wäspi, F. (February 2019) [*Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Swiss-Refugee-Partnership.pdf){lang="de" hreflang="de"}. foraus Discussion Paper No. 38. Zurich/Geneva. [In German]
 <span class="pub-takeaway" data-de="Ein Vorschlag für ein neues Zulassungsmodell, in dem Privatpersonen und Zivilgesellschaft aus eigener Initiative zum Flüchtlingsschutz beitragen und so die Schweizer Resettlement-Politik institutionalisierter und flexibler machen.">A proposal for a new admission model in which individuals and civil society contribute on their own initiative to refugee protection, making Switzerland's resettlement policy more institutionalised and flexible.</span>
 [Summary (AsylNews 3/2019)](https://www.kkf-oca.ch/wp-content/uploads/AsylNews_3_19_d_Web.pdf){.pub-btn hreflang="de"} · [Media coverage (Basler Zeitung)](https://www.bazonline.ch/private-sollen-fluechtlinge-sponsern-572626715285){.pub-btn hreflang="de"}
 <details class="pol-points">
@@ -77,9 +77,9 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 </ul>
 </details>
 
-- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (2017) [*Prisoners of the Dublin Dilemma: How to reform the Common European Asylum System?*](https://www.foraus.ch/wp-content/uploads/2017/08/foraus-Dublin_ENG.pdf) foraus Discussion Paper No. 32. Zurich/Geneva.
+- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (2017) [*Prisoners of the Dublin Dilemma: How to reform the Common European Asylum System?*](https://web.archive.org/web/20240420155738/https://foraus.ch/wp-content/uploads/2017/08/foraus-Dublin_ENG.pdf) foraus Discussion Paper No. 32. Zurich/Geneva.
 <span class="pub-takeaway">Dublin invites circumvention by frontline states and asylum seekers; the paper proposes separating registration from processing, considering applicants' preferences and a compensated distribution key.</span>
-[German version](https://www.foraus.ch/wp-content/uploads/2016/12/foraus_Diskussionspapier-Dublin.pdf){.pub-btn hreflang="de"} · [Op-ed (NZZ)](publications/nzz_oped_dublin.pdf){.pub-btn hreflang="de"}
+[German version](https://foraus.ch/wp-content/uploads/2026/05/foraus_Diskussionspapier-Dublin.pdf){.pub-btn hreflang="de"} · [Op-ed (NZZ)](publications/nzz_oped_dublin.pdf){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -89,7 +89,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 </ul>
 </details>
 
-- Kaufmann, D. & **Lutz, P.** (February 2015) [*Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge*](https://www.foraus.ch/wp-content/uploads/2015/02/foraus-Gefangen-Im-Nullsummenspiel.pdf){lang="de" hreflang="de"}. foraus Discussion Paper No. 23. Zurich/Geneva. [In German]
+- Kaufmann, D. & **Lutz, P.** (February 2015) [*Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge*](https://foraus.ch/wp-content/uploads/2026/05/foraus-Gefangen-Im-Nullsummenspiel.pdf){lang="de" hreflang="de"}. foraus Discussion Paper No. 23. Zurich/Geneva. [In German]
 <span class="pub-takeaway" data-de="Eine Analyse von vier Wegen zur Umsetzung der Masseneinwanderungsinitiative: Kontingente und Inländervorrang erhöhen die Kosten für Unternehmen, Migrantinnen und Migranten sowie den Staat, weshalb der Gesetzgeber zwischen den widersprüchlichen Zielen der Initiative wählen muss.">An assessment of four ways to implement the mass immigration initiative: quotas and domestic priority raise costs for firms, migrants and the state, so lawmakers must choose among its conflicting goals.</span>
 [Interview (SRF)](https://www.srf.ch/news/schweiz/schweiz-schweiz-im-dilemma-wie-soll-zuwanderungsstopp-umgesetzt-werden){.pub-btn hreflang="de"}
 <details class="pol-points">
