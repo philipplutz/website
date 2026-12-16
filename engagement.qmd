@@ -32,7 +32,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.pr-tag data-pr="ambizione"}Bachelet, M. & **Lutz, P.** (August 2025) [*Europe's divide on immigration: Making responsibility-sharing work*](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-EN-Web2pdf.pdf). Policy Brief in a Nutshell 26. Neuchâtel: nccr – on the move.
 <span class="pub-takeaway">Responsibility-sharing in Europe needs binding and transparent fairness rules with enforcement, combined with flexibility for states to contribute in different ways, such as financial or operational support.</span>
-[French version](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-FR-Web.pdf){.pub-btn hreflang="fr"} · [German version](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"}
+[French version](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-FR-Web.pdf){.pub-btn hreflang="fr"} · [German version](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"} · [Research article (JEPP)](publications.html#pub-immigration-divide){.pub-btn}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -56,6 +56,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - **Lutz, P.**, Solenthaler, N., & Sutter, N. (October 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://www.foraus.ch/publications/die-zirkulaer-bewilligung/){lang="de" hreflang="de"}. foraus policy brief. Zurich. [In German]
 <span class="pub-takeaway" data-de="Eine Zirkulär-Bewilligung mit flexiblerem Aufenthaltsstatus für Drittstaatsangehörige würde es der Schweiz, den Migrantinnen und Migranten und den Herkunftsländern ermöglichen, das Entwicklungspotenzial zirkulärer Migration zu nutzen.">A circular permit with a more flexible residence status for third-country migrants would let Switzerland, migrants and countries of origin use the development potential of circular migration.</span>
+[Press release (foraus)](https://www.foraus.ch/wp-content/uploads/2020/10/20201008_Pressemitteilung_DE_FR.pdf){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -67,7 +68,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - Brantschen, S., Faoro, N., **Lutz, P.**, Portmann, L., & Wäspi, F. (February 2019) [*Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen*](https://www.foraus.ch/wp-content/uploads/2019/02/foraus_Swiss-Refugee-Partnership.pdf){lang="de" hreflang="de"}. foraus Discussion Paper No. 38. Zurich/Geneva. [In German]
 <span class="pub-takeaway" data-de="Ein Vorschlag für ein neues Zulassungsmodell, in dem Privatpersonen und Zivilgesellschaft aus eigener Initiative zum Flüchtlingsschutz beitragen und so die Schweizer Resettlement-Politik institutionalisierter und flexibler machen.">A proposal for a new admission model in which individuals and civil society contribute on their own initiative to refugee protection, making Switzerland's resettlement policy more institutionalised and flexible.</span>
-[Summary (AsylNews 3/2019)](https://www.kkf-oca.ch/wp-content/uploads/AsylNews_3_19_d_Web.pdf){.pub-btn hreflang="de"}
+[Summary (AsylNews 3/2019)](https://www.kkf-oca.ch/wp-content/uploads/AsylNews_3_19_d_Web.pdf){.pub-btn hreflang="de"} · [Media coverage (Basler Zeitung)](https://www.bazonline.ch/private-sollen-fluechtlinge-sponsern-572626715285){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -156,13 +157,14 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 [PDF](publications/lutz_bachelet_asyl.pdf){.pub-btn}
 - []{.pr-tag data-pr="misperceptions"}**Lutz, P.**, & Bitschnau, M. (2026) [*Why we need to rethink what we know about public views on immigration*](https://theloop.ecpr.eu/why-we-need-to-rethink-what-we-know-about-public-views-on-immigration/). *The Loop* (ECPR), 20 January.  
 <span class="pub-takeaway">Many apparent misperceptions about immigration are low-confidence guesses, so the public may be less misinformed than assumed and simple information more effective than commonly thought.</span>
-[French version](https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/){.pub-btn hreflang="fr"} · [German version](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/){.pub-btn hreflang="de"}
+[French version](https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/){.pub-btn hreflang="fr"} · [German version](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/){.pub-btn hreflang="de"} · [Research article (PSRM)](publications.html#pub-beyond-innumeracy){.pub-btn}
 - []{.pr-tag data-pr="nwo"}Manser-Egli, S., & **Lutz, P.** (2025) [*Integration dispensation: Why immigrants face stronger social norms*](https://nccr-onthemove.ch/blog/integration-dispensation-why-immigrants-face-stronger-social-norms/). *nccr – on the move blog*, 4 November. Reposted on *DeFacto*.  
 <span class="pub-takeaway">Immigrants in Switzerland are held to stricter social norms than society at large, a migration bias found in German-speaking but not in French-speaking Switzerland.</span>
-[French version](https://www.defacto.expert/2025/11/17/dispense-dintegration-pourquoi-les-migrant-es-sont-soumis-es-a-des-normes-sociales-plus-strictes/?lang=fr){.pub-btn hreflang="fr"} · [German version](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/){.pub-btn hreflang="de"}
+[French version](https://www.defacto.expert/2025/11/17/dispense-dintegration-pourquoi-les-migrant-es-sont-soumis-es-a-des-normes-sociales-plus-strictes/?lang=fr){.pub-btn hreflang="fr"} · [German version](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/){.pub-btn hreflang="de"} · [Research article (European Societies)](publications.html#pub-integration-for-whom){.pub-btn}
 - []{.pr-tag data-pr="nwo"}Manser-Egli, S., & **Lutz, P.** (2025) [*Voor immigranten gelden strengere sociale normen*](https://www.socialevraagstukken.nl/migratiesamenleving/voor-immigranten-gelden-strengere-sociale-normen/){lang="nl" hreflang="nl"}. *Sociale Vraagstukken*. [In Dutch]  
 <span class="pub-takeaway">Immigrants face a double standard: they are held to stricter social norms than others, above all on local social involvement and respect for laws and constitutional values.</span>
-- **Lutz, P.** (2025) [*Niederlassung statt Mobilität: Der Fehlanreiz restriktiver Einwanderungspolitik*](https://issuu.com/pomona.media/docs/terra_cognita_41_bf?fr=xKAE9_zU1NQ){lang="de" hreflang="de"}. *Terra cognita*, 41. [In German]  
+[Research article (European Societies)](publications.html#pub-integration-for-whom){.pub-btn}
+- **Lutz, P.** (2025) [*Niederlassung statt Mobilität: Der Fehlanreiz restriktiver Einwanderungspolitik*](https://www.terra-cognita.ch/wp-content/uploads/2026/04/terra_cognita_41_bf.pdf#page=68){lang="de" hreflang="de"}. *Terra cognita*, 41. [In German]  
 <span class="pub-takeaway">Immigration restrictions also curb emigration: the harder it is to come back after leaving, the more migrants settle permanently, a perverse incentive that more flexible residence permits could reduce.</span>
 - []{.pr-tag data-pr="ambizione"}Rausis, F., Bachelet, M., & **Lutz, P.** (2024) [*UN refugee agencies: Vulnerable funding structures and a looming legitimacy crisis*](https://www.fmreview.org/financing-displacement-response/rausis-bachelet-lutz/). *Forced Migration Review*, 74.  
 <span class="pub-takeaway">UNHCR and UNRWA depend on a few Western donors whose voluntary, earmarked contributions expose them to political pressure, leaving them torn between their funding and their liberal foundations.</span>
@@ -175,27 +177,56 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <span class="pub-takeaway">Switzerland accepted free movement reluctantly as the price of EU market access, setting off a lasting backlash and a persistent dilemma between economic openness and immigration control.</span>
 - []{.pr-tag data-pr="ambizione"}Bachelet, M., & **Lutz, P.** (2024) [*A new pact on migration and asylum: What changes for responsibility-sharing in the European Union?*](https://nccr-onthemove.ch/blog/a-new-pact-on-migration-and-asylum-what-changes-for-responsibility-sharing-in-the-european-union/) *nccr – on the move blog*, 28 February.  
 <span class="pub-takeaway">The EU's New Pact replaces fixed relocation quotas with flexible contributions but leaves the Dublin rules largely intact, promising at best incremental efficiency gains.</span>
+[German version](https://www.defacto.expert/2024/03/20/ein-neuer-migrations-und-asylpakt-was-veraendert-sich-damit-fuer-die-verantwortungsteilung-in-der-eu/){.pub-btn hreflang="de"}
+- []{.pr-tag data-pr="mobilities"}Lavenex, S., Hoffmeyer-Zlotnik, P., **Lutz, P.**, & Alvarado, M. (2023) [*How trade agreements shape Switzerland's immigration policy*](https://nccr-onthemove.ch/blog/how-trade-agreements-shape-immigration-policy/). *nccr – on the move blog*, 23 August.  
+<span class="pub-takeaway">Trade agreements give intra-company transferees and other business migrants a privileged route into Switzerland that bypasses quotas, labour market tests and integration requirements.</span>
+[Research article (RIO)](publications.html#start-trade){.pub-btn}
 - []{.pr-tag data-pr="mobilities"}Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2023) [*What do trade agreements have to do with migration policy?*](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) *Migration Policy Centre blog* (European University Institute).  
 <span class="pub-takeaway">More than 70 per cent of recent trade agreements contain migration provisions, mostly easing temporary mobility for skilled workers, while migration control commitments appear mainly in EU agreements.</span>
+[Research article (RIO)](publications.html#start-trade){.pub-btn}
 
 <details>
 <summary>Earlier pieces (2017–2022)</summary>
 
 - []{.pr-tag data-pr="misperceptions"}Bitschnau, M., & **Lutz, P.** (2022) [*Misperceptions drive immigration politics and undermine democracy*](https://theloop.ecpr.eu/misperceptions-drive-immigration-politics-and-undermine-democracy/). *The Loop* (ECPR).  
 <span class="pub-takeaway">Most people hold negatively skewed misperceptions about immigration, rooted in feelings of threat, which deepen polarisation and are hard to correct.</span>
+[Research article (BJPolS)](publications.html#start-opinion){.pub-btn} · [Repost (nccr – on the move)](https://nccr-onthemove.ch/blog/misperceptions-drive-immigration-politics-and-undermine-democracy/){.pub-btn} · [French version (asile.ch)](https://asile.ch/2022/07/15/nccr-les-fausses-representations-orientent-la-politique-migratoire-et-sapent-la-democratie/){.pub-btn hreflang="fr"}
+- **Lutz, P.**, & Portmann, L. (2021) [*Western countries use resettlement policies strategically*](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/). *The Loop* (ECPR), 9 December.  
+<span class="pub-takeaway">Resettlement has spread across OECD countries but barely raised effective refugee admissions, and states pair it with stricter migration control, using it strategically to keep overall admissions low.</span>
+[Research article (JEMS)](publications.html#pub-resettlement){.pub-btn} · [Repost (nccr – on the move)](https://nccr-onthemove.ch/blog/western-countries-use-resettlement-policies-strategically/){.pub-btn}
+- **Lutz, P.**, Stünzi, A., & Manser-Egli, S. (2021) [*Making responsibility-sharing operational: Comparing asylum and climate governance*](https://www.rsc.ox.ac.uk/rethinking-refuge-blog/making-responsibility-sharing-operational-comparing-asylum-and-climate-governance). *Rethinking Refuge* (University of Oxford), May.  
+<span class="pub-takeaway">In asylum as in climate governance, fixed distribution keys failed for lack of commitment and flexible frameworks lack allocations; responsibility-sharing needs binding rules combined with flexibility.</span>
+[Research article (ISQ)](publications.html#pub-climate){.pub-btn}
+- **Lutz, P.** (2021) [*Brexit and public support for free movement*](https://ukandeu.ac.uk/brexit-and-public-support-for-free-movement/). *UK in a Changing Europe*, 9 April.  
+<span class="pub-takeaway">Most Europeans, and a majority of Britons in 2016, support free movement; support depends on whether people think of their own mobility rights or of immigration by others.</span>
+[Research article (JEPP)](publications.html#pub-loved-feared){.pub-btn}
 - **Lutz, P.** (2021) [*How the 2015 migration crisis shaped the bordering preferences of EU citizens*](https://blogs.lse.ac.uk/europpblog/2021/02/25/how-the-2015-migration-crisis-shaped-the-bordering-preferences-of-eu-citizens/). *LSE EUROPP blog*, 25 February.  
 <span class="pub-takeaway">After the 2015 migration crisis, support for free movement within the EU held steady while support for stronger controls at its external borders rose.</span>
-- **Lutz, P.** (2020) [*Personenfreizügigkeit in der Krise?*](https://nccr-onthemove.ch/blog/personenfreizugigkeit-in-der-krise/){lang="de" hreflang="de"} *nccr – on the move blog*, reposted on *DeFacto*. [In German]  
+[Research article (JEPP)](publications.html#pub-bordering){.pub-btn}
+- **Lutz, P.** (2020) [*Wie die Personenfreizügigkeit gegen Lohndumping wirkt*](https://foraus.ch/blog-post/wie-die-personenfreizuegigkeit-gegen-lohn-dumping-wirkt/){lang="de" hreflang="de"}. *foraus blog*, 21 September. [In German]  
+<span class="pub-takeaway">Research finds no wage pressure from free movement in Switzerland; by strengthening foreign workers' legal status and bargaining power, free movement protects against wage dumping.</span>
+- **Lutz, P.** (2020) [*Personenfreizügigkeit in der Krise?*](https://nccr-onthemove.ch/blog/personenfreizugigkeit-in-der-krise/){lang="de" hreflang="de"} *nccr – on the move blog*, 25 August. [In German]  
 <span class="pub-takeaway">Support for free movement in Europe and Switzerland has stayed stable despite the refugee crisis, right-wing populism and the pandemic, shaped by salience, polarisation and citizens' ambivalence.</span>
+[Repost (DeFacto)](https://www.defacto.expert/2020/09/16/personenfreizuegigkeit-in-der-krise/){.pub-btn hreflang="de"} · [Repost (foraus)](https://foraus.ch/blog-post/personenfreizuegigkeit-in-der-krise/){.pub-btn hreflang="de"}
 - []{.pr-tag data-pr="misperceptions"}**Lutz, P.**, & Bitschnau, M. (2020) [*Why most people are wrong about immigration*](https://www.routedmagazine.com/omc2020-2-people-wrong-migration). *Routed Migration & (Im)mobility Magazine*.  
 <span class="pub-takeaway">People misjudge immigration because they reason in ways that favour their existing views, driven by perceived cultural, economic and security threats.</span>
-- Stünzi, A., Kaufmann, D., **Lutz, P.**, & Manser-Egli, S. (2019) [*Gefangen im Dublin-Dilemma – Wie kann die europäische Asylpolitik reformiert werden?*](https://www.terra-cognita.ch/wp-content/uploads/2026/04/Terra_Cognita_35-19.pdf){lang="de" hreflang="de"} *Terra cognita*, 35. [In German]  
+- **Lutz, P.**, Kaufmann, D., & Stünzi, A. (2020) [*Why European asylum policies should account for refugees' preferences*](https://jcms.ideasoneurope.eu/2020/02/27/why-european-asylum-policies-should-account-for-refugees-preferences/). *JCMS Blog*, 27 February.  
+<span class="pub-takeaway">Refugees act strategically to reach their preferred destinations, which invites non-compliance with the Dublin rules; a functioning European asylum system needs to take their preferences into account.</span>
+[Research article (JCMS)](publications.html#pub-european-public-good){.pub-btn}
+- **Lutz, P.**, Kaufmann, D., & Strebel, D. (2020) [*Sanctuary cities*](https://nccr-onthemove.ch/blog/sanctuary-cities/). *nccr – on the move blog*, 21 January.  
+<span class="pub-takeaway">Introducing a blog series, the authors ask whether sanctuary cities exist in Switzerland, pointing to NGO activism and urban initiatives such as Geneva's Opération Papyrus to regularise irregular migrants.</span>
+[French version](https://nccr-onthemove.ch/blog/sanctuary-cities/?lang=fr){.pub-btn hreflang="fr"} · [German version](https://nccr-onthemove.ch/blog/sanctuary-cities/?lang=de){.pub-btn hreflang="de"} · [Italian version](https://nccr-onthemove.ch/blog/sanctuary-cities/?lang=it){.pub-btn hreflang="it"}
+- Stünzi, A., Kaufmann, D., **Lutz, P.**, & Manser-Egli, S. (2019) [*Gefangen im Dublin-Dilemma – Wie kann die europäische Asylpolitik reformiert werden?*](https://www.terra-cognita.ch/wp-content/uploads/2026/04/Terra_Cognita_35-19.pdf#page=78){lang="de" hreflang="de"} *Terra cognita*, 35. [In German]  
 <span class="pub-takeaway">The Dublin system proves fragile when asylum applications rise; the authors outline concrete reform steps.</span>
 - **Lutz, P.**, & Manser-Egli, S. (2019) [*Schengen-Dublin als öffentliches Gut eines integrierten Europas*](https://nccr-onthemove.ch/blog/schengen-dublin-als-offentliches-gut-eines-integrierten-europas/){lang="de" hreflang="de"}. *nccr – on the move blog*, 17 May. [In German]  
 <span class="pub-takeaway">Schengen and Dublin are public goods of an integrated Europe: rejecting the EU weapons directive while staying in both would amount to free-riding by Switzerland.</span>
-- **Lutz, P.** (2017) [*Warum Heimat nach Gestaltung statt Konservierung verlangt*](https://www.philosophie.ch/2017-06-28-lutz){lang="de" hreflang="de"}. *philosophie.ch*, 28 June. Reprinted as [*Heimat gestalten statt konservieren*](https://www.bwso.ch/wp-content/uploads/2026/07/BWSO-Info_2-2026-Homepage.pdf){lang="de" hreflang="de"}, *INFO-BWSO*, 2/2026: 4–5. [In German]  
+- Pleger, L., **Lutz, P.**, & Sager, F. (2018) [*Wie über Raumplanungsinstrumente kommuniziert wird, kann deren Akzeptanz beeinflussen*](https://www.defacto.expert/2018/07/13/wie-ueber-raumplanungsinstrumente-kommuniziert-wird-kann-deren-akzeptanz-beeinflussen/){lang="de" hreflang="de"}. *DeFacto*, 13 July. [In German]  
+<span class="pub-takeaway">Framing shapes support for incentive-based spatial planning: in a Swiss survey experiment, goal frames worked better than tool frames, and landowners responded to different frames than the general public.</span>
+[Research article (Land Use Policy)](publications.html#pub-spatial-planning){.pub-btn}
+- **Lutz, P.** (2017) [*Warum Heimat nach Gestaltung statt Konservierung verlangt*](https://www.philosophie.ch/2017-06-28-lutz){lang="de" hreflang="de"}. *philosophie.ch*, 28 June. [In German]  
 <span class="pub-takeaway">*Heimat* cannot be preserved or defended through nostalgia; in a migration society, it needs to be shaped anew through dialogue and inclusive democratic participation.</span>
-- **Lutz, P.** (2017) [*Wie aus Migranten Muslime wurden*](https://www.haus-der-religionen.ch/file/repository/SAGW_Bulletin_2_17_web_Einzelseiten.pdf){lang="de" hreflang="de"}. *Bulletin der Schweizerischen Akademie der Geistes- und Sozialwissenschaften*, 2/2017. [In German]  
+[Reprint (INFO-BWSO 2/2026)](https://www.bwso.ch/wp-content/uploads/2026/07/BWSO-Info_2-2026-Homepage.pdf#page=4){.pub-btn hreflang="de"}
+- **Lutz, P.** (2017) [*Wie aus Migranten Muslime wurden*](https://www.haus-der-religionen.ch/file/repository/SAGW_Bulletin_2_17_web_Einzelseiten.pdf#page=39){lang="de" hreflang="de"}. *Bulletin der Schweizerischen Akademie der Geistes- und Sozialwissenschaften*, 2/2017. [In German]  
 <span class="pub-takeaway">Swiss public debate has turned immigrants once seen as Yugoslavs or foreign workers into “Muslims”, an image that ignores how diverse Muslims are and how few define themselves mainly by religion.</span>
 
 </details>
