@@ -116,7 +116,7 @@ The research design combines a quantitative-comparative analysis of policy outco
 <ul>
 <li><strong>Motivated reasoning.</strong> Misperceptions about immigration lean negative: driven by group identity, self-interest and security concerns, they paint immigration in darker colours than reality warrants.</li>
 <li><strong>Guessing.</strong> Much of what looks like misperception is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.</li>
-<li><strong>Perceived divides.</strong> Citizens misjudge public opinion on immigration: they project their own views onto others, think others more opposed to immigration than they are, and overstate how divided society is on the issue.</li>
+<li><strong>Perceived divides.</strong> Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is on the issue.</li>
 </ul></div>
 
 <details>
