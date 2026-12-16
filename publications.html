@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1587,7 +1587,7 @@ Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-1
 </p>
 </details></li>
 <li><span id="start-governance" class="ag" data-ag="sharing" data-pr="ambizione"></span> <strong>Lutz, P.</strong>, Trauner, F., &amp; Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. <em>European Union Politics</em>, 27(3): 533–556.<br>
-<span class="pub-takeaway">Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.</span> <a href="publications/lutz_et_al2026_EUP.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1177/14651165261446534" class="pub-btn">DOI</a> · <a href="publications/lutz_et_al2026_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="EUP_replication_files.zip" class="pub-btn">Replication files</a> · <a href="https://philipplutz.shinyapps.io/dublin_app/" class="pub-btn">Data explorer</a> · <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" class="pub-btn">Blog post</a> · <a href="https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/" class="pub-btn">Policy brief</a> · <a href="https://vu.nl/en/news/2026/dublin-asylum-system-fairer-than-assumed-but-not-by-design" class="pub-btn">Press release</a> · <a href="https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/" class="pub-btn">Op-ed EUobserver</a>
+<span class="pub-takeaway">Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.</span> <a href="publications/lutz_et_al2026_EUP.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1177/14651165261446534" class="pub-btn">DOI</a> · <a href="publications/lutz_et_al2026_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="EUP_replication_files.zip" class="pub-btn">Replication files</a> · <a href="https://philipplutz.shinyapps.io/dublin_app/" class="pub-btn">Data explorer</a> · <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" class="pub-btn">Blog post</a> · <a href="https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/" class="pub-btn">Discussion paper (EPC)</a> · <a href="https://vu.nl/en/news/2026/dublin-asylum-system-fairer-than-assumed-but-not-by-design" class="pub-btn">Press release</a> · <a href="https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/" class="pub-btn">Op-ed (EUobserver)</a>
 <details>
 <summary>
 Abstract
@@ -2357,9 +2357,12 @@ document.addEventListener("DOMContentLoaded", function () {
     [/replication|materials/i,             "bi-box-seam"],
     [/pre-?registration/i,                 "bi-clipboard-check"],
     [/blog/i,                              "bi-pencil-square"],
-    [/policy brief|dataset article|technical report/i, "bi-file-earmark-text"],
+    [/policy brief|discussion paper|dataset article|technical report/i, "bi-file-earmark-text"],
+    [/research article/i,                  "bi-journal-text"],
+    [/committee report/i,                  "bi-bank2"],
     [/press release/i,                     "bi-megaphone"],
-    [/op-?ed|nzz/i,                        "bi-newspaper"],
+    [/op-?ed|nzz|media coverage/i,         "bi-newspaper"],
+    [/interview/i,                         "bi-mic"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
     [/report an error/i,                   "bi-flag"],
     [/codebook/i,                          "bi-book"],
