@@ -115,28 +115,50 @@ details {
   line-height: 1.55;
 }
 
+/* Fold-out toggles (Abstract, Key points, …): an outlined pill with a chevron, so they read as controls
+   without competing with the filled buttons above them */
 details summary {
   cursor: pointer;
+  display: inline-flex;
+  align-items: center;
   font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.4;
   color: var(--bs-link-color);
+  padding: 0.12rem 0.65rem 0.12rem 0.5rem;
+  border: 1px solid #b9c9e2;
+  border-radius: 999px;
   user-select: none;
   list-style: none;
-  font-weight: 500;
 }
+details summary::-webkit-details-marker { display: none; }
 
 details summary::before {
-  content: "▶ ";
-  font-size: 0.7rem;
-  margin-right: 0.3rem;
+  content: "";
+  display: inline-block;
+  width: 0.4em;
+  height: 0.4em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(-45deg);
+  margin: 0 0.45rem 0 0.1rem;
+  transition: transform 0.15s;
 }
 
 details[open] summary::before {
-  content: "▼ ";
+  content: "";
+  transform: rotate(45deg);
 }
 
-details summary:hover {
-  text-decoration: underline;
-}
+details summary:hover { background-color: #eef3fa; }
+.quarto-dark details summary { border-color: #3a5578; }
+.quarto-dark details summary:hover { background-color: #1d2c44; }
+
+/* the older-years fold-outs on the News page stay styled as year headings */
+.news-list details.news-older > summary { display: list-item; padding: 0; border: 0; border-radius: 0; }
+.news-list details.news-older > summary:hover { background: none; text-decoration: underline; }
+.news-list details.news-older > summary::before { content: "▶ "; display: inline; width: auto; height: auto; border: 0; transform: none; font-size: 0.7rem; margin-right: 0.3rem; }
+.news-list details.news-older[open] > summary::before { content: "▼ "; }
 
 /* When opened, wrap the whole thing in the same box style as Upcoming/News */
 details[open] {
@@ -524,8 +546,8 @@ footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bott
 /* Figure title above the figure, notes (source, intervals) below in smaller grey type */
 .pub-fig figcaption { margin: 0 0 0.45rem; font-size: 0.85rem; line-height: 1.45; font-weight: 500;
   color: var(--bs-body-color); hyphens: manual; }
-.pub-fig .fig-note { margin: 0.4rem 0 0; font-size: 0.78rem; line-height: 1.45;
-  color: var(--bs-secondary-color, #6b7280); }
+.pub-fig .fig-note { margin: 0.3rem 0 0; font-size: 0.7rem; line-height: 1.4; color: #6b7280; }
+body.quarto-dark .pub-fig .fig-note { color: #8b94a1; }
 /* Research agendas on the homepage: small schematic tile in the empty left margin; text keeps its full width */
 .agenda-row { position: relative; margin-top: 1.6rem; }
 .agenda-row .agenda-body > h3:first-child,
@@ -721,8 +743,8 @@ body:not(.quarto-dark) .news-type { color: #22508f; }
 @media (max-width: 767.98px) { .pub-search { margin-left: 0; max-width: none; } }
 
 /* Publications: one-line takeaway under each journal article */
-.pub-takeaway { display: block; margin: 0.4rem 0 0.5rem; padding: 0.35rem 0.6rem; border-radius: 4px; background-color: rgba(212, 149, 31, 0.09); font-size: 0.93rem; line-height: 1.45; color: var(--bs-body-color); }   /* one-sentence summary: a light gold block sets it apart (a line would compete with the timeline) */
-.quarto-dark .pub-takeaway { background-color: rgba(227, 170, 69, 0.12); color: #dce3ec; }
+.pub-takeaway { display: block; margin: 0.4rem 0 0.5rem; padding: 0.35rem 0.6rem; border-left: 3px solid #d4951f; border-radius: 0 4px 4px 0; background-color: rgba(212, 149, 31, 0.09); font-size: 0.93rem; line-height: 1.45; color: var(--bs-body-color); }   /* one-sentence summary: light gold block with a gold edge, so the gold of findings also shows in dark mode */
+.quarto-dark .pub-takeaway { border-left-color: #e3aa45; background-color: #46381a; color: #dce3ec; }   /* dark gold: a translucent tint reads grey on navy */
 
 /* Publications: prize won by an article */
 .pub-award { display: block; width: fit-content; margin: 0.2rem 0 0.1rem; font-size: 0.85rem; font-weight: 500; color: #8a5a00; }
@@ -873,8 +895,8 @@ a.lang-hit:not(.pub-btn) { text-decoration-color: #22508f; text-decoration-thick
 .proj-pubs li { margin-bottom: 0.35rem; }
 .proj-pubs .proj-pubs-more { margin: 0.4rem 0 0; font-size: 0.88rem; }
 /* Projects page: key findings of each project, in the gold of the publication summaries */
-.proj-findings { margin: 0.5rem 0 0.8rem; padding: 0.55rem 0.8rem 0.45rem; border-radius: 4px; background-color: rgba(212, 149, 31, 0.09); font-size: 0.95rem; line-height: 1.45; }   /* same gold tint as the publication summaries: gold marks findings */
-.quarto-dark .proj-findings { background-color: rgba(227, 170, 69, 0.12); }
+.proj-findings { margin: 0.5rem 0 0.8rem; padding: 0.55rem 0.8rem 0.45rem; border-left: 3px solid #d4951f; border-radius: 0 4px 4px 0; background-color: rgba(212, 149, 31, 0.09); font-size: 0.95rem; line-height: 1.45; }   /* same gold tint as the publication summaries: gold marks findings */
+.quarto-dark .proj-findings { border-left-color: #e3aa45; background-color: #46381a; }
 .proj-findings .pf-label { margin: 0 0 0.2rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #8a5a00; }
 .quarto-dark .proj-findings .pf-label { color: #e3aa45; }
 .proj-findings ul { margin: 0; padding-left: 1.1rem; }
@@ -950,7 +972,12 @@ body:not(.quarto-dark) .open-calls .oc-label { color: #22508f; }
 #eng-filter { min-height: 27px; }
 
 /* "Back to top" in the bottom-right corner, where it does not cover the text column */
-#quarto-back-to-top { left: auto; right: 1.25rem; bottom: 1.25rem; transform: none; }
+#quarto-back-to-top { left: auto; right: 1.25rem; bottom: 1.25rem; transform: none;
+  background-color: #22508f; color: #fff; border-radius: 999px; padding: 0.4rem 0.95rem;
+  font-weight: 500; box-shadow: 0 2px 8px rgba(17, 26, 40, 0.25); }
+#quarto-back-to-top:hover, #quarto-back-to-top:focus-visible { background-color: #163a6b; color: #fff; }
+body.quarto-dark #quarto-back-to-top { background-color: #8fb6ec; color: #0f1b2d; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45); }
+body.quarto-dark #quarto-back-to-top:hover, body.quarto-dark #quarto-back-to-top:focus-visible { background-color: #b5cff3; color: #0f1b2d; }
 
 /* List bullets: muted, so the dots do not compete with the text; gold in the key-findings boxes, like their label */
 main ul > li::marker { color: #9aa3ae; }
