@@ -20,6 +20,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.pr-tag data-pr="ambizione"}Trauner, F., **Lutz, P.**, & Stutz, P. (November 2025) [*Towards a fairer EU asylum policy: Lessons from the Dublin system for the EU's Solidarity Mechanism*](https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/). Discussion Paper. Brussels: European Policy Centre.
 <span class="pub-takeaway">Lessons from the Dublin system for the EU's new solidarity mechanism: make fairness a transparent criterion for responsibility transfers and prioritise transfers from more to less pressured member states.</span>
+[Research article (EUP)](publications.html#start-governance){.pub-btn}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -43,6 +44,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.pr-tag data-pr="ambizione"}Herrmann, M., Zogg, P., & **Lutz, P.** (February 2025) [*Analyse des Algorithmus und seiner Nutzung zur Verteilung der Asylsuchenden auf die Kantone*](https://www.parlament.ch/centers/documents/_layouts/15/DocIdRedir.aspx?ID=DOCID-1-12618){lang="de" hreflang="de"}. Report for the Swiss Parliamentary Administrative Control. Ostermundigen: PrivatePublicConsulting. [In German]
 <span class="pub-takeaway" data-de="Eine Analyse des Algorithmus, mit dem das Staatssekretariat für Migration Asylsuchende den Kantonen zuteilt: Er deckt die meisten gesetzlichen Kriterien ab, doch die Zuteilungen verfehlen oft seine Zielwerte und beruhen auf manuellen Korrekturen.">An assessment of the algorithm the State Secretariat for Migration uses to allocate asylum seekers to cantons: it covers most legal criteria, yet allocations often miss its targets and rely on manual corrections.</span>
+[Committee report (GPK-S)](https://www.parlament.ch/centers/documents/de/Bericht%20GPK-S%20zur%20Verteilung%20der%20Asylsuchenden%20auf%20die%20Kantone_D20250224.pdf){.pub-btn hreflang="de"} · [Media coverage (SRF)](https://www.srf.ch/news/schweiz/asylwesen-kommission-findet-zuteilung-asylsuchender-an-kantone-zweckmaessig){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
@@ -142,11 +144,13 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.pr-tag data-pr="ambizione"}Stutz, P., **Lutz, P.**, & Trauner, F. (2026) [*New data shows EU's 'Dublin' asylum relocation was better than its unfair reputation*](https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/). *EUobserver*, 3 June.  
 <span class="pub-takeaway">Dublin transfers from 2008 to 2024 that improved fairness clearly outnumbered those that worsened it, making the distribution of asylum responsibility slightly fairer.</span>
+[Research article (EUP)](publications.html#start-governance){.pub-btn}
 - []{.pr-tag data-pr="ambizione"}**Lutz, P.**, & Bachelet, M. (2026) [*Soll sich die Schweiz am EU-Solidaritätsmechanismus in der Asylpolitik beteiligen?*](https://www.defacto.expert/2026/05/18/soll-sich-die-schweiz-am-eu-solidaritaetsmechanismus-in-der-asylpolitik-beteiligen/){lang="de" hreflang="de"} *DeFacto*, 18 May. [In German]  
 <span class="pub-takeaway">Switzerland, the largest net beneficiary of the Dublin system, could gain from joining the EU solidarity mechanism voluntarily: as insurance, to build trust and to counter accusations of cherry-picking.</span>
 [French version](https://www.defacto.expert/2026/05/18/la-suisse-doit-elle-participer-au-mecanisme-de-solidarite-du-pacte-de-lue-sur-la-migration-et-lasile/?lang=fr){.pub-btn hreflang="fr"}
 - []{.pr-tag data-pr="ambizione"}**Lutz, P.**, Trauner, F., & Stutz, P. (2026) [*The EU's Dublin system is widely seen as unfair – but official statistics tell a different story*](https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/). *LSE EUROPP blog*, 15 May.  
 <span class="pub-takeaway">Dublin transfers have modestly contributed to a fairer distribution of asylum responsibilities, mainly as a result of asylum seekers' onward movement from first-entry states to northern destinations.</span>
+[Research article (EUP)](publications.html#start-governance){.pub-btn}
 - []{.pr-tag data-pr="ambizione"}**Lutz, P.**, & Bachelet, M. (2026) [*The new pact on migration and asylum: Political developments and implications for European responsibility-sharing*](https://asyl.recht.ch/de/artikel/02asyl0126abh/new-pact-migration-and-asylum-political-developments-and-implications). *ASYL*, 01/2026: 8–14.  
 <span class="pub-takeaway">The EU's new Pact overcomes the deadlock on responsibility-sharing mainly through a binding solidarity mechanism, which Switzerland could join voluntarily.</span>
 [PDF](publications/lutz_bachelet_asyl.pdf){.pub-btn}
