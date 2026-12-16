@@ -25,8 +25,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <ul>
 <li>Of about 260,000 Dublin transfers executed between 2008 and 2024, fair transfers outnumbered unfair ones by roughly 2.5 to 1.</li>
 <li>This fairness effect holds only in a partially implemented system, and the growing gap between requested and executed transfers strains trust between member states.</li>
-<li>The reformed asylum system lacks an overarching fairness principle: fairness should become a transparent criterion in assessing transfers.</li>
-<li>Transfers should run from more to less pressured member states, weighing the distributive impact of all transfers, including relocations.</li>
+<li>The reformed asylum system lacks an overarching fairness principle.</li>
 </ul>
 </details>
 
@@ -37,8 +36,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
     <summary>Key points</summary>
 <ul>
 <li>Refugee protection is a collective action problem: countries have an incentive to minimise their own intake and free-ride on others.</li>
-<li>Binding rules on how responsibility is distributed, monitored transparently and backed by enforcement, can overcome free-riding.</li>
-<li>Mandatory relocation is the largest obstacle to common support; flexibility in how states contribute, such as financial or operational support, broadens it.</li>
+<li>Mandatory relocation is the largest obstacle to common support and has proved ineffective.</li>
 <li>Switzerland, closely tied to the European migration regime through Schengen and Dublin, can contribute by meeting its own solidarity commitments and sharing its expertise.</li>
 </ul>
 </details>
@@ -48,10 +46,9 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
-<li>The algorithm covers most criteria of the Asylum Ordinance, but not family members already living in Switzerland.</li>
-<li>Its documentation is hard to follow, and the parameter settings chosen by the State Secretariat for Migration cannot be traced.</li>
+<li>The algorithm leaves out family members already living in Switzerland, one of the legal allocation criteria.</li>
 <li>About 62 per cent of allocations were overridden or corrected by hand, and a good third of the written justifications could not be followed.</li>
-<li>Reaching the target distribution therefore depends heavily on manual interventions; most cantons, especially small ones, receive more asylum seekers than intended.</li>
+<li>Its documentation is hard to follow, and the parameter settings chosen by the State Secretariat for Migration cannot be traced.</li>
 </ul>
 </details>
 
@@ -62,8 +59,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <ul>
 <li>A stay abroad of more than six months should no longer automatically cost third-country nationals their residence or settlement permit.</li>
 <li>Former permit holders with a valid Swiss employment contract could return and renew their permit for five to ten years after leaving.</li>
-<li>Admission criteria and the priority for domestic workers stay unchanged; asylum is excluded.</li>
-<li>Switzerland gains a larger pool of skilled workers, countries of origin gain knowledge transfer and remittances, and migrants gain freedom to plan transnational lives.</li>
+<li>Admission criteria and the priority for domestic workers stay unchanged.</li>
 </ul>
 </details>
 
@@ -74,9 +70,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
     <summary>Key points</summary>
 <ul>
 <li>Private individuals and organisations sign a partnership contract to admit and accompany resettled refugees selected by UNHCR.</li>
-<li>Groups of three to eight partners share support and costs for one to three years, based on a cost table aligned with cantonal social assistance rates.</li>
-<li>A federal contact point advises both sides and mediates conflicts; partners receive training beforehand.</li>
-<li>The model should be introduced step by step, starting with a pilot phase.</li>
+<li>Groups of three to eight partners share support and costs for one to three years.</li>
 </ul>
 </details>
 
@@ -86,10 +80,8 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
-<li>Separate the registration of asylum seekers, which stays with the country of first entry, from the processing of their applications.</li>
-<li>Take asylum seekers' preferred destinations into account when distributing them.</li>
-<li>Share the costs of asylum procedures through a European distribution key, with financial compensation for states receiving more than their quota.</li>
-<li>Introduce a solidarity clause that lets a state temporarily stop new intakes after a sharp rise in applications.</li>
+<li>Every refugee may apply for asylum in one European state of their choice, while registration stays with the country of first entry.</li>
+<li>A solidarity clause lets a state temporarily stop new intakes after a sharp rise in applications.</li>
 </ul>
 </details>
 
@@ -98,10 +90,8 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
-<li>The paper assesses proposals for implementing the mass immigration initiative (Federal Council, SVP, an auction model by Avenir Suisse and the current free movement regime) against the initiative's control instruments and their economic benefit.</li>
-<li>Quotas and a priority for domestic workers make immigration costlier for firms, migrants and the state.</li>
-<li>An auction system best balances the two goals, but full implementation is impossible.</li>
-<li>Policymakers must decide quickly which goal takes priority: economic prosperity or autonomous control of immigration.</li>
+<li>Of the proposals assessed (Federal Council, SVP, an auction model by Avenir Suisse and the current free movement regime), an auction system best balances control and economic benefit.</li>
+<li>Full implementation is impossible, so policymakers should decide quickly which goal takes priority: economic prosperity or autonomous control of immigration.</li>
 </ul>
 </details>
 
