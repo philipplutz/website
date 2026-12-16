@@ -93,6 +93,9 @@ nav.navbar {
   top: 0 !important;
   z-index: 1000 !important;
 }
+/* hairline under the pinned navbar, so its edge shows when text scrolls beneath it */
+nav.navbar { border-bottom: 1px solid #dde2e8; }
+.quarto-dark nav.navbar { border-bottom-color: #26344a; }
 
 html {
   scroll-padding-top: 80px;   /* anchors land below the sticky navbar (on html: the page scrolls there, not on body) */
