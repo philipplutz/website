@@ -50,9 +50,9 @@ The project asks how normative expectations differ for immigrants compared with 
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically; its benefits for states (legitimacy, security, reputation, development) rest on contested interests and norms.</li>
-<li><strong>Dublin system.</strong> Contrary to their reputation, Dublin transfers make the distribution of asylum responsibility between member states modestly fairer.</li>
-<li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet favour principles that keep their own numbers low and prefer money and border control to relocation.</li>
+<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically, and the benefits states derive from protection depend on how they interpret their interests and norms.</li>
+<li><strong>Dublin system.</strong> Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.</li>
+<li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.</li>
 </ul></div>
 
 <details>
@@ -114,9 +114,9 @@ The research design combines a quantitative-comparative analysis of policy outco
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Prevalence.</strong> Misperceptions about immigration are widespread and paint immigration in darker colours than reality warrants.</li>
-<li><strong>Measurement.</strong> Much apparent misperception is uninformed guessing; genuine misperceptions concentrate among respondents with anti-immigration attitudes.</li>
-<li><strong>Perceived divides.</strong> Perceptions of the immigration divide are distorted by egocentrism, conservatism and false polarisation.</li>
+<li><strong>Motivated reasoning.</strong> Misperceptions about immigration lean negative: driven by group identity, self-interest and security concerns, they paint immigration in darker colours than reality warrants.</li>
+<li><strong>Guessing.</strong> Much of what looks like misperception is uninformed guessing; misperceptions held with confidence concentrate among opponents of immigration.</li>
+<li><strong>Perceived divides.</strong> Citizens misjudge public opinion on immigration: they project their own views onto others, think others more opposed to immigration than they are, and overstate how divided society is on the issue.</li>
 </ul></div>
 
 <details>
@@ -155,9 +155,9 @@ Issues of immigration are central political challenges for European democracies,
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Cooperation.</strong> With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.</li>
-<li><strong>Drivers.</strong> Mobility provisions follow economic interdependence and institutional path dependence, while migration control goals explain little.</li>
-<li><strong>National policy.</strong> Business migration is a high-skilled variant of the market model: temporary stays, restricted rights and quiet politics reconcile economic openness with political closure, and in Switzerland it makes up nearly half of regulated labour immigration.</li>
+<li><strong>Selective liberalisation.</strong> With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.</li>
+<li><strong>Trade logic.</strong> Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.</li>
+<li><strong>Business migration.</strong> Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.</li>
 </ul></div>
 
 <details>
@@ -189,8 +189,8 @@ International trade and migration are two important facets of an increasingly in
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
 <li><strong>Liberal paradox.</strong> Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.</li>
-<li><strong>Parties.</strong> Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties matter only in government, where they curb immigrants’ rights but not their numbers.</li>
-<li><strong>Responsiveness.</strong> When a Swiss vote to curb EU immigration clashed with international obligations, politicians opted for responsibility and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.</li>
+<li><strong>Party influence.</strong> Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.</li>
+<li><strong>Responsiveness.</strong> When Swiss voters backed a popular initiative to curb EU immigration that clashed with the free movement agreement, politicians eventually put the agreement first and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.</li>
 </ul></div>
 
 <details>
