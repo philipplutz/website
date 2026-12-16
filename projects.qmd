@@ -50,7 +50,7 @@ The project asks how normative expectations differ for immigrants compared with 
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically, and the benefits states derive from protection depend on how they interpret their interests and norms.</li>
+<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically, states minimising their intake and refugees seeking their preferred destination; the benefits states derive from protection depend on how they define their interests and which norms they follow.</li>
 <li><strong>Dublin system.</strong> Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.</li>
 <li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.</li>
 </ul></div>
@@ -115,7 +115,7 @@ The research design combines a quantitative-comparative analysis of policy outco
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
 <li><strong>Motivated reasoning.</strong> Misperceptions about immigration lean negative: driven by group identity, self-interest and security concerns, they paint immigration in darker colours than reality warrants.</li>
-<li><strong>Guessing.</strong> Much of what looks like misperception is uninformed guessing; misperceptions held with confidence concentrate among opponents of immigration.</li>
+<li><strong>Guessing.</strong> Much of what looks like misperception is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.</li>
 <li><strong>Perceived divides.</strong> Citizens misjudge public opinion on immigration: they project their own views onto others, think others more opposed to immigration than they are, and overstate how divided society is on the issue.</li>
 </ul></div>
 
