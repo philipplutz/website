@@ -781,7 +781,7 @@ document.addEventListener("DOMContentLoaded", function () {
           } else {                                                // a paper or post: its citation line
             src = t.closest("li");
             var c = src.cloneNode(true);
-            c.querySelectorAll(".pr-tag, .pub-takeaway, a.pub-btn, .pub-multi, br").forEach(function (x) { x.remove(); });
+            c.querySelectorAll(".pr-tag, .pub-takeaway, a.pub-btn, .pub-multi, br, details").forEach(function (x) { x.remove(); });   // citation line only: no summary, buttons or key points
             c.querySelectorAll("[id]").forEach(function (x) { x.removeAttribute("id"); });
             c.querySelectorAll("a[href]").forEach(function (x) { x.href = new URL(x.getAttribute("href"), base).href; });
             var root = (c.children.length && c.children[0].tagName === "P") ? c.children[0] : c;
