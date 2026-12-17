@@ -132,7 +132,7 @@ The project traces contributions at three levels: domestic legislation, particip
 
 Immigration is a central political challenge for European democracies, and public views on it often rest on perceptions more than on facts. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
 
-The agenda combines a review of the field with original surveys in Switzerland and Germany, including a MOSAiCH survey module. Benchmarking approaches separate genuine misperceptions from uninformed guessing, and compare citizens' own views with their perceptions of what others think.
+The research agenda reviews the state of the art and systematises evidence scattered across disciplines, develops novel measurement instruments, collects survey data in different European countries and investigates the sources of misperceptions.
 
 </details>
 
@@ -202,7 +202,7 @@ The project compiled the MITA dataset of migration-related content in preferenti
 
 Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. The dissertation asks how governments striving for democratic legitimacy manage this trade-off between openness and closure.
 
-Combining theories of democratic representation, political economy and party politics, the dissertation studies migration policy-making in Western Europe and in Switzerland: whether radical right parties in government change migration policy, whether governments' tough talk on migration translates into action, how countries balance openness to asylum and to labour migration, and how the Swiss government and citizens dealt with the non-implementation of the initiative on mass immigration.
+Combining theories of democratic representation, political economy and party politics, the dissertation studies migration policy-making across Western Europe, with Switzerland as a case study: whether radical right parties in government change migration policy, whether governments' tough talk on migration translates into action, how countries balance openness to asylum and to labour migration, and how the Swiss government and citizens dealt with the non-implementation of the initiative on mass immigration.
 
 </details>
 
