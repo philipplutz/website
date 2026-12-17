@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", function () {
           return { li: li, y: year(src), k: k };
         }).sort(function (x, y) { return y.y - x.y || x.k - y.k; });
         var box = document.createElement("details"); box.className = "proj-pubs proj-outreach";
-        box.innerHTML = "<summary>Public engagement from the project (" + entries.length + ")</summary>";
+        box.innerHTML = "<summary>Public engagement (" + entries.length + ")</summary>";
         var ul = document.createElement("ul"); entries.forEach(function (e) { ul.appendChild(e.li); }); box.appendChild(ul);
         var more = document.createElement("p"); more.className = "proj-pubs-more";
         more.innerHTML = '<a href="engagement.html">All public engagement, with summaries</a>'; box.appendChild(more);
@@ -220,7 +220,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 sharing: "European migration governance", trade: "Migration in trade agreements" };
   var SHORT = { policy: "Policy-making", opinion: "Public opinion", sharing: "European governance", trade: "Trade agreements" };   // filter button labels, short enough for one row
   var PROJECTS = { nwo: "The Normative Integration Regime (NWO)",
-                   ambizione: "Connecting countries and dividing people (SNSF Ambizione)",
+                   ambizione: "Connecting Countries and Dividing People (SNSF Ambizione)",
                    misperceptions: "Perceptions and Misperceptions about Immigration",
                    mobilities: "Migration Governance through Trade Mobilities (nccr – on the move)",
                    phd: "Inside the Migration State (PhD project)" };
@@ -310,7 +310,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var row = link.closest(".proj-links");
     var box = document.createElement("details");
     box.className = "proj-pubs";
-    box.innerHTML = "<summary>Publications from the project (" + mine.length + ")</summary>";
+    box.innerHTML = "<summary>Publications (" + mine.length + ")</summary>";
     var ul = document.createElement("ul");
     var year = function (i) { var m = i.el.textContent.match(/\((\d{4})[a-z]?\)|\((forthcoming)\)/); return m ? (m[2] ? 9999 : +m[1]) : 0; };
     mine.map(function (i, k) { return { i: i, k: k, y: year(i) }; })
