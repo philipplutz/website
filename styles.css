@@ -471,6 +471,7 @@ body.pub-timeline section.level3 > ul > li::before {
   cursor: pointer;
 }
 .agenda-filter button:hover { border-color: #22508f; }
+.agenda-filter .ag-lead { align-self: center; margin-right: 0.15rem; font-size: 0.85rem; color: var(--bs-secondary-color); }   /* "Filter by research line:" */
 .agenda-filter button.active {
   background: #22508f;
   border-color: #22508f;
@@ -748,6 +749,9 @@ body:not(.quarto-dark) .news-type { color: #22508f; }
 /* Publications: one-line takeaway under each journal article */
 .pub-takeaway { display: block; margin: 0.4rem 0 0.5rem; padding: 0.35rem 0.6rem; border-radius: 4px; background-color: rgba(212, 149, 31, 0.09); font-size: 0.93rem; line-height: 1.45; color: var(--bs-body-color); }   /* one-sentence summary: a light gold block sets it apart (a line would compete with the timeline) */
 .quarto-dark .pub-takeaway { background-color: #46381a; color: #dce3ec; }   /* dark gold: a translucent tint reads grey on navy */
+.pub-takeaway::before { content: "In brief"; content: "In brief" / "In brief: "; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.07em;
+  text-transform: uppercase; color: #8a5a10; margin-right: 0.55rem; }   /* small label, like "Key findings" on Projects, saying what the gold box is */
+.quarto-dark .pub-takeaway::before { color: #e3aa45; }
 
 /* Publications: prize won by an article */
 .pub-award { display: block; width: fit-content; margin: 0.2rem 0 0.1rem; font-size: 0.85rem; font-weight: 500; color: #8a5a00; }
@@ -778,6 +782,17 @@ p.teach-inst { font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 
 /* Navbar profile icons: grey at rest, brand colour on hover or keyboard focus */
 .navbar .nav-link .bi, .navbar .nav-link .ai { transition: color .15s; }
+/* tooltip with the service's name under icon-only navbar links (desktop menu) */
+@media (min-width: 992px) {
+  .navbar .navbar-nav a.nav-link[data-tip] { position: relative; }
+  .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after {
+    content: attr(data-tip); content: attr(data-tip) / "";
+    position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 2000;
+    white-space: nowrap; pointer-events: none; padding: 0.2rem 0.5rem; border-radius: 4px;
+    font-size: 0.75rem; font-weight: 500; line-height: 1.3; color: #fff; background: #22508f;
+    box-shadow: 0 2px 6px rgba(17, 26, 40, 0.2); }
+  .quarto-dark .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after { color: #0f1b2d; background: #8fb6ec; }
+}
 .navbar .navbar-nav a.nav-link[href*="scholar.google"]:is(:hover, :focus-visible) { color: #4285f4; }
 .navbar .navbar-nav a.nav-link[href*="researchgate.net"]:is(:hover, :focus-visible) { color: #00ccbb; }
 .navbar .navbar-nav a.nav-link[href*="orcid.org"]:is(:hover, :focus-visible) { color: #a6ce39; }

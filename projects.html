@@ -750,6 +750,16 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Navbar: icon-only links get a tooltip with the service's name (hover and keyboard focus) */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".navbar .navbar-nav a.nav-link").forEach(function (a) {
+    var vh = a.querySelector(".visually-hidden"), ic = a.querySelector("[role=img][aria-label]");
+    var name = (vh && vh.textContent.trim()) || a.getAttribute("aria-label") || (ic && ic.getAttribute("aria-label"));
+    if (name && !a.textContent.replace(name, "").trim()) a.setAttribute("data-tip", name);
+  });
+});
+</script>
+<script>
 /* Projects page: policy papers, blog posts and public events from each project, read from the engagement page
    (items there carry data-pr), in a box under the project like its publications. */
 document.addEventListener("DOMContentLoaded", function () {
@@ -1100,6 +1110,10 @@ document.addEventListener("DOMContentLoaded", function () {
           if (anchor) o.h.appendChild(anchor);
         });
       }
+      var lead = document.createElement("span");               // visible name of the button group
+      lead.className = "ag-lead"; lead.id = "ag-lead"; lead.textContent = "Filter by research line:";
+      bar.appendChild(lead);
+      bar.setAttribute("role", "group"); bar.setAttribute("aria-labelledby", "ag-lead");
       ["all", "policy", "opinion", "sharing", "trade"].forEach(function (k) {
         var b = document.createElement("button");
         b.type = "button"; b.dataset.ag = k; b.textContent = k === "all" ? "All" : SHORT[k];
