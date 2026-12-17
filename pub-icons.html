@@ -1137,7 +1137,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!link || !btns.length) return;
     var url = link.href, title = window.plEntryTitle ? window.plEntryTitle(li) : document.title;
     var btn = document.createElement("button");
-    btn.type = "button"; btn.className = "pub-btn share-btn"; btn.title = "Share";
+    btn.type = "button"; btn.className = "pub-btn share-btn";   // its "Share" label on hover comes from styles.css
     btn.setAttribute("aria-label", "Share"); btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-share" aria-hidden="true"></i>';
     btns[btns.length - 1].after(document.createTextNode(" "), btn);
