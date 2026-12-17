@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-bc9e1047b5b0f5d6130761cef71eec9b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-6810d3659aa4d46851e3cbc93bb2dedd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1584,7 +1584,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!link || !btns.length) return;
     var url = link.href, title = window.plEntryTitle ? window.plEntryTitle(li) : document.title;
     var btn = document.createElement("button");
-    btn.type = "button"; btn.className = "pub-btn share-btn"; btn.title = "Share";
+    btn.type = "button"; btn.className = "pub-btn share-btn";   // its "Share" label on hover comes from styles.css
     btn.setAttribute("aria-label", "Share"); btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-share" aria-hidden="true"></i>';
     btns[btns.length - 1].after(document.createTextNode(" "), btn);
