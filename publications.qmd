@@ -25,7 +25,7 @@ For the most up-to-date list and citation counts, see my [Google Scholar profile
 ::: {#agenda-filter .agenda-filter}
 :::
 
-<nav class="pub-sections" aria-label="Sections of this page"><a href="#articles">Journal articles</a><a href="#thesis">PhD thesis</a><a href="#books">Books</a><a href="#chapters">Book chapters</a><a href="#work-in-progress">Work in progress</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#articles">Journal articles</a><a href="#thesis">PhD thesis</a><a href="#books">Books</a><a href="#chapters">Book chapters</a><a href="#work-in-progress">Work in progress</a></nav>
 
 ## Peer-reviewed journal articles (31) {#articles}
 

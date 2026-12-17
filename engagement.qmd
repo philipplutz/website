@@ -14,7 +14,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 ::: {#eng-filter .agenda-filter}
 :::
 
-<nav class="pub-sections" aria-label="Sections of this page"><a href="#policy-papers">Policy papers</a><a href="#public-events">Public events</a><a href="#short-articles-blog-posts">Short articles &amp; blog posts</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#policy-papers">Policy papers</a><a href="#public-events">Public events</a><a href="#short-articles-blog-posts">Short articles &amp; blog posts</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a></nav>
 
 ## Policy papers
 

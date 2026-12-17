@@ -965,6 +965,7 @@ body:not(.quarto-dark) span.pub-btn.pub-multi:hover { color: #22508f; background
 /* Publications: links to the sections below the filters; a link whose section a filter hides is hidden too */
 .pub-sections { font-size: 0.85rem; margin: -0.6rem 0 1.4rem; color: var(--bs-tertiary-color, #6b7280); }
 .pub-sections a { text-decoration: none; }
+.pub-sections .ps-lead { margin-right: 0.35rem; color: var(--bs-secondary-color); }   /* "Jump to:" (screen readers hear the nav label instead) */
 .pub-sections a:hover { text-decoration: underline; }
 .pub-sections a:not([hidden]) ~ a:not([hidden])::before { content: "·"; display: inline-block; margin: 0 0.5em; color: var(--bs-tertiary-color, #6b7280); text-decoration: none; }
 
@@ -1040,6 +1041,7 @@ main ul > li::marker { color: #9aa3ae; }
   .pub-sections { display: flex; flex-wrap: wrap; column-gap: 1rem; row-gap: 0.15rem; }
   .pub-sections a { white-space: nowrap; }
   .pub-sections a:not([hidden]) ~ a:not([hidden])::before { content: none; }
+  .pub-sections .ps-lead { margin-right: -0.65rem; }   /* offsets the gap between links: label sits 0.35rem from the first link */
 }
 
 /* Phones and tablets: the name fits on one line beside the small portrait */
