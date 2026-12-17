@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://philipplutz.org/cv.html</loc>
-    <lastmod>2026-12-17T14:19:12.367Z</lastmod>
-  </url>
-  <url>
-    <loc>https://philipplutz.org/teaching.html</loc>
-    <lastmod>2026-12-17T14:19:12.566Z</lastmod>
-  </url>
-  <url>
-    <loc>https://philipplutz.org/news.html</loc>
-    <lastmod>2026-12-17T14:19:12.382Z</lastmod>
+    <loc>https://philipplutz.org/publications.html</loc>
+    <lastmod>2026-12-17T15:11:52.876Z</lastmod>
   </url>
   <url>
     <loc>https://philipplutz.org/index.html</loc>
-    <lastmod>2026-12-17T14:19:12.375Z</lastmod>
+    <lastmod>2026-12-17T15:11:52.865Z</lastmod>
   </url>
   <url>
-    <loc>https://philipplutz.org/publications.html</loc>
-    <lastmod>2026-12-17T14:19:12.383Z</lastmod>
-  </url>
-  <url>
-    <loc>https://philipplutz.org/projects.html</loc>
-    <lastmod>2026-12-17T14:19:12.383Z</lastmod>
-  </url>
-  <url>
-    <loc>https://philipplutz.org/data.html</loc>
-    <lastmod>2026-12-17T14:19:12.367Z</lastmod>
+    <loc>https://philipplutz.org/news.html</loc>
+    <lastmod>2026-12-17T15:11:52.874Z</lastmod>
   </url>
   <url>
     <loc>https://philipplutz.org/engagement.html</loc>
-    <lastmod>2026-12-17T14:19:12.367Z</lastmod>
+    <lastmod>2026-12-17T15:11:52.859Z</lastmod>
+  </url>
+  <url>
+    <loc>https://philipplutz.org/cv.html</loc>
+    <lastmod>2026-12-17T15:11:52.858Z</lastmod>
+  </url>
+  <url>
+    <loc>https://philipplutz.org/projects.html</loc>
+    <lastmod>2026-12-17T15:11:52.875Z</lastmod>
+  </url>
+  <url>
+    <loc>https://philipplutz.org/teaching.html</loc>
+    <lastmod>2026-12-17T15:11:53.086Z</lastmod>
+  </url>
+  <url>
+    <loc>https://philipplutz.org/data.html</loc>
+    <lastmod>2026-12-17T15:11:52.859Z</lastmod>
   </url>
 </urlset>
