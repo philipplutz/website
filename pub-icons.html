@@ -13,6 +13,20 @@ document.addEventListener("DOMContentLoaded", function () {
     var name = (vh && vh.textContent.trim()) || a.getAttribute("aria-label") || (ic && ic.getAttribute("aria-label"));
     if (name && !a.textContent.replace(name, "").trim()) a.setAttribute("data-tip", name);
   });
+  /* search and dark-mode switch: the styled tooltip replaces the browser's delayed title tooltip */
+  var tg = document.querySelector(".navbar .quarto-color-scheme-toggle");
+  if (tg) tg.removeAttribute("title");                      // keeps its aria-label
+  var qs = document.getElementById("quarto-search");
+  if (qs) {
+    qs.removeAttribute("title"); qs.setAttribute("data-tip", "Search");
+    var untitle = function () {                             // the search button is added later by Quarto
+      qs.querySelectorAll("[title]").forEach(function (el) {
+        if (!el.getAttribute("aria-label")) el.setAttribute("aria-label", el.getAttribute("title"));
+        el.removeAttribute("title");
+      });
+    };
+    untitle(); new MutationObserver(untitle).observe(qs, { childList: true, subtree: true });
+  }
 });
 </script>
 <script>
