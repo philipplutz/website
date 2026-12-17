@@ -515,12 +515,10 @@ body.home .navbar-brand::before { content: ""; position: absolute; left: 0; top:
 
 /* Line drawing of Amsterdam canal houses, a lake and the Swiss Alps, above the footer on every page */
 footer.footer { position: relative; margin-top: calc(clamp(70px, 9vw, 135px) + 1.5rem); }
-/* Wider screens: the footer text uses the room of the empty centre column (one line), and the footer leaves
-   space below for the Back to top button, which would otherwise cover "Get in touch." at the bottom of a page */
-@media (min-width: 576px) {
-  .nav-footer .nav-footer-left { flex: 2 1 0px; }
-  footer.footer { padding-bottom: 3.5rem; }
-}
+/* Footer: the centre column is empty; Quarto moves it to a row of its own on phones and tablets, which left a blank
+   strip below the footer. Hidden, so the footer text gets its room (one line on wider screens). */
+.nav-footer .nav-footer-center { display: none; }
+@media (min-width: 576px) { .nav-footer .nav-footer-left { flex: 2 1 0px; } }
 footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%;
   height: clamp(70px, 9vw, 135px); pointer-events: none; opacity: 0.6;
   background: url("skyline.svg") center bottom / auto 100% no-repeat; }

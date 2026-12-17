@@ -6,6 +6,24 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Back to top: once the footer scrolls into view, the button rides just above it, so it never covers "Get in touch."
+   Without this script the button keeps its corner. */
+document.addEventListener("DOMContentLoaded", function () {
+  var btn = document.getElementById("quarto-back-to-top"), foot = document.querySelector("footer.footer");
+  if (!btn || !foot) return;
+  var queued = false;
+  function place() {
+    queued = false;
+    var lift = Math.max(0, window.innerHeight - foot.getBoundingClientRect().top);
+    btn.style.bottom = lift > 0 ? "calc(" + Math.round(lift) + "px + 0.75rem)" : "";
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(place); } }
+  window.addEventListener("scroll", queue, { passive: true });
+  window.addEventListener("resize", queue);
+  place();
+});
+</script>
+<script>
 /* Navbar: icon-only links get a tooltip with the service's name (hover and keyboard focus) */
 document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll(".navbar .navbar-nav a.nav-link").forEach(function (a) {
