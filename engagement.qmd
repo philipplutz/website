@@ -220,13 +220,13 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 - **Lutz, P.**, & Manser-Egli, S. (2019) [*Schengen-Dublin als öffentliches Gut eines integrierten Europas*](https://nccr-onthemove.ch/blog/schengen-dublin-als-offentliches-gut-eines-integrierten-europas/){lang="de" hreflang="de"}. *nccr – on the move blog*, 17 May. [In German]  
 <span class="pub-takeaway">Schengen and Dublin are public goods of an integrated Europe: rejecting the EU weapons directive while staying in both would amount to free-riding by Switzerland.</span>
 - Pleger, L., **Lutz, P.**, & Sager, F. (2018) [*Wie über Raumplanungsinstrumente kommuniziert wird, kann deren Akzeptanz beeinflussen*](https://www.defacto.expert/2018/07/13/wie-ueber-raumplanungsinstrumente-kommuniziert-wird-kann-deren-akzeptanz-beeinflussen/){lang="de" hreflang="de"}. *DeFacto*, 13 July. [In German]  
-<span class="pub-takeaway">Framing shapes support for incentive-based spatial planning: in a Swiss survey experiment, goal frames worked better than tool frames, and landowners responded to different frames than the general public.</span>
+<span class="pub-takeaway">Framing shapes support for incentive-based spatial planning: goal frames worked better than tool frames, and landowners responded to different frames than the general public.</span>
 [Research article (Land Use Policy)](publications.html#pub-spatial-planning){.pub-btn}
 - **Lutz, P.** (2017) [*Warum Heimat nach Gestaltung statt Konservierung verlangt*](https://www.philosophie.ch/2017-06-28-lutz){lang="de" hreflang="de"}. *philosophie.ch*, 28 June. [In German]  
 <span class="pub-takeaway">*Heimat* cannot be preserved or defended through nostalgia; in a migration society, it needs to be shaped anew through dialogue and inclusive democratic participation.</span>
 [Reprint (INFO-BWSO 2/2026)](https://www.bwso.ch/wp-content/uploads/2026/07/BWSO-Info_2-2026-Homepage.pdf#page=4){.pub-btn hreflang="de"}
 - **Lutz, P.** (2017) [*Wie aus Migranten Muslime wurden*](https://www.haus-der-religionen.ch/file/repository/SAGW_Bulletin_2_17_web_Einzelseiten.pdf#page=39){lang="de" hreflang="de"}. *Bulletin der Schweizerischen Akademie der Geistes- und Sozialwissenschaften*, 2/2017. [In German]  
-<span class="pub-takeaway">Swiss public debate has turned immigrants once seen as Yugoslavs or foreign workers into “Muslims”, an image that ignores how diverse Muslims are and how few define themselves mainly by religion.</span>
+<span class="pub-takeaway">Swiss public debate has turned immigrants once seen as Yugoslavs or foreign workers into “Muslims”, ignoring how diverse Muslims are and how few define themselves mainly by religion.</span>
 
 </details>
 
