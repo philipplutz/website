@@ -782,16 +782,25 @@ p.teach-inst { font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
 
 /* Navbar profile icons: grey at rest, brand colour on hover or keyboard focus */
 .navbar .nav-link .bi, .navbar .nav-link .ai { transition: color .15s; }
-/* tooltip with the service's name under icon-only navbar links (desktop menu) */
+/* tooltip naming each icon-only control in the navbar: links, dark-mode switch, search (desktop menu) */
 @media (min-width: 992px) {
-  .navbar .navbar-nav a.nav-link[data-tip] { position: relative; }
-  .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after {
-    content: attr(data-tip); content: attr(data-tip) / "";
+  .navbar .navbar-nav a.nav-link[data-tip], .navbar #quarto-search[data-tip], .navbar .quarto-color-scheme-toggle { position: relative; }
+  .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after,
+  .navbar #quarto-search[data-tip]:is(:hover, :has(:focus-visible))::after { content: attr(data-tip); content: attr(data-tip) / ""; }
+  .navbar .quarto-color-scheme-toggle:is(:hover, :focus-visible)::after { content: "Dark mode"; content: "Dark mode" / ""; }
+  .quarto-dark .navbar .quarto-color-scheme-toggle:is(:hover, :focus-visible)::after { content: "Light mode"; content: "Light mode" / ""; }
+  .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after,
+  .navbar #quarto-search[data-tip]:is(:hover, :has(:focus-visible))::after,
+  .navbar .quarto-color-scheme-toggle:is(:hover, :focus-visible)::after {
     position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 2000;
     white-space: nowrap; pointer-events: none; padding: 0.2rem 0.5rem; border-radius: 4px;
     font-size: 0.75rem; font-weight: 500; line-height: 1.3; color: #fff; background: #22508f;
     box-shadow: 0 2px 6px rgba(17, 26, 40, 0.2); }
-  .quarto-dark .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after { color: #0f1b2d; background: #8fb6ec; }
+  .navbar .quarto-color-scheme-toggle:is(:hover, :focus-visible)::after { top: calc(100% + 15px); }   /* same height as the link labels */
+  .navbar #quarto-search[data-tip]:is(:hover, :has(:focus-visible))::after { top: calc(100% + 14px); }
+  .quarto-dark .navbar .navbar-nav a.nav-link[data-tip]:is(:hover, :focus-visible)::after,
+  .quarto-dark .navbar #quarto-search[data-tip]:is(:hover, :has(:focus-visible))::after,
+  .quarto-dark .navbar .quarto-color-scheme-toggle:is(:hover, :focus-visible)::after { color: #0f1b2d; background: #8fb6ec; }
 }
 .navbar .navbar-nav a.nav-link[href*="scholar.google"]:is(:hover, :focus-visible) { color: #4285f4; }
 .navbar .navbar-nav a.nav-link[href*="researchgate.net"]:is(:hover, :focus-visible) { color: #00ccbb; }
