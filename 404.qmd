@@ -1,0 +1,7 @@
+---
+title: "Page not found"
+description: "This page does not exist on philipplutz.org."
+search: false
+---
+
+The page you were looking for does not exist or has moved. Use the search in the top bar, or start again from the [homepage](/). The [publications page](/publications.html) lists all publications.

@@ -33,7 +33,6 @@ website:
   page-footer:
     left: "© 2026 Philipp Lutz. Built with [Quarto](https://quarto.org)."
     right: "[Get in touch.](mailto:p.lutz@vu.nl)"
-  google-analytics: "G-SWWYN9EBW3"
   navbar:
     pinned: true  
     left:
@@ -91,3 +90,5 @@ format:
           <link rel="alternate" type="application/rss+xml" title="Philipp Lutz: News" href="/news.xml">
           <link rel="icon" href="/favicon.svg" type="image/svg+xml">
           <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+          <!-- Visitor statistics: GoatCounter, without cookies (dashboard: philipplutz.goatcounter.com) -->
+          <script data-goatcounter="https://philipplutz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
