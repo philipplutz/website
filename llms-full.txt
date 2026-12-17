@@ -370,7 +370,7 @@ Key findings
 
 Migration bias. The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
 
-Full abstract
+Project description
 
 Beyond formal rights and obligations, debates on immigration revolve around unwritten rules about how immigrants should behave. Research has shown that normative expectations vary by gender, age and social status, yet systematic evidence on expectations towards immigrants is scarce. The project develops the concept of a normative integration regime, the system of informal behavioural expectations that structures integration, and distinguishes four components: personal normative beliefs, perceived social norms, evaluations of concrete behaviour and preferences for enforcement.
 
@@ -384,7 +384,7 @@ Team & collaborators: Guido Priem, Stefan Manser-Egli
 
 [Publications](https://philipplutz.org/publications.html#project=nwo)
 
-### Connecting countries and dividing people: The politics of burden-sharing in European migration governance
+### Connecting Countries and Dividing People: The Politics of Burden-Sharing in European Migration Governance
 
 European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.
 
@@ -394,17 +394,15 @@ Collective action. Refugee protection is a collective action problem in which st
 Dublin system. Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.
 Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.
 
-Full abstract
-
-Migration is both the most visible consequence of globalisation and the main factor behind the political backlash against a more interconnected world. European countries experience a growing number of immigrants, which is leading to a mounting political crisis in the absence of adequate governance responses. The conjuncture of open borders within Europe and exposure to external immigration requires collective efforts to effectively govern migration through burden-sharing. This project seeks to understand how the contrasting pressures stemming from this functional interdependence and domestic political contestation shape the politics of burden-sharing in refugee protection and in migration control: When and how do European countries contribute to European burden-sharing in migration governance? What interests and ideas drive burden-sharing politics in European democracies?
-
-To address these questions, I develop an innovative conceptual and theoretical framework of burden-sharing politics that combines an international relations perspective on functional interdependence and international norms with a comparative politics perspective on identitarian politics and domestic politicisation. I propose the concept of multi-level burden-sharing where European countries contribute to collective migration governance across three levels of policy-making – through their domestic legislation, through their participation in the common European migration policy and through their cooperation with third countries. I seek to explain states’ burden-sharing behaviour by combining an interest-based perspective of exposure to international migration and an idea-based perspective of values and identities mobilised in response to immigration. I focus on two key policy areas of migration governance that differ in terms of how they incorporate interests and ideas: refugee protection and migration control.
-
-The research design combines a quantitative-comparative analysis of policy outcomes (Work Package 1) with comparative case studies to examine domestic policy processes (Work Package 2). WP 1 builds a comprehensive burden-sharing index that covers 31 European countries between 1990 and 2020 to identify the explanatory factors behind states’ contributions to European burden-sharing. WP2 investigates domestic preference formation and the political conflict surrounding burden-sharing in three countries with different migration contexts (Germany, Italy, Hungary). I do so by conducting survey experiments among citizens and analysing national parliamentary debates. The combination of macro- and micro-level evidence allows me to draw conclusions about the nature and determinants of burden-sharing politics, as well as the prospects and the limitations of European migration governance. In sum, the project develops an ambitious research agenda meant to break new conceptual and empirical ground in the study of European migration governance. Its integrative theoretical framework and innovative empirical measurements shed light on the fundamental challenge of migration policy-making in our time of contested globalisation. The findings will reveal the underlying drivers and resulting outcomes of burden-sharing politics and thereby help scholars and policy-makers to better understand and address the contemporary crisis in migration governance.
-
 The Dublin Explorer
 Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
 [Open the app](https://philipplutz.shinyapps.io/dublin_app/)
+
+Project description
+
+Growing immigration has led to a mounting political crisis in Europe, as adequate governance responses are missing. Open borders within Europe and exposure to external immigration require collective efforts, while contributions to them are contested in domestic politics. The project asks how these two pressures, functional interdependence and domestic contestation, shape when and how European countries contribute to responsibility-sharing in refugee protection and migration control, and which interests and ideas drive their choices.
+
+The project traces contributions at three levels: domestic legislation, participation in the common European migration policy and cooperation with third countries. Explanations combine an interest-based perspective on exposure to migration with an idea-based perspective on the values and identities mobilised in response to it. The project builds a responsibility-sharing index covering 31 European countries from 1990 to 2020. Survey experiments in six European countries and analyses of national parliamentary debates examine how citizens and parties form preferences on responsibility-sharing.
 
 Funding: Swiss National Science Foundation, Ambizione grant (2023–2027)
 
@@ -422,6 +420,8 @@ How do citizens make sense of the economic transformations of our time? With a s
 
 Funding: nccr – on the move, collaborative project grant (since 2024); Organisation for Economic Co-operation and Development (OECD)
 
+Role: Co-principal investigator
+
 Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
 
 ### Perceptions and Misperceptions about Immigration
@@ -434,15 +434,19 @@ Motivated reasoning. Misperceptions about immigration lean negative: driven by g
 Guessing. Much of what looks like misperception is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.
 Perceived divides. Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is on the issue.
 
-Full abstract
-
-Issues of immigration are central political challenges for European democracies, with public views often shaped by perceptions rather than reality. Consequently, they tend to fall victim to misperceptions, ranging from innumeracy (i.e., the overestimation of the immigrant share in one’s country) to highly complex conspiracy theories. Both perceptions and misperceptions have been identified as crucial puzzle pieces in explaining policy preferences and political behaviour. In particular, they may foster polarisation and undermine the public’s ability to engage in deliberative decision-making. Still, only in recent years have scholars begun to pay attention to these phenomena, and many major questions regarding their nature and drivers remain insufficiently answered so far. This research agenda seeks to advance our understanding of (mis-)perceptions on a conceptual, theoretical and empirical level. How accurate are public perceptions about immigration? How can we measure them and what methodological pitfalls should be avoided? Are those who hold misperceptions really misinformed or only uninformed? What are the motivations and drivers of particular issue-specific perceptions? What consequences do perceptions have for political preferences and behaviour? To what extent can misperceptions be corrected?
-
 The Bias Explorer
 Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
 [Open the self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
+Project description
+
+Immigration is a central political challenge for European democracies, and public views on it often rest on perceptions more than on facts. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
+
+The agenda combines a review of the field with original surveys in Switzerland and Germany, including a MOSAiCH survey module. Benchmarking approaches separate genuine misperceptions from uninformed guessing, and compare citizens' own views with their perceptions of what others think.
+
 Funding: nccr – on the move, collaborative project grant “Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration Preferences” (2021); FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module (2023)
+
+Role: Lead researcher
 
 Team & collaborators: Marco Bitschnau, Serena Does
 
@@ -460,9 +464,11 @@ Selective liberalisation. With multilateral cooperation limping, states turn to 
 Trade logic. Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
 Business migration. Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.
 
-Full abstract
+Project description
 
-International trade and migration are two important facets of an increasingly interconnected world, yet the links between trade and migration policies remain little researched. States have progressively used trade agreements to govern different aspects of international migration, such as facilitating international mobility, strengthening migration control, or protecting migrant rights. Firstly, we study the drivers and configuration of migration provisions in trade agreements worldwide. For this purpose, we compile a comprehensive database of migration-related content in preferential trade agreements since 1960. Secondly, our project assesses how migration provisions in trade agreements are implemented in national immigration regimes and how they create privileges or disadvantages for different migrants and people on the move through case studies. We focus on four developed economies, two of which belong to a regional economic community and two in the same region which do not: Germany (EU), Switzerland, Singapore (ASEAN), and Japan.
+International trade and migration are two important facets of an interconnected world, yet the links between trade and migration policies remain little researched. States increasingly use trade agreements to govern migration: to facilitate mobility, strengthen migration control or protect migrant rights. The project asks what drives the inclusion and design of migration provisions in trade agreements, and how these provisions shape national immigration regimes.
+
+The project compiled the MITA dataset of migration-related content in preferential trade agreements worldwide, now covering 1960 to 2024. Analyses of the dataset explain the drivers and design of mobility and control provisions. Case studies of Germany (EU), Switzerland, Singapore (ASEAN) and Japan examine how the provisions are implemented in national immigration regimes and how they create privileges or disadvantages for different groups of migrants.
 
 Funding: Swiss National Science Foundation, nccr – on the move (2019–2022)
 
@@ -484,9 +490,11 @@ Liberal paradox. Governments follow economic needs in admission policy, where th
 Party influence. Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.
 Responsiveness. When Swiss voters backed a popular initiative to curb EU immigration that clashed with the free movement agreement, politicians eventually put the agreement first and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.
 
-Full abstract
+Project description
 
-Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. This research agenda tackles the dilemma for national governments striving for democratic legitimacy between competing policy imperatives of openness and closure. Thereby, I combine theoretical approaches of democratic representation, political economy and party politics to study policy trade-offs on immigration and to contribute to a better understanding of migration policy-making in the context of contested globalisation.
+Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. The dissertation asks how governments striving for democratic legitimacy manage this trade-off between openness and closure.
+
+Combining theories of democratic representation, political economy and party politics, the dissertation studies migration policy-making in Western Europe and in Switzerland: whether radical right parties in government change migration policy, whether governments' tough talk on migration translates into action, how countries balance openness to asylum and to labour migration, and how the Swiss government and citizens dealt with the non-implementation of the initiative on mass immigration.
 
 Funding: FORS Swiss Centre of Expertise in the Social Sciences, MOSAiCH survey module with Klaus Armingeon (2017)
 
