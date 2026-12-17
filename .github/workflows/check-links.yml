@@ -1,0 +1,51 @@
+name: Check links
+
+# Monthly check of every outside link on the published site (and in the media and policy mentions).
+# Broken links are listed in a new issue in this repository; nothing on the site is changed.
+on:
+  workflow_dispatch:          # "Run workflow" button under Actions, for a check at any time
+  schedule:
+    - cron: "17 5 2 * *"      # 05:17 UTC on the 2nd of each month, the day after the monthly rebuild
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the published site (gh-pages)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+
+      # Accepts 403 and 429: many publishers and news sites refuse automated checks without the page being gone.
+      # Skips sites that block all automated checks (LinkedIn, ResearchGate, Google Scholar).
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --exclude-path site_libs
+            --exclude 'linkedin\.com'
+            --exclude 'researchgate\.net'
+            --exclude 'scholar\.google\.'
+            --accept '200..=299, 403, 429'
+            --max-retries 3
+            --retry-wait-time 10
+            --timeout 30
+            --max-concurrency 8
+            --user-agent 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+            './**/*.html'
+            'mentions.yml'
+
+      - name: Open an issue listing the broken links
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v6
+        with:
+          title: Broken links on philipplutz.org
+          content-filepath: ./lychee/out.md
