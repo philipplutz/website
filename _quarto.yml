@@ -31,7 +31,7 @@ website:
   site-url: https://philipplutz.org
   back-to-top-navigation: true   # "Back to top" button on long pages
   page-footer:
-    left: "© 2026 Philipp Lutz. Built with [Quarto](https://quarto.org)."
+    left: "© 2026 Philipp Lutz. Built with [Quarto](https://quarto.org). This cookie-free site counts visits anonymously."
     right: "[Get in touch.](mailto:p.lutz@vu.nl)"
   navbar:
     pinned: true  
