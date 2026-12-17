@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -741,6 +741,24 @@ window.plAfterLoad = function (fn) {
   var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
   if (document.readyState === "complete") run(); else window.addEventListener("load", run);
 };
+</script>
+<script>
+/* Back to top: once the footer scrolls into view, the button rides just above it, so it never covers "Get in touch."
+   Without this script the button keeps its corner. */
+document.addEventListener("DOMContentLoaded", function () {
+  var btn = document.getElementById("quarto-back-to-top"), foot = document.querySelector("footer.footer");
+  if (!btn || !foot) return;
+  var queued = false;
+  function place() {
+    queued = false;
+    var lift = Math.max(0, window.innerHeight - foot.getBoundingClientRect().top);
+    btn.style.bottom = lift > 0 ? "calc(" + Math.round(lift) + "px + 0.75rem)" : "";
+  }
+  function queue() { if (!queued) { queued = true; requestAnimationFrame(place); } }
+  window.addEventListener("scroll", queue, { passive: true });
+  window.addEventListener("resize", queue);
+  place();
+});
 </script>
 <script>
 /* Navbar: icon-only links get a tooltip with the service's name (hover and keyboard focus) */
