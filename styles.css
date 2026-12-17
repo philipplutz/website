@@ -1032,6 +1032,8 @@ main ul > li::marker { color: #9aa3ae; }
 /* Link rows (landing page, projects, policy uptake): an icon stays with its link and a link never breaks inside;
    rows wrap between items */
 .agenda-links .al, .rc-policy a { white-space: nowrap; }
+/* narrow phones: a policy-uptake link may wrap inside, so a long one cannot widen the page */
+@media (max-width: 400px) { .rc-policy a { white-space: normal; } }
 
 /* Phones: section links wrap as whole items, separated by space instead of dots */
 @media (max-width: 575.98px) {
