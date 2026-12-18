@@ -131,14 +131,27 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 ## Texte auf Deutsch {.home-section}
 
+### Bücher und Buchkapitel
+
+- **Lutz, P.** (2026) [*Warum das Migrationsland Schweiz eine (neue) Erzählung braucht*](../publications/narrative.pdf). In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth & P. Zwicky (Hrsg.), *Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*. Zürich: edition 8, S. 39–50.
+- **Lutz, P.** (Hrsg.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621). Zürich: NZZ Libro.
+- Sager, F., Künzler, J. & **Lutz, P.** (2017) [*Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation*](../publications/sager_et_al2017.pdf). In F. Sager, T. Widmer & A. Balthasar (Hrsg.), *Evaluation im politischen System der Schweiz: Entwicklung, Bedeutung und Wechselwirkungen*. Zürich: NZZ Libro.
+- Schlegel, S., **Lutz, P.** & Kaufmann, D. (2016) [*Migration mit einer Gebühr schrittweise liberalisieren*](../publications/Migrationsland2016.pdf). In *Migrationsland Schweiz*. Zürich: Hier und Jetzt.
+
 ### Policy-Papiere
 
-- Bachelet, M. & **Lutz, P.** (August 2025) [*Spaltung in der EU-Migrationspolitik: Verantwortungsteilung umsetzen*](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf). Policy Brief «kurz und bündig» 26. Neuchâtel: nccr – on the move.
-- Herrmann, M., Zogg, P., & **Lutz, P.** (Februar 2025) [*Analyse des Algorithmus und seiner Nutzung zur Verteilung der Asylsuchenden auf die Kantone*](https://www.parlament.ch/centers/documents/_layouts/15/DocIdRedir.aspx?ID=DOCID-1-12618). Bericht zuhanden der Parlamentarischen Verwaltungskontrolle. Ostermundigen: PrivatePublicConsulting.
-- **Lutz, P.**, Solenthaler, N., & Sutter, N. (Oktober 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://foraus.ch/publication/die-zirkulaer-bewilligung-das-brachliegende-potenzial-der-drittstaatenmigration/). foraus-Policy-Brief. Zürich.
-- Brantschen, S., Faoro, N., **Lutz, P.**, Portmann, L., & Wäspi, F. (Februar 2019) [*Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Swiss-Refugee-Partnership.pdf). foraus-Diskussionspapier Nr. 38. Zürich/Genf.
-- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (November 2016) [*Gefangen im Dublin-Dilemma: Wie kann die europäische Asylpolitik reformiert werden?*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Diskussionspapier-Dublin.pdf) foraus-Diskussionspapier Nr. 32. Zürich/Genf. Dazu der Gastkommentar [«Ausweg aus dem Dublin-Dilemma»](../publications/nzz_oped_dublin.pdf) in der NZZ.
-- Kaufmann, D. & **Lutz, P.** (Februar 2015) [*Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge*](https://foraus.ch/wp-content/uploads/2026/05/foraus-Gefangen-Im-Nullsummenspiel.pdf). foraus-Diskussionspapier Nr. 23. Zürich/Genf.
+- Bachelet, M. & **Lutz, P.** (August 2025) [*Spaltung in der EU-Migrationspolitik: Verantwortungsteilung umsetzen*](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf). Policy Brief «kurz und bündig» 26. Neuchâtel: nccr – on the move.  
+<span class="pub-takeaway">Die Verantwortungsteilung in Europa braucht verbindliche, transparente und durchsetzbare Fairnessregeln, verbunden mit Flexibilität: Die Staaten sollen auf unterschiedliche Weise beitragen können, etwa finanziell oder operativ.</span>
+- Herrmann, M., Zogg, P., & **Lutz, P.** (Februar 2025) [*Analyse des Algorithmus und seiner Nutzung zur Verteilung der Asylsuchenden auf die Kantone*](https://www.parlament.ch/centers/documents/_layouts/15/DocIdRedir.aspx?ID=DOCID-1-12618). Bericht zuhanden der Parlamentarischen Verwaltungskontrolle. Ostermundigen: PrivatePublicConsulting.  
+<span class="pub-takeaway">Eine Analyse des Algorithmus, mit dem das Staatssekretariat für Migration Asylsuchende den Kantonen zuteilt: Er deckt die meisten gesetzlichen Kriterien ab, doch die Zuteilungen verfehlen oft seine Zielwerte und beruhen auf manuellen Korrekturen.</span>
+- **Lutz, P.**, Solenthaler, N., & Sutter, N. (Oktober 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://foraus.ch/publication/die-zirkulaer-bewilligung-das-brachliegende-potenzial-der-drittstaatenmigration/). foraus-Policy-Brief. Zürich.  
+<span class="pub-takeaway">Eine Zirkulär-Bewilligung mit flexiblerem Aufenthaltsstatus für Drittstaatsangehörige würde es der Schweiz, den Migrantinnen und Migranten und den Herkunftsländern ermöglichen, das Entwicklungspotenzial zirkulärer Migration zu nutzen.</span>
+- Brantschen, S., Faoro, N., **Lutz, P.**, Portmann, L., & Wäspi, F. (Februar 2019) [*Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Swiss-Refugee-Partnership.pdf). foraus-Diskussionspapier Nr. 38. Zürich/Genf.  
+<span class="pub-takeaway">Ein Vorschlag für ein neues Zulassungsmodell, in dem Privatpersonen und Zivilgesellschaft aus eigener Initiative zum Flüchtlingsschutz beitragen und so die Schweizer Resettlement-Politik institutionalisierter und flexibler machen.</span>
+- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (November 2016) [*Gefangen im Dublin-Dilemma: Wie kann die europäische Asylpolitik reformiert werden?*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Diskussionspapier-Dublin.pdf) foraus-Diskussionspapier Nr. 32. Zürich/Genf. Dazu der Gastkommentar [«Ausweg aus dem Dublin-Dilemma»](../publications/nzz_oped_dublin.pdf) in der NZZ.  
+<span class="pub-takeaway">Das Dublin-System verleitet Staaten an den Aussengrenzen und Asylsuchende dazu, es zu umgehen; das Papier schlägt vor, Registrierung und Asylverfahren zu trennen, die Präferenzen der Asylsuchenden zu berücksichtigen und einen Verteilschlüssel mit Kompensation einzuführen.</span>
+- Kaufmann, D. & **Lutz, P.** (Februar 2015) [*Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge*](https://foraus.ch/wp-content/uploads/2026/05/foraus-Gefangen-Im-Nullsummenspiel.pdf). foraus-Diskussionspapier Nr. 23. Zürich/Genf.  
+<span class="pub-takeaway">Eine Analyse von vier Wegen zur Umsetzung der Masseneinwanderungsinitiative: Kontingente und Inländervorrang erhöhen die Kosten für Unternehmen, Migrantinnen und Migranten sowie den Staat, weshalb der Gesetzgeber zwischen den widersprüchlichen Zielen der Initiative wählen muss.</span>
 
 ### Artikel und Blogbeiträge
 
@@ -156,13 +169,6 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 - Pleger, L., **Lutz, P.**, & Sager, F. (2018) [*Wie über Raumplanungsinstrumente kommuniziert wird, kann deren Akzeptanz beeinflussen*](https://www.defacto.expert/2018/07/13/wie-ueber-raumplanungsinstrumente-kommuniziert-wird-kann-deren-akzeptanz-beeinflussen/). *DeFacto*, 13. Juli.
 - **Lutz, P.** (2017) [*Warum Heimat nach Gestaltung statt Konservierung verlangt*](https://www.philosophie.ch/2017-06-28-lutz). *philosophie.ch*, 28. Juni.
 - **Lutz, P.** (2017) [*Wie aus Migranten Muslime wurden*](https://www.haus-der-religionen.ch/file/repository/SAGW_Bulletin_2_17_web_Einzelseiten.pdf#page=39). *Bulletin der Schweizerischen Akademie der Geistes- und Sozialwissenschaften*, 2/2017.
-
-### Bücher und Buchkapitel
-
-- **Lutz, P.** (2026) [*Warum das Migrationsland Schweiz eine (neue) Erzählung braucht*](../publications/narrative.pdf). In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth & P. Zwicky (Hrsg.), *Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*. Zürich: edition 8, S. 39–50.
-- **Lutz, P.** (Hrsg.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621). Zürich: NZZ Libro.
-- Sager, F., Künzler, J. & **Lutz, P.** (2017) [*Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation*](../publications/sager_et_al2017.pdf). In F. Sager, T. Widmer & A. Balthasar (Hrsg.), *Evaluation im politischen System der Schweiz: Entwicklung, Bedeutung und Wechselwirkungen*. Zürich: NZZ Libro.
-- Schlegel, S., **Lutz, P.** & Kaufmann, D. (2016) [*Migration mit einer Gebühr schrittweise liberalisieren*](../publications/Migrationsland2016.pdf). In *Migrationsland Schweiz*. Zürich: Hier und Jetzt.
 
 :::
 
