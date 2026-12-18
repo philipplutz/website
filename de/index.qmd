@@ -1,1 +1,192 @@
+---
+title: ""
+pagetitle: "Philipp Lutz – Politikwissenschaft, Migration und europäische Integration"
+description: "Philipp Lutz, Politikwissenschaftler an der Universität Genf und der Vrije Universiteit Amsterdam, erforscht die Politik der Einwanderung in den liberalen Demokratien Europas."
+lang: de
+body-classes: "home de-page"
+anchor-sections: false
+---
+
+
+
+::: {.column-page}
+::: {.grid .home-grid}
+
+::: {.g-col-12 .g-col-lg-8}
+
+<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="../prof_pic_web.webp" alt="Porträt von Philipp Lutz" width="88" height="88">Philipp Lutz</div>
+
+<p class="home-lead">Willkommen! Ich bin Politikwissenschaftler und arbeite in der Schweiz und in den Niederlanden, an der <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">Universität Genf</a> (SNF-Ambizione-Fellow) und an der <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
+
+<p class="home-quick"><a href="mailto:p.lutz@vu.nl"><i class="bi bi-envelope" aria-hidden="true"></i>E-Mail</a><a href="../cv.html"><i class="bi bi-file-earmark-person" aria-hidden="true"></i>CV</a><a href="https://scholar.google.com/citations?user=Ml32muAAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></p>
+
+Liberale Demokratien stehen zwischen wirtschaftlichem Druck zur Öffnung und politischen Forderungen nach Schliessung. Ich untersuche, wie sie dieses liberale Paradox in der Migrationspolitik bewältigen: was migrationspolitische Entscheidungen prägt, wie Bürgerinnen und Bürger ihre Wahrnehmungen und Einstellungen zu Einwanderung und europäischer Integration bilden und wie Staaten Migration auf europäischer und internationaler Ebene gemeinsam steuern. Meine Arbeit verbindet eigene Datensätze, vergleichende Analysen und Umfrageexperimente.
+
+Für Medienanfragen, Vorträge oder Beratung schreiben Sie mir gerne eine [E-Mail](mailto:p.lutz@vu.nl). Interviews gebe ich auf Deutsch, Französisch und Englisch. Eine [Kurzbiografie und ein Porträtfoto](../cv.qmd#bio) (auf Englisch) stehen für Programme und Artikel bereit.
+
+## Ausgewählte Forschung {.home-section}
+
+Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebnisse auf Deutsch zusammen.
+
+::: {.agenda-row}
+<a class="agenda-tile" href="../publications.html#agenda=policy" tabindex="-1" aria-hidden="true"><img src="../figures/tile_policy.svg" alt="" loading="lazy" width="120" height="120"></a>
+
+::: {.agenda-body}
+### Migrationspolitik
+
+<p class="agenda-q">Wie bringen liberale Demokratien Offenheit und Schliessung in Einklang?</p>
+
+- Bartl, W. & **Lutz, P.** (2025) Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe. *Governance*, 38(4): e70072.
+<span class="pub-takeaway">Die meisten europäischen Länder verteilen Asylsuchende über verbindliche Zuweisungen, kombiniert mit Anreizen und lokalem Ermessen; Länder mit vielen früheren Ankünften und starker lokaler Autonomie verteilen restriktiver.</span>
+[Artikel](https://doi.org/10.1111/gove.70072){.pub-btn}
+
+- Armingeon, K. & **Lutz, P.** (2023) Citizens' response to a non-responsive government: The case of the Swiss initiative on mass immigration. *Comparative European Politics*, 21(2): 133–151.
+<span class="pub-takeaway">Bürgerinnen und Bürger reagierten auf die gescheiterte Umsetzung der Masseneinwanderungsinitiative, indem sie diese entlang parteipolitischer Linien rationalisierten; ihre Präferenzen zur Einwanderung blieben unverändert.</span>
+[Artikel](https://doi.org/10.1057/s41295-022-00306-4){.pub-btn}
+
+:::
+:::
+
+::: {.agenda-sep}
+:::
+
+::: {.agenda-row}
+<a class="agenda-tile" href="../publications.html#agenda=opinion" tabindex="-1" aria-hidden="true"><img src="../figures/tile_opinion.webp" alt="" loading="lazy" width="120" height="120"></a>
+
+::: {.agenda-body}
+### Öffentliche Meinung und Wahrnehmungen
+
+<p class="agenda-q">Was prägt Einstellungen und Wahrnehmungen zur Einwanderung?</p>
+
+- **Lutz, P.** & Bitschnau, M. (2026) Beyond innumeracy: Measuring public misperceptions about immigration. *Political Science Research and Methods*, 14(4): 1326–1343.
+<span class="pub-takeaway">Vieles, was nach Fehlwahrnehmungen der Bevölkerung über Einwanderung aussieht, ist uninformiertes Raten; echte Fehlwahrnehmungen finden sich vor allem bei Gegnerinnen und Gegnern der Einwanderung.</span>
+[Artikel](https://doi.org/10.1017/psrm.2025.10055){.pub-btn} · [Kurzfassung auf Deutsch](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/){.pub-btn hreflang="de"}
+
+- **Lutz, P.** & Bitschnau, M. (2023) Misperceptions about immigration: Reviewing their nature, motivations and determinants. *British Journal of Political Science*, 53(2): 674–689.
+<span class="pub-takeaway">Fehlwahrnehmungen über Einwanderung sind weit verbreitet und haben eine Richtung: Getrieben von motiviertem Denken zeichnen sie Einwanderung in dunkleren Farben, als es die Wirklichkeit rechtfertigt.</span>
+[Artikel](https://doi.org/10.1017/S0007123422000084){.pub-btn}
+
+- **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, OnlineFirst.
+<span class="pub-takeaway">Bürgerinnen und Bürger schätzen die öffentliche Meinung zur Einwanderung falsch ein: Sie übertragen ihre eigenen Ansichten auf andere, überschätzen die Ablehnung von Einwanderung und halten die Gesellschaft für gespaltener, als sie ist.</span>
+[Artikel](https://doi.org/10.1007/s11109-026-10181-4){.pub-btn} · [Bias Explorer: Wie die Deutschen über Einwanderung denken](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de){.pub-btn hreflang="de"}
+
+- Manser-Egli, S. & **Lutz, P.** (2026) Integration for whom? The migration bias in social norms. *European Societies*, 28(3): 569–588.
+<span class="pub-takeaway">Die Bevölkerung stellt an Eingewanderte strengere Integrationsnormen als an die Gesellschaft insgesamt, vor allem bei der gesellschaftlichen Teilhabe und der Achtung von Gesetzen und Verfassungswerten.</span>
+[Artikel](https://doi.org/10.1162/euso.a.30){.pub-btn} · [Kurzfassung auf Deutsch](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/){.pub-btn hreflang="de"}
+
+:::
+:::
+
+::: {.agenda-sep}
+:::
+
+::: {.agenda-row}
+<a class="agenda-tile" href="../publications.html#agenda=sharing" tabindex="-1" aria-hidden="true"><img src="../figures/tile_governance.webp" alt="" loading="lazy" width="120" height="120"></a>
+
+::: {.agenda-body}
+### Europäische Migrationsgovernance
+
+<p class="agenda-q">Wie arbeiten europäische Staaten in Migrationsfragen zusammen?</p>
+
+- **Lutz, P.** (2021) Loved and feared: Citizens' ambivalence towards free movement in the European Union. *Journal of European Public Policy*, 28(2): 268–288.
+<span class="pub-takeaway">Viele EU-Bürgerinnen und -Bürger sind gegenüber der Personenfreizügigkeit ambivalent: Sie schätzen ihre eigenen Mobilitätsrechte und befürchten, dass jene der anderen Einwanderung bringen.</span>
+[Artikel](https://doi.org/10.1080/13501763.2020.1720782){.pub-btn}
+
+- **Lutz, P.**, & Crum, B. (2026) Fair enough? Citizens’ preferences on refugee distribution in the EU. *European Journal of Political Research*, FirstView.
+<span class="pub-takeaway">Europäerinnen und Europäer wünschen sich eine gerechtere Verteilung von Geflüchteten in der EU, bevorzugen aber Gerechtigkeitsprinzipien, welche die Zahl der Geflüchteten im eigenen Land niedrig halten würden.</span>
+[Artikel](https://doi.org/10.1017/S1475676526101595){.pub-btn}
+
+- **Lutz, P.**, Trauner, F., & Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. *European Union Politics*, 27(3): 533–556.
+<span class="pub-takeaway">Überstellungen von Asylsuchenden im Dublin-System verändern die Verteilung zwischen den Mitgliedstaaten nur geringfügig, machen sie aber entgegen verbreiteter Wahrnehmung etwas gerechter.</span>
+[Artikel](https://doi.org/10.1177/14651165261446534){.pub-btn} · [Dublin Explorer](https://philipplutz.shinyapps.io/dublin_app/){.pub-btn}
+
+- **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, FirstView.
+<span class="pub-takeaway">Die Präferenzen für Beiträge zur europäischen Migrationspolitik folgen in allen Mitgliedstaaten demselben Muster, wobei die Umsiedlung von Asylsuchenden am wenigsten beliebt ist; für eine nationale Spezialisierung bleibt damit wenig Raum.</span>
+[Artikel](https://doi.org/10.1080/13501763.2026.2636284){.pub-btn} · [Policy Brief auf Deutsch](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"}
+
+:::
+:::
+
+::: {.agenda-sep}
+:::
+
+::: {.agenda-row}
+<a class="agenda-tile" href="../publications.html#agenda=trade" tabindex="-1" aria-hidden="true"><img src="../figures/tile_trade.svg" alt="" loading="lazy" width="120" height="120"></a>
+
+::: {.agenda-body}
+### Migration in Handelsabkommen
+
+<p class="agenda-q">Wie steuern Staaten Migration über Handelsabkommen?</p>
+
+- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, FirstView.
+<span class="pub-takeaway">Dass Handelsabkommen immer häufiger Bestimmungen zur Erleichterung der Arbeitsmobilität enthalten, folgt einer handelspolitischen Logik wirtschaftlicher Verflechtung, nicht einer Logik der Migrationskontrolle.</span>
+[Artikel](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn}
+
+- Lavenex, S., Hoffmeyer-Zlotnik, P., Alvarado, M. & **Lutz, P.** (2025) Attracting migrants through the backdoor: Business migration in Switzerland. *Migration Studies*, 13(3): mnaf028.
+<span class="pub-takeaway">Über unternehmensbezogene Migration, also konzerninterne Transfers, Geschäftsreisende und Dienstleistungserbringer, können Regierungen die Nachfrage nach Arbeitskräften decken, ohne politischen Widerstand auszulösen: durch befristete Zulassung, eingeschränkte Rechte und geringe öffentliche Aufmerksamkeit.</span>
+[Artikel](https://doi.org/10.1093/migration/mnaf028){.pub-btn}
+
+:::
+:::
+
+## Texte auf Deutsch {.home-section}
+
+### Policy-Papiere
+
+- Bachelet, M. & **Lutz, P.** (August 2025) [*Spaltung in der EU-Migrationspolitik: Verantwortungsteilung umsetzen*](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf). Policy Brief «kurz und bündig» 26. Neuchâtel: nccr – on the move.
+- Herrmann, M., Zogg, P., & **Lutz, P.** (Februar 2025) [*Analyse des Algorithmus und seiner Nutzung zur Verteilung der Asylsuchenden auf die Kantone*](https://www.parlament.ch/centers/documents/_layouts/15/DocIdRedir.aspx?ID=DOCID-1-12618). Bericht zuhanden der Parlamentarischen Verwaltungskontrolle. Ostermundigen: PrivatePublicConsulting.
+- **Lutz, P.**, Solenthaler, N., & Sutter, N. (Oktober 2020) [*Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration*](https://foraus.ch/publication/die-zirkulaer-bewilligung-das-brachliegende-potenzial-der-drittstaatenmigration/). foraus-Policy-Brief. Zürich.
+- Brantschen, S., Faoro, N., **Lutz, P.**, Portmann, L., & Wäspi, F. (Februar 2019) [*Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Swiss-Refugee-Partnership.pdf). foraus-Diskussionspapier Nr. 38. Zürich/Genf.
+- **Lutz, P.**, Kaufmann, D., Stünzi, A., & Egli, S. (November 2016) [*Gefangen im Dublin-Dilemma: Wie kann die europäische Asylpolitik reformiert werden?*](https://foraus.ch/wp-content/uploads/2026/05/foraus_Diskussionspapier-Dublin.pdf) foraus-Diskussionspapier Nr. 32. Zürich/Genf. Dazu der Gastkommentar [«Ausweg aus dem Dublin-Dilemma»](../publications/nzz_oped_dublin.pdf) in der NZZ.
+- Kaufmann, D. & **Lutz, P.** (Februar 2015) [*Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge*](https://foraus.ch/wp-content/uploads/2026/05/foraus-Gefangen-Im-Nullsummenspiel.pdf). foraus-Diskussionspapier Nr. 23. Zürich/Genf.
+
+### Artikel und Blogbeiträge
+
+- **Lutz, P.**, & Bachelet, M. (2026) [*Soll sich die Schweiz am EU-Solidaritätsmechanismus in der Asylpolitik beteiligen?*](https://www.defacto.expert/2026/05/18/soll-sich-die-schweiz-am-eu-solidaritaetsmechanismus-in-der-asylpolitik-beteiligen/) *DeFacto*, 18. Mai.
+- **Lutz, P.**, & Bitschnau, M. (2026) [*Fehlannahmen oder blosses Raten? Einblicke in die öffentliche Sicht auf Migration*](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/). *nccr – on the move Blog*, 9. April.
+- Manser-Egli, S., & **Lutz, P.** (2025) [*Integrationsdispensation: warum für Migrant\*innen strengere soziale Normen gelten*](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/). *DeFacto*, 17. November.
+- **Lutz, P.** (2025) [*Niederlassung statt Mobilität: Der Fehlanreiz restriktiver Einwanderungspolitik*](https://www.terra-cognita.ch/wp-content/uploads/2026/04/terra_cognita_41_bf.pdf#page=68). *Terra cognita*, 41.
+- Bachelet, M., **Lutz, P.**, & Rausis, F. (2024) [*UNRWA in der Krise: Die möglichen Folgen des Endes der Schweizer Zahlungen*](https://www.defacto.expert/2024/12/02/unrwa-in-der-krise-welche-folgen-haette-ein-ende-der-schweizer-zahlungen/). *DeFacto*, 2. Dezember.
+- Bachelet, M., & **Lutz, P.** (2024) [*Ein neuer Migrations- und Asylpakt: Was verändert sich damit für die Verantwortungsteilung in der EU?*](https://www.defacto.expert/2024/03/20/ein-neuer-migrations-und-asylpakt-was-veraendert-sich-damit-fuer-die-verantwortungsteilung-in-der-eu/) *DeFacto*, 20. März.
+- **Lutz, P.** (2020) [*Wie die Personenfreizügigkeit gegen Lohndumping wirkt*](https://foraus.ch/blog-post/wie-die-personenfreizuegigkeit-gegen-lohn-dumping-wirkt/). *foraus-Blog*, 21. September.
+- **Lutz, P.** (2020) [*Personenfreizügigkeit in der Krise?*](https://nccr-onthemove.ch/blog/personenfreizugigkeit-in-der-krise/) *nccr – on the move Blog*, 25. August.
+- **Lutz, P.**, Kaufmann, D., & Strebel, D. (2020) [*Sanctuary Cities*](https://nccr-onthemove.ch/blog/sanctuary-cities/?lang=de). *nccr – on the move Blog*, 21. Januar.
+- Stünzi, A., Kaufmann, D., **Lutz, P.**, & Manser-Egli, S. (2019) [*Gefangen im Dublin-Dilemma – Wie kann die europäische Asylpolitik reformiert werden?*](https://www.terra-cognita.ch/wp-content/uploads/2026/04/Terra_Cognita_35-19.pdf#page=78) *Terra cognita*, 35.
+- **Lutz, P.**, & Manser-Egli, S. (2019) [*Schengen-Dublin als öffentliches Gut eines integrierten Europas*](https://nccr-onthemove.ch/blog/schengen-dublin-als-offentliches-gut-eines-integrierten-europas/). *nccr – on the move Blog*, 17. Mai.
+- Pleger, L., **Lutz, P.**, & Sager, F. (2018) [*Wie über Raumplanungsinstrumente kommuniziert wird, kann deren Akzeptanz beeinflussen*](https://www.defacto.expert/2018/07/13/wie-ueber-raumplanungsinstrumente-kommuniziert-wird-kann-deren-akzeptanz-beeinflussen/). *DeFacto*, 13. Juli.
+- **Lutz, P.** (2017) [*Warum Heimat nach Gestaltung statt Konservierung verlangt*](https://www.philosophie.ch/2017-06-28-lutz). *philosophie.ch*, 28. Juni.
+- **Lutz, P.** (2017) [*Wie aus Migranten Muslime wurden*](https://www.haus-der-religionen.ch/file/repository/SAGW_Bulletin_2_17_web_Einzelseiten.pdf#page=39). *Bulletin der Schweizerischen Akademie der Geistes- und Sozialwissenschaften*, 2/2017.
+
+### Bücher und Buchkapitel
+
+- **Lutz, P.** (2026) [*Warum das Migrationsland Schweiz eine (neue) Erzählung braucht*](../publications/narrative.pdf). In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth & P. Zwicky (Hrsg.), *Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*. Zürich: edition 8, S. 39–50.
+- **Lutz, P.** (Hrsg.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621). Zürich: NZZ Libro.
+- Sager, F., Künzler, J. & **Lutz, P.** (2017) [*Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation*](../publications/sager_et_al2017.pdf). In F. Sager, T. Widmer & A. Balthasar (Hrsg.), *Evaluation im politischen System der Schweiz: Entwicklung, Bedeutung und Wechselwirkungen*. Zürich: NZZ Libro.
+- Schlegel, S., **Lutz, P.** & Kaufmann, D. (2016) [*Migration mit einer Gebühr schrittweise liberalisieren*](../publications/Migrationsland2016.pdf). In *Migrationsland Schweiz*. Zürich: Hier und Jetzt.
+
+:::
+
+::: {.g-col-12 .g-col-lg-4 .home-side}
+
+![](../prof_pic_web.webp){.home-portrait fig-alt="Porträt von Philipp Lutz" width="600" height="750"}
+
+::: {.side-block .side-contact}
+### Kontakt
+
+<div class="side-item">
+Vrije Universiteit Amsterdam<br>
+<span class="side-meta">Department of Political Science and Public Administration<br>De Boelelaan 1105<br>1081 HV Amsterdam, Niederlande</span><br>
+<a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>
+</div>
+
+<div class="side-item">
+Universität Genf<br>
+<span class="side-meta">Department of Political Science and International Relations<br>Boulevard du Pont d'Arve 40<br>1205 Genf, Schweiz</span><br>
+<a href="mailto:philipp.lutz@unige.ch">philipp.lutz@unige.ch</a>
+</div>
+:::
+
+:::
+:::
+:::
 
