@@ -94,7 +94,8 @@ def main():
              ("Data", "data.html", "policy datasets (URAF, MITA, RDP, RESET-OECD), survey modules and replication files"),
              ("Teaching", "teaching.html", "courses, supervision and PhD workshops"),
              ("Engagement", "engagement.html", "media coverage, policy uptake, public talks and blog posts"),
-             ("CV", "cv.pdf", "curriculum vitae (PDF)")]
+             ("CV", "cv.pdf", "curriculum vitae (PDF)"),
+             ("Deutsch", "de/", "page in German: introduction, selected research with German summaries, and texts in German")]
     machine = [("llms-full.txt", "the content of this site as plain Markdown, including every publication with its abstract"),
                ("publications.bib", "BibTeX entries for all journal articles, from Crossref metadata"),
                ("citations.json", "the same publication metadata as JSON, keyed by DOI"),
