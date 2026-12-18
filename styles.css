@@ -821,23 +821,24 @@ p.teach-inst { font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   .quarto-dark .navbar #quarto-search[data-tip]:is(:hover, :has(:focus-visible))::after,
   .quarto-dark .navbar .quarto-color-scheme-toggle:is(:hover, :focus-visible)::after { color: #0f1b2d; background: #8fb6ec; }
 }
-/* Link to the German page: a small outlined pill, filled on hover, on keyboard focus and on the German page itself (desktop menu) */
+/* Language switch (Deutsch, or English on the German page): a small outlined pill, filled on hover and on keyboard focus (desktop menu) */
 @media (min-width: 992px) {
-  .navbar .navbar-nav a.nav-link[lang="de"] { align-self: center; margin: 0 0.55rem 0 0.2rem; padding: 0.2rem 0.75rem; border: 1px solid #c8d3e6;
+  .navbar .navbar-nav li.nav-de { display: flex; align-items: center; }
+  .navbar .navbar-nav a.nav-link.nav-lang { margin: 0 0.55rem 0 0.2rem; padding: 0.2rem 0.75rem; border: 1px solid #c8d3e6;
     border-radius: 999px; color: #22508f; font-size: 0.88rem; font-weight: 600; line-height: 1.3; transition: background-color .15s, color .15s; }
-  .navbar .navbar-nav a.nav-link[lang="de"]:is(:hover, :focus-visible, .active) { background: #22508f; border-color: #22508f; color: #fff; }
-  .quarto-dark .navbar .navbar-nav a.nav-link[lang="de"] { border-color: #3a4a63; color: #8fb6ec; }
-  .quarto-dark .navbar .navbar-nav a.nav-link[lang="de"]:is(:hover, :focus-visible, .active) { background: #8fb6ec; border-color: #8fb6ec; color: #0f1b2d; }
+  .navbar .navbar-nav a.nav-link.nav-lang:is(:hover, :focus-visible) { background: #22508f; border-color: #22508f; color: #fff; }
+  .quarto-dark .navbar .navbar-nav a.nav-link.nav-lang { border-color: #3a4a63; color: #8fb6ec; }
+  .quarto-dark .navbar .navbar-nav a.nav-link.nav-lang:is(:hover, :focus-visible) { background: #8fb6ec; border-color: #8fb6ec; color: #0f1b2d; }
 }
-/* Phones and tablets: the link to the German page as a pill in the top bar (next to the dark-mode switch), the profile icons in one row under the page links */
+/* Phones and tablets: the language switch as a pill in the top bar (next to the dark-mode switch), the profile icons in one row under the page links */
 .navbar .de-mobile { display: none; }
 @media (max-width: 991.98px) {
   .navbar .quarto-navbar-tools { display: flex; align-items: center; }
   .navbar .de-mobile { display: inline-block; margin-right: 0.35rem; padding: 0.3rem 0.65rem; border: 1px solid #c8d3e6; border-radius: 999px;
     color: #22508f; font-size: 0.82rem; font-weight: 600; line-height: 1.3; text-decoration: none; }
-  .navbar .de-mobile:is(:hover, :focus-visible), .de-page .navbar .de-mobile { background: #22508f; border-color: #22508f; color: #fff; }
+  .navbar .de-mobile:is(:hover, :focus-visible) { background: #22508f; border-color: #22508f; color: #fff; }
   .quarto-dark .navbar .de-mobile { border-color: #3a4a63; color: #8fb6ec; }
-  .quarto-dark .navbar .de-mobile:is(:hover, :focus-visible), .quarto-dark.de-page .navbar .de-mobile { background: #8fb6ec; border-color: #8fb6ec; color: #0f1b2d; }
+  .quarto-dark .navbar .de-mobile:is(:hover, :focus-visible) { background: #8fb6ec; border-color: #8fb6ec; color: #0f1b2d; }
   .navbar .navbar-nav.ms-auto { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.4rem;
     margin-top: 0.4rem; padding-top: 0.4rem; border-top: 1px solid #e3e8ef; }
   .quarto-dark .navbar .navbar-nav.ms-auto { border-top-color: #2a3647; }
