@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="/site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="/site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="/site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="/site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="/site_libs/bootstrap/bootstrap-dark-525b008e84c1e9409bc89ebbb672512d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="/site_libs/bootstrap/bootstrap-7418e5d37eb120b24ba9aded21a2bef3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="/site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="/site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="/site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -322,6 +322,10 @@ ul.task-list li input[type="checkbox"] {
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="/de/index.qmd"> 
+<span class="menu-text">Deutsch</span></a>
+  </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="mailto:p.lutz@vu.nl"> <i class="bi bi-envelope" role="img" aria-label="Email">
 </i> 
@@ -398,6 +402,10 @@ ul.task-list li input[type="checkbox"] {
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
 /* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
+/* Path to a site file from the current page (Quarto's offset meta), so data loads also from subfolders such as /de/ */
+window.plRoot = function (p) { var m = document.querySelector('meta[name="quarto:offset"]'); return (m ? m.getAttribute("content") : "./") + p; };
+/* Navbar: the link to the German page is marked as German (read with German pronunciation, hreflang for search engines) */
+document.querySelectorAll('.navbar a.nav-link[href$="de/index.html"], .navbar a.nav-link[href$="/de/"], .navbar a.nav-link[data-original-href$="de/index.html"]').forEach(function (a) { a.setAttribute("lang", "de"); a.setAttribute("hreflang", "de"); });
 window.plAfterLoad = function (fn) {
   var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
   if (document.readyState === "complete") run(); else window.addEventListener("load", run);
@@ -452,9 +460,9 @@ document.addEventListener("DOMContentLoaded", function () {
   var SECTION = { nwo: "nwo", ambizione: "ambizione", misperceptions: "misperceptions", mobilities: "trade-mobilities", phd: "phd" };
   if (!document.getElementById("ambizione") || !document.querySelector(".proj-links")) return;
   plAfterLoad(function () {
-    fetch("engagement.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+    fetch(plRoot("engagement.html")).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
       if (!html) return;
-      var doc = new DOMParser().parseFromString(html, "text/html"), base = new URL("engagement.html", location.href);
+      var doc = new DOMParser().parseFromString(html, "text/html"), base = new URL(plRoot("engagement.html"), location.href);
       var MONTHS = ["january|januar|janvier", "february|februar|février", "march|märz|mars", "april|avril", "may|mai", "june|juni|juin",
                     "july|juli|juillet", "august|août", "september|septembre", "october|oktober|octobre", "november|novembre", "december|dezember|décembre"];
       var year = function (el) {                                  // year, then month where the entry names one (newest first)
@@ -489,7 +497,7 @@ document.addEventListener("DOMContentLoaded", function () {
         box.innerHTML = "<summary>Public engagement (" + entries.length + ")</summary>";
         var ul = document.createElement("ul"); entries.forEach(function (e) { ul.appendChild(e.li); }); box.appendChild(ul);
         var more = document.createElement("p"); more.className = "proj-pubs-more";
-        more.innerHTML = '<a href="engagement.html">All public engagement, with summaries</a>'; box.appendChild(more);
+        more.innerHTML = '<a href="' + plRoot("engagement.html") + '">All public engagement, with summaries</a>'; box.appendChild(more);
         sec.appendChild(box);
       });
     }).catch(function () {});
@@ -717,7 +725,7 @@ document.addEventListener("DOMContentLoaded", function () {
     box.appendChild(ul);
     var more = document.createElement("p");
     more.className = "proj-pubs-more";
-    more.innerHTML = '<a href="publications.html#project=' + pr + '">The same list on the publications page, with summaries and abstracts</a>';
+    more.innerHTML = '<a href="' + plRoot("publications.html") + '#project=' + pr + '">The same list on the publications page, with summaries and abstracts</a>';
     box.appendChild(more);
     row.parentNode.insertBefore(box, row.nextSibling);
     var wrap = link.closest(".al") || link, icon = link.previousElementSibling, sep = wrap.nextElementSibling;   // the row keeps the other links
@@ -765,7 +773,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var narrowed = q;
         var all = k === "all" && !narrowed;
         note.hidden = !proj;
-        if (proj) note.innerHTML = 'Outputs of the project <a href="projects.html#' + (proj === "mobilities" ? "trade-mobilities" : proj) +
+        if (proj) note.innerHTML = 'Outputs of the project <a href="' + plRoot("projects.html") + '#' + (proj === "mobilities" ? "trade-mobilities" : proj) +
                                    '">' + PROJECTS[proj] + '</a>';
         items.forEach(function (i) {
           var on = proj ? i.prs.indexOf(proj) >= 0 : (k === "all" || i.tags.indexOf(k) >= 0);
@@ -883,7 +891,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     var links = document.querySelectorAll("a.agenda-pubs[data-ag], a.agenda-pubs[data-pr]");
     if (links.length) plAfterLoad(function () {
-      fetch("publications.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+      fetch(plRoot("publications.html")).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
         if (!html) return;
         var doc = new DOMParser().parseFromString(html, "text/html");
         var items = tagged(doc);
@@ -1062,7 +1070,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var med = document.getElementById("mentions-media");
     var pubs = document.getElementById("agenda-filter");   // only on the publications page
     if (!pol && !med && !pubs) return;
-    Promise.all([get("mentions.yml"), pubs ? get("scholar.json") : ""]).then(function (res) {
+    Promise.all([get(plRoot("mentions.yml")), pubs ? get(plRoot("scholar.json")) : ""]).then(function (res) {
       var rows = parse(res[0]), cites = [];
       var sch = {};
       try { sch = JSON.parse(res[1]) || {}; } catch (e) { sch = {}; }
@@ -1205,7 +1213,7 @@ document.addEventListener("DOMContentLoaded", function () {
       btn.setAttribute("aria-expanded", "true");
     });
   }
-  fetch("citations.json").then(function (r) { return r.ok ? r.json() : {}; }).then(function (cit) {
+  fetch(plRoot("citations.json")).then(function (r) { return r.ok ? r.json() : {}; }).then(function (cit) {
     var byDoi = {};
     Object.keys(cit).forEach(function (k) { byDoi[k.toLowerCase()] = cit[k]; });
     content.querySelectorAll('li a.pub-btn[href*="doi.org/10."]').forEach(function (a) {
@@ -1364,7 +1372,7 @@ document.addEventListener("click", function (e) {
 document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("news-latest");
   if (!box) return;
-  plAfterLoad(function () { fetch("news.html").then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
+  plAfterLoad(function () { fetch(plRoot("news.html")).then(function (r) { return r.ok ? r.text() : ""; }).then(function (html) {
     if (!html) return;
     var doc = new DOMParser().parseFromString(html, "text/html");
     var calls = plOpenCalls(doc).slice(0, 2);                 // open calls first (at most two), then the latest news
@@ -1380,7 +1388,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (date) date.remove(); if (type) type.remove();
       li.querySelectorAll("a").forEach(function (a) {
         var h = a.getAttribute("href") || "";
-        if (!/^(https?:|mailto:|\/|#)/.test(h)) a.setAttribute("href", new URL(h, new URL("news.html", location.href)).href);
+        if (!/^(https?:|mailto:|\/|#)/.test(h)) a.setAttribute("href", new URL(h, new URL(plRoot("news.html"), location.href)).href);
       });
       var p = document.createElement("p"); p.innerHTML = li.innerHTML.trim();
       div.appendChild(head); div.appendChild(p); box.appendChild(div);
@@ -1395,7 +1403,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var spans = document.querySelectorAll(".dl-count[data-zenodo]");
   if (!spans.length) return;
   var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
-  fetch("zenodo.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (z) {
+  fetch(plRoot("zenodo.json")).then(function (r) { return r.ok ? r.json() : null; }).then(function (z) {
     if (!z || !z.records) return;
     var u = (z.updated || "").split("-"), mo = parseInt(u[1], 10);
     spans.forEach(function (s) {
