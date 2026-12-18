@@ -3,7 +3,15 @@
 /* Path to a site file from the current page (Quarto's offset meta), so data loads also from subfolders such as /de/ */
 window.plRoot = function (p) { var m = document.querySelector('meta[name="quarto:offset"]'); return (m ? m.getAttribute("content") : "./") + p; };
 /* Navbar: the link to the German page is marked as German (read with German pronunciation, hreflang for search engines) */
-document.querySelectorAll('.navbar a.nav-link[href$="de/index.html"], .navbar a.nav-link[href$="/de/"], .navbar a.nav-link[data-original-href$="de/index.html"]').forEach(function (a) { a.setAttribute("lang", "de"); a.setAttribute("hreflang", "de"); });
+document.querySelectorAll('.navbar a.nav-link[href$="de/index.html"], .navbar a.nav-link[href$="/de/"], .navbar a.nav-link[data-original-href$="de/index.html"]').forEach(function (a) { a.setAttribute("lang", "de"); a.setAttribute("hreflang", "de"); a.setAttribute("data-tip", "Seite auf Deutsch");
+  var li = a.closest("li"); if (li) li.classList.add("nav-de");   /* phones: shown as a pill in the top bar instead (styles.css) */
+  var tools = document.querySelector(".navbar .quarto-navbar-tools");
+  if (tools && !tools.querySelector(".de-mobile")) {
+    var m = document.createElement("a"); m.className = "de-mobile"; m.href = a.getAttribute("href"); m.lang = "de"; m.hreflang = "de"; m.textContent = "Deutsch";
+    if (document.body.classList.contains("de-page")) m.setAttribute("aria-current", "page");
+    tools.prepend(m);
+  }
+});
 window.plAfterLoad = function (fn) {
   var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
   if (document.readyState === "complete") run(); else window.addEventListener("load", run);
