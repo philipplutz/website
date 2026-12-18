@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1306,12 +1306,16 @@ document.addEventListener("DOMContentLoaded", function () {
     if (doi && t.indexOf(doi.href) < 0) t += " " + doi.href;
     return t;
   }
+  /* Labels in the page's language (the German page gets German buttons) */
+  var CL = document.body.classList.contains("de-page")
+    ? { cite: "Zitieren", ref: "Literaturangabe kopieren", bib: "BibTeX kopieren", copied: "Kopiert", all: "Alle Publikationen (.bib)" }
+    : { cite: "Cite", ref: "Copy reference", bib: "Copy BibTeX", copied: "Copied", all: "All publications (.bib)" };
   function addCite(li, c, after) {
     if (!c || !li || li.querySelector(".cite-btn")) return;
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "pub-btn cite-btn";
     btn.setAttribute("aria-expanded", "false");
-    btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>Cite';
+    btn.innerHTML = '<i class="bi bi-quote" aria-hidden="true"></i>' + CL.cite;
     if (after) after.after(document.createTextNode(" "), btn);
     else { var det = li.querySelector(":scope > details"); if (det) li.insertBefore(btn, det); else li.appendChild(btn); }
     var box = null;
@@ -1320,22 +1324,22 @@ document.addEventListener("DOMContentLoaded", function () {
       box = document.createElement("div");
       box.className = "cite-box";
       box.innerHTML = '<pre></pre><div class="cite-actions"><button type="button" class="cite-copy cite-ref">' +
-        '<i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy reference</span></button><button type="button" class="cite-copy cite-bib">' +
-        '<i class="bi bi-clipboard" aria-hidden="true"></i>Copy BibTeX</button>' +
-        '<a href="publications.bib" download><i class="bi bi-download" aria-hidden="true"></i>All publications (.bib)</a></div>';
+        '<i class="bi bi-clipboard" aria-hidden="true"></i><span>' + CL.ref + '</span></button><button type="button" class="cite-copy cite-bib">' +
+        '<i class="bi bi-clipboard" aria-hidden="true"></i>' + CL.bib + '</button>' +
+        '<a href="' + window.plRoot("publications.bib") + '" download><i class="bi bi-download" aria-hidden="true"></i>' + CL.all + '</a></div>';
       box.querySelector("pre").textContent = c.bibtex;
       box.querySelector(".cite-ref").addEventListener("click", function (e) {
         var lab = e.currentTarget.querySelector("span");
         navigator.clipboard.writeText(reference(li)).then(function () {
-          lab.textContent = "Copied";
-          setTimeout(function () { lab.textContent = "Copy reference"; }, 1500);
+          lab.textContent = CL.copied;
+          setTimeout(function () { lab.textContent = CL.ref; }, 1500);
         });
       });
       box.querySelector(".cite-bib").addEventListener("click", function (e) {
         var b = e.currentTarget;
         navigator.clipboard.writeText(c.bibtex).then(function () {
-          b.lastChild.textContent = "Copied";
-          setTimeout(function () { b.lastChild.textContent = "Copy BibTeX"; }, 1500);
+          b.lastChild.textContent = CL.copied;
+          setTimeout(function () { b.lastChild.textContent = CL.bib; }, 1500);
         });
       });
       var det = li.querySelector(":scope > details");
@@ -1677,7 +1681,10 @@ document.addEventListener("DOMContentLoaded", function () {
    publisher's page for chapters without one). Phones and tablets open their own share menu; elsewhere a box offers
    Copy link, Email, Bluesky and LinkedIn. */
 document.addEventListener("DOMContentLoaded", function () {
-  if (!document.getElementById("articles")) return;   // publications page only
+  if (!document.getElementById("articles") && !document.body.classList.contains("de-page")) return;   // publications page and German page
+  var SL = document.body.classList.contains("de-page")
+    ? { share: "Teilen", copy: "Link kopieren", copied: "Kopiert", email: "E-Mail" }
+    : { share: "Share", copy: "Copy link", copied: "Copied", email: "Email" };
   var content = document.getElementById("quarto-document-content");
   var native = !!navigator.share && window.matchMedia("(hover: none)").matches;
   [].slice.call(content.querySelectorAll("section li")).forEach(function (li) {
@@ -1692,7 +1699,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var url = link.href, title = window.plEntryTitle ? window.plEntryTitle(li) : document.title;
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "pub-btn share-btn";   // its "Share" label on hover comes from styles.css
-    btn.setAttribute("aria-label", "Share"); btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", SL.share); btn.setAttribute("aria-expanded", "false");
     btn.innerHTML = '<i class="bi bi-share" aria-hidden="true"></i>';
     btns[btns.length - 1].after(document.createTextNode(" "), btn);
     var box = null;
@@ -1703,16 +1710,16 @@ document.addEventListener("DOMContentLoaded", function () {
       box = document.createElement("div");
       box.className = "cite-box share-box";
       box.innerHTML = '<p class="share-url"></p><div class="share-row">' +
-        '<button type="button" class="cite-copy"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>Copy link</span></button>' +
-        '<a class="cite-copy" href="mailto:?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(title + "\n" + url) + '"><i class="bi bi-envelope" aria-hidden="true"></i>Email</a>' +
+        '<button type="button" class="cite-copy"><i class="bi bi-link-45deg" aria-hidden="true"></i><span>' + SL.copy + '</span></button>' +
+        '<a class="cite-copy" href="mailto:?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(title + "\n" + url) + '"><i class="bi bi-envelope" aria-hidden="true"></i>' + SL.email + '</a>' +
         '<a class="cite-copy" href="https://bsky.app/intent/compose?text=' + text + '"><i class="bi bi-bluesky" aria-hidden="true"></i>Bluesky</a>' +
         '<a class="cite-copy" href="https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url) + '"><i class="bi bi-linkedin" aria-hidden="true"></i>LinkedIn</a></div>';
       box.querySelector(".share-url").textContent = url;
       box.querySelector("button.cite-copy").addEventListener("click", function (e) {
         var lab = e.currentTarget.querySelector("span");
         navigator.clipboard.writeText(url).then(function () {
-          lab.textContent = "Copied";
-          setTimeout(function () { lab.textContent = "Copy link"; }, 1500);
+          lab.textContent = SL.copied;
+          setTimeout(function () { lab.textContent = SL.copy; }, 1500);
         });
       });
       var det = li.querySelector(":scope > details"), cite = li.querySelector(":scope > .cite-box:not(.share-box)");
