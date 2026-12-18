@@ -38,11 +38,15 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - Bartl, W. & **Lutz, P.** (2025) Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe. *Governance*, 38(4): e70072.
 <span class="pub-takeaway">Die meisten europäischen Länder verteilen Asylsuchende innerhalb des Landes über verbindliche Zuweisungen an Regionen und Gemeinden, kombiniert mit Anreizen und lokalem Ermessen; Länder mit vielen früheren Ankünften und starker lokaler Autonomie verteilen restriktiver.</span>
-[Artikel](https://doi.org/10.1111/gove.70072){.pub-btn}
+[PDF](../publications/bartl_lutz2025.pdf){.pub-btn} · [Artikel](https://doi.org/10.1111/gove.70072){.pub-btn}
+
+- Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2025) Business migration between labour and trade: Evidence from Switzerland. *Comparative Migration Studies*, 13(1): 60.
+<span class="pub-takeaway">Unternehmensbezogene Migration macht fast die Hälfte der regulierten Arbeitsmigration in die Schweiz aus und ist eng mit Handel, Investitionen und multinationalen Unternehmen verbunden.</span>
+[PDF](../publications/alvarado_et_al2025.pdf){.pub-btn} · [Artikel](https://doi.org/10.1186/s40878-025-00483-7){.pub-btn}
 
 - Armingeon, K. & **Lutz, P.** (2023) Citizens' response to a non-responsive government: The case of the Swiss initiative on mass immigration. *Comparative European Politics*, 21(2): 133–151.
 <span class="pub-takeaway">Bürgerinnen und Bürger reagierten auf die gescheiterte Umsetzung der Masseneinwanderungsinitiative, indem sie diese entlang parteipolitischer Linien rationalisierten; ihre einwanderungspolitischen Präferenzen blieben unverändert.</span>
-[Artikel](https://doi.org/10.1057/s41295-022-00306-4){.pub-btn}
+[PDF](../publications/armingeon_lutz2023.pdf){.pub-btn} · [Artikel](https://doi.org/10.1057/s41295-022-00306-4){.pub-btn}
 
 :::
 :::
@@ -60,19 +64,23 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - **Lutz, P.** & Bitschnau, M. (2026) Beyond innumeracy: Measuring public misperceptions about immigration. *Political Science Research and Methods*, 14(4): 1326–1343.
 <span class="pub-takeaway">Vieles, was nach Fehlwahrnehmungen der Bevölkerung über Einwanderung aussieht, ist uninformiertes Raten; echte Fehlwahrnehmungen finden sich vor allem bei den am stärksten migrationskritischen Menschen.</span>
-[Artikel](https://doi.org/10.1017/psrm.2025.10055){.pub-btn} · [Kurzfassung auf Deutsch](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/){.pub-btn hreflang="de"}
+[PDF](../publications/lutz_bitschnau2025.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/psrm.2025.10055){.pub-btn} · [Kurzfassung auf Deutsch](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/){.pub-btn hreflang="de"}
 
 - **Lutz, P.** & Bitschnau, M. (2023) Misperceptions about immigration: Reviewing their nature, motivations and determinants. *British Journal of Political Science*, 53(2): 674–689.
 <span class="pub-takeaway">Fehlwahrnehmungen über Einwanderung sind weit verbreitet und haben eine Richtung: Getrieben von motiviertem Denken zeichnen sie Einwanderung in dunkleren Farben, als es die Wirklichkeit rechtfertigt.</span>
-[Artikel](https://doi.org/10.1017/S0007123422000084){.pub-btn}
+[PDF](../publications/lutz_bitschnau2023.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/S0007123422000084){.pub-btn}
 
 - **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, OnlineFirst.
 <span class="pub-takeaway">Bürgerinnen und Bürger schätzen die öffentliche Meinung zur Einwanderung falsch ein: Sie projizieren ihre eigenen Ansichten auf andere, überschätzen, wie verbreitet die Ablehnung von Einwanderung ist, und halten die Gesellschaft für gespaltener, als sie ist.</span>
-[Artikel](https://doi.org/10.1007/s11109-026-10181-4){.pub-btn} · [Bias Explorer: Wie die Deutschen über Einwanderung denken](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de){.pub-btn hreflang="de"}
+[PDF](../publications/lutz_does2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1007/s11109-026-10181-4){.pub-btn} · [Bias Explorer: Wie die Deutschen über Einwanderung denken](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de){.pub-btn hreflang="de"}
 
 - Manser-Egli, S. & **Lutz, P.** (2026) Integration for whom? The migration bias in social norms. *European Societies*, 28(3): 569–588.
 <span class="pub-takeaway">Die Bevölkerung stellt an Eingewanderte höhere soziale Erwartungen als an die Gesellschaft insgesamt, vor allem bei der gesellschaftlichen Teilhabe und der Achtung von Gesetzen und Verfassungswerten.</span>
-[Artikel](https://doi.org/10.1162/euso.a.30){.pub-btn} · [Kurzfassung auf Deutsch](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/){.pub-btn hreflang="de"}
+[PDF](https://direct.mit.edu/euso/article-pdf/28/3/569/2531440/euso.a.30.pdf){.pub-btn} · [Artikel](https://doi.org/10.1162/euso.a.30){.pub-btn} · [Kurzfassung auf Deutsch](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/){.pub-btn hreflang="de"}
+
+- **Lutz, P.** (2025) Do immigrants at bay keep the xenophobes away? Post-entry rights and public opposition to immigrant admission. *European Political Science Review*, 17(1): 128–142.
+<span class="pub-takeaway">Einschränkungen bei den Sozialrechten von Eingewanderten verringern den öffentlichen Widerstand gegen ihre Zulassung, Einschränkungen beim Aufenthaltsrecht hingegen nicht.</span>
+[PDF](../publications/lutz2024.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/S1755773924000183){.pub-btn}
 
 :::
 :::
@@ -90,19 +98,23 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - **Lutz, P.** (2021) Loved and feared: Citizens' ambivalence towards free movement in the European Union. *Journal of European Public Policy*, 28(2): 268–288.
 <span class="pub-takeaway">Viele EU-Bürgerinnen und -Bürger sind gegenüber der Personenfreizügigkeit ambivalent: Sie schätzen ihre eigenen Mobilitätsrechte, sehen jene der anderen aber kritisch, weil sie Einwanderung befürchten.</span>
-[Artikel](https://doi.org/10.1080/13501763.2020.1720782){.pub-btn}
+[PDF](../publications/Lutz2021_prepring.pdf){.pub-btn} · [Artikel](https://doi.org/10.1080/13501763.2020.1720782){.pub-btn}
 
 - **Lutz, P.**, & Crum, B. (2026) Fair enough? Citizens’ preferences on refugee distribution in the EU. *European Journal of Political Research*, FirstView.
 <span class="pub-takeaway">Europäerinnen und Europäer wünschen sich eine gerechtere Verteilung von Geflüchteten in der EU, bevorzugen aber Verteilschlüssel, welche die Zahl der Geflüchteten im eigenen Land niedrig halten würden.</span>
-[Artikel](https://doi.org/10.1017/S1475676526101595){.pub-btn}
+[PDF](../publications/lutz_crum2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/S1475676526101595){.pub-btn}
 
 - **Lutz, P.**, Trauner, F., & Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. *European Union Politics*, 27(3): 533–556.
 <span class="pub-takeaway">Überstellungen von Asylsuchenden im Dublin-System verändern die Verteilung zwischen den Mitgliedstaaten nur geringfügig, machen sie aber entgegen verbreiteter Wahrnehmung etwas gerechter.</span>
-[Artikel](https://doi.org/10.1177/14651165261446534){.pub-btn} · [Dublin Explorer](https://philipplutz.shinyapps.io/dublin_app/){.pub-btn}
+[PDF](../publications/lutz_et_al2026_EUP.pdf){.pub-btn} · [Artikel](https://doi.org/10.1177/14651165261446534){.pub-btn} · [Dublin Explorer](https://philipplutz.shinyapps.io/dublin_app/){.pub-btn}
 
 - **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, FirstView.
 <span class="pub-takeaway">Die Präferenzen für Beiträge zur europäischen Migrationspolitik folgen in allen Mitgliedstaaten demselben Muster, wobei die Umsiedlung von Asylsuchenden am wenigsten beliebt ist; für eine nationale Spezialisierung bleibt damit wenig Raum.</span>
-[Artikel](https://doi.org/10.1080/13501763.2026.2636284){.pub-btn} · [Policy Brief auf Deutsch](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"}
+[PDF](../publications/lutz_bachelet2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1080/13501763.2026.2636284){.pub-btn} · [Policy Brief auf Deutsch](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"}
+
+- **Lutz, P.** & Caballero-Vélez, D. (2026) Refugee protection as a public good: What benefits do states derive? *Perspectives on Politics*, 24(2): 555–570.
+<span class="pub-takeaway">Welchen Nutzen Staaten aus dem Flüchtlingsschutz ziehen (Legitimität, Sicherheit, Ansehen und Entwicklung), hängt davon ab, wie sie ihre Interessen definieren und welchen Normen sie folgen.</span>
+[PDF](../publications/lutz_caballero2024.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/S1537592724001014){.pub-btn}
 
 :::
 :::
@@ -120,11 +132,11 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, FirstView.
 <span class="pub-takeaway">Dass Handelsabkommen immer häufiger Bestimmungen zur Erleichterung der Arbeitsmobilität enthalten, folgt einer handelspolitischen Logik wirtschaftlicher Verflechtung, nicht einer Logik der Migrationskontrolle.</span>
-[Artikel](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn}
+[PDF](https://rdcu.be/TfLEyduaBCPa){.pub-btn} · [Artikel](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn}
 
 - Lavenex, S., Hoffmeyer-Zlotnik, P., Alvarado, M. & **Lutz, P.** (2025) Attracting migrants through the backdoor: Business migration in Switzerland. *Migration Studies*, 13(3): mnaf028.
 <span class="pub-takeaway">Über unternehmensbezogene Migration, also konzerninterne Transfers, Geschäftsreisende und Dienstleistungserbringer, können Regierungen die Nachfrage nach Arbeitskräften decken, ohne politischen Widerstand auszulösen: durch befristete Zulassung, eingeschränkte Rechte und geringe öffentliche Aufmerksamkeit.</span>
-[Artikel](https://doi.org/10.1093/migration/mnaf028){.pub-btn}
+[PDF](../publications/lavenex_et_al2025.pdf){.pub-btn} · [Artikel](https://doi.org/10.1093/migration/mnaf028){.pub-btn}
 
 :::
 :::
