@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -757,15 +757,20 @@ Caroline Schultz, Stephan Simon
 /* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
 /* Path to a site file from the current page (Quarto's offset meta), so data loads also from subfolders such as /de/ */
 window.plRoot = function (p) { var m = document.querySelector('meta[name="quarto:offset"]'); return (m ? m.getAttribute("content") : "./") + p; };
-/* Navbar: the link to the German page is marked as German (read with German pronunciation, hreflang for search engines) */
-document.querySelectorAll('.navbar a.nav-link[href$="de/index.html"], .navbar a.nav-link[href$="/de/"], .navbar a.nav-link[data-original-href$="de/index.html"]').forEach(function (a) { a.setAttribute("lang", "de"); a.setAttribute("hreflang", "de"); a.setAttribute("data-tip", "Seite auf Deutsch");
+/* Navbar language switch: "Deutsch" leads to the German page; on the German page the same pill reads "English" and leads back to the English landing page
+   (lang for screen-reader pronunciation, hreflang for search engines) */
+document.querySelectorAll('.navbar a.nav-link[href$="de/index.html"], .navbar a.nav-link[href$="/de/"], .navbar a.nav-link[data-original-href$="de/index.html"]').forEach(function (a) {
+  var onDe = document.body.classList.contains("de-page"), href = onDe ? window.plRoot("index.html") : a.getAttribute("href");
+  var setUp = function (el) {
+    el.classList.add("nav-lang"); el.setAttribute("href", href); el.lang = el.hreflang = onDe ? "en" : "de";
+    (el.querySelector(".menu-text") || el).textContent = onDe ? "English" : "Deutsch";
+    el.setAttribute("data-tip", onDe ? "Page in English" : "Seite auf Deutsch");
+    el.classList.remove("active"); el.removeAttribute("aria-current");
+  };
+  setUp(a);
   var li = a.closest("li"); if (li) li.classList.add("nav-de");   /* phones: shown as a pill in the top bar instead (styles.css) */
   var tools = document.querySelector(".navbar .quarto-navbar-tools");
-  if (tools && !tools.querySelector(".de-mobile")) {
-    var m = document.createElement("a"); m.className = "de-mobile"; m.href = a.getAttribute("href"); m.lang = "de"; m.hreflang = "de"; m.textContent = "Deutsch";
-    if (document.body.classList.contains("de-page")) m.setAttribute("aria-current", "page");
-    tools.prepend(m);
-  }
+  if (tools && !tools.querySelector(".de-mobile")) { var m = document.createElement("a"); m.className = "de-mobile"; setUp(m); tools.prepend(m); }
 });
 window.plAfterLoad = function (fn) {
   var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
