@@ -51,6 +51,8 @@ website:
       - href: cv.qmd
         text: CV
     right:
+      - href: de/index.qmd
+        text: Deutsch
       - icon: envelope
         href: "mailto:p.lutz@vu.nl"
         aria-label: Email
