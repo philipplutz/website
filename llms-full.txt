@@ -468,6 +468,10 @@ Selective liberalisation. With multilateral cooperation limping, states turn to 
 Trade logic. Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
 Business migration. Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.
 
+The MITA Explorer
+Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
+[Open the app](https://philipplutz.shinyapps.io/MITA/)
+
 Project description
 
 International trade and migration are two important facets of an interconnected world, yet the links between trade and migration policies remain little researched. States increasingly use trade agreements to govern migration: to facilitate mobility, strengthen migration control or protect migrant rights. The project asks what drives the inclusion and design of migration provisions in trade agreements, and how these provisions shape national immigration regimes.
@@ -482,7 +486,7 @@ Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado,
 
 Organised eventsResearch workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
 
-[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.shinyapps.io/MITA/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
+[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.org/projects.html#mita-explorer) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
 ### Inside the Migration State: The Quest for Democratic Legitimacy
 
