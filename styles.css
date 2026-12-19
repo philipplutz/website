@@ -1127,9 +1127,12 @@ span.pub-funding { margin-top: 0.35rem; }
 .pub-page .pp-kind a { color: inherit; }
 .pub-page .pp-ref { font-size: 1.02rem; line-height: 1.5; margin-bottom: 0.6rem; }
 .pub-page .pp-abstract { line-height: 1.6; }
-.pub-page .pp-cites { font-size: 0.9rem; color: var(--bs-secondary-color); margin: -0.2rem 0 0.7rem; }
-.pub-page .pp-cites .bi { margin-right: 0.35rem; }
-.pub-page .pp-cites a { font-weight: 600; }
+.pub-page .pp-cites { margin: 0 0 0.9rem; }
+.pub-page .pp-label { font-weight: 600; }
+/* Abstracts justified with hyphenation on wider screens, left-aligned on phones, as on the Publications page */
+@media (min-width: 768px) {
+  .pub-page .pp-abstract { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+}
 .pub-page .pp-reception { padding-left: 1.1rem; font-size: 0.95rem; line-height: 1.5; }
 .pub-page .pp-reception li { margin-bottom: 0.45rem; }
 .pub-page .pp-cite .pp-citeref { margin: 0 0 0.6rem; font-size: 0.9rem; line-height: 1.5; }
