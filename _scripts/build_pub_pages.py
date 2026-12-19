@@ -7,9 +7,10 @@ publications/<slug>.qmd with the reference, the "In brief" summary, the buttons,
 Google Scholar reads (citation_title, citation_author, citation_pdf_url, ...) and schema.org
 JSON-LD with the abstract, so each paper has its own page for search engines and AI tools.
 
-Each page also shows what the publications list adds by script: the Google Scholar citation count
-(scholar.json, linked to the citing works), the policy documents and media that use the paper, in full
-(mentions.yml, matched by DOI), and a Cite box with the reference and BibTeX to copy.
+Each page also shows what the publications list adds by script, in a Reception section after the abstract:
+the Google Scholar citation count (scholar.json, linked to the citing works) and the policy documents and
+media that use the paper, in full (mentions.yml, matched by DOI); and a Cite box with the reference and
+BibTeX to copy.
 
 Papers with a figure in their abstract also get a link-preview image (publications/og/<page>.png,
 1200 x 630: the figure on white), so posts of the page on social media show the figure. This needs
@@ -392,18 +393,17 @@ def mention_item(r):
     return f"<li>{out}</li>"
 
 
-def reception(e, mentions):
-    """Policy documents and media that use the paper (mentions.yml rows whose doi lists the paper's DOI)."""
+def reception(e, mentions, cites=None):
+    """The paper's reception: its Google Scholar citations, then the policy documents and media that use it
+    (mentions.yml rows whose doi lists the paper's DOI)."""
     d = (e["doi"] or "").lower()
-    if not d:
-        return []
-    hits = [r for r in mentions if d in re.split(r"[;,\s]+", (r.get("doi") or "").lower())]
+    hits = [r for r in mentions if d and d in re.split(r"[;,\s]+", (r.get("doi") or "").lower())]
     pol = sorted((r for r in hits if r.get("section") == "policy"), key=lambda r: r.get("date", ""), reverse=True)
     pol = sorted(pol, key=lambda r: r.get("body") != "public")          # public bodies first, each group newest first
     med = sorted((r for r in hits if r.get("section") == "media"), key=lambda r: r.get("date", ""), reverse=True)
-    if not pol and not med:
+    if not pol and not med and not cites:
         return []
-    out = ["## Reception", ""]
+    out = ["## Reception", ""] + ([cites, ""] if cites else [])
     if pol:
         out += ["### Policy documents", "", '<ul class="pp-reception">'] + [mention_item(r) for r in pol] + ["</ul>", ""]
     if med:
@@ -425,8 +425,8 @@ def cites_line(e, scholar, updated):
     n = c["cites"]
     p = updated.split("-")
     asof = f", as of {int(p[2])} {MONTHS[int(p[1]) - 1]} {p[0]}" if len(p) == 3 else ""
-    return (f'<p class="pp-cites"><i class="bi bi-graph-up" aria-hidden="true"></i><a href="{html.escape(c["link"], quote=True)}">'
-            f'{n} citation{"s" if n != 1 else ""}</a> on Google Scholar{asof}</p>')
+    return (f'<p class="pp-cites"><span class="pp-label">Citations:</span> <a href="{html.escape(c["link"], quote=True)}">'
+            f'{n} on Google Scholar</a>{asof}</p>')
 
 
 def cite_box(e, m):
@@ -498,8 +498,6 @@ def page(e, m, slug, card=None, extra=None):
            "---", "", MARK, "",
            f'<p class="pp-kind">{kind_label}' + (f' · {agenda}' if agenda else "") + "</p>", "",
            f'<p class="pp-ref">{fix_paths(e["ref_md"])}</p>', ""]
-    if extra and extra.get("cites"):
-        out += [extra["cites"], ""]
     if e["award"]:
         out += [fix_paths(e["award"]), ""]
     if e["takeaway"]:
@@ -564,7 +562,7 @@ def main():
         slug = slug_for(e["title"], used)
         m = metadata(e, cit, manual)
         card = None if dry else og_card(e, slug)
-        extra = {"cites": cites_line(e, scholar, updated), "reception": reception(e, mentions)}
+        extra = {"reception": reception(e, mentions, cites_line(e, scholar, updated))}
         text, url, ab = page(e, m, slug, card, extra)
         cards += bool(card)
         done.append((e, slug, url, ab))
