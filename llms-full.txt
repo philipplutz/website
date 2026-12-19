@@ -398,8 +398,6 @@ Collective action. Refugee protection is a collective action problem in which st
 Dublin system. Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.
 Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.
 
-[](https://philipplutz.shinyapps.io/dublin_app/)
-
 The Dublin Explorer
 Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
 [Open the app](https://philipplutz.shinyapps.io/dublin_app/)
@@ -439,8 +437,6 @@ Key findings
 Motivated reasoning. Misperceptions about immigration lean negative: driven by group identity, self-interest and security concerns, they paint immigration in darker colours than reality warrants.
 Guessing. Much of what looks like misperception is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.
 Perceived divides. Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is on the issue.
-
-[](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
 The Bias Explorer
 Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
@@ -647,19 +643,13 @@ Publications using the data (3)
 
 ### Interactive tools
 
-[](https://philipplutz.shinyapps.io/MITA/)
-
 The MITA Explorer
 Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
 [Open the app](https://philipplutz.shinyapps.io/MITA/)
 
-[](https://philipplutz.shinyapps.io/dublin_app/)
-
 The Dublin Explorer
 Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
 [Open the app](https://philipplutz.shinyapps.io/dublin_app/)
-
-[](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
 The Bias Explorer
 Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
