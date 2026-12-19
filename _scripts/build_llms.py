@@ -87,6 +87,26 @@ def page(name):
     return clean(front_stripped(read(name)))
 
 
+def cv_text():
+    """Text of the public CV (cv.pdf) in reading order, so its career facts (positions with dates,
+    education, grants, prizes) are in llms-full.txt too. Needs pymupdf; without it the CV is left out."""
+    try:
+        import pymupdf
+    except ImportError:
+        try:
+            import fitz as pymupdf
+        except ImportError:
+            print("pymupdf not installed: CV text left out of llms-full.txt")
+            return ""
+    pdf = ROOT / "cv.pdf"
+    if not pdf.exists():
+        return ""
+    with pymupdf.open(pdf) as d:
+        t = "\n".join(pg.get_text("text", sort=True) for pg in d)
+    t = re.sub(r"[ \t]{3,}", "   ", t)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
 def main():
     lead, bio, agendas = home()
     links = [("Publications", "publications.html", "journal articles, books and book chapters with abstracts, PDFs, DOIs and replication files"),
@@ -94,7 +114,7 @@ def main():
              ("Data", "data.html", "policy datasets (URAF, MITA, RDP, RESET-OECD), survey modules and replication files"),
              ("Teaching", "teaching.html", "courses, supervision and PhD workshops"),
              ("Engagement", "engagement.html", "media coverage, policy uptake, public talks and blog posts"),
-             ("CV", "cv.pdf", "curriculum vitae (PDF)"),
+             ("CV", "cv.pdf", "curriculum vitae (PDF; its text is also in llms-full.txt)"),
              ("Deutsch", "de/", "page in German: introduction, selected research with German summaries, and texts in German")]
     machine = [("llms-full.txt", "the content of this site as plain Markdown, including every publication with its abstract"),
                ("publications.bib", "BibTeX entries for all journal articles, from Crossref metadata"),
@@ -129,6 +149,9 @@ def main():
           "## Projects", "", re.sub(r"^#", "##", page("projects.qmd"), flags=re.M), "",
           "## Data", "", re.sub(r"^#", "##", page("data.qmd"), flags=re.M), "",
           "## Teaching", "", re.sub(r"^#", "##", page("teaching.qmd"), flags=re.M), ""]
+    cv = cv_text()
+    if cv:
+        f += ["## CV", "", "Text of the CV (%s/cv.pdf), taken from the PDF at each build." % SITE, "", "```text", cv, "```", ""]
     if short_bio: f[4:4] = ["## Short bio", "", short_bio, ""]
     (ROOT / "llms-full.txt").write_text("\n".join(f), encoding="utf-8")
     print("llms.txt and llms-full.txt written")
