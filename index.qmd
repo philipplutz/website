@@ -85,6 +85,20 @@ States guard their sovereignty over borders and admission, yet they increasingly
 :::
 
 
+## Interactive tools {.home-section}
+
+Three apps make the data behind my research accessible: test your own perceptions, or explore asylum transfers and trade agreements yourself.
+
+```{=html}
+<div class="app-strip">
+<a class="app-tile" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener"><span class="app-tile-img"><img class="shot-light" src="figures/app_bias_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_bias_dark.webp" alt="" width="800" height="450" loading="lazy"></span><span class="app-tile-title">Bias Explorer <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span><span class="app-tile-desc">How well do you know what Germans think about immigration? A self-test.</span></a>
+<a class="app-tile" href="https://philipplutz.shinyapps.io/dublin_app/" target="_blank" rel="noopener"><span class="app-tile-img"><img class="shot-light" src="figures/app_dublin_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_dublin_dark.webp" alt="" width="800" height="450" loading="lazy"></span><span class="app-tile-title">Dublin Explorer <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span><span class="app-tile-desc">How Dublin transfers shift asylum responsibility between European states, 2008–2024.</span></a>
+<a class="app-tile" href="https://philipplutz.shinyapps.io/MITA/" target="_blank" rel="noopener"><span class="app-tile-img"><img class="shot-light" src="figures/app_mita_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_mita_dark.webp" alt="" width="800" height="450" loading="lazy"></span><span class="app-tile-title">MITA Explorer <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></span><span class="app-tile-desc">Migration provisions in 838 trade agreements, 1960–2024.</span></a>
+</div>
+```
+
+<p class="agenda-links"><span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#interactive-tools">More on the apps and data</a></span></p>
+
 ## Teaching {.home-section}
 
 I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German, and I am happy to supervise theses in these fields.

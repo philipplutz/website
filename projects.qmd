@@ -56,7 +56,7 @@ The project asks how normative expectations differ for immigrants compared with 
 </ul></div>
 
 <div class="app-card" id="dublin-explorer">
-<i class="bi bi-bar-chart-line app-icon" aria-hidden="true"></i>
+<a class="app-shot" href="https://philipplutz.shinyapps.io/dublin_app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_dublin_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_dublin_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
 <div class="app-text">
 <p class="app-title">The Dublin Explorer</p>
 <p>Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.</p>
@@ -119,7 +119,7 @@ The project traces contributions at three levels: domestic legislation, particip
 </ul></div>
 
 <div class="app-card" id="bias-explorer">
-<i class="bi bi-people app-icon" aria-hidden="true"></i>
+<a class="app-shot" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_bias_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_bias_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
 <div class="app-text">
 <p class="app-title">The Bias Explorer</p>
 <p>Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in <em>Political Behavior</em>; in English and German.</p>
