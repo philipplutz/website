@@ -67,8 +67,11 @@ jobs:
       # One page for each publication (publications/<title>.html), built from publications.qmd at every build:
       # abstract, summary, buttons, BibTeX, Google Scholar meta tags and structured data. The same step links
       # each title on the publications page to its page (in the build only; nothing is committed).
+      # Papers with a figure get it as their link-preview image (Pillow and PyMuPDF; without them, the portrait).
       - name: Build publication pages
-        run: python3 _scripts/build_pub_pages.py
+        run: |
+          python3 -m pip install --quiet pillow pymupdf || python3 -m pip install --quiet --break-system-packages pillow pymupdf || echo "Pillow/PyMuPDF not installed: link previews show the portrait"
+          python3 _scripts/build_pub_pages.py
 
       # llms.txt and llms-full.txt for AI agents, rebuilt from the pages at every build.
       - name: Build llms.txt
