@@ -1127,7 +1127,13 @@ span.pub-funding { margin-top: 0.35rem; }
 .pub-page .pp-kind a { color: inherit; }
 .pub-page .pp-ref { font-size: 1.02rem; line-height: 1.5; margin-bottom: 0.6rem; }
 .pub-page .pp-abstract { line-height: 1.6; }
-.pub-page .pp-bib { font-size: 0.9rem; color: var(--bs-secondary-color); }
+.pub-page .pp-cites { font-size: 0.9rem; color: var(--bs-secondary-color); margin: -0.2rem 0 0.7rem; }
+.pub-page .pp-cites .bi { margin-right: 0.35rem; }
+.pub-page .pp-cites a { font-weight: 600; }
+.pub-page .pp-reception { padding-left: 1.1rem; font-size: 0.95rem; line-height: 1.5; }
+.pub-page .pp-reception li { margin-bottom: 0.45rem; }
+.pub-page .pp-cite .pp-citeref { margin: 0 0 0.6rem; font-size: 0.9rem; line-height: 1.5; }
+.pub-page .share-box { margin-top: 0.2rem; }
 .pub-page .pp-back { margin-top: 2rem; padding-top: 0.8rem; border-top: 1px solid var(--bs-border-color); }
 .pub-page .pp-back .bi { margin-right: 0.3rem; }
 .pub-page #title-block-header .description { display: none; }   /* the summary shows below in its "In brief" box; Quarto would repeat it under the title */
