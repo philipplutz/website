@@ -1133,7 +1133,7 @@ span.pub-funding { margin-top: 0.35rem; }
 .pub-page #title-block-header .description { display: none; }   /* the summary shows below in its "In brief" box; Quarto would repeat it under the title */
 .pub-page pre code { white-space: pre-wrap; word-break: break-word; }   /* BibTeX record wraps on narrow screens */
 
-/* App previews: a screenshot of each app (light and dark version), on the app cards and the homepage */
+/* App previews: a screenshot of each app (light and dark version) on the app cards */
 .app-card { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); column-gap: 1.1rem; }
 .app-card .app-shot { display: block; border-radius: 7px; overflow: hidden; border: 1px solid var(--bs-border-color, #e5e7eb);
   aspect-ratio: 16 / 9; background: #fff; transition: box-shadow .15s, border-color .15s; }
@@ -1145,28 +1145,7 @@ span.pub-funding { margin-top: 0.35rem; }
   .app-card { grid-template-columns: minmax(0, 1fr); }
   .app-card .app-shot { margin-bottom: 0.75rem; }
 }
-/* Homepage: row of the three apps */
-.app-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 0.9rem; }
-.app-tile { display: flex; flex-direction: column; gap: 0.3rem; text-decoration: none; color: inherit; }
-.app-tile .app-tile-img { display: block; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9;
-  border: 1px solid var(--bs-border-color, #e5e7eb); background: #fff; transition: box-shadow .15s, border-color .15s; }
-.app-tile .app-tile-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.app-tile .app-tile-title { font-weight: 600; color: #22508f; margin-top: 0.25rem; }
-.app-tile .app-tile-title .bi { font-size: 0.75em; margin-left: 0.15rem; }
-.app-tile .app-tile-desc { font-size: 0.88rem; line-height: 1.4; color: var(--bs-secondary-color, #4b5563); }
-.app-tile:hover .app-tile-img { border-color: #22508f; box-shadow: 0 2px 10px rgba(31, 41, 55, .10); }
-.app-tile:hover .app-tile-title { text-decoration: underline; }
-.app-tile:focus-visible { outline: 2px solid #22508f; outline-offset: 3px; border-radius: 8px; }
-.quarto-dark .app-tile .app-tile-img { border-color: #2b3a52; background: #0f1b2d; }
-.quarto-dark .app-tile .app-tile-title { color: #8fb6ec; }
-.quarto-dark .app-tile:hover .app-tile-img { border-color: #8fb6ec; }
-@media (max-width: 767.98px) {
-  .app-strip { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
-  .app-tile { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 0.8rem; row-gap: 0.15rem; align-items: start; }
-  .app-tile .app-tile-img { grid-row: 1 / span 2; }
-  .app-tile .app-tile-title { margin-top: 0; }
-}
 /* Light or dark screenshot, following the site's colour mode */
-.app-card .app-shot img.shot-dark, .app-tile .app-tile-img img.shot-dark { display: none; }
-.quarto-dark .app-card .app-shot img.shot-light, .quarto-dark .app-tile .app-tile-img img.shot-light { display: none; }
-.quarto-dark .app-card .app-shot img.shot-dark, .quarto-dark .app-tile .app-tile-img img.shot-dark { display: block; }
+.app-card .app-shot img.shot-dark { display: none; }
+.quarto-dark .app-card .app-shot img.shot-light { display: none; }
+.quarto-dark .app-card .app-shot img.shot-dark { display: block; }
