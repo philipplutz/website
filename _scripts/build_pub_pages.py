@@ -7,6 +7,11 @@ publications/<slug>.qmd with the reference, the "In brief" summary, the buttons,
 Google Scholar reads (citation_title, citation_author, citation_pdf_url, ...) and schema.org
 JSON-LD with the abstract, so each paper has its own page for search engines and AI tools.
 
+Papers with a figure in their abstract also get a link-preview image (publications/og/<page>.png,
+1200 x 630: the figure on white), so posts of the page on social media show the figure. This needs
+Pillow, and PyMuPDF for SVG figures; without them, or for papers without a figure, the preview is
+the portrait.
+
 The same run (in the build only, nothing is committed):
   - links each title on publications.qmd to its page;
   - adds the page URL, the "In brief" sentence and the abstract to the articles in pub-ld.html.
@@ -309,7 +314,40 @@ def indent(s, n=6):
     return "\n".join((" " * n + l) if l else l for l in s.split("\n"))
 
 
-def page(e, m, slug):
+def og_card(e, slug):
+    """Link-preview image from the paper's figure: fitted into 1200 x 630 on white. Returns the path
+    relative to the page, or None (no figure, or the image libraries are missing)."""
+    fig = re.search(r'<figure class="pub-fig">.*?<img src="([^"]+)"[^>]*?alt="([^"]*)"', e["abstract"], re.S)
+    if not fig:
+        return None
+    src = ROOT / fig.group(1)
+    try:
+        from PIL import Image
+        if src.suffix.lower() == ".svg":
+            import pymupdf
+            pg = pymupdf.open(str(src))[0]
+            z = 2 * min(1104 / pg.rect.width, 550 / pg.rect.height)
+            pix = pg.get_pixmap(matrix=pymupdf.Matrix(z, z), alpha=False)
+            img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+        else:
+            img = Image.open(src).convert("RGB")
+        img.thumbnail((1104, 550), Image.LANCZOS)
+        card = Image.new("RGB", (1200, 630), "white")
+        card.paste(img, ((1200 - img.width) // 2, (630 - img.height) // 2))
+        (OUTDIR / "og").mkdir(exist_ok=True)
+        card.save(OUTDIR / "og" / f"{slug}.png", optimize=True)
+    except ImportError as err:   # Pillow or PyMuPDF missing: keep the portrait
+        if not getattr(og_card, "warned", False):
+            print(f"No link-preview images ({err}): the pages keep the portrait")
+            og_card.warned = True
+        return None
+    except Exception as err:     # unreadable figure: keep the portrait
+        print(f"No link-preview image for {slug}: {err}")
+        return None
+    return f"og/{slug}.png", html.unescape(fig.group(2))
+
+
+def page(e, m, slug, card=None):
     url = f"{SITE}/publications/{slug}.html"
     abstract = plain_abstract(e["abstract"]) if e["summary"].lower().startswith("abstract") else ""
     head = scholar_tags(e, m, url) + "\n" + '<script type="application/ld+json">\n' + \
@@ -322,8 +360,8 @@ def page(e, m, slug):
     out = ["---",
            f"title: {yaml_str(e['title_md'].replace('*', ''))}",
            f"description: {yaml_str(desc)}",
-           "image: ../prof_pic.jpg",
-           'image-alt: "Portrait of Philipp Lutz"',
+           f"image: {card[0]}" if card else "image: ../prof_pic.jpg",
+           f"image-alt: {yaml_str(card[1])}" if card else 'image-alt: "Portrait of Philipp Lutz"',
            "body-classes: pub-page",
            "include-in-header:",
            "  - text: |",
@@ -384,14 +422,16 @@ def main():
     lines = QMD.read_text(encoding="utf-8").split("\n")
     cit = json.loads(CIT.read_text(encoding="utf-8")) if CIT.exists() else {}
     manual = bib_entries()
-    used, done, skipped = set(), [], []
+    used, done, skipped, cards = set(), [], [], 0
     for kind, idx, ls in blocks(lines):
         e = parse(kind, idx, ls)
         if not e:
             skipped.append(ls[0][:80]); continue
         slug = slug_for(e["title"], used)
         m = metadata(e, cit, manual)
-        text, url, ab = page(e, m, slug)
+        card = None if dry else og_card(e, slug)
+        text, url, ab = page(e, m, slug, card)
+        cards += bool(card)
         done.append((e, slug, url, ab))
         if dry:
             print(f"{slug:45s} {e['kind']:8s} pdf={'y' if e['pdf'] else '-'} doi={'y' if e['doi'] else '-'} "
@@ -404,7 +444,7 @@ def main():
         return
     QMD.write_text("\n".join(link_titles(lines, [(e, s) for e, s, _, _ in done])), encoding="utf-8")
     enrich_ld(done)
-    print("Wrote", len(done), "publication pages")
+    print("Wrote", len(done), "publication pages,", cards, "with a figure as link preview")
 
 
 if __name__ == "__main__":
