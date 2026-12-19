@@ -111,6 +111,12 @@ My research engages with public and policy debates on migration, asylum and Euro
 <a href="https://www.svpw-assp.ch/spsa-annual-congress">Annual Congress of the Swiss Political Science Association</a><br>
 <span class="side-meta">University of Lucerne (CH)</span>
 </div>
+
+<div class="side-item">
+<span class="side-date">16–18 Jun 2027</span>
+<a href="https://councilforeuropeanstudies.org/2027-ces-conference/">International Conference of Europeanists (CES)</a><br>
+<span class="side-meta">Leiden University (NL)</span>
+</div>
 :::
 
 ::: {.side-block}
