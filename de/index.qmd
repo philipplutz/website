@@ -14,7 +14,7 @@ anchor-sections: false
 
 ::: {.g-col-12 .g-col-lg-8}
 
-<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="../prof_pic_web.webp" alt="Porträt von Philipp Lutz" width="88" height="88">Philipp Lutz</div>
+<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="../prof_pic_web.webp" alt="" width="88" height="88">Philipp Lutz</div>
 
 <p class="home-lead">Willkommen! Ich bin Politikwissenschaftler und arbeite in der Schweiz und in den Niederlanden, an der <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">Universität Genf</a> (SNF-Ambizione-Fellow) und an der <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
