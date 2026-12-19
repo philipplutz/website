@@ -11,6 +11,12 @@ permissions:
   contents: write
   pages: write
 
+# Uploads in quick succession each start a build; a new one cancels any build still running,
+# so the latest upload always ends up on the site (an older build can no longer finish last and overwrite it).
+concurrency:
+  group: render-and-deploy
+  cancel-in-progress: true
+
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
