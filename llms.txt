@@ -25,7 +25,7 @@ Philipp Lutz is a political scientist at the University of Geneva (Switzerland),
 - [Data](https://philipplutz.org/data.html): policy datasets (URAF, MITA, RDP, RESET-OECD), survey modules and replication files
 - [Teaching](https://philipplutz.org/teaching.html): courses, supervision and PhD workshops
 - [Engagement](https://philipplutz.org/engagement.html): media coverage, policy uptake, public talks and blog posts
-- [CV](https://philipplutz.org/cv.pdf): curriculum vitae (PDF)
+- [CV](https://philipplutz.org/cv.pdf): curriculum vitae (PDF; its text is also in llms-full.txt)
 - [Deutsch](https://philipplutz.org/de/): page in German: introduction, selected research with German summaries, and texts in German
 
 ## Machine-readable resources
