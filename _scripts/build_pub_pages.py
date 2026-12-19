@@ -7,6 +7,10 @@ publications/<slug>.qmd with the reference, the "In brief" summary, the buttons,
 Google Scholar reads (citation_title, citation_author, citation_pdf_url, ...) and schema.org
 JSON-LD with the abstract, so each paper has its own page for search engines and AI tools.
 
+Each page also shows what the publications list adds by script: the Google Scholar citation count
+(scholar.json, linked to the citing works), the policy documents and media that use the paper, in full
+(mentions.yml, matched by DOI), and a Cite box with the reference and BibTeX to copy.
+
 Papers with a figure in their abstract also get a link-preview image (publications/og/<page>.png,
 1200 x 630: the figure on white), so posts of the page on social media show the figure. This needs
 Pillow, and PyMuPDF for SVG figures; without them, or for papers without a figure, the preview is
@@ -16,8 +20,8 @@ The same run (in the build only, nothing is committed):
   - links each title on publications.qmd to its page;
   - adds the page URL, the "In brief" sentence and the abstract to the articles in pub-ld.html.
 
-Sources: publications.qmd (texts and buttons), citations.json (Crossref metadata for DOIs)
-and _scripts/citations_manual.bib (thesis and chapters). Nothing has to be written by hand:
+Sources: publications.qmd (texts and buttons), citations.json (Crossref metadata for DOIs),
+_scripts/citations_manual.bib (thesis and chapters), scholar.json and mentions.yml. Nothing has to be written by hand:
 a new entry on publications.qmd gets its page at the next build.
 
 Usage: python3 _scripts/build_pub_pages.py           (run before quarto render)
@@ -29,6 +33,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 QMD = ROOT / "publications.qmd"
 CIT = ROOT / "citations.json"
+SCHOLAR = ROOT / "scholar.json"
+MENTIONS = ROOT / "mentions.yml"
 MANUAL = Path(__file__).resolve().parent / "citations_manual.bib"
 LD = ROOT / "pub-ld.html"
 OUTDIR = ROOT / "publications"
@@ -101,7 +107,7 @@ def parse(kind, idx, ls):
         return None
     title_md = t.group(1) + (t.group(2) if t.group(2) in "?!" else "")
     venue_md = rest[t.end():].strip()
-    e = {"kind": kind, "line": idx, "year": year, "authors_md": authors_md, "title_md": title_md,
+    e = {"no_cites": "no-cites" in attrs, "kind": kind, "line": idx, "year": year, "authors_md": authors_md, "title_md": title_md,
          "title": strip_md(title_md), "venue_md": venue_md, "ref_md": ref, "attrs": attrs,
          "key": (re.search(r'data-key="([^"]+)"', attrs) or [None, None])[1],
          "ag": ((re.search(r'data-ag="([^"]+)"', attrs) or [None, ""])[1]).split(),
@@ -314,6 +320,129 @@ def indent(s, n=6):
     return "\n".join((" " * n + l) if l else l for l in s.split("\n"))
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+          "October", "November", "December"]
+LANG = {"de": "German", "fr": "French", "nl": "Dutch", "it": "Italian"}
+
+
+def text_key(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    return re.sub(r"[^a-z0-9]+", "", "".join(c for c in s if not unicodedata.combining(c)).lower())
+
+
+def load_scholar():
+    """Google Scholar counts (scholar.json, updated monthly by the workflow): items and date."""
+    if not SCHOLAR.exists():
+        return [], ""
+    d = json.loads(SCHOLAR.read_text(encoding="utf-8"))
+    return d.get("items", []), d.get("updated", "")
+
+
+def load_mentions():
+    """mentions.yml, read the way the site script reads it (a simple list of key: value rows)."""
+    rows, cur = [], None
+    if not MENTIONS.exists():
+        return rows
+    for line in MENTIONS.read_text(encoding="utf-8").splitlines():
+        if re.match(r"^\s*(#|$)", line):
+            continue
+        m = re.match(r"^(- |  )([a-z_]+):\s*(.*)$", line)
+        if not m:
+            continue
+        if m.group(1) == "- ":
+            cur = {}; rows.append(cur)
+        if cur is None:
+            continue
+        v = m.group(3).strip()
+        if re.match(r'^".*"$', v):
+            try:
+                v = json.loads(v)
+            except ValueError:
+                v = v[1:-1]
+        elif re.match(r"^'.*'$", v):
+            v = v[1:-1].replace("''", "'")
+        cur[m.group(2)] = v
+    return rows
+
+
+def md_inline(s):
+    """[text](url) and *italics* only, as on the engagement page."""
+    s = html.escape(s or "", quote=True)
+    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', s)
+    return re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
+
+
+def when(r):
+    p = (r.get("date") or "").split("-")
+    if r.get("date_precision") == "year" or len(p) < 2 or not p[1].isdigit():
+        return p[0]
+    return f"{MONTHS[int(p[1]) - 1]} {p[0]}"
+
+
+def mention_item(r):
+    lang = r.get("lang", "")
+    la = f' lang="{lang}" hreflang="{lang}"' if lang and lang != "en" else ""
+    text = html.escape(r["label"]) if r.get("label") else f"<em>{html.escape(r.get('title') or r.get('url', ''))}</em>"
+    stop = "" if re.search(r"[?!.]$", r.get("label") or r.get("title") or "") else "."
+    out = f'{md_inline(r.get("source"))} ({when(r)}) <a href="{html.escape(r.get("url", ""), quote=True)}"{la}>{text}</a>{stop}'
+    if r.get("description"):
+        out += " " + md_inline(r["description"])
+    if LANG.get(lang):
+        out += f" [In {LANG[lang]}]"
+    return f"<li>{out}</li>"
+
+
+def reception(e, mentions):
+    """Policy documents and media that use the paper (mentions.yml rows whose doi lists the paper's DOI)."""
+    d = (e["doi"] or "").lower()
+    if not d:
+        return []
+    hits = [r for r in mentions if d in re.split(r"[;,\s]+", (r.get("doi") or "").lower())]
+    pol = sorted((r for r in hits if r.get("section") == "policy"), key=lambda r: r.get("date", ""), reverse=True)
+    pol = sorted(pol, key=lambda r: r.get("body") != "public")          # public bodies first, each group newest first
+    med = sorted((r for r in hits if r.get("section") == "media"), key=lambda r: r.get("date", ""), reverse=True)
+    if not pol and not med:
+        return []
+    out = ["## Reception", ""]
+    if pol:
+        out += ["### Policy documents", "", '<ul class="pp-reception">'] + [mention_item(r) for r in pol] + ["</ul>", ""]
+    if med:
+        out += ["### Media", "", '<ul class="pp-reception">'] + [mention_item(r) for r in med] + ["</ul>", ""]
+    return out
+
+
+def cites_line(e, scholar, updated):
+    """Google Scholar count, linked to the citing works, as the publications list shows it."""
+    if e["no_cites"]:
+        return None
+    d = (e["doi"] or "").lower()
+    k = text_key(e["title_md"] + " " + e["ref_md"])
+    c = next((x for x in scholar if (x.get("doi") or "").lower() == d), None) if d else None
+    if not c:
+        c = next((x for x in scholar if not x.get("doi") and x.get("key") and x["key"] in k), None)
+    if not c or c.get("cites", 0) < 1:
+        return None
+    n = c["cites"]
+    p = updated.split("-")
+    asof = f", as of {int(p[2])} {MONTHS[int(p[1]) - 1]} {p[0]}" if len(p) == 3 else ""
+    return (f'<p class="pp-cites"><i class="bi bi-graph-up" aria-hidden="true"></i><a href="{html.escape(c["link"], quote=True)}">'
+            f'{n} citation{"s" if n != 1 else ""}</a> on Google Scholar{asof}</p>')
+
+
+def cite_box(e, m):
+    """The Cite box: the reference and the BibTeX record, each with a copy button (site script)."""
+    ref = strip_md(e["ref_md"])
+    if e["doi"] and e["doi"].lower() not in ref.lower():
+        ref += f" https://doi.org/{e['doi']}"
+    return ["## Cite", "", "```{=html}", '<div class="cite-box pp-cite">',
+            f'<p class="pp-citeref">{html.escape(ref)}</p>',
+            f'<pre>{html.escape(m["bibtex"].strip())}</pre>',
+            '<div class="cite-actions"><button type="button" class="cite-copy" data-copy="ref"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy reference</span></button>'
+            '<button type="button" class="cite-copy" data-copy="bib"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy BibTeX</span></button>'
+            '<a href="../publications.bib" download><i class="bi bi-download" aria-hidden="true"></i>All publications (.bib)</a></div>',
+            "</div>", "```", ""]
+
+
 def og_card(e, slug):
     """Link-preview image from the paper's figure: fitted into 1200 x 630 on white. Returns the path
     relative to the page, or None (no figure, or the image libraries are missing)."""
@@ -347,7 +476,7 @@ def og_card(e, slug):
     return f"og/{slug}.png", html.unescape(fig.group(2))
 
 
-def page(e, m, slug, card=None):
+def page(e, m, slug, card=None, extra=None):
     url = f"{SITE}/publications/{slug}.html"
     abstract = plain_abstract(e["abstract"]) if e["summary"].lower().startswith("abstract") else ""
     head = scholar_tags(e, m, url) + "\n" + '<script type="application/ld+json">\n' + \
@@ -369,6 +498,8 @@ def page(e, m, slug, card=None):
            "---", "", MARK, "",
            f'<p class="pp-kind">{kind_label}' + (f' · {agenda}' if agenda else "") + "</p>", "",
            f'<p class="pp-ref">{fix_paths(e["ref_md"])}</p>', ""]
+    if extra and extra.get("cites"):
+        out += [extra["cites"], ""]
     if e["award"]:
         out += [fix_paths(e["award"]), ""]
     if e["takeaway"]:
@@ -379,9 +510,10 @@ def page(e, m, slug, card=None):
         out += [fix_paths(x), ""]
     if e["abstract"]:
         out += ["## " + (e["summary"] or "Abstract"), "", '::: {.pp-abstract}', fix_paths(e["abstract"]), ":::", ""]
+    if extra and extra.get("reception"):
+        out += extra["reception"]
     if m["bibtex"]:
-        out += ["## Cite", "", "```bibtex", m["bibtex"].strip(), "```", "",
-                '<p class="pp-bib">All publications in one file: <a href="../publications.bib">publications.bib</a></p>', ""]
+        out += cite_box(e, m)
     out += [f'<p class="pp-back"><a href="{back}"><i class="bi bi-arrow-left" aria-hidden="true"></i> All publications</a></p>', ""]
     return "\n".join(out), url, abstract
 
@@ -422,6 +554,8 @@ def main():
     lines = QMD.read_text(encoding="utf-8").split("\n")
     cit = json.loads(CIT.read_text(encoding="utf-8")) if CIT.exists() else {}
     manual = bib_entries()
+    scholar, updated = load_scholar()
+    mentions = load_mentions()
     used, done, skipped, cards = set(), [], [], 0
     for kind, idx, ls in blocks(lines):
         e = parse(kind, idx, ls)
@@ -430,7 +564,8 @@ def main():
         slug = slug_for(e["title"], used)
         m = metadata(e, cit, manual)
         card = None if dry else og_card(e, slug)
-        text, url, ab = page(e, m, slug, card)
+        extra = {"cites": cites_line(e, scholar, updated), "reception": reception(e, mentions)}
+        text, url, ab = page(e, m, slug, card, extra)
         cards += bool(card)
         done.append((e, slug, url, ab))
         if dry:
