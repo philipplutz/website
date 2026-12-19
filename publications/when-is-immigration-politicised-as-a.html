@@ -1664,13 +1664,17 @@ document.addEventListener("DOMContentLoaded", function () {
    publisher's page for chapters without one). Phones and tablets open their own share menu; elsewhere a box offers
    Copy link, Email, Bluesky and LinkedIn. */
 document.addEventListener("DOMContentLoaded", function () {
-  if (!document.getElementById("articles") && !document.body.classList.contains("de-page")) return;   // publications page and German page
+  var PAGE = document.body.classList.contains("pub-page");   // a publication's own page: one entry, its button row a paragraph
+  if (!document.getElementById("articles") && !document.body.classList.contains("de-page") && !PAGE) return;   // publications page, German page, publication pages
   var SL = document.body.classList.contains("de-page")
     ? { share: "Teilen", copy: "Link kopieren", copied: "Kopiert", email: "E-Mail" }
     : { share: "Share", copy: "Copy link", copied: "Copied", email: "Email" };
   var content = document.getElementById("quarto-document-content");
   var native = !!navigator.share && window.matchMedia("(hover: none)").matches;
-  [].slice.call(content.querySelectorAll("section li")).forEach(function (li) {
+  var entries = PAGE
+    ? [].slice.call(content.querySelectorAll("p")).filter(function (p) { return p.querySelector("a.pub-btn") && !p.closest("section"); }).slice(0, 1)
+    : [].slice.call(content.querySelectorAll("section li"));
+  entries.forEach(function (li) {
     if (li.parentElement.closest("li")) return;
     var btns = [].slice.call(li.querySelectorAll(".pub-btn, .pub-multi")).filter(function (b) { return !b.closest("details, .cite-box, .pub-multi .pub-btn") && !b.parentElement.closest(".pub-multi"); });
     var links = [].slice.call(li.querySelectorAll("a.pub-btn"));
@@ -1679,7 +1683,8 @@ document.addEventListener("DOMContentLoaded", function () {
     var any = links.filter(function (a) { return /doi\.org\/10\./.test(a.href); })[0];   // e.g. the DOI of the whole book
     var link = doi || pub || any;
     if (!link || !btns.length) return;
-    var url = link.href, title = window.plEntryTitle ? window.plEntryTitle(li) : document.title;
+    var h1 = document.querySelector("h1.title");
+    var url = link.href, title = PAGE && h1 ? h1.textContent.trim() : (window.plEntryTitle ? window.plEntryTitle(li) : document.title);
     var btn = document.createElement("button");
     btn.type = "button"; btn.className = "pub-btn share-btn";   // its "Share" label on hover comes from styles.css
     btn.setAttribute("aria-label", SL.share); btn.setAttribute("aria-expanded", "false");
@@ -1706,8 +1711,28 @@ document.addEventListener("DOMContentLoaded", function () {
         });
       });
       var det = li.querySelector(":scope > details"), cite = li.querySelector(":scope > .cite-box:not(.share-box)");
-      if (cite) cite.after(box); else if (det) li.insertBefore(box, det); else li.appendChild(box);
+      if (PAGE) li.after(box); else if (cite) cite.after(box); else if (det) li.insertBefore(box, det); else li.appendChild(box);
       btn.setAttribute("aria-expanded", "true");
+    });
+  });
+});
+</script>
+
+<script>
+/* Publication pages: the Cite box is part of the page (written by _scripts/build_pub_pages.py); its buttons copy
+   the reference or the BibTeX record shown in it. */
+document.addEventListener("DOMContentLoaded", function () {
+  if (!document.body.classList.contains("pub-page")) return;
+  document.querySelectorAll(".pp-cite [data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var box = b.closest(".pp-cite"), lab = b.querySelector("span"), old = lab.textContent;
+      var text = b.getAttribute("data-copy") === "ref"
+        ? box.querySelector(".pp-citeref").textContent.replace(/\s+/g, " ").trim()
+        : box.querySelector("pre").textContent.trim();
+      navigator.clipboard.writeText(text).then(function () {
+        lab.textContent = "Copied";
+        setTimeout(function () { lab.textContent = old; }, 1500);
+      });
     });
   });
 });
