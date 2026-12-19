@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,34 +81,114 @@ ul.task-list li input[type="checkbox"] {
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Person",
- "@id": "https://philipplutz.org/#person",
- "name": "Philipp Lutz",
- "givenName": "Philipp",
- "familyName": "Lutz",
- "url": "https://philipplutz.org/",
- "image": "https://philipplutz.org/prof_pic.jpg",
- "email": "mailto:p.lutz@vu.nl",
- "workLocation": [{"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}},
-                  {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Geneva", "addressCountry": "CH"}}],
- "jobTitle": ["Senior Assistant Professor", "SNSF Ambizione Fellow"],
- "description": "Political scientist studying the politics of immigration in Europe's liberal democracies: migration policy-making, public opinion and perceptions, European migration governance, and migration provisions in trade agreements.",
- "affiliation": [
-  {"@type": "CollegeOrUniversity", "name": "Vrije Universiteit Amsterdam", "url": "https://vu.nl",
-   "address": {"@type": "PostalAddress", "streetAddress": "De Boelelaan 1105", "postalCode": "1081 HV", "addressLocality": "Amsterdam", "addressCountry": "NL"}},
-  {"@type": "CollegeOrUniversity", "name": "University of Geneva", "url": "https://www.unige.ch",
-   "address": {"@type": "PostalAddress", "streetAddress": "Boulevard du Pont d'Arve 40", "postalCode": "1205", "addressLocality": "Geneva", "addressCountry": "CH"}}
- ],
- "knowsLanguage": ["en", "de", "fr"],
- "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Bern", "url": "https://www.unibe.ch"},
- "knowsAbout": ["Migration policy", "Immigration politics", "Public opinion on immigration", "Misperceptions about immigration",
-                "European migration governance", "Responsibility-sharing in refugee protection", "Migration provisions in trade agreements"],
- "sameAs": [
-  "https://orcid.org/0000-0003-2373-0180",
-  "https://scholar.google.com/citations?user=Ml32muAAAAAJ",
-  "https://www.researchgate.net/profile/Philipp-Lutz-2",
-  "https://bsky.app/profile/lutzphilipp.bsky.social",
-  "https://www.linkedin.com/in/philipp-lutz-78254489"
+ "@graph": [
+  {
+   "@type": "ProfilePage",
+   "@id": "https://philipplutz.org/#profilepage",
+   "url": "https://philipplutz.org/",
+   "name": "Philipp Lutz",
+   "inLanguage": "en",
+   "mainEntity": {
+    "@id": "https://philipplutz.org/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://philipplutz.org/#person",
+   "name": "Philipp Lutz",
+   "givenName": "Philipp",
+   "familyName": "Lutz",
+   "url": "https://philipplutz.org/",
+   "image": "https://philipplutz.org/prof_pic.jpg",
+   "email": "mailto:p.lutz@vu.nl",
+   "workLocation": [
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Amsterdam",
+      "addressCountry": "NL"
+     }
+    },
+    {
+     "@type": "Place",
+     "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Geneva",
+      "addressCountry": "CH"
+     }
+    }
+   ],
+   "jobTitle": [
+    "Senior Assistant Professor",
+    "SNSF Ambizione Fellow"
+   ],
+   "description": "Political scientist studying the politics of immigration in Europe's liberal democracies: migration policy-making, public opinion and perceptions, European migration governance, and migration provisions in trade agreements.",
+   "affiliation": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Vrije Universiteit Amsterdam",
+     "url": "https://vu.nl",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "De Boelelaan 1105",
+      "postalCode": "1081 HV",
+      "addressLocality": "Amsterdam",
+      "addressCountry": "NL"
+     }
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "University of Geneva",
+     "url": "https://www.unige.ch",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Boulevard du Pont d'Arve 40",
+      "postalCode": "1205",
+      "addressLocality": "Geneva",
+      "addressCountry": "CH"
+     }
+    }
+   ],
+   "knowsLanguage": [
+    "en",
+    "de",
+    "fr"
+   ],
+   "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Bern",
+    "url": "https://www.unibe.ch"
+   },
+   "knowsAbout": [
+    "Migration policy",
+    "Immigration politics",
+    "Public opinion on immigration",
+    "Misperceptions about immigration",
+    "European migration governance",
+    "Responsibility-sharing in refugee protection",
+    "Migration provisions in trade agreements"
+   ],
+   "sameAs": [
+    "https://orcid.org/0000-0003-2373-0180",
+    "https://openalex.org/A5047612783",
+    "https://research.vu.nl/en/persons/philipp-lutz",
+    "https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz",
+    "https://scholar.google.com/citations?user=Ml32muAAAAAJ",
+    "https://www.researchgate.net/profile/Philipp-Lutz-2",
+    "https://bsky.app/profile/lutzphilipp.bsky.social",
+    "https://www.linkedin.com/in/philipp-lutz-78254489",
+    "https://github.com/philipplutz"
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0000-0003-2373-0180"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://philipplutz.org/#profilepage"
+   }
+  }
  ]
 }
 </script>
@@ -129,6 +209,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:image:height" content="1500">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:alt" content="Portrait of Philipp Lutz">
+<link rel="canonical" href="https://philipplutz.org/">
 </head>
 
 <body class="nav-fixed home fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -414,7 +495,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- ===================== main column ===================== -->
 <div class="g-col-12 g-col-lg-8">
 <div class="home-name" role="heading" aria-level="1">
-<img class="home-portrait-mobile" src="prof_pic_web.webp" alt="Portrait of Philipp Lutz" width="88" height="88">Philipp Lutz
+<img class="home-portrait-mobile" src="prof_pic_web.webp" alt="" width="88" height="88">Philipp Lutz
 </div>
 <p class="home-lead">
 Welcome! I’m a political scientist working in Switzerland and the Netherlands, at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).
