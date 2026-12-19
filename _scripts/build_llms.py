@@ -25,6 +25,7 @@ def clean(md):
     md = re.sub(r"<figure.*?</figure>", "", md, flags=re.S)
     md = re.sub(r"<iframe.*?</iframe>", "", md, flags=re.S)
     md = re.sub(r'<a [^>]*class="agenda-tile".*?</a>', "", md, flags=re.S)   # decorative tiles
+    md = re.sub(r'<a [^>]*class="app-shot".*?</a>', "", md, flags=re.S)      # app screenshots
     md = re.sub(r"<button.*?</button>", "", md, flags=re.S)
     md = re.sub(r'<span class="teach-years">(.*?)</span>', r" (\1)", md)
     md = re.sub(r'<span class="teach-meta">', ". ", md)
