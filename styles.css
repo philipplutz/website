@@ -1116,3 +1116,19 @@ span.pub-funding { margin-top: 0.35rem; }
 .pol-points li:last-child { margin-bottom: 0; }
 .pol-points ul > li::marker { color: #22508f; }   /* key points: bullets in the toggle's blue, so each new point is easy to spot */
 .quarto-dark .pol-points ul > li::marker { color: #8fb6ec; }
+
+/* Publication pages (publications/<title>.html, built by _scripts/build_pub_pages.py) */
+
+.pub-timeline a.pub-title { color: inherit; text-decoration: underline; text-decoration-color: rgba(34, 80, 143, 0.35);
+  text-decoration-thickness: 1px; text-underline-offset: 0.18em; }   /* titles on the publications page link to their pages: a faint line marks the link */
+.pub-timeline a.pub-title:is(:hover, :focus-visible) { color: var(--bs-link-color); text-decoration-color: currentColor; }
+.quarto-dark .pub-timeline a.pub-title { text-decoration-color: rgba(143, 182, 236, 0.45); }
+.pub-page .pp-kind { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bs-secondary-color); margin: 0 0 0.6rem; }
+.pub-page .pp-kind a { color: inherit; }
+.pub-page .pp-ref { font-size: 1.02rem; line-height: 1.5; margin-bottom: 0.6rem; }
+.pub-page .pp-abstract { line-height: 1.6; }
+.pub-page .pp-bib { font-size: 0.9rem; color: var(--bs-secondary-color); }
+.pub-page .pp-back { margin-top: 2rem; padding-top: 0.8rem; border-top: 1px solid var(--bs-border-color); }
+.pub-page .pp-back .bi { margin-right: 0.3rem; }
+.pub-page #title-block-header .description { display: none; }   /* the summary shows below in its "In brief" box; Quarto would repeat it under the title */
+.pub-page pre code { white-space: pre-wrap; word-break: break-word; }   /* BibTeX record wraps on narrow screens */

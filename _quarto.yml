@@ -79,6 +79,7 @@ format:
     toc: false
     link-external-newwindow: true
     anchor-sections: false   # no link icon after headings; links to sections still work
+    canonical-url: true      # <link rel="canonical"> on every page, from site-url (one address per page for search engines)
     page-layout: article
     grid:
       sidebar-width: 200px

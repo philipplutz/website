@@ -6,6 +6,7 @@ body-classes: home
 image: prof_pic.jpg
 image-alt: "Portrait of Philipp Lutz"
 include-in-header: person-ld.html
+canonical-url: "https://philipplutz.org/"
 anchor-sections: false   # no link icon after headings on the landing page
 ---
 
@@ -15,7 +16,7 @@ anchor-sections: false   # no link icon after headings on the landing page
 <!-- ===================== main column ===================== -->
 ::: {.g-col-12 .g-col-lg-8}
 
-<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="prof_pic_web.webp" alt="Portrait of Philipp Lutz" width="88" height="88">Philipp Lutz</div>
+<div class="home-name" role="heading" aria-level="1"><img class="home-portrait-mobile" src="prof_pic_web.webp" alt="" width="88" height="88">Philipp Lutz</div>
 
 <p class="home-lead">Welcome! I'm a political scientist working in Switzerland and the Netherlands, at the <a href="https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz">University of Geneva</a> (SNSF Ambizione Fellow) and the <a href="https://research.vu.nl/en/persons/philipp-lutz/">Vrije Universiteit Amsterdam</a> (Senior Assistant Professor).</p>
 
