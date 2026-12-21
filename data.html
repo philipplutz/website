@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -2417,12 +2417,12 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* Fold-outs open from a button in the entry's button row: Abstract (publications), Key points (policy papers) and
-   Publications using the data (data page). The <details> stays the container, so links into it and printing still work. */
+/* Fold-outs open from a button in the entry's button row: Abstract (publications) and Key points (policy
+   papers). "Publications using the data" keeps its own line: it shows the use of a dataset, not a way into it. The <details> stays the container, so links into it and printing still work. */
 document.addEventListener("DOMContentLoaded", function () {
   var content = document.getElementById("quarto-document-content");
   if (!content) return;
-  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul", pubs: "bi-journal-text" };
+  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul" };
   function attach(det, kind, row, first) {
     var sum = det.querySelector(":scope > summary");
     if (!sum || det.classList.contains("in-row")) return;
@@ -2445,10 +2445,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!sum || (!points && !/^(Abstract|Zusammenfassung)$/.test(sum.textContent.trim()))) return;
     var first = [].filter.call(li.querySelectorAll(".pub-btn"), function (b) { return !b.closest("details, .pub-takeaway"); })[0];
     attach(det, points ? "points" : "abstract", first ? null : newRow(det), first);
-  });
-  content.querySelectorAll(".data-entry").forEach(function (entry) {
-    var det = entry.querySelector("details"), row = entry.querySelector(".data-links p") || entry.querySelector(".data-links");
-    if (det && row) attach(det, "pubs", row);
   });
 });
 </script>

@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -592,7 +592,7 @@ In English: panel debate ahead of a popular vote, with figures and analyses on c
 <li><span class="pr-tag" data-pr="nwo"></span>Manser-Egli, S., &amp; <strong>Lutz, P.</strong> (2025) <a href="https://www.socialevraagstukken.nl/migratiesamenleving/voor-immigranten-gelden-strengere-sociale-normen/" lang="nl" hreflang="nl"><em>Voor immigranten gelden strengere sociale normen</em></a>. <em>Sociale Vraagstukken</em>. [In Dutch]<br>
 <span class="pub-takeaway">Immigrants face a double standard: they are held to stricter social norms than others, above all on local social involvement and respect for laws and constitutional values.</span> <a href="publications.html#pub-integration-for-whom" class="pub-btn">Research article (European Societies)</a></li>
 <li><strong>Lutz, P.</strong> (2025) <a href="https://www.terra-cognita.ch/wp-content/uploads/2026/04/terra_cognita_41_bf.pdf#page=68" lang="de" hreflang="de"><em>Niederlassung statt Mobilität: Der Fehlanreiz restriktiver Einwanderungspolitik</em></a>. <em>Terra cognita</em>, 41. [In German]<br>
-<span class="pub-takeaway">Immigration restrictions also curb emigration: the harder it is to come back after leaving, the more migrants settle permanently, a perverse incentive that more flexible residence permits could reduce.</span></li>
+<span class="pub-takeaway">Immigration restrictions also curb emigration: the harder it is to come back after leaving, the more migrants settle permanently, a perverse incentive that more flexible residence permits could reduce.</span> <a href="https://foraus.ch/publication/die-zirkulaer-bewilligung-das-brachliegende-potenzial-der-drittstaatenmigration/" class="pub-btn" hreflang="de">Policy brief (foraus)</a></li>
 <li><span class="pr-tag" data-pr="ambizione"></span>Rausis, F., Bachelet, M., &amp; <strong>Lutz, P.</strong> (2024) <a href="https://www.fmreview.org/financing-displacement-response/rausis-bachelet-lutz/"><em>UN refugee agencies: Vulnerable funding structures and a looming legitimacy crisis</em></a>. <em>Forced Migration Review</em>, 74.<br>
 <span class="pub-takeaway">UNHCR and UNRWA depend on a few Western donors whose voluntary, earmarked contributions expose them to political pressure, leaving them torn between their funding and their liberal foundations.</span></li>
 <li><span class="pr-tag" data-pr="ambizione"></span>Bachelet, M., <strong>Lutz, P.</strong>, &amp; Rausis, F. (2024) <a href="https://www.defacto.expert/2024/12/02/defunding-unrwa-what-is-at-stake/?lang=en"><em>Defunding UNRWA: What is at stake?</em></a> <em>DeFacto</em>, 2 December.<br>
@@ -1925,12 +1925,12 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* Fold-outs open from a button in the entry's button row: Abstract (publications), Key points (policy papers) and
-   Publications using the data (data page). The <details> stays the container, so links into it and printing still work. */
+/* Fold-outs open from a button in the entry's button row: Abstract (publications) and Key points (policy
+   papers). "Publications using the data" keeps its own line: it shows the use of a dataset, not a way into it. The <details> stays the container, so links into it and printing still work. */
 document.addEventListener("DOMContentLoaded", function () {
   var content = document.getElementById("quarto-document-content");
   if (!content) return;
-  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul", pubs: "bi-journal-text" };
+  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul" };
   function attach(det, kind, row, first) {
     var sum = det.querySelector(":scope > summary");
     if (!sum || det.classList.contains("in-row")) return;
@@ -1953,10 +1953,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!sum || (!points && !/^(Abstract|Zusammenfassung)$/.test(sum.textContent.trim()))) return;
     var first = [].filter.call(li.querySelectorAll(".pub-btn"), function (b) { return !b.closest("details, .pub-takeaway"); })[0];
     attach(det, points ? "points" : "abstract", first ? null : newRow(det), first);
-  });
-  content.querySelectorAll(".data-entry").forEach(function (entry) {
-    var det = entry.querySelector("details"), row = entry.querySelector(".data-links p") || entry.querySelector(".data-links");
-    if (det && row) attach(det, "pubs", row);
   });
 });
 </script>
