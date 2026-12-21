@@ -93,13 +93,13 @@ The MITA dataset codes the migration-related content of all preferential trade a
 <details>
 <summary>Publications using the data (7)</summary>
 
-- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) [Trading migration? Explaining mobility provisions in preferential trade agreements](https://doi.org/10.1007/s11558-026-09654-2). *The Review of International Organizations*, FirstView.
+- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) [Trading migration? Explaining mobility provisions in preferential trade agreements](https://doi.org/10.1007/s11558-026-09654-2). *The Review of International Organizations*, online first.
 - Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2025) [Business migration between labour and trade: Evidence from Switzerland](https://doi.org/10.1186/s40878-025-00483-7). *Comparative Migration Studies*, 13(1): 60.
 - Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) [Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland](publications/ilo_chapter.pdf). In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.
 - Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) [Migration governance through trade agreements: Insights from the MITA dataset](https://doi.org/10.1007/s11558-023-09493-5). *The Review of International Organizations*, 19(1): 147–173.
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [The limits of EU market power in migration externalization: Explaining migration control provisions in EU preferential trade agreements](https://doi.org/10.1111/jcms.13563). *Journal of Common Market Studies*, 62(5): 1351–1378.
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [Migration governance through trade agreements: A two-level analysis](publications/mita_twolevel.pdf). In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.
-- Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2023) [Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex](https://doi.org/10.17645/pag.v11i2.6341). *Politics and Governance*, 11(2): 49–61.
+- Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2023) [Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex](https://doi.org/10.17645/pag.v11i2.6341). *Politics and Governance*, 11(2): 49–61.
 
 </details>
 
@@ -266,7 +266,7 @@ The DEMIG Policy Government Extension assigns each migration policy change recor
 <p class="data-byline"><strong>Lutz, P.</strong>, & Bitschnau, M. (2023)</p>
 
 
-Our module in MOSAiCH 2023, the biennial population survey of social attitudes in Switzerland run by FORS, measures misperceptions about immigration. The items measure misperceptions beyond innumeracy and distinguish them from guessing.
+Our module in MOSAiCH 2023, the annual population survey of social attitudes in Switzerland run by FORS, measures misperceptions about immigration. The items measure misperceptions beyond innumeracy and distinguish them from guessing.
 
 <dl class="proj-meta">
 <dt>Survey</dt><dd>MOSAiCH 2023, population of Switzerland, push-to-web mixed mode in German, French and Italian</dd>
@@ -346,4 +346,4 @@ Our items on business migration are part of the Migration-Mobility Survey, the �
 
 ## Replication files {#replication}
 
-Replication packages for 12 publications are linked from their entries on the [publications page](publications.html). Ten of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+Replication packages for 13 publications are linked from their entries on the [publications page](publications.html). Ten of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.

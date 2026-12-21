@@ -106,6 +106,8 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 [Mit **Philipp Lutz**, Adriana Romer und Maud Bachelet, moderiert von Natalie Avanzino.]{lang="de"}
 
+<p class="event-en" lang="en">In English: media dialogue on the EU Pact on Migration and Asylum, its aims, its implementation and what it changes.</p>
+
 <div class="app-card video-card">
 <i class="bi bi-play-btn app-icon" aria-hidden="true"></i>
 <div class="app-text">
@@ -119,6 +121,8 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 [Avec **Philipp Lutz**, Maud Bachelet et Simon Noori. Organisé par asile.ch et nccr – on the move.]{lang="fr"}
 
+<p class="event-en" lang="en">In English: press briefing on the EU Pact on Migration and Asylum.</p>
+
 <div class="app-card video-card">
 <i class="bi bi-play-btn app-icon" aria-hidden="true"></i>
 <div class="app-text">
@@ -131,6 +135,8 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 ### Abstimmungsdebatte (27.08.2020): Zahlen und Analysen über aktuelle Migrationsbewegungen in und aus der Schweiz {lang="de"}
 
 [Podiumsdiskussion mit Jonathan Zufferey, Sarah Progin-Theuerkauf, Ensar Can, **Philipp Lutz**, moderiert von Simone Prodolliet.]{lang="de"}
+
+<p class="event-en" lang="en">In English: panel debate ahead of a popular vote, with figures and analyses on current migration to and from Switzerland.</p>
 
 <div class="app-card video-card">
 <i class="bi bi-play-btn app-icon" aria-hidden="true"></i>

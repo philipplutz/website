@@ -1,7 +1,7 @@
 ---
 description: "Philipp Lutz, political scientist at the University of Geneva and the Vrije Universiteit Amsterdam, studies the politics of immigration in Europe's liberal democracies."
 title: ""
-pagetitle: "Philipp Lutz"
+pagetitle: "Philipp Lutz – Political scientist"
 body-classes: home
 image: prof_pic.jpg
 image-alt: "Portrait of Philipp Lutz"

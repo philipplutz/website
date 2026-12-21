@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: _site
+  render:                 # figures.qmd is an unpublished draft: left out, so no blank page goes online
+    - "**/*.qmd"
+    - "!figures.qmd"
+  post-render: _scripts/fix_titles.py
   resources:
     - fonts/
     - mentions.yml
