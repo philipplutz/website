@@ -74,7 +74,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 <span class="pub-takeaway">Fehlwahrnehmungen über Einwanderung sind weit verbreitet und haben eine Richtung: Getrieben von motiviertem Denken zeichnen sie Einwanderung in dunkleren Farben, als es die Wirklichkeit rechtfertigt.</span>
 [PDF](../publications/lutz_bitschnau2023.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/S0007123422000084){.pub-btn}
 
-- **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, OnlineFirst.
+- **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, online first.
 <span class="pub-takeaway">Bürgerinnen und Bürger schätzen die öffentliche Meinung zur Einwanderung falsch ein: Sie projizieren ihre eigenen Ansichten auf andere, überschätzen, wie verbreitet die Ablehnung von Einwanderung ist, und halten die Gesellschaft für gespaltener, als sie ist.</span>
 [PDF](../publications/lutz_does2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1007/s11109-026-10181-4){.pub-btn} · [Bias Explorer: Wie die Deutschen über Einwanderung denken](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de){.pub-btn hreflang="de"}
 
@@ -112,7 +112,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 <span class="pub-takeaway">Überstellungen von Asylsuchenden im Dublin-System verändern die Verteilung zwischen den Mitgliedstaaten nur geringfügig, machen sie aber entgegen verbreiteter Wahrnehmung etwas gerechter.</span>
 [PDF](../publications/lutz_et_al2026_EUP.pdf){.pub-btn} · [Artikel](https://doi.org/10.1177/14651165261446534){.pub-btn} · [Dublin Explorer](https://philipplutz.shinyapps.io/dublin_app/){.pub-btn}
 
-- **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, FirstView.
+- **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, online first.
 <span class="pub-takeaway">Die Präferenzen für Beiträge zur europäischen Migrationspolitik folgen in allen Mitgliedstaaten demselben Muster, wobei die Umsiedlung von Asylsuchenden am wenigsten beliebt ist; für eine nationale Spezialisierung bleibt damit wenig Raum.</span>
 [PDF](../publications/lutz_bachelet2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1080/13501763.2026.2636284){.pub-btn} · [Policy Brief auf Deutsch](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"}
 
@@ -134,7 +134,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 <p class="agenda-q">Wie steuern Staaten Migration über Handelsabkommen?</p>
 
-- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, FirstView.
+- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, online first.
 <span class="pub-takeaway">Dass Handelsabkommen immer häufiger Bestimmungen zur Erleichterung der Arbeitsmobilität enthalten, folgt einer handelspolitischen Logik wirtschaftlicher Verflechtung, nicht einer Logik der Migrationskontrolle.</span>
 [PDF](https://rdcu.be/TfLEyduaBCPa){.pub-btn} · [Artikel](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn}
 
