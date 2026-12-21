@@ -1170,11 +1170,25 @@ span.pub-funding { margin-top: 0.35rem; }
   }
 }
 
-/* Engagement page: English line under German and French events; shallow photo above the introduction on phones */
+/* Engagement page: English line under German and French events; square photo above the introduction on phones */
 .event-en { margin: -0.6rem 0 0.8rem; font-size: 0.9rem; color: var(--bs-secondary-color, #6c757d); }
 @media (max-width: 767.98px) {
-  .engagement-photo { width: 100%; height: 180px; object-fit: cover; object-position: 50% 16%; border-radius: 0.5rem; }
+  .engagement-photo { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 25%; border-radius: 0.5rem; }
 }
 
 /* A line break in the source can wrap the label of an Abstract button in a paragraph: keep the button's shape */
 summary > p { display: inline; margin: 0; }
+
+/* Books: cover beside the text, also on phones (own columns: the 12-column grid squeezed the text there) */
+.grid.book-entry { display: grid; grid-template-columns: 170px minmax(0, 1fr); column-gap: 1.6rem; row-gap: 0; align-items: start; }
+.book-entry > .book-cover, .book-entry > .book-text { grid-column: auto; }
+.book-cover p { margin: 0; }
+.book-cover img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.22); }
+.book-meta { font-size: 0.93rem; color: var(--bs-secondary-color, #6c757d); }
+@media (max-width: 575.98px) {
+  .grid.book-entry { grid-template-columns: 96px minmax(0, 1fr); column-gap: 1rem; }
+  .book-entry > .book-cover { margin-bottom: 1rem; }
+  .book-entry > .book-text { display: contents; }
+  .book-text > * { grid-column: 1 / -1; }
+  .book-text > :first-child { grid-column: 2; grid-row: 1; margin: 0 0 1rem; }
+}
