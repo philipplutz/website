@@ -323,7 +323,7 @@ def indent(s, n=6):
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December"]
-LANG = {"de": "German", "fr": "French", "nl": "Dutch", "it": "Italian"}
+LANG = {"de": "German", "fr": "French", "nl": "Dutch", "it": "Italian", "ko": "Korean"}
 
 
 def text_key(s):
