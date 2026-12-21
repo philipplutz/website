@@ -302,20 +302,18 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 
 ## Books {#books}
 
-::: {.grid}
+::: {.grid .book-entry}
 
-::: {.g-col-md-3}
-![](neuland.jpg){width=100% fig-alt="Cover of the book Neuland – Schweizer Migrationspolitik im 21. Jahrhundert"}
+::: {.book-cover}
+![](neuland.jpg){fig-alt="Cover of the book Neuland – Schweizer Migrationspolitik im 21. Jahrhundert"}
 :::
 
-::: {.g-col-md-9}
-[]{.ag data-ag="policy"}**Lutz, P.** (Ed.) (2017) [Neuland – Schweizer Migrationspolitik im 21. Jahrhundert]{lang="de"}. Zurich: NZZ Libro. [In German]
+::: {.book-text}
+[]{.ag data-ag="policy"}**Lutz, P.** (Ed.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*]{lang="de"}. Zurich: NZZ Libro. [In German]
 
 [Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn}  
   
-[Mit Beiträgen von Martina von Arx, Stefan Egli, Nicola Forster, David Kaufmann, Walter Leimgruber, Philipp Lutz, Joanna Menet, Jonas Nakonz, Johan Rochel, Seraina Rohner, Stefan Schlegel, Heike Scholten, Fabienne Tissot.]{lang="de"}  
-
-Print edition (hardcover, 208 pages): ISBN 978-3-03810-245-8.
+<p class="book-meta">With contributions by Martina von Arx, Stefan Egli, Nicola Forster, David Kaufmann, Walter Leimgruber, Philipp Lutz, Joanna Menet, Jonas Nakonz, Johan Rochel, Seraina Rohner, Stefan Schlegel, Heike Scholten and Fabienne Tissot. Hardcover, 208 pages, ISBN 978-3-03810-245-8.</p>
 
 <details>
     <summary>Description</summary>

@@ -41,7 +41,7 @@ The project asks how normative expectations differ for immigrants compared with 
 :::
 
 ::: {.agenda-row .proj-row}
-<a class="agenda-tile" href="publications.html#project=ambizione" tabindex="-1" aria-hidden="true" title="Asylum responsibility in the Dublin system"><img src="figures/tile_governance.webp" alt="" loading="lazy" width="120" height="120"></a>
+<a class="agenda-tile" href="publications.html#project=ambizione" tabindex="-1" aria-hidden="true" title="Net contribution of Dublin transfers to a fairer distribution, by country, 2008–2024"><img src="figures/tile_governance.webp" alt="" loading="lazy" width="120" height="120"></a>
 
 ::: {.agenda-body}
 ## Connecting Countries and Dividing People: The Politics of Burden-Sharing in European Migration Governance {#ambizione}

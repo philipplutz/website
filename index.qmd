@@ -57,7 +57,7 @@ Public opinion on immigration rests on preferences shaped by conflicting pressur
 :::
 
 ::: {.agenda-row}
-<a class="agenda-tile" href="publications.html#agenda=sharing" tabindex="-1" aria-hidden="true" title="Deviation from fair share in asylum responsibility, 2008–2024 (Dublin Explorer)"><img src="figures/tile_governance.webp" alt="" loading="lazy" width="120" height="120"></a>
+<a class="agenda-tile" href="publications.html#agenda=sharing" tabindex="-1" aria-hidden="true" title="Net contribution of Dublin transfers to a fairer distribution, by country, 2008–2024 (Lutz, Trauner &amp; Stutz 2026)"><img src="figures/tile_governance.webp" alt="" loading="lazy" width="120" height="120"></a>
 
 ::: {.agenda-body}
 ### European migration governance
