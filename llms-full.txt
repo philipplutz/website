@@ -792,7 +792,7 @@ original datasets, comparative analysis and survey experiments.
 Current positions
 Senior Researcher and Principal Investigator (SNSF Ambizione Fellow), 80%   04/2023 – present
 University of Geneva, Department of Political Science and International Relations
-Leads the SNSF Ambizione project team of a doctoral researcher and research assistants.
+Leads the SNSF Ambizione project team of a doctoral researcher and student research assistants.
 Senior Assistant Professor (Universitair Docent), tenured, 20%   06/2022 – present
 Vrije Universiteit Amsterdam, Department of Political Science and Public Administration
 Assistant Professor from 06/2022; tenured in 07/2023; promoted to Senior Assistant Professor in 05/2024.
@@ -817,8 +817,8 @@ MA in Swiss and Comparative Politics   09/2013 – 09/2015
 Institute of Political Science, University of Bern
 BA in Social Science (major) and Eastern European Studies (minor)   09/2009 – 08/2013
 University of Bern
-Erasmus exchange year at the University of Ljubljana (SI), 2010–2011. Eastern European Studies courses at the University
-of Fribourg.
+Erasmus exchange year at the University of Ljubljana (SI), 2010–2011.
+Eastern European Studies courses at the University of Fribourg.
 
    1/10
 
@@ -1283,7 +1283,7 @@ Languages: German (native), English (fluent), French (fluent), Dutch (intermedia
 nian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
 
-Last updated: 19 December 2026
+Last updated: 21 December 2026
 
    10/10
 ```
