@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -43,9 +43,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
@@ -877,6 +877,22 @@ document.addEventListener("DOMContentLoaded", function () {
       search.title = "Searches titles, authors, journals and abstracts";
       search.setAttribute("aria-label", "Search publications");
       var cur = { k: "all", proj: null };
+      /* Phones: the article list opens with its three most recent years; a button shows the earlier ones.
+         Searching, filtering or following a link to an earlier article shows them as well (styles.css: .yr-old, .yr-more). */
+      var yrOld = [].slice.call(content.querySelectorAll("#articles > section.level3")).slice(3), yrOpen = false, yrMore = null;
+      if (yrOld.length) {
+        var yrCount = 0;
+        yrOld.forEach(function (s) { s.classList.add("yr-old"); yrCount += s.querySelectorAll(":scope > ul > li").length; });
+        yrMore = document.createElement("button");
+        yrMore.type = "button"; yrMore.className = "yr-more";
+        yrMore.textContent = "Show " + yrOld[0].querySelector("h3").textContent.trim() + " and earlier (" + yrCount + " articles)";
+        yrMore.addEventListener("click", function () {
+          yrOpen = true; apply(cur.k, cur.proj);
+          var first = yrOld[0].querySelector("a.pub-title, a");
+          if (first) first.focus({ preventScroll: true });
+        });
+        yrOld[0].parentNode.insertBefore(yrMore, yrOld[0]);
+      }
       function writeHash() {
         var parts = [];
         if (cur.proj) parts.push("project=" + cur.proj); else if (cur.k && cur.k !== "all") parts.push("agenda=" + cur.k);
@@ -891,6 +907,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var hit = function (el) { return !q || el.textContent.toLowerCase().indexOf(q) >= 0; };
         var narrowed = q;
         var all = k === "all" && !narrowed;
+        document.body.classList.toggle("yrs-short", !!yrMore && all && !yrOpen);
         note.hidden = !proj;
         if (proj) note.innerHTML = 'Outputs of the project <a href="' + plRoot("projects.html") + '#' + (proj === "mobilities" ? "trade-mobilities" : proj) +
                                    '">' + PROJECTS[proj] + '</a>';
@@ -949,6 +966,11 @@ document.addEventListener("DOMContentLoaded", function () {
         var p = location.hash.match(/project=(\w+)/);
         var m = location.hash.match(/agenda=(\w+)/);
         if (readPath) readPath.hidden = !!(p || m);
+        var target = !p && !m && location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (target && target.closest(".yr-old") && !yrOpen) {
+          yrOpen = true;
+          setTimeout(function () { (target.closest("li") || target).scrollIntoView({ block: "start" }); }, 0);
+        }
         apply(m ? m[1] : "all", p ? p[1] : null);
       }
       window.addEventListener("hashchange", fromHash);
