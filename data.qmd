@@ -11,7 +11,7 @@ Much of my research relies on original data on government policies and public op
 ## Policy datasets
 
 ::: {.agenda-row .data-entry}
-<span class="agenda-tile tile-icon tile-colour" style="--tile-bg:#0063a2" aria-hidden="true"><span class="tile-pending"><i class="bi bi-cash-coin"></i></span></span>
+<a class="agenda-tile" href="https://doi.org/10.5281/zenodo.17983862" tabindex="-1" aria-hidden="true" title="Contributions to UNHCR (blue) and UNRWA (gold) per year, 1990–2025"><img src="figures/tile_uraf.svg" alt="" loading="lazy" width="120" height="120"></a>
 
 ::: {.agenda-body}
 ### UN Refugee Agencies Funding (URAF) Dataset {#uraf}
@@ -242,7 +242,7 @@ The DEMIG Policy Government Extension assigns each migration policy change recor
 <a class="app-shot" href="https://philipplutz.shinyapps.io/dublin_app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_dublin_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_dublin_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
 <div class="app-text">
 <p class="app-title">The Dublin Explorer</p>
-<p>Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.</p>
+<p>Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.</p>
 <p class="app-actions"><a class="app-open" href="https://philipplutz.shinyapps.io/dublin_app/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a><button type="button" class="app-load" data-src="https://philipplutz.shinyapps.io/dublin_app/" data-title="The Dublin Explorer" data-h="1550"><i class="bi bi-window"></i>Load it here</button></p>
 </div>
 </div>
@@ -316,7 +316,7 @@ Our questionnaire in MOSAiCH 2017, the biennial population survey of social atti
 :::
 
 ::: {.agenda-row .data-entry}
-<span class="agenda-tile tile-icon tile-colour" style="--tile-bg:#ff3b30" aria-hidden="true"><span class="tile-pending"><i class="bi bi-briefcase"></i></span></span>
+<a class="agenda-tile" href="https://www.swissubase.ch/en/catalogue/studies/12851/latest" tabindex="-1" aria-hidden="true" title="How intra-corporate transferees differ from other third-country immigrants (Alvarado et al. 2025)"><img src="figures/tile_mms.svg" alt="" loading="lazy" width="120" height="120"></a>
 
 ::: {.agenda-body}
 ### Business migration items, Migration-Mobility Survey {#mms}
