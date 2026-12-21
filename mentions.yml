@@ -1,6 +1,16 @@
 # mentions.yml: public list of media and policy mentions, read by the website (engagement page and publication entries).
 # Generated from the private log; edit the log, not this file. Fields: see the log's header.
 
+- date: "2026-12-18"
+  section: "media"
+  kind: "interview"
+  source: "Kukmin Ilbo, South Korean national daily"
+  short: "Kukmin Ilbo"
+  title: "이주민 장기 정착 대비하고 기여도 투명하게 공개해야"
+  url: "https://n.news.naver.com/article/005/0001892075"
+  lang: "ko"
+  description: "Written interview, with Alexandre Afonso and Gracia Liu-Farrer, on what South Korea can learn from Europe and Japan about migrants' long-term settlement."
+
 - date: "2026-10-21"
   section: "media"
   kind: "interview"
