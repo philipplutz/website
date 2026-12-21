@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1015,6 +1015,7 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.querySelectorAll("details").forEach(function (d) {
             var any = [].some.call(d.querySelectorAll("li"), shown);
             d.style.display = (!lang || any) ? "" : "none";
+            if (d.plButton) d.plButton.style.display = d.style.display;   // its button in the button row goes with it
             if (lang && any && !d.open) { d.open = true; d.dataset.autoOpen = "1"; }
             if (!lang && d.dataset.autoOpen) { d.open = false; delete d.dataset.autoOpen; }
           });
@@ -1774,6 +1775,43 @@ document.addEventListener("DOMContentLoaded", function () {
         setTimeout(function () { lab.textContent = old; }, 1500);
       });
     });
+  });
+});
+</script>
+
+<script>
+/* Fold-outs open from a button in the entry's button row: Abstract (publications), Key points (policy papers) and
+   Publications using the data (data page). The <details> stays the container, so links into it and printing still work. */
+document.addEventListener("DOMContentLoaded", function () {
+  var content = document.getElementById("quarto-document-content");
+  if (!content) return;
+  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul", pubs: "bi-journal-text" };
+  function attach(det, kind, row, first) {
+    var sum = det.querySelector(":scope > summary");
+    if (!sum || det.classList.contains("in-row")) return;
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "pub-btn fold-btn";
+    btn.innerHTML = '<i class="bi ' + ICON[kind] + '" aria-hidden="true"></i>';
+    btn.appendChild(document.createTextNode(sum.textContent.trim()));
+    if (!det.id) det.id = "fold-" + Math.random().toString(36).slice(2, 8);
+    btn.setAttribute("aria-controls", det.id);
+    var sync = function () { btn.setAttribute("aria-expanded", det.open ? "true" : "false"); };
+    sync(); det.addEventListener("toggle", sync);
+    btn.addEventListener("click", function () { det.open = !det.open; });
+    if (first) { first.parentNode.insertBefore(btn, first); first.parentNode.insertBefore(document.createTextNode(" "), first); }
+    else { row.appendChild(document.createTextNode(" ")); row.appendChild(btn); }
+    det.classList.add("in-row"); det.plButton = btn;
+  }
+  function newRow(det) { var p = document.createElement("p"); p.className = "btn-row"; det.parentNode.insertBefore(p, det); return p; }
+  content.querySelectorAll("li > details").forEach(function (det) {
+    var li = det.parentNode, sum = det.querySelector(":scope > summary"), points = det.classList.contains("pol-points");
+    if (!sum || (!points && !/^(Abstract|Zusammenfassung)$/.test(sum.textContent.trim()))) return;
+    var first = [].filter.call(li.querySelectorAll(".pub-btn"), function (b) { return !b.closest("details, .pub-takeaway"); })[0];
+    attach(det, points ? "points" : "abstract", first ? null : newRow(det), first);
+  });
+  content.querySelectorAll(".data-entry").forEach(function (entry) {
+    var det = entry.querySelector("details"), row = entry.querySelector(".data-links p") || entry.querySelector(".data-links");
+    if (det && row) attach(det, "pubs", row);
   });
 });
 </script>

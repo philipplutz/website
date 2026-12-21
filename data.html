@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -619,7 +619,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="policy-datasets" class="level2">
 <h2 data-anchor-id="policy-datasets">Policy datasets</h2>
 <div class="agenda-row data-entry">
-<p><span class="agenda-tile tile-icon tile-colour" style="--tile-bg:#0063a2" aria-hidden="true"><span class="tile-pending"><i class="bi bi-cash-coin"></i></span></span></p>
+<p><a class="agenda-tile" href="https://doi.org/10.5281/zenodo.17983862" tabindex="-1" aria-hidden="true" title="Contributions to UNHCR (blue) and UNRWA (gold) per year, 1990–2025"><img src="figures/tile_uraf.svg" alt="" loading="lazy" width="120" height="120"></a></p>
 <section id="uraf" class="level3 agenda-body">
 <h3 data-anchor-id="uraf">UN Refugee Agencies Funding (URAF) Dataset</h3>
 <p class="data-byline">
@@ -1014,7 +1014,7 @@ Interactive dashboard to explore which countries and regions have signed trade a
 The Dublin Explorer
 </p>
 <p>
-Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
+Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.
 </p>
 <p class="app-actions">
 <a class="app-open" href="https://philipplutz.shinyapps.io/dublin_app/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a><button type="button" class="app-load" data-src="https://philipplutz.shinyapps.io/dublin_app/" data-title="The Dublin Explorer" data-h="1550"><i class="bi bi-window"></i>Load it here</button>
@@ -1110,7 +1110,7 @@ Publications using the data (2)
 </section>
 </div>
 <div class="agenda-row data-entry">
-<p><span class="agenda-tile tile-icon tile-colour" style="--tile-bg:#ff3b30" aria-hidden="true"><span class="tile-pending"><i class="bi bi-briefcase"></i></span></span></p>
+<p><a class="agenda-tile" href="https://www.swissubase.ch/en/catalogue/studies/12851/latest" tabindex="-1" aria-hidden="true" title="How intra-corporate transferees differ from other third-country immigrants (Alvarado et al. 2025)"><img src="figures/tile_mms.svg" alt="" loading="lazy" width="120" height="120"></a></p>
 <section id="mms" class="level3 agenda-body">
 <h3 data-anchor-id="mms">Business migration items, Migration-Mobility Survey</h3>
 <p class="data-byline">
@@ -1652,6 +1652,7 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.querySelectorAll("details").forEach(function (d) {
             var any = [].some.call(d.querySelectorAll("li"), shown);
             d.style.display = (!lang || any) ? "" : "none";
+            if (d.plButton) d.plButton.style.display = d.style.display;   // its button in the button row goes with it
             if (lang && any && !d.open) { d.open = true; d.dataset.autoOpen = "1"; }
             if (!lang && d.dataset.autoOpen) { d.open = false; delete d.dataset.autoOpen; }
           });
@@ -2411,6 +2412,43 @@ document.addEventListener("DOMContentLoaded", function () {
         setTimeout(function () { lab.textContent = old; }, 1500);
       });
     });
+  });
+});
+</script>
+
+<script>
+/* Fold-outs open from a button in the entry's button row: Abstract (publications), Key points (policy papers) and
+   Publications using the data (data page). The <details> stays the container, so links into it and printing still work. */
+document.addEventListener("DOMContentLoaded", function () {
+  var content = document.getElementById("quarto-document-content");
+  if (!content) return;
+  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul", pubs: "bi-journal-text" };
+  function attach(det, kind, row, first) {
+    var sum = det.querySelector(":scope > summary");
+    if (!sum || det.classList.contains("in-row")) return;
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "pub-btn fold-btn";
+    btn.innerHTML = '<i class="bi ' + ICON[kind] + '" aria-hidden="true"></i>';
+    btn.appendChild(document.createTextNode(sum.textContent.trim()));
+    if (!det.id) det.id = "fold-" + Math.random().toString(36).slice(2, 8);
+    btn.setAttribute("aria-controls", det.id);
+    var sync = function () { btn.setAttribute("aria-expanded", det.open ? "true" : "false"); };
+    sync(); det.addEventListener("toggle", sync);
+    btn.addEventListener("click", function () { det.open = !det.open; });
+    if (first) { first.parentNode.insertBefore(btn, first); first.parentNode.insertBefore(document.createTextNode(" "), first); }
+    else { row.appendChild(document.createTextNode(" ")); row.appendChild(btn); }
+    det.classList.add("in-row"); det.plButton = btn;
+  }
+  function newRow(det) { var p = document.createElement("p"); p.className = "btn-row"; det.parentNode.insertBefore(p, det); return p; }
+  content.querySelectorAll("li > details").forEach(function (det) {
+    var li = det.parentNode, sum = det.querySelector(":scope > summary"), points = det.classList.contains("pol-points");
+    if (!sum || (!points && !/^(Abstract|Zusammenfassung)$/.test(sum.textContent.trim()))) return;
+    var first = [].filter.call(li.querySelectorAll(".pub-btn"), function (b) { return !b.closest("details, .pub-takeaway"); })[0];
+    attach(det, points ? "points" : "abstract", first ? null : newRow(det), first);
+  });
+  content.querySelectorAll(".data-entry").forEach(function (entry) {
+    var det = entry.querySelector("details"), row = entry.querySelector(".data-links p") || entry.querySelector(".data-links");
+    if (det && row) attach(det, "pubs", row);
   });
 });
 </script>

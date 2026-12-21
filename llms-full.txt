@@ -399,7 +399,7 @@ Dublin system. Dublin transfers change the overall distribution of asylum seeker
 Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.
 
 The Dublin Explorer
-Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
+Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.
 [Open the app](https://philipplutz.shinyapps.io/dublin_app/)
 
 Project description
@@ -652,7 +652,7 @@ Interactive dashboard to explore which countries and regions have signed trade a
 [Open the app](https://philipplutz.shinyapps.io/MITA/)
 
 The Dublin Explorer
-Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
+Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.
 [Open the app](https://philipplutz.shinyapps.io/dublin_app/)
 
 The Bias Explorer
