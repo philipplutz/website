@@ -1194,7 +1194,7 @@ summary > p { display: inline; margin: 0; }
 }
 
 /* ---- Package 326 (December 2026) ---- */
-/* Fold-outs opened from the button row (Abstract, Key points, Publications using the data): the button is in
+/* Fold-outs opened from the button row (Abstract, Key points): the button is in
    pub-icons.html; without JavaScript the pill of the fold-out stays */
 details.in-row { margin: 0; }
 details.in-row > summary { display: none; }

@@ -1260,12 +1260,12 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* Fold-outs open from a button in the entry's button row: Abstract (publications), Key points (policy papers) and
-   Publications using the data (data page). The <details> stays the container, so links into it and printing still work. */
+/* Fold-outs open from a button in the entry's button row: Abstract (publications) and Key points (policy
+   papers). "Publications using the data" keeps its own line: it shows the use of a dataset, not a way into it. The <details> stays the container, so links into it and printing still work. */
 document.addEventListener("DOMContentLoaded", function () {
   var content = document.getElementById("quarto-document-content");
   if (!content) return;
-  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul", pubs: "bi-journal-text" };
+  var ICON = { abstract: "bi-text-paragraph", points: "bi-list-ul" };
   function attach(det, kind, row, first) {
     var sum = det.querySelector(":scope > summary");
     if (!sum || det.classList.contains("in-row")) return;
@@ -1288,10 +1288,6 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!sum || (!points && !/^(Abstract|Zusammenfassung)$/.test(sum.textContent.trim()))) return;
     var first = [].filter.call(li.querySelectorAll(".pub-btn"), function (b) { return !b.closest("details, .pub-takeaway"); })[0];
     attach(det, points ? "points" : "abstract", first ? null : newRow(det), first);
-  });
-  content.querySelectorAll(".data-entry").forEach(function (entry) {
-    var det = entry.querySelector("details"), row = entry.querySelector(".data-links p") || entry.querySelector(".data-links");
-    if (det && row) attach(det, "pubs", row);
   });
 });
 </script>
