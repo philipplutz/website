@@ -101,7 +101,7 @@ Preferences on contributions to European migration policy follow the same patter
   Abstract: Immigration poses a fundamental challenge for the European Union, with deep political divisions complicating efforts to achieve effective collective governance. One proposed response is multidimensional responsibility-sharing, in which member states engage in European migration governance through different types of contributions aligned with their capacities and preferences. To what extent can such an approach overcome Europe’s divide on immigration and mobilise public support? Drawing on original survey data from six EU member states, we assess the potential for multidimensional responsibility-sharing by first mapping citizens’ evaluations of different contribution types and, second, analysing whether these preferences reflect countries’ positions in the migration regime or individual ideological orientations. Our findings show broad support for responsibility-sharing and clear differentiation between contribution types: refugee relocation is least preferred, whereas financial contributions and joint border control are more widely accepted. Preference patterns, however, are remarkably consistent across member states and driven primarily by ideology rather than structural characteristics of national contexts. Consequently, the scope for complementary national specialisation in European migration governance is limited. While multidimensional responsibility-sharing may facilitate political adoption of a common policy, it provides limited practical leverage for overcoming Europe's divide on actual contributions to European migration governance.
   Funding: Swiss National Science Foundation (grant 208858).
 - Manser-Egli, S. & **Lutz, P.** (2026) [Integration for whom? The migration bias in social norms](https://philipplutz.org/publications/integration-for-whom.html). *European Societies*, 28(3): 569–588.
-The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+In German-speaking Switzerland, the public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for traditions, laws and constitutional values. French-speaking Switzerland shows no such bias.
 [PDF](https://direct.mit.edu/euso/article-pdf/28/3/569/2531440/euso.a.30.pdf) · [DOI](https://doi.org/10.1162/euso.a.30) · [Supplementary material](https://philipplutz.org/publications/lutz_manseregli_supplementary.pdf) · [Replication files](https://philipplutz.org/lutz_manseregli_replication.zip) · [Blog post [EN[ (English)]{.visually-hidden}](https://www.defacto.expert/2025/11/17/integration-dispensation-why-immigrants-face-stronger-social-norms/?lang=en) [DE[ (German)]{.visually-hidden}](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/) [FR[ (French)]{.visually-hidden}](https://www.defacto.expert/2025/11/17/dispense-dintegration-pourquoi-les-migrant-es-sont-soumis-es-a-des-normes-sociales-plus-strictes/?lang=fr) [NL[ (Dutch)]{.visually-hidden}](https://www.socialevraagstukken.nl/migratiesamenleving/voor-immigranten-gelden-strengere-sociale-normen/)]{.pub-btn .pub-multi}
 
   Abstract: Integration has become a dominant framework in the governance of immigration, indicating what states and ‘host societies’ expect immigrants to do and how to behave to become accepted members of the receiving country. Critical scholarship has argued that this creates an unequal normative burden: ‘immigrants’ are subject to integration demands, while ‘native citizens’ are exempt. Despite this widely acknowledged ‘integration dispensation’, the asymmetry of expectations has not been empirically tested. In this article, we conceptualize immigrant integration in terms of social norms—expectations regarding the social, economic, cultural, and political participation—and develop a theory of a migration bias: the idea that these norms are stronger for immigrants than for society at large. We test this hypothesis using a population-based survey experiment in Switzerland. Our results provide evidence for a migration bias, particularly in the social dimension of integration and expectations concerning respect for laws and constitutional values. However, this bias is context dependent, appearing in the German-speaking part of Switzerland but not in the French-speaking counterpart. These findings provide novel insights into the popular understanding of immigrant integration and the nature of social norms and citizenship in diverse societies.
@@ -372,7 +372,7 @@ Beyond formal immigration policies, societies hold unwritten expectations about 
 
 Key findings
 
-Migration bias. The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+Migration bias. In German-speaking Switzerland, the public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for traditions, laws and constitutional values. French-speaking Switzerland shows no such bias.
 
 Project description
 
@@ -484,7 +484,7 @@ Role: Postdoctoral researcher, University of Geneva
 
 Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio
 
-Organised eventsResearch workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
+Organised eventsResearch workshop “Trade and Other International Agreements in Migration Governance”, European University Institute, Florence, November 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
 
 [Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.org/projects.html#mita-explorer) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
@@ -856,7 +856,7 @@ Peer‑reviewed journal articles
 23. Bartl, Walter, and Philipp Lutz (2025) Comparing refugee dispersal policies: Varieties of
    responsibility‑sharing in Europe. Governance, 38(4): e70072.
 
-22. Alvarado, Mariana, Paula Hofmeyer‑Zlotnik, Sandra Lavenex, and Philipp Lutz (2025) Attracting
+22. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, Mariana Alvarado, and Philipp Lutz (2025) Attracting
    migrants through the backdoor: Business migration in Switzerland. Migration Studies, 13(3): mnaf028.
 21. Alvarado, Mariana, Paula Hofmeyer‑Zlotnik, Sandra Lavenex, and Philipp Lutz (2025) Business
    migration between labour and trade: Evidence from Switzerland. Comparative Migration Studies, 13: 60.
@@ -1036,28 +1036,37 @@ European Consortium for Political Research. Best paper, ECPR Joint Sessions in N
 
 Conference presentations and invited talks
 
-Keynotes, invited talks and workshops
+Keynotes and invited talks
 Keynote lecture “Inter‑State Trust over Asylum Policies”, University of Geneva (CH)   22 Apr. 2026
 Workshop “Immigration and Democracy”, Leiden University (NL)   4 Nov. 2025
-Workshop “European Migration Control: A Political Science Perspective”, University of   21 Oct. 2024
-Bern (CH)
-ERCOMER Seminar, Utrecht University (NL)   5 Feb. 2024
-Pre‑EPSA Political Economy Workshop, University of Glasgow (UK)   21 Jun. 2023
+Workshop “Lef and Right Political Radicalisms”, MIDEM/HAIT, TU Dresden (DE)   3–4 Jun. 2025
+MPC GLOBALCIT Conference “Contested Boundaries”, European University   8–9 May 2025
+Institute (IT)
+Workshop “European Migration Control”, University of Bern (CH)   21 Oct. 2024
 
    5/10
 
+ERCOMER Seminar, Utrecht University (NL)   5 Feb. 2024
+Pre‑EPSA Political Economy Workshop, University of Glasgow (UK)   21 Jun. 2023
 Discussion on the benefits of free movement and refugee protection, Migration Policy   23 Feb. 2023
 Centre, European University Institute (IT)
+Workshop “Return and Readmission: A Normative Approach”, Norwegian Institute for   1–2 Dec. 2022
+Social Research, Oslo (NO)
 Europe@LSE series, London School of Economics and Political Science (UK)   8 Feb. 2022
 Migration Reading Group, London School of Economics and Political Science (UK)   7 Feb. 2022
+Workshop “The European Union and International Regime Complexes”,   26–27 Jan. 2022
+UCLouvain (BE)
 CONREP Workshop “Responsibility‑Sharing or Responsibility Shedding? Reflections   18–19 Feb. 2020
 from Europe and Australia”, Deakin University, Melbourne (AU)
 Workshop “New Dynamics in Migration Policies”, University of Mainz (DE)   28–29 Nov. 2019
-Migration Working Group “Parties, Attitudes and Migration”, Migration Policy Centre,   2019
+Workshop “Current Issues in Asylum and Migration”, University of Bamberg (DE)   4–5 Jun. 2019
+Workshop “Bordering Europe”, European University Institute (IT)   30–31 May 2019
+Migration Working Group “Parties, Attitudes and Migration”, Migration Policy Centre,   29 Jan. 2019
 European University Institute (IT)
+Nationalism Working Group, European University Institute (IT)   5 Dec. 2018
 Political Behaviour Colloquium, European University Institute (IT)   20 Nov. 2018
 
-Conference presentations
+Conference and workshop presentations
 Swiss Political Science Association, Annual Conference: 2016–2023, 2025, 2026, 2027 (upcoming)
 ECPR Standing Group on the European Union, Biennial Conference: 2018, 2022, 2024, 2026
 ECPR General Conference: 2020, 2021, 2024
@@ -1068,21 +1077,9 @@ International Political Science Association, World Congress: 2016, 2021
 ECSA Suisse, Annual Conference: 2016, 2018, 2019, 2022, 2026
 IMISCOE Annual Conference: 2018, 2021, 2025
 Neuchâtel Graduate and Swiss Conferences of Migration and Mobility Studies: 2019, 2021–2023, 2026
-Further conferences: Politicologenetmaal (2024), HuMM Lab Groningen (2024), Migration and Integration
-Research in Austria (2022), UACES (2020), Oxford Migration Studies Society (2020), RESPOND Cambridge
-(2019), CEASEVAL Chemnitz (2019).
-
-Selected workshops
-“Lef and Right Political Radicalisms”, MIDEM/HAIT, TU Dresden (DE)   3–4 Jun. 2025
-“Contested Boundaries: Migration and Citizenship Regimes”, MPC GLOBALCIT,   8–9 May 2025
-European University Institute (IT)
-“Return and Readmission: A Normative Approach”, Norwegian Institute for Social   1–2 Dec. 2022
-Research, Oslo (NO)
-“The European Union and International Regime Complexes”, UCLouvain (BE)   26–27 Jan. 2022
-European Politics Young Scholars’ Workshop, ETH Zurich (CH)   9–10 Sep. 2021
-“International and Comparative Political Economy”, Cologne Center for Comparative   26–27 Nov. 2020
-Politics (DE), online
-“Bordering Europe”, European University Institute (IT)   30–31 May 2019
+Further conferences and workshops: Politicologenetmaal (2024), HuMM Lab Groningen (2024), Migration and
+Integration Research Krems (2022), Young Scholars’ Workshop ETH Zurich (2021), UACES (2020), Oxford
+Migration Studies Society (2020), RESPOND Cambridge (2019), CEASEVAL Chemnitz (2019).
 
 Organisation of conferences, workshops and lectures
 
@@ -1091,20 +1088,20 @@ Interdependence”, Danube University Krems (AT), with Federica Zardo and Maud
 Bachelet
 Research workshop and keynote lecture “The Politics of Responsibility‑Sharing”,   27–28 Mar. 2025
 University of Geneva (CH), with Maud Bachelet
-
-   6/10
-
 Research workshop and keynote lecture “Politics of Redistribution in the Era of   Sep. 2024
 Artificial Intelligence in Europe and Beyond”, Vrije Universiteit Amsterdam (NL), with
 Juliana Chueri and Ben Crum
 Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam (NL)   18 Apr. 2024
+
+   6/10
+
 Research workshop and keynote lecture “Representative Democracy in Times of   Jan. 2023
 Globalization”, Vrije Universiteit Amsterdam (NL), with Wynand Kastart
 Research workshop “The Frontiers of EU External Migration Governance”, London   Mar. 2022
 School of Economics and Political Science (UK), with Natascha Zaun
-Research workshop “Migration Governance through Trade Agreements: Studying   Sep. 2021
-Drivers and Efects”, European University Institute (IT), with Martin Ruhs, Bernard
-Hoekman, Sandra Lavenex and Paula Hofmeyer‑Zlotnik
+Research workshop “Trade and Other International Agreements in Migration   26 Nov. 2021
+Governance”, European University Institute (IT), with Martin Ruhs, Bernard Hoekman,
+Sandra Lavenex and Paula Hofmeyer‑Zlotnik
 Research Days nccr – on the move, University of Neuchâtel (CH)   Dec. 2019, Apr. 2021
 Research workshop “Mobility Provisions in Trade Agreements: New Evidence for   Jan. 2020
 Research and Policy‑Making”, University of Geneva (CH)
@@ -1143,14 +1140,14 @@ BA seminar, University of Bern.
 Guest lectures and PhD workshops
 Guest lecture: “Migration”, course “The Governance and Politics of Social Problems”,   2025, 2026
 Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam.
-
-   7/10
-
 Guest lecture: “Connecting Countries and Dividing People: What Solution to Refugee   9 Apr. 2025
 Protection in the European Union?”, John Stuart Mill College, Vrije Universiteit
 Amsterdam.
 PhD workshop: “How to Conceptualise and Measure Migration Policies?”, nccr – on   28 Sep. 2023
 the move, University of Neuchâtel.
+
+   7/10
+
 Guest lecture: “Migration and Asylum Policies: Measurement and Indices”, MA   2019, 2021
 seminar “Global Migration Governance”, University of Geneva (2019, 2021), and
 Geneva Summer School “Global and Regional Migration Governance” (2019).
@@ -1164,13 +1161,15 @@ PhD supervision: Maud Bachelet   10/2023 – present
 University of Geneva, SNSF Ambizione project
 PhD mentoring: Stefan Manser‑Egli   01/2020 – 05/2022
 nccr – on the move, University of Neuchâtel
+PhD jury member   Spring 2027
+University of Geneva (CH) (upcoming).
 Hosted visitors
 Visiting researchers Philipp Stutz and Jacob Alabab‑Moser, and visiting lecturer Judith Sijstermans (Vrije Universiteit
 Amsterdam); visiting researcher Walter Bartl (University of Geneva).
 MA and BA theses   2018–2026
-13 supervised: 10 MA theses (Vrije Universiteit Amsterdam; University of Geneva, as
-co‑supervisor; Zurich University of Applied Sciences) and 3 BA theses (Vrije Universiteit
-Amsterdam; University of Bern).
+13 supervised: 10 MA theses (Vrije Universiteit Amsterdam; University of Geneva; Zurich
+University of Applied Sciences) and 3 BA theses (Vrije Universiteit Amsterdam; University of
+Bern).
 
 Academic service
 Member, Master Admission Committee   2026 – present
@@ -1195,12 +1194,12 @@ gration, Journal of European Public Policy, Journal of European Social Policy, J
 Journal of International Migration and Integration, Journal of Politics, Journal of Public Policy, Journal of Race, Ethnicity,
 and Politics, Journal of Refugee Studies, Migration Studies, Nations and Nationalism, Nature Communications, Nature
 Sustainability, New Perspectives, Organization, Party Politics, Policy and Politics, Political Behavior, Political Psychology,
-
-   8/10
-
 Political Studies Review, Populism, Public Choice, Public Opinion Quarterly, Refugee Survey Quarterly, Regional Studies,
 Review of International Studies, Scandinavian Political Studies, Social Forces, Socius, Sustainability, Swiss Political Sci‑
 ence Review, The International Spectator, Theory and Society, Third World Quarterly, World Trade Review.
+
+   8/10
+
 Reviewer for publishers, funders and conferences
 Palgrave Macmillan; European Science Foundation (College of Expert Reviewers); Research Foundation Flanders (FWO);
 Dutch Research Council (NWO), Open Competition SSH XS; IMISCOE Annual Conference (2023, 2024, 2025, 2026).
@@ -1226,7 +1225,6 @@ Carnegie Endowment, the Egmont Institute, ESRI, the ifo Institute, the Martens C
 Policy papers
 7. Trauner, Florian, Philipp Lutz, and Philipp Stutz (2025) Towards a fairer EU asylum policy: Lessons from
    the Dublin system for the EU’s Solidarity Mechanism. Discussion Paper. Brussels: European Policy Centre.
-
 6. Bachelet, Maud, and Philipp Lutz (2025) Europe’s divide on immigration: Making responsibility‑sharing
    work. Policy Brief in a Nutshell #26. Neuchâtel: nccr – on the move. [also in French and German]
 5. Herrmann, Michael, Philipp Zogg, and Philipp Lutz (2025) Analyse des Algorithmus und seiner Nutzung
@@ -1234,7 +1232,6 @@ Policy papers
    Administration. Ostermundigen: PrivatePublicConsulting. [in German]
 4. Lutz, Philipp, Nicolas Solenthaler, and Noah Sutter (2020) Die Zirkulär‑Bewilligung: Das brachliegende
    Potenzial der Drittstaatenmigration. foraus Discussion Paper. Zurich: foraus. [in German]
-
 3. Brantschen, Stefan, Nathalie Faoro, Philipp Lutz, Lea Portmann, and Flurina Wäspi (2019) Swiss Refugee
    Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen. foraus Discussion Paper.
    Zurich/Geneva: foraus. [in German]
@@ -1248,20 +1245,20 @@ Policy papers
 Selected short articles and blog posts
 10. Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation
    was better than its unfair reputation. EUobserver, 3 June 2026.
-
-   9/10
-
 9. Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
    Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
 8. Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair –
    but oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
+
+   9/10
+
 7. Lutz, Philipp, and Maud Bachelet (2026) The New Pact on Migration and Asylum: Political developments
    and implications for European responsibility‑sharing. ASYL, 01/2026: 8–14.
 6. Lutz, Philipp, and Marco Bitschnau (2026) Why we need to rethink what we know about public views on
    immigration. The Loop (ECPR), 20 January 2026. [German and French versions on the nccr – on the move
    blog]
 5. Manser‑Egli, Stefan, and Philipp Lutz (2025) Integration dispensation: Why immigrants face stronger
-   social norms. nccr – on the move blog, 3 November 2025. [also in French and German; reposts on
+   social norms. nccr – on the move blog, 4 November 2025. [also in French and German; reposts on
    DeFacto and Sociale Vraagstukken]
 4. Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2024) UN refugee agencies: Vulnerable funding
    structures and a looming legitimacy crisis. Forced Migration Review, 74.
@@ -1293,10 +1290,8 @@ europäischen Asylsystem”, State Secretariat for Migration, Bern (CH). [in Ger
 Full lists of articles, events, media coverage and policy uptake, with links: philipplutz.org/engagement
 
 Languages and skills
-
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-
 Last updated: 22 December 2026
 
    10/10
