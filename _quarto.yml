@@ -13,6 +13,7 @@ project:
     - skyline.svg
     - figures/
     - surveys/
+    - mita/                 # MITA Explorer, web version
     - citations.json
     - publications.bib
     - datasets.bib
