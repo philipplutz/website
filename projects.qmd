@@ -18,7 +18,7 @@ anchor-sections: false   # no link icon after project headings; #ambizione etc. 
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Migration bias.</strong> The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.</li>
+<li><strong>Migration bias.</strong> In German-speaking Switzerland, the public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for traditions, laws and constitutional values. French-speaking Switzerland shows no such bias.</li>
 </ul></div>
 
 <details>
@@ -184,7 +184,7 @@ The project compiled the MITA dataset of migration-related content in preferenti
 <dt>Funding</dt><dd>Swiss National Science Foundation, nccr – on the move (2019–2022)</dd>
 <dt>Role</dt><dd>Postdoctoral researcher, University of Geneva</dd>
 <dt>Team &amp; collaborators</dt><dd>Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio</dd>
-<dt>Organised events</dt><dd class="pm-list"><span>Research workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021</span><span>Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020</span></dd>
+<dt>Organised events</dt><dd class="pm-list"><span>Research workshop “Trade and Other International Agreements in Migration Governance”, European University Institute, Florence, November 2021</span><span>Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020</span></dd>
 </dl>
 
 <p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mita">MITA dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mms">Business migration survey items</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><a href="projects.html#mita-explorer">MITA Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></span></p>
