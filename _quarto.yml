@@ -14,6 +14,7 @@ project:
     - figures/
     - surveys/
     - mita/                 # MITA Explorer, web version
+    - dublin/               # Dublin Explorer, web version
     - citations.json
     - publications.bib
     - datasets.bib

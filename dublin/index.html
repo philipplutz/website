@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Dublin Explorer, web version: a static page (index.html, dublin_data.js, dublin_map.js), no server needed.
+     Companion to Lutz, Trauner & Stutz (2026), European Union Politics, https://doi.org/10.1177/14651165261446534 -->
+<meta name="description" content="Explore Dublin transfers between 31 European states, 2008-2024: who transfers asylum seekers to whom, and whether the transfers make the distribution of asylum responsibility fairer.">
+<meta name="author" content="Philipp Lutz">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://philipplutz.org/dublin/">
+<link rel="icon" href="https://philipplutz.org/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dublin Explorer: how Dublin transfers redistribute asylum responsibility">
+<meta property="og:description" content="Who transfers asylum seekers to whom under the Dublin system, 2008-2024, and whether the transfers make the distribution fairer.">
+<meta property="og:url" content="https://philipplutz.org/dublin/">
+<meta property="og:image" content="https://philipplutz.org/dublin/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Visitor statistics: GoatCounter, without cookies (same dashboard as philipplutz.org) -->
+<script data-goatcounter="https://philipplutz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<title>Dublin Explorer: how Dublin transfers redistribute asylum responsibility</title>
+<script>
+  // Colour mode before the first paint: the choice made here, then the one made on philipplutz.org, then the system setting
+  (function () { var m = null, q = null; try { m = localStorage.getItem('pl-theme'); q = localStorage.getItem('quarto-color-scheme'); } catch (e) {}
+    if (m !== 'light' && m !== 'dark') m = q === 'alternate' ? 'dark' : q === 'default' ? 'light' : null;
+    if (!m) m = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', m); })();
+</script>
+<style>
+  @font-face { font-family: 'Source Serif 4'; src: url('fonts/SourceSerif4.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Source Sans 3'; src: url('fonts/SourceSans3.woff2') format('woff2'); font-weight: 300 700; font-style: normal; font-display: swap; }
+
+  /* Interface in the navy of philipplutz.org; data in the paper's teal (fair) and coral (unfair) */
+  :root {
+    color-scheme: light;
+    --bg: #f4f6f9; --card: #ffffff; --text: #212529; --text-light: #4a5058; --muted: #5f6670; --line: #dde2ea; --soft: #eef2f7;
+    --card-bg: #ffffff; --border: #dde2ea;
+    --accent: #22508f; --accent-hover: #163a6b; --on-accent: #ffffff; --accent-soft: #e3eaf4;
+    --gold-bg: rgba(212,149,31,0.10); --gold-line: #d4951f; --gold-label: #8a5a10;
+    --fair: #2A6F77; --unfair: #D8553E; --fair-soft: #EAF2F3; --unfair-soft: #FBEBE7; --t-unfair: #b83f29; --on-data: #ffffff;
+    --focus-hl: #F4B860; --compare-hl: #7A4B9E; --good: #22753d; --bad: #B5432A;
+    --grid: #e6e9ee; --seq-low: #EFF5F5; --seq-high: #1F4E55; --mid: #F3F1EC; --na: #E3E7EE; --coast: #C9CED6; --mline: #FFFFFF; --sel: #000000; --swap: #C9CED6;
+    --serif: 'Source Serif 4', Georgia, serif;
+    --sans: 'Source Sans 3', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #111a28; --card: #19253a; --text: #dce3ec; --text-light: #c3ccd8; --muted: #a3afc0; --line: #2b3a52; --soft: #22314a;
+    --card-bg: #19253a; --border: #2b3a52;
+    --accent: #8fb6ec; --accent-hover: #b5cff3; --on-accent: #0f1b2d; --accent-soft: rgba(143,182,236,0.16);
+    --gold-bg: #46381a; --gold-line: #e3aa45; --gold-label: #e3aa45;
+    --fair: #4fb3bb; --unfair: #ef7a63; --fair-soft: rgba(79,179,187,0.14); --unfair-soft: rgba(239,122,99,0.14); --t-unfair: #ef7a63; --on-data: #111a28;
+    --compare-hl: #b08fd0; --good: #6fcf8f; --bad: #ff8a7a;
+    --grid: #26344a; --seq-low: #22314a; --seq-high: #8fd3d9; --mid: #3a4558; --na: #2b3a52; --coast: #3a4d6b; --mline: #19253a; --sel: #ffffff; --swap: #3a4d6b;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-hover); }
+  .visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+  /* ---- Shared app frame (MITA, Dublin, Bias and URAF Explorer): top bar and footer as on philipplutz.org ---- */
+  :root { --nav-bg: #f8f9fa; --nav-fg: #545555; --nav-active: #22508f; --nav-line: #dde2e8; }
+  [data-theme="dark"] { --nav-bg: #0c1320; --nav-fg: #c3ccd8; --nav-active: #e3aa45; --nav-line: #26344a; }
+  .app-bar { background: var(--nav-bg); border-bottom: 1px solid var(--nav-line); display: flex; align-items: center;
+    flex-wrap: wrap; gap: 4px 18px; padding: 8px 22px; min-height: 56px; }
+  .app-brand { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+  .app-brand:hover { color: var(--text); }
+  .app-nav { display: flex; gap: 2px 18px; flex-wrap: wrap; }
+  .app-nav a { color: var(--nav-fg); text-decoration: none; font-size: 0.98rem; padding: 8px 0 6px; border-bottom: 2px solid transparent; }
+  .app-nav a:hover, .app-nav a:focus-visible { color: var(--nav-active); }
+  .app-nav a[aria-current="page"] { color: var(--nav-active); border-bottom-color: var(--nav-active); }
+  .app-bar-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+  .home-link { color: var(--nav-fg); font-size: 0.92rem; text-decoration: none; }
+  .home-link:hover, .home-link:focus-visible { color: var(--nav-active); text-decoration: underline; }
+  .app-footer { margin-top: 12px; padding: 22px 16px 26px; border-top: 1px solid var(--nav-line); background: var(--nav-bg);
+    text-align: center; font-size: 0.9rem; color: var(--nav-fg); }
+  .app-footer .footer-logos img { height: 40px; width: auto; margin: 6px 16px; opacity: 0.65; filter: grayscale(100%);
+    vertical-align: middle; transition: opacity 0.2s, filter 0.2s; mix-blend-mode: multiply; }
+  .app-footer .footer-logos img:hover { opacity: 1; filter: none; }
+  [data-theme="dark"] .app-footer .footer-logos img { background: #ffffff; padding: 4px 6px; border-radius: 4px; opacity: 0.85; mix-blend-mode: normal; }
+  .app-footer .footer-links { margin-top: 12px; }
+  .app-footer a { color: var(--nav-fg); text-underline-offset: 2px; }
+  .app-footer a:hover, .app-footer a:focus-visible { color: var(--nav-active); }
+  @media (max-width: 760px) { .app-bar { padding: 8px 14px; } .app-nav { order: 3; width: 100%; gap: 2px 14px; } .app-nav a { font-size: 0.93rem; } }
+  @media (max-width: 420px) { .home-link { display: none; } }
+  @media (max-width: 600px) { .app-footer .footer-logos img { height: 28px; margin: 5px 9px; } }
+  /* ---- end of shared app frame ---- */
+
+  .theme-toggle { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
+    cursor: pointer; color: var(--text-light); display: inline-flex; align-items: center; line-height: 1.4; }
+  .theme-toggle svg { width: 16px; height: 16px; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="dark"] .theme-toggle .sun { display: none; }
+  [data-theme="dark"] .theme-toggle .moon { display: inline; }
+  .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  main { max-width: 1320px; margin: 0 auto; padding: 22px 20px 20px; }
+  section[hidden], [hidden] { display: none !important; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); min-width: 0; margin-bottom: 20px; }
+  .card > .head { padding: 13px 20px 11px; border-bottom: 1px solid var(--line); }
+  .card > .body { padding: 14px 20px 18px; }
+  .head h2 { font-size: 1.05rem; }
+  .head h2.big { font-size: 1.25rem; }
+  .sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 8px; }
+  .info { border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; margin-top: 12px; font-size: 0.88rem; line-height: 1.5; color: var(--text-light); }
+  .info b { color: var(--text); }
+
+  /* Intro */
+  .intro { padding: 18px 24px; }
+  .intro h1 { font-size: 1.65rem; margin-bottom: 12px; }
+  .intro p { color: var(--text-light); font-size: 0.97rem; line-height: 1.6; }
+  .finding { background: var(--gold-bg); border-left: 4px solid var(--gold-line); border-radius: 4px; padding: 9px 14px; margin-bottom: 12px; font-size: 0.98rem; color: var(--text) !important; }
+  .finding-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--gold-label); margin-right: 8px; }
+  .intro .links { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 0.9rem; color: var(--muted); }
+  .intro .links span { margin: 0 8px; }
+
+  /* Key numbers */
+  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-bottom: 20px; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--fair); border-radius: 8px; padding: 16px 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); min-width: 0; }
+  .kpi.warm { border-left-color: var(--unfair); }
+  .kpi .l { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 6px; }
+  .kpi .n { font-family: var(--serif); font-size: 1.65rem; font-weight: 600; line-height: 1.15; margin-bottom: 4px; overflow-wrap: anywhere; }
+  .kpi .s { font-size: 0.84rem; color: var(--text-light); line-height: 1.4; }
+
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+  .key { font-size: 0.88rem; color: var(--text-light); margin-top: 10px; list-style: none; line-height: 1.5; }
+  .key li { margin-bottom: 4px; }
+  .key i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+
+  /* Time period */
+  .period { padding: 9px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 22px; }
+  .period fieldset { border: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+  .period legend, .period .lab { float: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--muted); }
+  .period label { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; font-size: 0.95rem; }
+  input[type=radio] { accent-color: var(--accent); width: 17px; height: 17px; }
+  .yr { display: flex; align-items: center; gap: 10px; }
+  .yr input[type=range] { accent-color: var(--accent); width: 250px; max-width: 46vw; height: 24px; }
+  .yr output { font-weight: 700; min-width: 2.6em; font-variant-numeric: tabular-nums; }
+  .play { font: inherit; font-size: 0.88rem; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 5px; padding: 3px 10px; cursor: pointer; min-width: 74px; }
+  .play:hover { background: var(--accent); color: var(--on-accent); }
+
+  /* Figure controls */
+  .controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 14px; padding-bottom: 14px; margin-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .controls > div { flex: 1 1 150px; min-width: 0; }
+  .controls label { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  select { font: inherit; font-size: 0.93rem; width: 100%; padding: 6px 9px; border-radius: 5px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+  .btn { flex: 0 0 auto; font: inherit; font-size: 0.87rem; font-weight: 500; padding: 7px 14px; border-radius: 5px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); cursor: pointer; }
+  .btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); }
+  .tag { display: inline-block; border-radius: 12px; padding: 1px 10px; font-family: var(--sans); font-size: 0.78rem; font-weight: 600; margin-left: 8px; vertical-align: middle; background: var(--accent-soft); color: var(--accent); }
+  .tag.year { background: var(--gold-bg); color: var(--gold-label); }
+
+  /* Charts */
+  .chart { position: relative; width: 100%; }
+  .chart svg { display: block; width: 100%; height: auto; }
+  .chart text { font-family: var(--sans); }
+  #c-map svg { max-width: 470px; margin: 0 auto; }
+  #c-map .st { stroke: var(--mline); stroke-width: 1; stroke-linejoin: round; cursor: pointer; }
+  #c-map .hl { fill: none; stroke: var(--sel); stroke-width: 5; stroke-linejoin: round; pointer-events: none; }
+  .scale { max-width: 300px; margin: 8px auto 0; text-align: center; font-size: 0.86rem; }
+  .scale b { display: block; margin-bottom: 4px; }
+  .scale .ramp { height: 11px; border-radius: 1px; }
+  .scale .ticks { position: relative; height: 1.4em; color: var(--text-light); }
+  .scale .ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+  .tip { position: fixed; z-index: 50; pointer-events: none; background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.15); padding: 7px 10px; font-size: 0.86rem; line-height: 1.4; max-width: 280px; opacity: 0; transition: opacity 0.1s; }
+  .tip.show { opacity: 1; }
+  #c-scat circle.b { cursor: pointer; }
+
+  /* Comparison */
+  .cmp { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  .cmp th, .cmp td { padding: 10px 6px; vertical-align: middle; text-align: center; font-weight: 400; }
+  .cmp tbody tr { border-top: 1px solid var(--line); }
+  .cmp thead tr { border-bottom: 2px solid var(--line); }
+  .cmp col.m { width: 34%; }
+  .cmp tbody th { text-align: left; }
+  .cmp tbody th b { display: block; font-size: 0.93rem; font-weight: 600; }
+  .cmp tbody th small { display: block; font-size: 0.8rem; color: var(--muted); font-style: italic; line-height: 1.35; }
+  .cmp .role { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--muted); }
+  .cmp .who { display: inline-block; font-family: var(--serif); font-size: 1.2rem; font-weight: 600; padding: 0 14px 5px; border-bottom: 3px solid var(--focus-hl); overflow-wrap: anywhere; }
+  .cmp .who.c { border-bottom-color: var(--compare-hl); }
+  .cmp .v { font-size: 1.1rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .cmp .q { font-size: 0.9rem; font-style: italic; color: var(--text-light); }
+  .cmp .d { font-size: 0.88rem; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .cmp .d.good { color: var(--good); } .cmp .d.bad { color: var(--bad); }
+  .cmp-note { margin-top: 12px; font-size: 0.84rem; font-style: italic; color: var(--muted); padding: 10px 12px; background: var(--soft); border-left: 3px solid var(--accent); border-radius: 3px; }
+
+  /* About */
+  .about { max-width: 860px; }
+  .about h2 { font-size: 1.2rem; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 26px 0 12px; }
+  .about h2:first-child { margin-top: 0; }
+  .about p { line-height: 1.6; margin-bottom: 10px; color: var(--text-light); }
+  .about strong { color: var(--text); }
+  .cite { border-left: 3px solid var(--accent); background: var(--soft); padding: 12px 16px; margin: 10px 0; font-family: var(--serif); border-radius: 4px; overflow-wrap: anywhere; }
+  .quad { border-radius: 6px; padding: 10px 14px; margin-bottom: 8px; font-size: 0.94rem; background: var(--fair-soft); border-left: 4px solid var(--fair); }
+  .quad.u { background: var(--unfair-soft); border-left-color: var(--unfair); }
+
+  @media (max-width: 900px) {
+    .two { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+    .two.figs { gap: 0; }
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  }
+  @media (max-width: 600px) {
+    main { padding: 14px 10px 12px; }
+    .intro { padding: 14px; } .intro h1 { font-size: 1.35rem; } .intro .links span { display: none; } .intro .links b { display: block; margin-top: 4px; }
+    .card > .head { padding: 11px 14px 9px; } .card > .body { padding: 12px 14px 14px; }
+    .kpi { padding: 12px; } .kpi .n { font-size: 1.25rem; } .kpi .l { font-size: 0.7rem; }
+    .cmp col.m { width: 30%; } .cmp col.w { width: 26.5%; } .cmp th, .cmp td { padding: 9px 2px; } .cmp .who { font-size: 0.85rem; letter-spacing: -0.02em; padding: 0 1px 4px; overflow-wrap: normal; } .cmp .v { font-size: 0.95rem; } .cmp .d { font-size: 0.74rem; white-space: nowrap; } .cmp .role { font-size: 0.62rem; letter-spacing: 0; }
+    .cmp tbody th small { font-size: 0.75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="app-bar">
+  <a class="app-brand" href="#explore">Dublin Explorer</a>
+  <nav class="app-nav" aria-label="Sections">
+    <a href="#explore" data-tab="explore">Explore</a>
+    <a href="#about" data-tab="about">About &amp; cite</a>
+  </nav>
+  <div class="app-bar-right">
+    <a class="home-link" href="https://philipplutz.org/" target="_top">philipplutz.org</a>
+    <button class="theme-toggle" id="themeBtn" type="button" aria-label="Dark mode" aria-pressed="false"><svg class="sun" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.66-5.66a.5.5 0 0 1 0 .71l-1.41 1.41a.5.5 0 1 1-.71-.7l1.41-1.42a.5.5 0 0 1 .71 0zM4.46 11.54a.5.5 0 0 1 0 .7l-1.41 1.42a.5.5 0 0 1-.71-.71l1.41-1.41a.5.5 0 0 1 .71 0zm9.2 2.12a.5.5 0 0 1-.71 0l-1.41-1.41a.5.5 0 0 1 .7-.71l1.42 1.41a.5.5 0 0 1 0 .71zM4.46 4.46a.5.5 0 0 1-.71 0L2.34 3.05a.5.5 0 1 1 .71-.71l1.41 1.41a.5.5 0 0 1 0 .71z"/></svg><svg class="moon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278z"/></svg></button>
+  </div>
+</header>
+
+<main>
+<noscript><p class="card intro">This page needs JavaScript. The research behind it: <a href="https://doi.org/10.1177/14651165261446534">Lutz, Trauner &amp; Stutz (2026)</a>.</p></noscript>
+
+<!-- ===================== EXPLORE ===================== -->
+<section data-panel="explore" aria-labelledby="h-ex">
+  <div class="card intro">
+    <h1 id="h-ex">How are asylum responsibilities (re-)distributed across the EU?</h1>
+    <p class="finding"><span class="finding-label">In brief</span>Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.</p>
+    <p>The explorer covers the Dublin transfers between the 31 participating states (the EU members, the United Kingdom until 2020, Iceland, Norway and Switzerland), 2008–2024. The map shows how far each country's transfers make the distribution fairer; the scatter plot sets its net transfers against its fair share.</p>
+    <p class="links"><b>Underlying research:</b> <a href="https://journals.sagepub.com/doi/abs/10.1177/14651165261446534" target="_blank" rel="noopener">Lutz, Trauner &amp; Stutz (2026)</a> in <em>European Union Politics</em><span>·</span> <b>Plain-language summary:</b> <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" target="_blank" rel="noopener">LSE EUROPP blog</a><span>·</span> Background and how to read the charts: <a href="#about">About &amp; cite</a></p>
+  </div>
+
+  <div class="kpis" id="kpis" aria-live="polite"></div>
+
+  <div class="card">
+    <div class="head"><h2>What Dublin transfers do to the distribution</h2></div>
+    <div class="body">
+      <div class="two">
+        <div>
+          <p class="sub">Share of all transfers, 2008–2024</p>
+          <div class="chart" id="c-five"></div>
+          <ul class="key">
+            <li><i style="background:var(--fair)"></i><b>Sharing:</b> fair at both levels. The transfer moves responsibility towards a fairer distribution between the sending and receiving state and across the whole Dublin system.</li>
+            <li><i style="background:color-mix(in srgb, var(--fair) 44%, var(--card))"></i><i style="background:color-mix(in srgb, var(--unfair) 44%, var(--card))"></i><b>Bilaterally fair (or unfair), system-neutral:</b> the balance between the sending and receiving state becomes fairer (or less fair), while the distribution across the Dublin system stays the same, because both states are on the same side of their fair share. The article calls these transfers dyadically fair (or unfair), but system-neutral.</li>
+            <li><i style="background:var(--swap)"></i><b>Swapping:</b> transfers in both directions between the same two states cancel out.</li>
+            <li><i style="background:var(--unfair)"></i><b>Shifting:</b> unfair at both levels.</li>
+          </ul>
+        </div>
+        <div>
+          <p class="sub">Sharing and shifting, share of transfers by year</p>
+          <div class="chart" id="c-years"></div>
+        </div>
+      </div>
+      <p class="info">The five outcomes follow Table 1 of the article; sharing, swapping and shifting are its terms. Shares combine the reports of sending and receiving states (<span id="tot"></span> reported transfers, so most transfers enter twice).</p>
+    </div>
+  </div>
+
+  <div class="card period">
+    <fieldset><legend>Select time period</legend>
+      <label><input type="radio" name="mode" value="avg" checked> 2008–2024 average</label>
+      <label><input type="radio" name="mode" value="year"> Selected year</label></fieldset>
+    <div class="yr" id="yr" hidden>
+      <button class="play" type="button" id="play" aria-pressed="false">▶ Play</button>
+      <input type="range" id="year" min="2008" max="2024" step="1" value="2020" aria-label="Year"><output id="year-out" for="year">2020</output>
+    </div>
+  </div>
+
+  <div class="two figs">
+    <div class="card">
+      <div class="head"><h2 class="big" id="map-title"></h2></div>
+      <div class="body">
+        <div class="controls">
+          <div><label for="var">Map variable</label><select id="var"></select></div>
+          <button class="btn" type="button" id="dl-map">Download data</button>
+        </div>
+        <div class="chart" id="c-map"></div>
+        <div class="scale" id="scale"></div>
+        <p class="info" id="map-info"></p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="head"><h2 class="big" id="scat-title"></h2></div>
+      <div class="body">
+        <div class="controls">
+          <div><label for="focus">Focus country</label><select id="focus"></select></div>
+          <div><label for="compare">Compare with</label><select id="compare"></select></div>
+          <button class="btn" type="button" id="dl-scat">Download data</button>
+        </div>
+        <div class="chart" id="c-scat"></div>
+        <p class="info" id="scat-info"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="cmp-card" hidden>
+    <div class="head"><h2>Country comparison</h2></div>
+    <div class="body" id="cmp"></div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section data-panel="about" class="card" hidden>
+  <h1 class="visually-hidden">Dublin Explorer: about and citation</h1>
+  <div class="body about">
+    <h2>What this app shows</h2>
+    <p>The Dublin Explorer visualises the transfers of asylum seekers between the participating states under the <strong>Dublin Regulation</strong>, the EU rule that determines which state is responsible for processing each asylum claim. When responsibility is misallocated — typically when an asylum seeker reaches a state other than the responsible one — the regulation provides for an administrative transfer to the responsible state.</p>
+    <p>Aggregated over time and across country-pairs, these transfers offer a unique window onto how asylum responsibilities are actually redistributed in practice, and how far the resulting pattern departs from what a fair distribution would look like given each country's relative capacity to host applicants.</p>
+    <p>With <strong>Select time period</strong> you switch between the 2008–2024 average and a single year. The map has four variables; the scatter plot sets each country's net transfers against its deviation from the fair share, with the four quadrants defined below.</p>
+    <p><strong>Reading the map. </strong>The two fairness measures compare transfers that make the distribution fairer with transfers that make it less fair, as a share of all transfers of a country. A country can be below its fair share and still contribute to a fairer distribution, for example when it receives transfers from states above their fair share.</p>
+    <h2 id="cite">How to cite</h2>
+    <p>If you use this dashboard or the underlying data, please cite the source article:</p>
+    <p class="cite">Lutz, P., Trauner, F., &amp; Stutz, P. (2026). <em>Towards more fairness among states: How Dublin transfers redistribute asylum responsibility</em>. <em>European Union Politics</em>, 27(3), 533–556. <a href="https://doi.org/10.1177/14651165261446534" target="_blank" rel="noopener">https://doi.org/10.1177/14651165261446534</a></p>
+    <p>Replication files: <a href="https://philipplutz.org/EUP_replication_files.zip">philipplutz.org</a>. App updated 22 December 2026. Report an error: <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>. More research: <a href="https://philipplutz.org/" target="_top">philipplutz.org</a>.</p>
+    <p>A plain-language summary is available on the <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" target="_blank" rel="noopener">LSE EUROPP blog</a>.</p>
+    <h2>Data sources</h2>
+    <p>Dublin transfer counts are drawn from <strong>Eurostat</strong> (asylum statistics, table <code>migr_dubri</code> and related), covering 2008–2024. Fair-share benchmarks are constructed following the procedure described in the source article. Country-pair flows are aggregated to country-year level for the map view and to country level for the all-years average view. Country outlines: Natural Earth.</p>
+    <h2>Reading the scatter plot</h2>
+    <p>The scatter plot crosses two dimensions: <strong>net transfers</strong> (vertical axis: outgoing minus incoming) and <strong>deviation from fair share</strong> (horizontal axis). The four quadrants:</p>
+    <p class="quad"><strong>Fair receivers (bottom-left): </strong>Net receivers of asylum applicants, with a below-benchmark share of overall responsibility — consistent with fair redistribution.</p>
+    <p class="quad"><strong>Fair senders (top-right): </strong>Net senders, with above-benchmark share — also consistent with fairness.</p>
+    <p class="quad u"><strong>Unfair senders (top-left): </strong>Net senders despite already being below the fair-share benchmark — i.e., off-loading more responsibility than the principle warrants.</p>
+    <p class="quad u"><strong>Unfair receivers (bottom-right): </strong>Net receivers despite already being above the fair-share benchmark — i.e., accepting still more responsibility on top of an already disproportionate share.</p>
+    <h2>Limitations</h2>
+    <p>Dublin transfers capture only one administrative channel of EU responsibility distribution. They do not account for spontaneous asylum applications, intra-EU secondary movements outside the Dublin framework, or relocation under ad-hoc emergency mechanisms. The fair-share benchmark is constructed from observable capacity indicators and is not a normative statement about what countries <em>ought</em> to contribute under any specific theory of distributive justice — readers are referred to the source article for discussion.</p>
+  </div>
+</section>
+</main>
+
+<footer class="app-footer">
+  <div class="footer-logos">
+    <img src="unige.png" alt="University of Geneva" title="University of Geneva">
+    <img src="vu.png" alt="Vrije Universiteit Amsterdam" title="Vrije Universiteit Amsterdam">
+    <img src="vub.png" alt="Vrije Universiteit Brussel" title="Vrije Universiteit Brussel">
+    <img src="snf.png" alt="Swiss National Science Foundation" title="Swiss National Science Foundation">
+    <img src="fwo.png" alt="Research Foundation Flanders" title="Research Foundation Flanders">
+  </div>
+  <div class="footer-links">
+    <a href="https://doi.org/10.1177/14651165261446534" target="_blank" rel="noopener">Article</a> ·
+    <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" target="_blank" rel="noopener">LSE EUROPP blog</a> ·
+    <a href="https://philipplutz.org/EUP_replication_files.zip">Replication files</a> ·
+    <a href="https://philipplutz.org/" target="_top">philipplutz.org</a> ·
+    <a href="mailto:p.lutz@vu.nl?subject=Dublin%20Explorer%3A%20error%20report" id="report">Report an error</a>
+  </div>
+</footer>
+<div class="tip" id="tip" role="presentation"></div>
+<script src="dublin_data.js"></script>
+<script src="dublin_map.js"></script>
+<script>
+(function () {
+'use strict';
+const D = window.DUBLIN, M = window.DUBLIN_MAP, NS = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
+const obj = (r, yr) => { const o = { g: r[0], GEO: D.geo[r[0]] }; let k = 1; if (yr) o.YEAR = r[k++]; D.mapv.forEach(v => { o[v] = r[k++]; }); return o; };
+const MAPY = D.map.map(r => obj(r, true)), AVG = D.avg.map(r => obj(r, false));
+const ratioQuad = (x, y) => x <= 0 && y <= 0 ? 'Fair receivers' : x >= 0 && y >= 0 ? 'Fair senders' : x <= 0 && y >= 0 ? 'Unfair senders' : 'Unfair receivers';
+const finish = o => { o.status = o.total_received > o.total_sent ? 'Receiver' : 'Sender'; o.quadrant = ratioQuad(o.x, o.net); o.fair = o.quadrant.startsWith('Fair'); return o; };
+const SCY = D.scat.map(r => finish({ g: r[0], GEO: D.geo[r[0]], YEAR: r[1], total_sent: r[2], total_received: r[3], net: r[4], x: r[5], total: r[2] + r[3] }));
+const mean = a => { const b = a.filter(v => v != null); return b.length ? b.reduce((s, v) => s + v, 0) / b.length : null; };
+const SCA = D.geo.map((G, g) => { const l = SCY.filter(s => s.g === g), o = { g, GEO: G }; ['net', 'x', 'total_sent', 'total_received', 'total'].forEach(k => { o[k] = mean(l.map(s => s[k])); }); return finish(o); });
+const YEARS = [...new Set(MAPY.map(r => r.YEAR))].sort(), Y0 = YEARS[0], Y1 = YEARS[YEARS.length - 1];
+const INFO = {
+  fair_contribute_ratio: ['System-level fairness', 'Transfers that make the distribution across the whole Dublin system fairer minus transfers that make it less fair, as a share of all transfers of the country (article, Figure 5).', "Teal: on balance, the country's transfers make the distribution fairer. Coral: they make it less fair.", 'Net contribution to a fairer distribution'],
+  fair_contributeB_ratio: ['Dyadic fairness', 'Transfers that make the balance between the sending and the receiving state fairer minus transfers that make it less fair, as a share of all transfers of the country.', "Teal: on balance, the country's transfers are fair between the two states. Coral: they are unfair.", 'Net contribution to bilateral fairness'],
+  zerosum_ratio: ['Zero-sum exchanges', 'Share of transfers that cancel out in matched pairs (A sends to B while B sends to A).', "Stronger teal: a larger share of the country's transfers is offset by transfers in the opposite direction.", 'Share of transfers'],
+  Transfers: ['Transfer volume', 'Number of Dublin transfers to and from the country (incoming and outgoing).', 'Stronger teal: more transfers. Outgoing and incoming reports are added.', 'Number of transfers']
+};
+const S = { mode: 'avg', year: 2020, v: 'fair_contribute_ratio', focus: '', compare: '' };
+const mapRows = () => S.mode === 'avg' ? AVG : MAPY.filter(r => r.YEAR === S.year), scatRows = () => S.mode === 'avg' ? SCA : SCY.filter(r => r.YEAR === S.year);
+
+// ---------- formats: as R (half to even on exact halves, thousands separators) ----------
+const rnd = (v, d) => { const f = Math.pow(10, d || 0), x = v * f, r = Math.round(x); return (Math.abs(x % 1) === 0.5 && r % 2 !== 0 ? r - 1 : r) / f; };
+const comma = v => (v < 0 ? '−' : '') + Math.abs(v).toLocaleString('en-US');
+const sign = v => v > 0 ? '+' : v < 0 ? '−' : '';
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const period = () => S.mode === 'avg' ? '2008–2024' : String(S.year);
+function kpiVals() {
+  const m = mapRows(), s = scatRows(), sum = k => rnd(m.reduce((a, r) => a + (r[k] || 0), 0)), per = S.mode === 'avg' ? ' per year' : '';
+  const top = s.reduce((a, r) => r.net > a.net ? r : a), low = s.reduce((a, r) => r.net < a.net ? r : a), over = s.filter(r => r.x > 0).length;
+  return [['Transfers carried out', comma(sum('Outgoing')), `reported by sending states, ${period()} (${comma(sum('Incoming'))} by receiving states)`],
+    ['Largest net sender', top.GEO, `${comma(rnd(top.net))} more transfers out than in${per}`, 1],
+    ['Largest net receiver', low.GEO, `${comma(Math.abs(rnd(low.net)))} more transfers in than out${per}`],
+    ['States above their fair share', rnd(100 * over / s.length) + '%', `${over} of ${s.length} states host more than their fair share`, 1]];
+}
+window.DUBLIN_CALC = { S, mapRows, scatRows, kpiVals, D };   // for the number check
+
+// ---------- drawing ----------
+function el(tag, at, par) { const e = document.createElementNS(NS, tag); for (const k in at) { if (k === 'fill' || k === 'stroke') e.style[k] = at[k]; else e.setAttribute(k, at[k]); } if (par) par.appendChild(e); return e; }
+function txt(par, x, y, s, at) { const t = el('text', Object.assign({ x, y, 'font-size': 12.5, fill: 'var(--text)' }, at || {}), par); t.textContent = s; return t; }
+const line = (g, x1, y1, x2, y2, c, o) => el('line', Object.assign({ x1, y1, x2, y2, stroke: c || 'var(--grid)', 'stroke-width': 1 }, o || {}), g);
+function svgIn(host, h, label) { const w = Math.max(240, Math.round(host.getBoundingClientRect().width)); host.innerHTML = ''; return [el('svg', { viewBox: `0 0 ${w} ${h}`, width: w, height: h, role: 'img', 'aria-label': label }, host), w]; }
+const meas = document.createElement('canvas').getContext('2d');
+const tw = (s, size, bold) => { meas.font = `${bold ? 700 : 400} ${size}px "Source Sans 3", sans-serif`; return meas.measureText(s).width; };
+const tip = $('tip');
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.classList.add('show'); const r = tip.getBoundingClientRect(), pad = 14; let x = ev.clientX + pad, y = ev.clientY - r.height - 8;
+  if (x + r.width > innerWidth - 6) x = ev.clientX - r.width - pad; if (y < 6) y = ev.clientY + pad;
+  tip.style.left = Math.max(6, x) + 'px'; tip.style.top = y + 'px';
+}
+const hideTip = () => tip.classList.remove('show');
+function onTip(n, html) { const f = ev => showTip(typeof html === 'function' ? html(ev) : html, ev); n.addEventListener('pointermove', f); n.addEventListener('pointerdown', f); n.addEventListener('pointerleave', hideTip); }
+document.addEventListener('scroll', hideTip, { passive: true });
+
+function drawFive() {
+  const tot = D.total, SH = [['Sharing'], ['Bilaterally fair,', 'system-neutral'], ['Swapping'], ['Bilaterally', 'unfair,', 'system-', 'neutral'], ['Shifting']];
+  const col = ['var(--fair)', 'color-mix(in srgb, var(--fair) 44%, var(--card))', 'var(--swap)', 'color-mix(in srgb, var(--unfair) 44%, var(--card))', 'var(--unfair)'], ink = ['var(--on-data)', 'var(--text)', 'var(--text)', 'var(--text)', 'var(--on-data)'];
+  const H = 134, [svg, W] = svgIn($('c-five'), H, 'Stacked bar of the five outcomes of Dublin transfers: ' + D.five.map(f => `${f[0]} ${rnd(100 * f[1] / tot)}%`).join(', ') + '.'); let x = 0;
+  D.five.forEach((f, i) => { const s = f[1] / tot, w = s * W; el('rect', { x: x + (i ? 1 : 0), y: 0, width: w - (i ? 1 : 0), height: H, fill: col[i] }, svg);
+    let L = SH[i]; if (Math.max(...L.map(t => tw(t, 12))) > w - 6) L = []; const y = H / 2 + 4 - L.length * 7.5;
+    L.forEach((t, j) => txt(svg, x + w / 2, y + j * 15, t, { 'text-anchor': 'middle', 'font-size': 12, fill: ink[i] })); txt(svg, x + w / 2, y + L.length * 15, rnd(100 * s) + '%', { 'text-anchor': 'middle', 'font-weight': 700, fill: ink[i] });
+    onTip(el('rect', { x, y: 0, width: w, height: H, fill: 'transparent' }, svg), `<b>${f[0]}</b><br>${(100 * s).toFixed(1)}% (${comma(rnd(f[1]))} reported transfers)`); x += w; });
+  $('tot').textContent = comma(tot);
+}
+function drawYears() {
+  const d = D.outcome.map(r => ({ y: r[0], a: 100 * r[2] / r[1], b: 100 * r[3] / r[1] })), H = 260, [svg, W] = svgIn($('c-years'), H, 'Line chart of the share of sharing and shifting in all transfers, 2008 to 2024. In 2016, shifting exceeded sharing.');
+  const nar = W < 480, l = 38, r = 16, t = 8, b = 28, mx = nar ? 62 : 56, X = y => l + (y - 2007.5) / 17 * (W - l - r), V = v => H - b - v / mx * (H - t - b);
+  for (let v = 0; v <= 50; v += 10) { line(svg, l, V(v), W - r, V(v)); txt(svg, l - 7, V(v) + 4, v + '%', { 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 12 }); }
+  for (let y = 2008; y <= 2024; y += nar ? 4 : 2) txt(svg, X(y), H - 8, y, { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12 });
+  const cross = line(svg, 0, t, 0, H - b, 'var(--muted)', { visibility: 'hidden' });
+  [['a', 'var(--fair)'], ['b', 'var(--unfair)']].forEach(([k, c]) => el('path', { d: 'M' + d.map(q => X(q.y).toFixed(1) + ',' + V(q[k]).toFixed(1)).join('L'), stroke: c, fill: 'none', 'stroke-width': 2.5, 'stroke-linejoin': 'round' }, svg));
+  const at = y => d.find(q => q.y === y); txt(svg, X(2013), V(at(2013).a) - 8, 'Sharing', { 'text-anchor': 'middle', 'font-weight': 700, fill: 'var(--fair)' }); txt(svg, X(2021), V(at(2021).b) - 9, 'Shifting', { 'text-anchor': 'middle', 'font-weight': 700, fill: 'var(--t-unfair)' });
+  const x0 = X(2016), y0 = V(at(2016).b), x1 = x0 + (nar ? 12 : 56), y1 = y0 - (nar ? 74 : 50); line(svg, x0, y0 - 2, x1, y1, 'var(--muted)', { 'stroke-width': 1.2 });
+  txt(svg, x1 + 4, y1 - 8, '2016: more shifting', { fill: 'var(--text-light)', 'font-size': 12 }); txt(svg, x1 + 4, y1 + 6, 'than sharing', { fill: 'var(--text-light)', 'font-size': 12 });
+  const hit = el('rect', { x: l, y: 0, width: W - l - r, height: H - b, fill: 'transparent' }, svg);
+  onTip(hit, ev => { const q = svg.getBoundingClientRect(), y = Math.min(Y1, Math.max(Y0, Math.round(((ev.clientX - q.left) * W / q.width - l) / (W - l - r) * 17 + 2007.5))); cross.setAttribute('x1', X(y)); cross.setAttribute('x2', X(y)); cross.setAttribute('visibility', 'visible');
+    return `<b>${y}</b><br>${rnd(at(y).a)}% sharing<br>${rnd(at(y).b)}% shifting`; });
+  hit.addEventListener('pointerleave', () => cross.setAttribute('visibility', 'hidden'));
+}
+
+// ---------- map ----------
+const mix = (a, b, p) => `color-mix(in lab, var(${a}) ${(100 * p).toFixed(1)}%, var(${b}))`;
+function colourScale(rows) {
+  const v = rows.map(r => r[S.v]).filter(x => x != null);
+  if (S.v === 'Transfers' || S.v === 'zerosum_ratio') { const lo = Math.min(...v), hi = Math.max(...v); return { lo, hi, f: x => mix('--seq-high', '--seq-low', (x - lo) / (hi - lo || 1)), ramp: 'linear-gradient(to right in lab, var(--seq-low), var(--seq-high))' }; }
+  const m = Math.max(...v.map(Math.abs)); return { lo: -m, hi: m, f: x => x >= 0 ? mix('--fair', '--mid', x / m) : mix('--unfair', '--mid', -x / m), ramp: 'linear-gradient(to right in lab, var(--unfair), var(--mid), var(--fair))' };
+}
+function niceTicks(lo, hi, n) { const raw = (hi - lo) / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p, st = (f < 1.5 ? 1 : f < 3 ? 2 : f < 4 ? 2.5 : f < 7.5 ? 5 : 10) * p, t = []; for (let v = Math.ceil(lo / st - 1e-9) * st; v <= hi + 1e-9 * st; v += st) t.push(Math.abs(v) < st * 1e-6 ? 0 : +v.toPrecision(12)); return t; }
+const mapVal = v => S.v === 'Transfers' ? comma(rnd(v)) + ' transfers' : S.v === 'zerosum_ratio' ? rnd(100 * v) + '% of transfers offset' : sign(v) + Math.abs(rnd(100 * v)) + '% net contribution';
+const badge = () => S.mode === 'avg' ? '<span class="tag">2008–2024 avg</span>' : `<span class="tag year">${S.year}</span>`;
+let mapSvg = null, stateEl = [], hlLayer = null;
+function buildMap() {
+  const host = $('c-map'); host.innerHTML = ''; mapSvg = el('svg', { viewBox: '0 0 1000 1000', role: 'img' }, host); mapSvg.style.overflow = 'hidden';
+  const rest = el('path', { d: M.rest, fill: 'var(--na)', stroke: 'var(--mline)', 'stroke-width': 1 }, mapSvg);
+  stateEl = M.states.map((d, i) => el('path', { d, class: 'st', 'data-g': i }, mapSvg)); hlLayer = el('g', {}, mapSvg);
+  // the country under the pointer; small states and coasts also react within 60 km (14 units), as in the Shiny app
+  const near = ev => { const t = ev.target.closest && ev.target.closest('.st'); if (t && ok(+t.dataset.g)) return +t.dataset.g;
+    const r = mapSvg.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * 1000, y = (ev.clientY - r.top) / r.height * 1000; let best = null, bd = 1e9;
+    Object.entries(M.small).forEach(([n, c]) => { const g = D.geo.indexOf(n), q = Math.hypot(c[0] - x, c[1] - y); if (q < bd && q < 22 && ok(g)) { bd = q; best = g; } });
+    if (best != null) return best; const p = mapSvg.createSVGPoint();
+    for (const R of [5, 10, 14]) for (let a = 0; a < 16; a++) { p.x = x + R * Math.cos(a * Math.PI / 8); p.y = y + R * Math.sin(a * Math.PI / 8); const i = stateEl.findIndex((e, k) => ok(k) && e.isPointInFill(p)); if (i >= 0) return i; }
+    return null; };
+  const move = ev => { const g = near(ev); if (g == null) { hideTip(); mapSvg.style.cursor = ''; return; } mapSvg.style.cursor = 'pointer'; showTip(`<b>${D.geo[g]}</b><br>${mapVal(mapRows().find(r => r.g === g)[S.v])}`, ev); };
+  mapSvg.addEventListener('pointermove', move); mapSvg.addEventListener('pointerdown', move); mapSvg.addEventListener('pointerleave', hideTip);
+  mapSvg.addEventListener('click', ev => { const g = near(ev); if (g == null) return; S.focus = S.focus === D.geo[g] ? '' : D.geo[g]; if (S.compare === S.focus) S.compare = ''; update('sel'); });
+}
+const ok = g => { const r = mapRows().find(q => q.g === g); return !!r && r[S.v] != null; };
+function drawMap() {
+  const rows = mapRows(), c = colourScale(rows), I = INFO[S.v]; stateEl.forEach((e, g) => { const r = rows.find(q => q.g === g); e.style.fill = r && r[S.v] != null ? c.f(r[S.v]) : 'var(--na)'; e.style.cursor = r ? 'pointer' : 'default'; });
+  const sorted = rows.filter(r => r[S.v] != null).sort((a, b) => b[S.v] - a[S.v]);
+  mapSvg.setAttribute('aria-label', `Map of Europe, ${I[0]}, ${period()}. Highest: ${sorted.slice(0, 3).map(r => r.GEO + ' ' + mapVal(r[S.v])).join(', ')}. Lowest: ${sorted.slice(-3).map(r => r.GEO + ' ' + mapVal(r[S.v])).join(', ')}.`);
+  hlLayer.innerHTML = ''; [S.focus, S.compare].forEach(n => { const g = D.geo.indexOf(n); if (g >= 0) el('path', { d: M.states[g], class: 'hl' }, hlLayer); });
+  const T = niceTicks(c.lo, c.hi, 4), f = v => S.v === 'Transfers' ? comma(v) : S.v === 'zerosum_ratio' ? rnd(100 * v) + '%' : sign(v) + Math.abs(rnd(100 * v)) + '%';
+  $('scale').innerHTML = `<b>${I[3]}</b><div class="ramp" style="background:${c.ramp}"></div><div class="ticks">${T.map(v => `<span style="left:${(100 * (v - c.lo) / (c.hi - c.lo)).toFixed(1)}%">${f(v)}</span>`).join('')}</div>`;
+  $('map-title').innerHTML = I[0] + badge(); $('map-info').innerHTML = `<b>${I[0]}</b><br>${I[1]}<br>${I[2]}`;
+}
+
+// ---------- scatter ----------
+function drawScatter() {
+  const df = scatRows(), H = 520, [svg, W] = svgIn($('c-scat'), H, `Scatter plot of ${df.length} states, ${period()}: net transfers against the deviation from the fair share. ${['Fair senders', 'Fair receivers', 'Unfair senders', 'Unfair receivers'].map(q => df.filter(r => r.quadrant === q).length + ' ' + q.toLowerCase()).join(', ')}.`);
+  const nar = W < 500, l = nar ? 56 : 68, r = 8, t = 6, b = 50, xs = df.map(d => d.x), ys = df.map(d => d.net), xr = [Math.min(...xs), Math.max(...xs)], yr = [Math.min(...ys), Math.max(...ys)];
+  const mx = (xr[1] - xr[0]) * (nar ? .12 : .07), my = (yr[1] - yr[0]) * (nar ? .13 : .09), xl = [xr[0] - mx, xr[1] + mx], yl = [yr[0] - my, yr[1] + my], pw = W - l - r, ph = H - t - b;
+  const X = v => l + (v - xl[0]) / (xl[1] - xl[0]) * pw, Y = v => t + ph - (v - yl[0]) / (yl[1] - yl[0]) * ph, zx = Math.min(Math.max(X(0), l), l + pw), zy = Math.min(Math.max(Y(0), t), t + ph);
+  [[l, t, zx, zy, 'var(--unfair)'], [zx, t, l + pw, zy, 'var(--fair)'], [l, zy, zx, t + ph, 'var(--fair)'], [zx, zy, l + pw, t + ph, 'var(--unfair)']].forEach(q => el('rect', { x: q[0], y: q[1], width: Math.max(0, q[2] - q[0]), height: Math.max(0, q[3] - q[1]), fill: q[4], 'fill-opacity': .08 }, svg));
+  niceTicks(xl[0], xl[1], nar ? 4 : 5).forEach(v => { line(svg, X(v), t, X(v), t + ph); txt(svg, X(v), t + ph + 18, (v < 0 ? '−' : '') + Math.abs(v), { 'text-anchor': 'middle', fill: 'var(--muted)' }); });
+  niceTicks(yl[0], yl[1], 5).forEach(v => { line(svg, l, Y(v), l + pw, Y(v)); txt(svg, l - 7, Y(v) + 4, comma(v), { 'text-anchor': 'end', fill: 'var(--muted)' }); });
+  line(svg, X(0), t, X(0), t + ph, 'var(--muted)', { 'stroke-dasharray': '6 5' }); line(svg, l, Y(0), l + pw, Y(0), 'var(--muted)', { 'stroke-dasharray': '6 5' });
+  txt(svg, l + pw / 2, H - 8, 'Deviation from fair share (pp)', { 'text-anchor': 'middle', 'font-size': 14, fill: 'var(--text-light)' });
+  txt(svg, 14, t + ph / 2, S.mode === 'avg' ? 'Net transfers per year (outgoing − incoming)' : 'Net transfers (outgoing − incoming)', { 'text-anchor': 'middle', 'font-size': 14, fill: 'var(--text-light)', transform: `rotate(-90 14 ${t + ph / 2})` });
+  // bubble area grows with the transfers of the country
+  const tt = df.map(d => d.total), lo = Math.min(...tt), hi = Math.max(...tt), rg = nar ? [2.8, 15] : [3.8, 22], rad = d => rg[0] + (rg[1] - rg[0]) * Math.sqrt((d.total - lo) / (hi - lo || 1));
+  const P = df.map(d => ({ d, cx: X(d.x), cy: Y(d.net), r: rad(d), hl: d.GEO === S.focus || d.GEO === S.compare })).sort((a, c) => a.hl - c.hl || c.r - a.r);
+  P.forEach(p => { const c = el('circle', { cx: p.cx, cy: p.cy, r: p.r, class: 'b', fill: p.d.fair ? 'var(--fair)' : 'var(--unfair)', 'fill-opacity': p.hl ? 1 : .78 }, svg); if (p.hl) { c.style.stroke = 'var(--sel)'; c.setAttribute('stroke-width', 3.5); }
+    const per = S.mode === 'avg' ? ' per year' : '';
+    onTip(c, `<b>${p.d.GEO}</b>${S.mode === 'avg' ? '' : '<br>Year: ' + S.year}<br>Net transfers${per}: ${comma(rnd(p.d.net))}<br>Deviation from fair share: ${sign(p.d.x)}${Math.abs(p.d.x).toFixed(1)} pp<br>Status: ${p.d.status}<br>Quadrant: ${p.d.quadrant}<br>Total transfers${per}: ${comma(rnd(p.d.total))}`);
+    c.addEventListener('click', () => { S.focus = S.focus === p.d.GEO ? '' : p.d.GEO; if (S.compare === S.focus) S.compare = ''; hideTip(); update('sel'); }); });
+  // quadrant names in the corners, then country names where they fit
+  const Q = [['Unfair senders', 0, 0], ['Fair senders', 1, 0], ['Fair receivers', 0, 1], ['Unfair receivers', 1, 1]], placed = [];
+  Q.forEach(([n, a, c]) => { const w = tw(n, 12.5, true), x = a ? l + pw - 8 - w : l + 8, y = c ? t + ph - 9 : t + 17; txt(svg, x, y, n, { 'font-weight': 700, fill: n.startsWith('Fair') ? 'var(--fair)' : 'var(--t-unfair)', stroke: 'var(--card)', 'stroke-width': 2.5, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }).style.pointerEvents = 'none'; placed.push([x, y - 12, x + w, y + 4]); });
+  const ov = (p, q) => Math.max(0, Math.min(p[2], q[2]) - Math.max(p[0], q[0])) * Math.max(0, Math.min(p[3], q[3]) - Math.max(p[1], q[1]));
+  const by = (f, n) => P.filter(p => !p.hl).slice().sort((a, c) => f(c) - f(a)).slice(0, n);
+  const want = [...new Set([...P.filter(p => p.hl), ...by(p => p.d.total, nar ? 3 : 5), ...by(p => p.d.net, 1), ...by(p => -p.d.net, 1), ...by(p => p.d.x, 1), ...by(p => -p.d.x, 1)])];
+  want.forEach(p => { const fs = p.hl ? 13.5 : 12, w = tw(p.d.GEO, fs, p.hl), h = fs + 3, g = p.hl ? 4 : 2;
+    const C = [[p.cx - w / 2, p.cy - p.r - g - h], [p.cx - w / 2, p.cy + p.r + g], [p.cx + p.r + g + 2, p.cy - h / 2], [p.cx - p.r - g - 2 - w, p.cy - h / 2]].map(([x, y]) => { const q = [x, y, x + w, y + h]; let s = placed.reduce((a, k) => a + ov(q, k), 0) + P.reduce((a, k) => a + (k === p ? 0 : ov(q, [k.cx - k.r, k.cy - k.r, k.cx + k.r, k.cy + k.r])), 0); if (q[0] < l || q[2] > l + pw || q[1] < t || q[3] > t + ph) s += 1e6; return { q, s }; }).reduce((a, c) => c.s < a.s ? c : a);
+    if (!p.hl && C.s > (nar ? .12 : .25) * w * h) return; placed.push([C.q[0] - 5, C.q[1], C.q[2] + 5, C.q[3]]);
+    txt(svg, C.q[0], C.q[3] - 4, p.d.GEO, { 'font-size': fs, 'font-weight': p.hl ? 700 : 400, fill: p.hl ? 'var(--sel)' : 'var(--text-light)', stroke: 'var(--card)', 'stroke-width': p.hl ? 3 : 2, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }).style.pointerEvents = 'none'; });
+  $('scat-title').innerHTML = 'Fairness of Dublin transfers' + badge();
+  $('scat-info').textContent = S.mode === 'avg' ? 'Bubble size shows total transfers per year. Hover over a bubble for its values.' : 'Bubble size shows total transfers in the selected year. Hover over a bubble for its values.';
+}
+
+// ---------- comparison ----------
+function drawCompare() {
+  const F = S.focus, C = S.compare; $('cmp-card').hidden = !F && !C; if (!F && !C) return;
+  const get = n => ({ m: mapRows().find(r => r.GEO === n) || {}, s: scatRows().find(r => r.GEO === n) || {} }), f = get(F), c = get(C), avg = S.mode === 'avg';
+  const p1 = v => (rnd(v * 100, 1)).toFixed(1), pct = v => v == null ? '—' : p1(v) + '%', net = v => v == null ? '—' : sign(v) + p1(Math.abs(v)) + '%', num = v => v == null ? '—' : comma(rnd(v)), pp = v => p1(v) + ' pp';
+  const row = (l, sub, a, b, fmt, hi, fd) => { let d = '', k = ''; if (F && C && a != null && b != null) { const q = a - b; if (q && hi) k = (q > 0) === (hi === 'good') ? 'good' : 'bad'; d = `${q > 0 ? '▲' : q < 0 ? '▼' : ''} ${(fd || fmt)(Math.abs(q))}`; }
+    return `<tr><th scope="row"><b>${l}</b><small>${sub}</small></th><td class="v">${F ? fmt(a) : '—'}</td><td class="d ${k}">${d}</td><td class="v">${C ? fmt(b) : ''}</td></tr>`; };
+  $('cmp').innerHTML = `<table class="cmp"><caption class="visually-hidden">Comparison of ${esc(F || '—')} and ${esc(C || '—')}, ${period()}</caption><colgroup><col class="m"><col class="w"><col><col class="w"></colgroup><thead><tr><td></td><th scope="col"><span class="role">Focus</span><span class="who">${esc(F || '—')}</span></th><th scope="col"><span class="role">${C ? 'Difference' : ''}</span></th><th scope="col">${C ? `<span class="role">Compare</span><span class="who c">${esc(C)}</span>` : '<span class="role">Pick a ‘Compare with’ country to see differences</span>'}</th></tr></thead><tbody>` +
+    row('System-level fairness', 'fairer minus less fair transfers, whole Dublin system', f.m.fair_contribute_ratio, c.m.fair_contribute_ratio, net, 'good', pp) + row('Dyadic fairness', 'fairer minus less fair transfers, between the two states', f.m.fair_contributeB_ratio, c.m.fair_contributeB_ratio, net, 'good', pp) +
+    row('Zero-sum share', '% of transfers that mutually cancel out', f.m.zerosum_ratio, c.m.zerosum_ratio, pct, 'bad', pp) + row('Total transfers', avg ? 'incoming + outgoing, 2008–2024' : 'incoming + outgoing', f.m.Transfers, c.m.Transfers, num) + row('Net transfers', avg ? 'outgoing minus incoming, per year' : 'outgoing minus incoming', f.s.net, c.s.net, num) +
+    `<tr><th scope="row"><b>Quadrant</b><small>position in the scatter plot</small></th><td class="q">${f.s.quadrant || '—'}</td><td></td><td class="q">${C ? c.s.quadrant || '—' : ''}</td></tr></tbody></table>` +
+    (F && C ? `<p class="cmp-note">The difference is <strong>focus minus comparison country</strong>. All values describe each country's transfers with all other states; the direct flow between ${esc(F)} and ${esc(C)} is not shown.</p>` : '');
+}
+
+// ---------- CSV, written as R's write.csv does ----------
+function csv(name, cols, rows) {
+  const q = v => v == null ? 'NA' : typeof v === 'number' ? String(v) : '"' + String(v).replace(/"/g, '""') + '"', s = [cols.map(q).join(',')].concat(rows.map(r => r.map(q).join(','))).join('\n') + '\n';
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([s], { type: 'text/csv;charset=utf-8' })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+const sfx = () => S.mode === 'avg' ? 'avg' : S.year, yc = S => S.mode === 'avg' ? [] : ['YEAR'];
+$('dl-map').addEventListener('click', () => { const c = [...yc(S), 'GEO', ...D.mapv]; csv(`dublin_map_${sfx()}_${S.v.replace(/[^A-Za-z0-9]/g, '_')}.csv`, c, mapRows().slice().sort((a, b) => (b[S.v] == null ? -1e99 : b[S.v]) - (a[S.v] == null ? -1e99 : a[S.v])).map(r => c.map(k => r[k]))); });
+$('dl-scat').addEventListener('click', () => { const K = { net_transfers: 'net', mean_fair_share_fulfilment_abs: 'x' }, c = [...yc(S), 'GEO', 'iso2', 'net_transfers', 'mean_fair_share_fulfilment_abs', 'status', 'quadrant', 'total_sent', 'total_received', 'total'];
+  csv(`dublin_scatter_${sfx()}.csv`, c, scatRows().slice().sort((a, b) => Math.abs(b.net) - Math.abs(a.net)).map(r => c.map(k => k === 'iso2' ? D.iso[r.g] : r[K[k] || k]))); });
+
+// ---------- state, address, controls ----------
+// the address keeps the selection, with the same names as in the Shiny app (?mode=year&year=2016&var=…&country=…&compare=…), so old links work
+function readUrl() { const q = new URLSearchParams(location.search), y = parseInt(q.get('year'), 10); if (q.get('mode') === 'year') S.mode = 'year'; if (YEARS.includes(y)) S.year = y; if (INFO[q.get('var')]) S.v = q.get('var'); if (D.geo.includes(q.get('country'))) S.focus = q.get('country'); if (D.geo.includes(q.get('compare'))) S.compare = q.get('compare'); }
+function writeUrl() { const q = new URLSearchParams(); if (S.mode === 'year') { q.set('mode', 'year'); q.set('year', S.year); } if (S.v !== 'fair_contribute_ratio') q.set('var', S.v); if (S.focus) q.set('country', S.focus); if (S.compare) q.set('compare', S.compare); const s = q.toString(); try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {} }
+$('var').innerHTML = Object.entries(INFO).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join('');
+['focus', 'compare'].forEach(k => { $(k).innerHTML = '<option value="">(none)</option>' + D.geo.map(g => `<option>${g}</option>`).join(''); $(k).addEventListener('change', e => { S[k] = e.target.value; const o = k === 'focus' ? 'compare' : 'focus'; if (S[k] && S[o] === S[k]) S[o] = ''; update('sel'); }); });
+function sync() { document.querySelectorAll('[name=mode]').forEach(r => { r.checked = r.value === S.mode; }); $('yr').hidden = S.mode !== 'year'; $('year').value = S.year; $('year-out').textContent = S.year; $('var').value = S.v; $('focus').value = S.focus; $('compare').value = S.compare; }
+function drawKpis() { $('kpis').innerHTML = kpiVals().map(k => `<div class="kpi${k[3] ? ' warm' : ''}"><div class="l">${k[0]}</div><div class="n">${k[1]}</div><div class="s">${k[2]}</div></div>`).join(''); }
+function update(what) {
+  if (what !== 'sel' && S.mode === 'year') ['focus', 'compare'].forEach(k => { if (S[k] && !scatRows().some(r => r.GEO === S[k])) S[k] = ''; });   // e.g. the United Kingdom after 2020
+  sync(); if (what !== 'sel' && what !== 'var') drawKpis(); drawMap(); if (what !== 'var') { drawScatter(); drawCompare(); } writeUrl();
+}
+$('var').addEventListener('change', e => { S.v = e.target.value; update('var'); });
+let timer = null; const stop = () => { clearInterval(timer); timer = null; $('play').textContent = '▶ Play'; $('play').setAttribute('aria-pressed', 'false'); $('kpis').setAttribute('aria-live', 'polite'); };
+$('play').addEventListener('click', () => { if (timer) { stop(); return; } $('play').textContent = '❚❚ Pause'; $('play').setAttribute('aria-pressed', 'true'); $('kpis').setAttribute('aria-live', 'off'); const step = () => { S.year = S.year >= Y1 ? Y0 : S.year + 1; hideTip(); update(); }; step(); timer = setInterval(step, 2000); });
+document.querySelectorAll('[name=mode]').forEach(r => r.addEventListener('change', () => { stop(); S.mode = r.value; update(); }));
+$('year').addEventListener('input', e => { stop(); S.year = +e.target.value; update(); });
+
+let current = null;
+function drawAll() { drawFive(); drawYears(); update(); }
+function route() {
+  const h = location.hash.slice(1), tab = h === 'about' || h === 'cite' ? 'about' : 'explore'; if (tab !== 'explore') stop();
+  document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.dataset.panel !== tab; }); document.querySelectorAll('.app-nav a').forEach(a => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const ch = current !== tab; current = tab; hideTip(); if (tab === 'explore') drawAll(); if (h === 'cite') $('cite').scrollIntoView(); else if (ch) scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+let rt = null, lastW = innerWidth; addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rt); rt = setTimeout(() => { if (current === 'explore') { drawFive(); drawYears(); drawScatter(); } }, 120); });
+// "Report an error": an e-mail with the address of the current view, so the reported number can be found
+$('report').addEventListener('click', e => { e.currentTarget.href = 'mailto:p.lutz@vu.nl?subject=' + encodeURIComponent('Dublin Explorer: error report') + '&body=' + encodeURIComponent('View: ' + location.href + '\n\nWhat seems wrong:\n'); });
+const themeBtn = $('themeBtn');
+function setTheme(m, save) { document.documentElement.setAttribute('data-theme', m); themeBtn.setAttribute('aria-pressed', String(m === 'dark')); if (save) { try { localStorage.setItem('pl-theme', m); } catch (e) {} } }
+themeBtn.addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true));
+setTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+readUrl(); buildMap(); route();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (current === 'explore') { drawFive(); drawYears(); drawScatter(); } });
+})();
+
+</script>
+</body>
+</html>

@@ -110,7 +110,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - **Lutz, P.**, Trauner, F., & Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. *European Union Politics*, 27(3): 533–556.
 <span class="pub-takeaway">Überstellungen von Asylsuchenden im Dublin-System verändern die Verteilung zwischen den Mitgliedstaaten nur geringfügig, machen sie aber entgegen verbreiteter Wahrnehmung etwas gerechter.</span>
-[PDF](../publications/lutz_et_al2026_EUP.pdf){.pub-btn} · [Artikel](https://doi.org/10.1177/14651165261446534){.pub-btn} · [Dublin Explorer](https://philipplutz.shinyapps.io/dublin_app/){.pub-btn}
+[PDF](../publications/lutz_et_al2026_EUP.pdf){.pub-btn} · [Artikel](https://doi.org/10.1177/14651165261446534){.pub-btn} · [Dublin Explorer](https://philipplutz.org/dublin/){.pub-btn}
 
 - **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, online first.
 <span class="pub-takeaway">Die Präferenzen für Beiträge zur europäischen Migrationspolitik folgen in allen Mitgliedstaaten demselben Muster, wobei die Umsiedlung von Asylsuchenden am wenigsten beliebt ist; für eine nationale Spezialisierung bleibt damit wenig Raum.</span>
