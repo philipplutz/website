@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- MITA Explorer, web version: a static page (index.html and mita_data.js), no server needed -->
+<meta name="description" content="Explore migration provisions in 838 preferential trade agreements signed 1960-2024: labour mobility, migrant rights and migration control, by signing partner, region and provision (MITA dataset).">
+<meta name="author" content="Philipp Lutz">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://philipplutz.org/mita/">
+<link rel="icon" href="https://philipplutz.org/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MITA Explorer: Migration provisions in trade agreements">
+<meta property="og:description" content="Labour mobility, migrant rights and migration control in 838 preferential trade agreements, 1960-2024.">
+<meta property="og:url" content="https://philipplutz.org/mita/">
+<meta property="og:image" content="https://philipplutz.org/mita/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Visitor statistics: GoatCounter, without cookies (same dashboard as philipplutz.org) -->
+<script data-goatcounter="https://philipplutz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<title>MITA Explorer: Migration Provisions in Trade Agreements</title>
+<script>
+  // Colour mode before the first paint: the choice made here, then the one made on philipplutz.org, then the system setting
+  (function () { var m = null, q = null; try { m = localStorage.getItem('pl-theme'); q = localStorage.getItem('quarto-color-scheme'); } catch (e) {}
+    if (m !== 'light' && m !== 'dark') m = q === 'alternate' ? 'dark' : q === 'default' ? 'light' : null;
+    if (!m) m = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', m); })();
+</script>
+<style>
+  @font-face { font-family: 'Source Serif 4'; src: url('fonts/SourceSerif4.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+  @font-face { font-family: 'Source Sans 3'; src: url('fonts/SourceSans3.woff2') format('woff2'); font-weight: 300 700; font-style: normal; font-display: swap; }
+
+  /* Site palette; Okabe-Ito colours for the three provision families */
+  :root {
+    --bg: #f4f6f9; --card: #ffffff; --text: #212529; --muted: #5f6670; --line: #dde2ea; --soft: #eef2f7;
+    --card-bg: #ffffff; --border: #dde2ea; --text-light: #4a5058;
+    --accent: #22508f; --accent-hover: #163a6b; --on-accent: #ffffff; --accent-bg: rgba(34,80,143,0.08);
+    --gold-bg: rgba(212,149,31,0.10); --gold-line: #d4951f; --gold-label: #8a5a10;
+    --grid: #e6e9ee; --bar: #22508f; --absent: #e3e7ee; --tablebar: #d3e0f2; --stripe: rgba(0,0,0,0.025);
+    --f-mobility: #E69F00; --f-rights: #009E73; --f-control: #D55E00; --f-low: #f2cf80;
+    --t-mobility: #8a5c00; --t-rights: #007353; --t-control: #b04e00;
+    --serif: 'Source Serif 4', Georgia, serif;
+    --sans: 'Source Sans 3', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+  [data-theme="dark"] {
+    --bg: #111a28; --card: #19253a; --text: #dce3ec; --muted: #a3afc0; --line: #2b3a52; --soft: #22314a;
+    --card-bg: #19253a; --border: #2b3a52; --text-light: #c3ccd8;
+    --accent: #8fb6ec; --accent-hover: #b5cff3; --on-accent: #0f1b2d; --accent-bg: rgba(143,182,236,0.12);
+    --gold-bg: #46381a; --gold-line: #e3aa45; --gold-label: #e3aa45;
+    --grid: #26344a; --bar: #8fb6ec; --absent: #2b3a52; --tablebar: #2a4469; --stripe: rgba(255,255,255,0.03);
+    --f-low: #80622a; --t-mobility: #E69F00; --t-rights: #2fbf95; --t-control: #f08a3c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.25; letter-spacing: -0.01em; }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-hover); }
+  .visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+  /* ---- Shared app frame (MITA, Dublin, Bias and URAF Explorer): top bar and footer as on philipplutz.org ---- */
+  :root { --nav-bg: #f8f9fa; --nav-fg: #545555; --nav-active: #22508f; --nav-line: #dde2e8; }
+  [data-theme="dark"] { --nav-bg: #0c1320; --nav-fg: #c3ccd8; --nav-active: #e3aa45; --nav-line: #26344a; }
+  .app-bar { background: var(--nav-bg); border-bottom: 1px solid var(--nav-line); display: flex; align-items: center;
+    flex-wrap: wrap; gap: 4px 18px; padding: 8px 22px; min-height: 56px; }
+  .app-brand { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+  .app-brand:hover { color: var(--text); }
+  .app-nav { display: flex; gap: 2px 18px; flex-wrap: wrap; }
+  .app-nav a { color: var(--nav-fg); text-decoration: none; font-size: 0.98rem; padding: 8px 0 6px; border-bottom: 2px solid transparent; }
+  .app-nav a:hover, .app-nav a:focus-visible { color: var(--nav-active); }
+  .app-nav a[aria-current="page"] { color: var(--nav-active); border-bottom-color: var(--nav-active); }
+  .app-bar-right { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+  .home-link { color: var(--nav-fg); font-size: 0.92rem; text-decoration: none; }
+  .home-link:hover, .home-link:focus-visible { color: var(--nav-active); text-decoration: underline; }
+  .app-footer { margin-top: 12px; padding: 22px 16px 26px; border-top: 1px solid var(--nav-line); background: var(--nav-bg);
+    text-align: center; font-size: 0.9rem; color: var(--nav-fg); }
+  .app-footer .footer-logos img { height: 40px; width: auto; margin: 6px 16px; opacity: 0.65; filter: grayscale(100%);
+    vertical-align: middle; transition: opacity 0.2s, filter 0.2s; mix-blend-mode: multiply; }
+  .app-footer .footer-logos img:hover { opacity: 1; filter: none; }
+  [data-theme="dark"] .app-footer .footer-logos img { background: #ffffff; padding: 4px 6px; border-radius: 4px; opacity: 0.85; mix-blend-mode: normal; }
+  .app-footer .footer-links { margin-top: 12px; }
+  .app-footer a { color: var(--nav-fg); text-underline-offset: 2px; }
+  .app-footer a:hover, .app-footer a:focus-visible { color: var(--nav-active); }
+  @media (max-width: 760px) { .app-bar { padding: 8px 14px; } .app-nav { order: 3; width: 100%; gap: 2px 14px; } .app-nav a { font-size: 0.93rem; } }
+  @media (max-width: 420px) { .home-link { display: none; } }
+  @media (max-width: 600px) { .app-footer .footer-logos img { height: 28px; margin: 5px 9px; } }
+  /* ---- end of shared app frame ---- */
+
+  .theme-toggle { background: var(--card-bg); border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
+    cursor: pointer; color: var(--text-light); display: inline-flex; align-items: center; line-height: 1.4; }
+  .theme-toggle svg { width: 16px; height: 16px; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="dark"] .theme-toggle .sun { display: none; }
+  [data-theme="dark"] .theme-toggle .moon { display: inline; }
+  .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  main { max-width: 1320px; margin: 0 auto; padding: 22px 20px 36px; }
+  section[hidden], [hidden] { display: none !important; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 18px 20px; min-width: 0; }
+  .card h2 { font-size: 1.15rem; margin-bottom: 4px; }
+  .note { color: var(--muted); font-size: 0.95rem; }
+  small.note, .small { font-size: 0.86rem; }
+  .chart-note { font-size: 0.85rem; color: var(--muted); margin-top: 8px; line-height: 1.45; }
+  .btn { display: inline-block; font: inherit; font-size: 0.93rem; padding: 6px 14px; border-radius: 4px; cursor: pointer; text-decoration: none; border: 1px solid var(--accent); }
+  .btn-primary { background: var(--accent); color: var(--on-accent); }
+  .btn-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--on-accent); }
+  .btn-outline { background: transparent; color: var(--accent); }
+  .btn-outline:hover { background: var(--accent); color: var(--on-accent); }
+
+  /* Overview */
+  .ov-title { font-size: 1.6rem; margin: 0 0 10px; }
+  .ov-lead { font-size: 1.02rem; line-height: 1.55; max-width: 980px; margin: 0 0 16px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; }
+  .kpi { background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 12px 16px; }
+  .kpi .n { font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.2; margin-bottom: 4px; }
+  .kpi .l { font-size: 0.88rem; line-height: 1.35; }
+  .actions { margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .explore { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 0.95rem; }
+  .explore b { font-weight: 600; margin-right: 4px; }
+  .chip { background: var(--card); color: var(--accent); border: 1px solid var(--line); border-radius: 14px; padding: 3px 14px; font-size: 0.93rem; text-decoration: none; }
+  .chip:hover { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .grid-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; margin-top: 24px; }
+  .research { margin-top: 24px; }
+  .finding { background: var(--gold-bg); border-left: 4px solid var(--gold-line); border-radius: 4px; padding: 10px 16px; margin: 6px 0 12px; font-size: 0.96rem; }
+  .finding-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; color: var(--gold-label); margin-right: 0.55rem; }
+
+  /* Views with a side panel */
+  .view { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 24px; align-items: start; }
+  .side { background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 16px; font-size: 0.95rem; }
+  .side hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
+  .side label.f, .side legend { display: block; font-weight: 600; margin-bottom: 4px; }
+  .side fieldset { border: 0; margin-bottom: 12px; }
+  .side .r { display: inline-flex; align-items: center; gap: 6px; margin: 0 14px 4px 0; cursor: pointer; }
+  .side .r input { accent-color: var(--accent); width: 16px; height: 16px; }
+  .field { margin-bottom: 12px; }
+  select { font: inherit; width: 100%; padding: 7px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+  .side .btn { width: 100%; text-align: center; }
+  .cols { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px; align-items: start; }
+  .cols h2, .main h2 { font-size: 1.2rem; margin: 0 0 2px; }
+  .cols h2:not(:first-child), .main .chart + h2 { margin-top: 20px; }
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 3px; font-weight: 700; letter-spacing: 0.05em; font-size: 0.8rem; }
+  .badge.mobility { background: #E69F00; color: #1f1400; } .badge.rights { background: #009E73; color: #001a12; } .badge.control { background: #D55E00; color: #1a0b00; }
+  .strip { background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: 14px 18px; margin-bottom: 20px; }
+  .strip-top { display: flex; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap; }
+  .strip .share { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; color: var(--muted); }
+  .strip .def { color: var(--muted); font-size: 0.95rem; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .picked { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .picked button { font: inherit; font-size: 0.9rem; background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 14px; padding: 2px 10px; cursor: pointer; }
+  .picked button:hover { border-color: var(--accent); color: var(--accent); }
+  .picked button span { color: var(--muted); margin-left: 4px; }
+
+  /* Tables */
+  table.t { border-collapse: collapse; width: 100%; font-size: 0.93rem; margin-top: 6px; }
+  table.t th { text-align: left; border-bottom: 1px solid var(--line); padding: 0; vertical-align: bottom; }
+  table.t th button { font: inherit; font-weight: 600; background: none; border: 0; color: var(--text); padding: 7px 8px; cursor: pointer; width: 100%; text-align: inherit; white-space: nowrap; }
+  table.t th button::after { content: '↕'; color: var(--muted); opacity: 0.55; margin-left: 5px; font-size: 0.8em; }
+  table.t th[aria-sort="ascending"] button::after { content: '↑'; opacity: 1; } table.t th[aria-sort="descending"] button::after { content: '↓'; opacity: 1; }
+  table.t td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: break-word; }
+  table.t .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; overflow-wrap: normal; }
+  table.t .bar { text-align: left; background-image: linear-gradient(var(--tablebar), var(--tablebar)); background-repeat: no-repeat; background-position: left center; width: 30%; font-variant-numeric: tabular-nums; }
+  table.t tbody tr:nth-child(odd) { background-color: var(--stripe); }
+  table.t.pick tbody tr { cursor: pointer; }
+  table.t.pick tbody tr:hover { background-color: var(--accent-bg); }
+  table.t.pick td button { font: inherit; background: none; border: 0; color: inherit; text-align: left; cursor: pointer; overflow-wrap: break-word; }
+  table.t tbody tr.on, table.t tbody tr.on:hover { background-color: var(--accent); color: var(--on-accent); }
+  .pager { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 4px; margin-top: 10px; font-size: 0.9rem; }
+  .pager button { font: inherit; min-width: 32px; padding: 4px 9px; border: 1px solid var(--line); background: var(--card); color: var(--accent); border-radius: 4px; cursor: pointer; }
+  .pager button[aria-current] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .pager button:disabled { color: var(--muted); cursor: default; opacity: 0.6; }
+  .pager span { padding: 0 3px; color: var(--muted); }
+
+  /* Agreement detail */
+  .detail { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 18px; scroll-margin-top: 12px; }
+  .detail h2 { overflow-wrap: anywhere; font-size: 1.25rem; margin-bottom: 8px; }
+  .detail p { margin-bottom: 4px; }
+  .fams { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 16px; align-items: start; }
+  .fams ul { list-style: none; margin-top: 8px; }
+  .fams li { display: grid; grid-template-columns: 14px 1fr; gap: 8px; align-items: center; font-size: 0.89rem; line-height: 1.3; padding: 3px 0; color: var(--muted); }
+  .fams li i { width: 14px; height: 14px; border-radius: 3px; background: var(--absent); }
+  .fams li.y { color: var(--text); font-weight: 600; }
+  .fams .mobility .y i { background: var(--f-mobility); } .fams .rights .y i { background: var(--f-rights); } .fams .control .y i { background: var(--f-control); }
+
+  /* Charts */
+  .chart { position: relative; width: 100%; margin-top: 6px; }
+  .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .chart text { font-family: var(--sans); }
+  .tip { position: fixed; z-index: 50; pointer-events: none; background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 6px; box-shadow: 0 4px 16px rgba(0,0,0,0.15); padding: 7px 10px; font-size: 0.86rem; line-height: 1.4; max-width: 280px; opacity: 0; transition: opacity 0.1s; }
+  .tip.show { opacity: 1; }
+  .tip .sw { display: inline-block; width: 10px; height: 3px; vertical-align: middle; margin-right: 6px; border-radius: 1px; }
+  .empty { padding: 26px 10px; text-align: center; color: var(--muted); }
+
+  /* Codebook, About */
+  .codebook-frame { width: 100%; height: 80vh; border: 1px solid var(--line); background: var(--card); margin-top: 10px; }
+  .about { max-width: 820px; margin: 8px auto; }
+  .about h2 { font-size: 1.35rem; margin: 24px 0 8px; }
+  .about h2:first-child { margin-top: 0; }
+  .about p, .about li { line-height: 1.55; margin-bottom: 8px; }
+  .about ul { padding-left: 22px; }
+  .cite-box { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 6px; padding: 16px 20px; overflow-wrap: anywhere; }
+  .cite-box p:last-child { margin-bottom: 0; }
+
+  @media (max-width: 900px) {
+    .grid-2, .view, .cols { grid-template-columns: minmax(0, 1fr); }
+    .fams { grid-template-columns: minmax(0, 1fr); }
+    .hide-phone { display: none; }
+  }
+  @media (max-width: 600px) {
+    main { padding: 14px 10px 28px; }
+    .ov-title { font-size: 1.3rem; }
+    .card { padding: 14px; }
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .kpi { padding: 10px 12px; }
+    table.t td, table.t th button { padding-left: 5px; padding-right: 5px; }
+    table.t { font-size: 0.9rem; } table.t .bar { width: 24%; }
+    table.t th:not([aria-sort]) button::after { content: none; } table.t th button::after { margin-left: 2px; }
+    .pager button { min-width: 28px; padding: 4px 7px; } .pager { gap: 3px; }
+    .strip-top > div { text-align: left !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="app-bar">
+  <a class="app-brand" href="#overview">MITA Explorer</a>
+  <nav class="app-nav" aria-label="Sections">
+    <a href="#overview" data-tab="overview">Overview</a>
+    <a href="#partner" data-tab="partner">Signing partner</a>
+    <a href="#provision" data-tab="provision">Provision</a>
+    <a href="#compare" data-tab="compare">Compare</a>
+    <a href="#codebook" data-tab="codebook">Codebook</a>
+    <a href="#about" data-tab="about">About &amp; cite</a>
+  </nav>
+  <div class="app-bar-right">
+    <a class="home-link" href="https://philipplutz.org/">philipplutz.org</a>
+    <button class="theme-toggle" id="themeBtn" type="button" aria-label="Dark mode" aria-pressed="false"><svg class="sun" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.66-5.66a.5.5 0 0 1 0 .71l-1.41 1.41a.5.5 0 1 1-.71-.7l1.41-1.42a.5.5 0 0 1 .71 0zM4.46 11.54a.5.5 0 0 1 0 .7l-1.41 1.42a.5.5 0 0 1-.71-.71l1.41-1.41a.5.5 0 0 1 .71 0zm9.2 2.12a.5.5 0 0 1-.71 0l-1.41-1.41a.5.5 0 0 1 .7-.71l1.42 1.41a.5.5 0 0 1 0 .71zM4.46 4.46a.5.5 0 0 1-.71 0L2.34 3.05a.5.5 0 1 1 .71-.71l1.41 1.41a.5.5 0 0 1 0 .71z"/></svg><svg class="moon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278z"/></svg></button>
+  </div>
+</header>
+
+<main>
+<noscript><p class="card">This page needs JavaScript. The dataset is available on <a href="https://doi.org/10.5281/zenodo.20692494">Zenodo</a>.</p></noscript>
+
+<!-- ===================== OVERVIEW ===================== -->
+<section data-panel="overview" aria-labelledby="h-ov">
+  <h1 class="ov-title" id="h-ov">The MITA dataset: migration provisions in preferential trade agreements</h1>
+  <p class="ov-lead">MITA codes 220 dichotomous variables on the migration provisions of 838 preferential trade agreements (PTAs) signed between 1960 and 2024: provisions that facilitate the cross-border <b>mobility</b> of workers and professionals, protect the <b>rights</b> of migrants, and organise cooperation on migration <b>control</b>. Developed at the University of Geneva and the NCCR on the move.</p>
+  <div class="kpi-grid" id="ov-kpis"></div>
+  <div class="actions">
+    <a class="btn btn-primary" href="https://doi.org/10.5281/zenodo.20692494" target="_blank" rel="noopener">Download the dataset (Zenodo)</a>
+    <a class="btn btn-outline" href="#codebook">Codebook</a>
+    <a class="btn btn-outline" href="#about-cite">How to cite</a>
+  </div>
+  <div class="explore"><b>Start exploring:</b>
+    <a class="chip" href="#partner:EU">European Union as signing partner</a>
+    <a class="chip" href="#provision:conrea">Readmission over time</a>
+    <a class="chip" href="#compare-regions:ASEAN;Mercosur">Compare ASEAN vs Mercosur</a>
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <h2>How many agreements include migration provisions</h2>
+      <p class="note">Agreements signed since 1960, counted cumulatively: all agreements, and those with at least one provision of each kind</p>
+      <div class="chart" id="c-time"></div>
+      <p class="chart-note">All 838 agreements in MITA, 1960–2024.</p>
+    </div>
+    <div class="card">
+      <h2>Who gets mobility</h2>
+      <p class="note">Share of agreements that facilitate the mobility of each group of persons</p>
+      <div class="chart" id="c-cat"></div>
+      <p class="chart-note">Categories as in Figure 4 of the dataset article; installers and trainees are its categories of persons who are not highly skilled. All 838 agreements, 1960–2024.</p>
+    </div>
+  </div>
+  <div class="card research">
+    <h2>Research with MITA</h2>
+    <p class="finding"><span class="finding-label">Finding</span>Migration governance through trade agreements perpetuates global divides, with high-skilled mobility between developed economies and migration control in North–South agreements. <a href="https://doi.org/10.1007/s11558-023-09493-5" target="_blank" rel="noopener">Lavenex, Lutz &amp; Hoffmeyer-Zlotnik (2024)</a></p>
+    <p class="note">Share of agreements with at least one provision of each kind, by the signing parties’ OECD membership</p>
+    <div class="chart" id="c-lead"></div>
+    <p class="chart-note">Grouping after the dataset article, with membership in the year of signature; the EU, EEA and EFTA count as members. N = <span id="lead-n"></span>.</p>
+    <p class="note" style="margin-top:10px">More research using MITA: <a href="https://doi.org/10.1007/s11558-026-09654-2" target="_blank" rel="noopener">Trading Migration? Explaining Mobility Provisions in Preferential Trade Agreements</a> (2026, <em>Review of International Organizations</em>); further titles under <a href="#about-publications"><em>About &amp; cite</em></a>.</p>
+  </div>
+</section>
+
+<!-- ===================== SIGNING PARTNER ===================== -->
+<section data-panel="partner" class="card" hidden>
+  <h1 class="visually-hidden">MITA Explorer: signing partner</h1>
+  <div class="view">
+    <div class="side">
+      <fieldset><legend class="visually-hidden">Type of signing partner</legend>
+        <label class="r"><input type="radio" name="pmode" value="individual" checked> Individual partner</label>
+        <label class="r"><input type="radio" name="pmode" value="region"> Region</label></fieldset>
+      <div class="field" id="p-ind"><label class="f" for="p-country">Select signing partner</label><select id="p-country"></select></div>
+      <div class="field" id="p-reg" hidden><label class="f" for="p-region">Select region</label><select id="p-region"></select>
+        <p class="note small" style="margin-top:6px">Shows PTAs where at least one party belongs to the selected region. Includes cross-regional agreements (e.g. EU-Africa) and intra-regional ones.</p></div>
+      <hr><p class="small">Signing partners can be individual countries or blocs (EU, EFTA). EU member states show only their bilateral PTAs, not those signed by the EU on their behalf.</p><hr>
+      <button class="btn btn-primary" type="button" id="p-csv">Download data (CSV)</button>
+    </div>
+    <div class="main">
+      <div class="kpi-grid" id="p-kpis" aria-live="polite"></div>
+      <div class="cols">
+        <div>
+          <h2 id="p-title"></h2><small class="note" id="p-hint"></small>
+          <div id="p-table"></div>
+        </div>
+        <div>
+          <h2>Evolution over time</h2><small class="note">PTAs signed per year with at least one provision</small>
+          <div class="chart" id="c-ptime"></div>
+          <div id="p-cos"><h2 style="margin-top:20px">Recurring co-signers</h2><small class="note">Partners appearing in 2+ shared PTAs.</small>
+          <div class="chart" id="c-cos"></div></div>
+        </div>
+      </div>
+      <div class="detail" id="p-detail" tabindex="-1" hidden></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROVISION ===================== -->
+<section data-panel="provision" class="card" hidden>
+  <h1 class="visually-hidden">MITA Explorer: provision</h1>
+  <div class="view">
+    <div class="side">
+      <div class="field"><label class="f" for="v-fam">Family</label><select id="v-fam"><option value="mobility">Mobility</option><option value="rights">Rights</option><option value="control">Control</option></select></div>
+      <div class="field"><label class="f" for="v-var">Provision</label><select id="v-var"></select></div>
+      <hr><button class="btn btn-primary" type="button" id="v-csv">Download data (CSV)</button>
+    </div>
+    <div class="main">
+      <div class="strip" id="v-strip" aria-live="polite"></div>
+      <div class="cols">
+        <div><h2>Agreements containing this provision</h2><div id="v-table"></div></div>
+        <div>
+          <h2>Frequency over time</h2><small class="note">PTAs signed per year with this provision</small>
+          <div class="chart" id="c-vtime"></div>
+          <h2>Top adopters</h2><div class="chart" id="c-vtop"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPARE ===================== -->
+<section data-panel="compare" class="card" hidden>
+  <h1 class="visually-hidden">MITA Explorer: compare</h1>
+  <div class="view">
+    <div class="side">
+      <fieldset><legend class="visually-hidden">What to compare</legend>
+        <label class="r"><input type="radio" name="cmode" value="individual" checked> Individual partners</label>
+        <label class="r"><input type="radio" name="cmode" value="region"> Regions</label></fieldset>
+      <div class="field"><label class="f" for="k-add" id="k-lab"></label><div class="picked" id="k-picked"></div><select id="k-add"></select></div>
+      <fieldset><legend>Metric</legend>
+        <label class="r"><input type="radio" name="cmetric" value="share" checked> Share with provisions</label>
+        <label class="r"><input type="radio" name="cmetric" value="depth"> Average count (when present)</label></fieldset>
+      <hr><button class="btn btn-primary" type="button" id="k-csv">Download data (CSV)</button>
+    </div>
+    <div class="main">
+      <h2>Agreements with migration provisions</h2><small class="note">N = number of agreements signed by the partner or region</small>
+      <div class="chart" id="c-cmp"></div>
+      <h2>Over time</h2><small class="note">Agreements signed per year with at least one provision of each kind</small>
+      <div class="chart" id="c-cmpt"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CODEBOOK ===================== -->
+<section data-panel="codebook" class="card" hidden>
+  <h1 class="visually-hidden">MITA Explorer: codebook</h1>
+  <p class="note">Full MITA codebook. <span class="hide-phone">Use the controls in the PDF viewer to search, zoom, or jump to a specific provision.</span></p>
+  <p class="actions" style="margin:8px 0 0"><a class="btn btn-outline" href="codebook.pdf" target="_blank">Open in new tab</a> <a class="btn btn-outline" href="codebook.pdf" download="MITA_codebook.pdf">Download PDF</a></p>
+  <div class="hide-phone" id="cb-host"></div>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section data-panel="about" class="card" hidden>
+  <h1 class="visually-hidden">MITA Explorer: about and citation</h1>
+  <div class="about">
+    <h2>The MITA dataset</h2>
+    <p>Migration provisions in trade agreements are a quiet but consequential venue of migration governance, often shaped by trade rather than migration ministries.</p>
+    <p>The Migration Provisions in Trade Agreements (MITA) dataset codes 236 variables, 220 of them on the presence or absence of migration-related clauses, across 838 preferential trade agreements signed between 1960 and 2024. It was developed as part of the project <a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Migration governance through trade mobilities</a> at the <a href="https://nccr-onthemove.ch" target="_blank" rel="noopener">NCCR on the move</a>, funded by the Swiss National Science Foundation. The years 2021-2024 have benefited from additional funding via the project Global Strategy for Skills, Migration and Development (GS4S), funded by the European Commission and the Swiss State Secretariat for Education, Research and Innovation.</p>
+    <h2>Conceptual structure</h2>
+    <p>Provisions are organised into three policy-objective families that the authors identify as analytically distinct:</p>
+    <ul>
+      <li><strong>Mobility</strong>: clauses regulating cross-border movement of natural persons, including the four GATS Mode 4 categories (business visitors, intra-corporate transferees, independent professionals, contractual service suppliers) plus investors, managers, executives, and other defined groups.</li>
+      <li><strong>Rights</strong>: clauses protecting migrants, including non-discrimination, social-security access and portability, and refugee protection.</li>
+      <li><strong>Control</strong>: clauses on enforcement and prevention, including readmission, reintegration, fight against irregular migration, and migration-development linkage.</li>
+    </ul>
+    <h2>How counts work</h2>
+    <p>All variables are dichotomous (presence/absence). The count shown per family is the number of present sub-provisions in that family. There is no weighting and no constructed depth index. Three caveats apply:</p>
+    <ul>
+      <li>All sub-provisions are weighted equally; a marginal clause counts the same as a substantive one.</li>
+      <li>Presence does not equal enforceability or implementation.</li>
+      <li>Families have different numbers of underlying sub-provisions, so cross-family count comparisons need care.</li>
+    </ul>
+    <h2>Headline findings</h2>
+    <ul>
+      <li>Mobility provisions concentrate in PTAs among developed (OECD) economies and have deepened since 2000.</li>
+      <li>Control provisions concentrate in mixed OECD/non-OECD PTAs, consistent with issue-linkage between trade access and migration enforcement.</li>
+      <li>Rights provisions remain rare (~13% of PTAs) and have become shallower since 1990 even as adoption has spread.</li>
+      <li>The European Union accounts for roughly half of all rights-containing PTAs and the bulk of those with control provisions.</li>
+    </ul>
+    <h2>Dataset and project</h2>
+    <ul>
+      <li><a href="https://link.springer.com/article/10.1007/s11558-023-09493-5" target="_blank" rel="noopener">MITA dataset article</a> (Lavenex, Lutz &amp; Hoffmeyer-Zlotnik, <em>Review of International Organizations</em> 2024)</li>
+      <li><a href="https://doi.org/10.5281/zenodo.20692494" target="_blank" rel="noopener">MITA dataset on Zenodo</a> (version 2, the data shown in this app; CC BY 4.0)</li>
+      <li><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project page at NCCR on the move</a></li>
+    </ul>
+    <h2>Related datasets</h2>
+    <ul>
+      <li><a href="https://doi.org/10.5281/zenodo.21263249" target="_blank" rel="noopener">Mobility Provisions in EU and EFTA Trade Agreements and Schedules (EUMOTA)</a> (2026) Zenodo. Lavenex, S. and Nanchen, E.</li>
+      <li><a href="https://doi.org/10.5281/zenodo.20676409" target="_blank" rel="noopener">GS4S Skill Shortage Business Responses Database</a> (2026) Global Strategy for Skills, Migration and Development (GS4S), Zenodo. Speldekamp, D., Saka-Helmhout, A., Lavenex, S., Fornalé, E., Alvarado Chavez, M. T., Vervliet, T., Heyma, A., de Lange, T., and Beckers, P.</li>
+    </ul>
+    <h2>Blog posts</h2>
+    <ul>
+      <li><a href="https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/" target="_blank" rel="noopener">What do trade agreements have to do with migration policy?</a> (Migration Policy Centre)</li>
+    </ul>
+    <h2 id="about-publications">Related publications</h2>
+    <ul>
+      <li><a href="https://doi.org/10.1007/s11558-026-09654-2" target="_blank" rel="noopener">Trading Migration? Explaining Mobility Provisions in Preferential Trade Agreements</a> (2026) <em>Review of International Organizations</em>, online first. With Lavenex and Hoffmeyer-Zlotnik.</li>
+      <li><a href="https://academic.oup.com/migration/article/13/3/mnaf028/8232804" target="_blank" rel="noopener">Attracting Migrants through the Backdoor: Business Migration in Switzerland</a> (2025) <em>Migration Studies</em> 13(3): mnaf028. With Lavenex, Hoffmeyer-Zlotnik, and Alvarado.</li>
+      <li><a href="https://comparativemigrationstudies.springeropen.com/articles/10.1186/s40878-025-00483-7" target="_blank" rel="noopener">Business Migration between Labour and Trade. Evidence from Switzerland</a> (2025) <em>Comparative Migration Studies</em> 13: 60. With Alvarado, Hoffmeyer-Zlotnik, and Lavenex.</li>
+      <li><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/jcms.13563" target="_blank" rel="noopener">The Limits of EU Market Power in Migration Externalization</a> (2024) <em>Journal of Common Market Studies</em> 62(5): 1351-1378. With Hoffmeyer-Zlotnik and Lavenex.</li>
+      <li><a href="https://www.cogitatiopress.com/politicsandgovernance/article/view/6341" target="_blank" rel="noopener">Expanding, Complementing, or Substituting Multilateralism? EU Preferential Trade Agreements in the Migration Regime Complex</a> (2023) <em>Politics and Governance</em> 11(2): 49-61. With Hoffmeyer-Zlotnik and Lavenex.</li>
+      <li><a href="https://www.ilo.org/sites/default/files/2025-02/Temporary%20labour%20migration%20-%20towards%20social%20justice.pdf" target="_blank" rel="noopener">Business mobility as a privileged form of temporary labour migration</a> (2025) In: <em>Temporary labour migration: Towards social justice?</em> ILO, pp. 107-128. With Lavenex, Alvarado, and Hoffmeyer-Zlotnik.</li>
+      <li><a href="https://www.austriaca.at/0xc1aa5572_0x003fc5c0#page=170" target="_blank" rel="noopener">Migration governance through trade agreements: a two-level analysis</a> (2024) In: <em>Drawing Boundaries and Crossing Borders.</em> Jahrbuch Migrationsforschung 7. Verlag der Österreichischen Akademie der Wissenschaften, pp. 169-184.</li>
+    </ul>
+    <h2 id="about-cite">How to cite</h2>
+    <div class="cite-box">
+      <p><strong>Article: </strong>Lavenex, S., Lutz, P., &amp; Hoffmeyer-Zlotnik, P. (2024). Migration governance through trade agreements: Insights from the MITA dataset. <em>The Review of International Organizations</em>, 19(1), 147–173. <a href="https://doi.org/10.1007/s11558-023-09493-5" target="_blank" rel="noopener">https://doi.org/10.1007/s11558-023-09493-5</a></p>
+      <p><strong>Dataset: </strong>Lavenex, S., Lutz, P., &amp; Hoffmeyer-Zlotnik, P. (2026). Migration Provisions in Preferential Trade Agreements (MITA) Dataset (Version 2). Zenodo. <a href="https://doi.org/10.5281/zenodo.20692494" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.20692494</a></p>
+      <p class="note">App updated 22 December 2026. Report an error: <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>. More research: <a href="https://philipplutz.org/">philipplutz.org</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="app-footer">
+  <div class="footer-logos">
+    <img src="unige.png" alt="University of Geneva" title="University of Geneva">
+    <img src="nccr.png" alt="NCCR on the move" title="NCCR on the move">
+    <img src="snf.png" alt="Swiss National Science Foundation" title="Swiss National Science Foundation">
+  </div>
+  <div class="footer-links">
+    <a href="https://doi.org/10.1007/s11558-023-09493-5" target="_blank" rel="noopener">Dataset article</a> ·
+    <a href="https://doi.org/10.5281/zenodo.20692494" target="_blank" rel="noopener">Dataset (Zenodo)</a> ·
+    <a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project page</a> ·
+    <a href="https://philipplutz.org/">philipplutz.org</a>
+  </div>
+</footer>
+<div class="tip" id="tip" role="presentation"></div>
+<script src="mita_data.js"></script>
+<script>
+(function () {
+'use strict';
+const D = window.MITA, NS = 'http://www.w3.org/2000/svg';
+const Y0 = D.meta.y0, Y1 = D.meta.y1, N = D.ag.length;
+const FAMS = ['mobility', 'rights', 'control'], FNAME = { mobility: 'Mobility', rights: 'Rights', control: 'Control' };
+const VARS = FAMS.flatMap(f => D.fam[f]), VIDX = {}; VARS.forEach((v, i) => { VIDX[v] = i; });
+const FAM_OF = {}; FAMS.forEach(f => D.fam[f].forEach(v => { FAM_OF[v] = f; }));
+const PID = {}; D.parties.forEach((p, i) => { PID[p] = i; });
+const REG = {}; D.regions.forEach(r => { REG[r.n] = new Set(r.p); });
+const $ = id => document.getElementById(id);
+const has = (a, v) => a.v.charCodeAt(VIDX[v]) === 49;
+// counts per family: number of present provisions; an agreement has the family when the count is above zero
+D.ag.forEach(a => { a.c = {}; FAMS.forEach(f => { a.c[f] = D.fam[f].reduce((s, v) => s + (has(a, v) ? 1 : 0), 0); }); });
+
+// ---------- selections (same rules as in the Shiny app) ----------
+const ofParty = name => D.ag.filter(a => a.p.includes(PID[name]));
+const ofRegion = name => D.ag.filter(a => a.p.some(p => REG[name].has(p)));
+const withFam = (list, f) => list.filter(a => a.c[f] > 0);
+const mean = x => x.reduce((s, v) => s + v, 0) / x.length;
+function partyCounts(list) { const m = new Map(); list.forEach(a => a.p.forEach(p => m.set(p, (m.get(p) || 0) + 1))); return [...m].map(([p, n]) => ({ p, name: D.parties[p], n })).sort((a, b) => b.n - a.n || a.p - b.p); }
+function perYear(list) { const v = new Array(Y1 - Y0 + 1).fill(0); list.forEach(a => { v[a.y - Y0]++; }); return v; }
+const byYearDesc = list => list.map((a, i) => [a, i]).sort((x, y) => y[0].y - x[0].y || x[1] - y[1]).map(x => x[0]);
+function cosigners(list, excluded) { return partyCounts(list).filter(x => !excluded.has(x.p) && x.n >= 2).slice(0, 10); }
+function summary(label, list) {
+  const o = { label, n: list.length, unit: `${label} (N = ${list.length})` };
+  FAMS.forEach(f => { const w = withFam(list, f); o[f + '_share'] = list.length ? w.length / list.length : 0; o[f + '_depth'] = w.length ? mean(w.map(a => a.c[f])) : 0; });
+  return o;
+}
+function oecdRows() { return D.meta.oecd.map((g, i) => { const l = D.ag.filter(a => a.o === i); return { g, n: l.length, k: Object.fromEntries(FAMS.map(f => [f, withFam(l, f).length])) }; }); }
+function catRows() { return Object.entries(D.cats).map(([v, n]) => ({ n, v, share: 100 * D.ag.filter(a => has(a, v)).length / N })).sort((a, b) => b.share - a.share); }
+window.MITA_CALC = { D, ofParty, ofRegion, withFam, partyCounts, cosigners, summary, oecdRows, catRows, has, perYear, FAMS, REG, PID };   // for the number check
+
+// ---------- drawing helpers ----------
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const pct = v => Math.round(v) + '%';
+function el(tag, at, par) { const e = document.createElementNS(NS, tag); for (const k in at) { if (k === 'fill' || k === 'stroke') e.style[k] = at[k]; else e.setAttribute(k, at[k]); } if (par) par.appendChild(e); return e; }
+function txt(par, x, y, s, at) { const t = el('text', Object.assign({ x, y, 'font-size': 12.5, fill: 'var(--text)' }, at || {}), par); t.textContent = s; return t; }
+function svgIn(host, h, label) { const w = Math.max(240, Math.round(host.getBoundingClientRect().width)); host.innerHTML = ''; return [el('svg', { viewBox: `0 0 ${w} ${h}`, width: w, height: h, role: 'img', 'aria-label': label }, host), w]; }
+const line = (g, x1, y1, x2, y2, c, w) => el('line', { x1, y1, x2, y2, stroke: c || 'var(--grid)', 'stroke-width': w || 1 }, g);
+const meas = document.createElement('canvas').getContext('2d');
+function tw(s, size, bold) { meas.font = `${bold ? 700 : 400} ${size}px "Source Sans 3", sans-serif`; return meas.measureText(s).width; }
+function clip(s, max, size) { if (tw(s, size) <= max) return s; while (s.length > 3 && tw(s + '…', size) > max) s = s.slice(0, -1); return s.trimEnd() + '…'; }
+function intBreaks(max) { if (!(max >= 1)) return [0, 1]; const st = Math.max(1, Math.ceil(max / 4)), t = []; for (let v = 0; v <= max; v += st) t.push(v); return t; }
+
+const tip = $('tip');
+function showTip(html, ev) {
+  tip.innerHTML = html; tip.classList.add('show');
+  const r = tip.getBoundingClientRect(), pad = 14; let x = ev.clientX + pad, y = ev.clientY + pad;
+  if (x + r.width > innerWidth - 6) x = ev.clientX - r.width - pad;
+  if (y + r.height > innerHeight - 6) y = ev.clientY - r.height - pad;
+  tip.style.left = Math.max(6, x) + 'px'; tip.style.top = Math.max(6, y) + 'px';
+}
+function hideTip() { tip.classList.remove('show'); }
+function onTip(node, html) { const f = ev => showTip(typeof html === 'function' ? html(ev) : html, ev); node.addEventListener('pointermove', f); node.addEventListener('pointerdown', f); node.addEventListener('pointerleave', hideTip); }
+document.addEventListener('scroll', hideTip, { passive: true });
+
+// horizontal bars with the labels on the left
+function hbars(host, rows, o) {
+  const rh = o.row || 24, top = o.top || 4, bot = o.axis === false ? 4 : 24 + (o.xlab ? 18 : 0), H = top + rows.length * rh + bot;
+  const [svg, W] = svgIn(host, H, o.label), fs = o.fs || 12.5;
+  const lw = Math.min(Math.max(...rows.map(r => tw(r.n, fs))) + 12, W * 0.54), R = o.right || 14;
+  const X = v => lw + v / o.max * (W - lw - R);
+  o.ticks.forEach(t => { line(svg, X(t), top, X(t), H - bot); if (o.axis !== false) txt(svg, X(t), H - bot + 16, o.tf ? o.tf(t) : t, { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12 }); });
+  rows.forEach((r, i) => {
+    const y = top + i * rh;
+    txt(svg, lw - 8, y + rh / 2 + 4.5, clip(r.n, lw - 8, fs), { 'text-anchor': 'end', 'font-size': fs });
+    el('rect', { x: lw, y: y + rh * 0.15, width: Math.max(0, X(r.v) - lw), height: rh * 0.7, fill: r.c || 'var(--bar)' }, svg);
+    if (r.t) txt(svg, X(r.v) + 5, y + rh / 2 + 4.5, r.t);
+    onTip(el('rect', { x: 0, y, width: W, height: rh, fill: 'transparent' }, svg), r.tip);
+  });
+  if (o.xlab) txt(svg, (lw + W - R) / 2, H - 4, o.xlab, { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12 });
+  return { svg, X, top, rh, W };
+}
+
+// yearly bars: one panel; returns nothing, draws at (x, y) with size (w, h)
+function yearPanel(svg, x, y, w, h, vals, max, colour, step, o) {
+  const X = yr => x + (yr - (Y0 - 1)) / (Y1 - Y0 + 2) * w, bw = w / (Y1 - Y0 + 2), V = v => y + h - v / Math.max(1, max) * (h - 2);
+  intBreaks(max).forEach(t => { line(svg, x, V(t), x + w, V(t)); if (o.yl !== false) txt(svg, x - 6, V(t) + 4, t, { 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 11.5 }); });
+  vals.forEach((v, i) => { if (v) el('rect', { x: X(Y0 + i) - bw / 2, y: V(v), width: Math.max(1, bw * 0.96), height: y + h - V(v), fill: colour }, svg); });
+  if (o.xl !== false) for (let yr = 1960; yr <= Y1; yr += step) txt(svg, X(yr), y + h + 16, yr, { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 11.5 });
+  onTip(el('rect', { x, y, width: w, height: h, fill: 'transparent' }, svg), ev => {
+    const r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) * svg.viewBox.baseVal.width / r.width;
+    const yr = Math.min(Y1, Math.max(Y0, Math.round((sx - x) / w * (Y1 - Y0 + 2) + Y0 - 1))), n = vals[yr - Y0];
+    return `<b>${yr}</b><br>${o.name ? esc(o.name) + ': ' : ''}${n} PTA${n === 1 ? '' : 's'}`; });
+}
+function famTimeline(host, list, what) {
+  const H = 420, [svg, W] = svgIn(host, H, `Bar charts of the PTAs signed per year with at least one mobility, rights or control provision, ${what}, ${Y0} to ${Y1}.`);
+  const V = FAMS.map(f => perYear(withFam(list, f))), max = Math.max(0, ...V.flat()), l = 28, ph = (H - 22) / 3;
+  FAMS.forEach((f, i) => { const y = i * ph; txt(svg, l, y + 14, FNAME[f], { 'font-weight': 700, 'font-size': 13.5 });
+    yearPanel(svg, l, y + 20, W - l - 8, ph - 34, V[i], max, `var(--f-${f})`, W < 420 ? 20 : 10, { xl: i === 2, name: FNAME[f] }); });
+}
+
+// ---------- tables: sortable, with pages; optional choice of a row ----------
+function table(host, o) {
+  let page = 0, sort = null, rows = o.rows, picked = null;
+  const max = o.barKey ? Math.max(...o.rows.map(r => r[o.barKey])) : 0;
+  function draw(focus) {
+    const P = o.size, np = Math.max(1, Math.ceil(rows.length / P)); page = Math.min(page, np - 1);
+    const head = o.cols.map((c, i) => `<th scope="col" class="${c.num ? 'num' : ''}"${sort && sort.i === i ? ` aria-sort="${sort.d > 0 ? 'ascending' : 'descending'}"` : ''}${c.w ? ` style="width:${c.w}"` : ''}><button type="button" data-s="${i}">${c.l}</button></th>`).join('');
+    const body = rows.slice(page * P, page * P + P).map((r, i) => `<tr data-r="${page * P + i}"${r === picked ? ' class="on"' : ''}>` + o.cols.map((c, j) => {
+      const v = esc(r[c.k]).replace(/[^\s&;]{24,}/g, w => w.replace(/(.{16})/g, '$1<wbr>')); return c.k === o.barKey ? `<td class="bar" style="background-size:${(96 * r[c.k] / max).toFixed(1)}% 62%">${v}</td>` : `<td class="${c.num ? 'num' : ''}">${o.pick && c.main ? `<button type="button"${o.pressed ? ` aria-pressed="${r === picked}"` : ''}>${v}</button>` : v}</td>`; }).join('') + '</tr>').join('');
+    let pg = '';
+    if (np > 1) {
+      const s = new Set([0, np - 1, page - 1, page, page + 1]); if (page < 4) [1, 2, 3, 4].forEach(x => s.add(x)); if (page > np - 5) [2, 3, 4, 5].forEach(x => s.add(np - x));
+      const nums = [...s].filter(x => x >= 0 && x < np).sort((a, b) => a - b); let prev = -1;
+      pg = `<nav class="pager" aria-label="Pages of the table"><button type="button" data-p="${page - 1}"${page ? '' : ' disabled'}>Previous</button>` + nums.map(x => { const gap = x - prev > 1 ? '<span>…</span>' : ''; prev = x; return `${gap}<button type="button" data-p="${x}"${x === page ? ' aria-current="page"' : ''} aria-label="Page ${x + 1}">${x + 1}</button>`; }).join('') + `<button type="button" data-p="${page + 1}"${page < np - 1 ? '' : ' disabled'}>Next</button></nav>`;
+    }
+    host.innerHTML = `<table class="t${o.pick ? ' pick' : ''}"><caption class="visually-hidden">${esc(o.caption)}</caption><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>${pg}`;
+    if (focus) { const f = host.querySelector(focus); if (f) f.focus({ preventScroll: true }); }
+  }
+  host.onclick = e => {
+    const s = e.target.closest('[data-s]'), p = e.target.closest('[data-p]'), r = e.target.closest('tr[data-r]');
+    if (s) { const i = +s.dataset.s, k = o.cols[i].k; sort = { i, d: sort && sort.i === i ? -sort.d : 1 };
+      rows = o.rows.map((x, j) => [x, j]).sort((a, b) => { const x = a[0][k], y = b[0][k]; return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), 'en')) * sort.d || a[1] - b[1]; }).map(x => x[0]); page = 0; draw(`[data-s="${i}"]`); }
+    else if (p && !p.disabled) { page = +p.dataset.p; draw(`[data-p="${page}"][aria-current]`); }
+    else if (r && o.pick) { const x = rows[+r.dataset.r]; picked = picked === x ? null : x; if (o.pressed) draw(`tr[data-r="${r.dataset.r}"] button`); o.pick(picked); }
+  };
+  draw();
+}
+
+// ---------- CSV, written as R's write.csv does ----------
+function csv(name, cols, rows) {
+  const q = v => typeof v === 'number' ? String(v) : '"' + String(v).replace(/"/g, '""') + '"';
+  const s = [cols.map(q).join(',')].concat(rows.map(r => r.map(q).join(','))).join('\n') + '\n';
+  const d = new Date(), day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([s], { type: 'text/csv;charset=utf-8' })); a.download = `MITA_${name}_${day}.csv`;
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+const kpis = (host, k) => { host.innerHTML = k.map(([n, l]) => `<div class="kpi"><div class="n">${n}</div><div class="l">${l}</div></div>`).join(''); };
+const options = (sel, list, val) => { sel.innerHTML = list.map(([v, l]) => `<option value="${esc(v)}"${v === val ? ' selected' : ''}>${esc(l)}</option>`).join(''); };
+
+// ===================== OVERVIEW =====================
+function drawOverview() {
+  kpis($('ov-kpis'), [[N.toLocaleString('en-US'), 'agreements'], ['220', 'variables on migration provisions'], [`${Y0}–${Y1}`, 'years of signature'], [D.parties.length, 'signing parties (countries and blocs)']]);
+  drawTime(); drawCats(); drawLead(); $('lead-n').textContent = D.ag.filter(a => a.o != null).length;
+}
+function drawTime() {
+  const H = 330, [svg, W] = svgIn($('c-time'), H, 'Line chart of the cumulative number of agreements signed since 1960: all agreements, and those with mobility, rights and control provisions.');
+  const cum = l => { let s = 0; return perYear(l).map(v => (s += v)); };
+  const S = [{ n: 'All agreements', v: cum(D.ag), c: 'var(--muted)', t: 'var(--muted)' }].concat(FAMS.map(f => ({ n: FNAME[f], v: cum(withFam(D.ag, f)), c: `var(--f-${f})`, t: `var(--t-${f})` })));
+  const l = 34, r = 122, t = 12, b = 26, ymax = N * 1.05, X = y => l + (y - 1960) / (Y1 - 1960) * (W - l - r), V = v => H - b - v / ymax * (H - t - b);
+  [0, 200, 400, 600, 800].forEach(v => { line(svg, l, V(v), W - r, V(v)); txt(svg, l - 7, V(v) + 4, v, { 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 12 }); });
+  for (let y = 1960; y <= 2020; y += W < 500 ? 20 : 10) txt(svg, X(y), H - 6, y, { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12 });
+  const cross = line(svg, 0, t, 0, H - b, 'var(--muted)'); cross.setAttribute('visibility', 'hidden');
+  S.forEach((s, i) => {
+    const p = el('path', { d: 'M' + s.v.map((v, k) => X(Y0 + k).toFixed(1) + ',' + V(v).toFixed(1)).join('L'), stroke: s.c, 'stroke-width': i ? 2.6 : 2, 'stroke-linejoin': 'round' }, svg); p.style.fill = 'none';
+    if (!i) p.setAttribute('stroke-dasharray', '2 3.5');
+    const last = s.v[s.v.length - 1]; txt(svg, W - r + 8, V(last) + 4 + (s.n === 'Rights' ? -4 : s.n === 'Control' ? 5 : 0), `${s.n} ${last}`, { 'font-weight': 700, fill: s.t });
+  });
+  const hit = el('rect', { x: l, y: 0, width: W - l - r, height: H - b, fill: 'transparent' }, svg);
+  onTip(hit, ev => { const q = svg.getBoundingClientRect(), y = Math.min(Y1, Math.max(Y0, Math.round(1960 + ((ev.clientX - q.left) * W / q.width - l) / (W - l - r) * (Y1 - 1960))));
+    cross.setAttribute('x1', X(y)); cross.setAttribute('x2', X(y)); cross.setAttribute('visibility', 'visible');
+    return `<b>Signed by ${y}</b>` + S.map(s => `<br><span class="sw" style="background:${s.c}"></span>${s.n}: ${s.v[y - Y0]}`).join(''); });
+  hit.addEventListener('pointerleave', () => cross.setAttribute('visibility', 'hidden'));
+}
+function drawCats() {
+  const R = catRows();
+  const c = hbars($('c-cat'), R.map(x => ({ n: x.n, v: x.share, t: pct(x.share), c: D.meta.low.includes(x.n) ? 'var(--f-low)' : 'var(--f-mobility)', tip: `${x.n}: ${x.share.toFixed(1)}% of agreements` })),
+    { max: 34, ticks: [0, 10, 20, 30], tf: t => t + '%', row: 37, fs: 13, right: 6, label: 'Bar chart of the share of agreements that facilitate the mobility of eight groups of persons.' });
+  const low = R.map((x, i) => D.meta.low.includes(x.n) ? i : -1).filter(i => i >= 0), y1 = c.top + low[0] * c.rh + 6, y2 = c.top + (low[low.length - 1] + 1) * c.rh - 6, x = c.X(R[low[0]].share) + 36;
+  line(c.svg, x, y1, x, y2, 'var(--muted)'); txt(c.svg, x + 6, (y1 + y2) / 2 + 4, 'not highly skilled', { fill: 'var(--muted)' });
+}
+function drawLead() {
+  const host = $('c-lead'), rows = oecdRows(), wide = host.getBoundingClientRect().width >= 760, rh = 42, h = rows.length * rh * (wide ? 1 : 0.72), H = wide ? 24 + h + 26 : 3 * (24 + h + 6) + 22;
+  const [svg, W] = svgIn(host, H, 'Bar charts of the share of agreements with mobility, rights and control provisions between OECD members, in mixed agreements and between non-members.');
+  const lw = 158, R = wide ? 34 : 38, gap = 56, pw = wide ? (W - lw - 2 * gap - R) / 3 : W - lw - R, max = 60, r2 = h / rows.length;
+  FAMS.forEach((f, i) => {
+    const x0 = wide ? lw + i * (pw + gap) : lw, y0 = wide ? 24 : 24 + i * (24 + h + 6), X = v => x0 + v / max * pw, axis = wide || i === 2;
+    txt(svg, wide ? x0 : 0, y0 - 8, FNAME[f], { 'font-weight': 700, 'font-size': 14 });
+    [0, 20, 40, 60].forEach(t => { line(svg, X(t), y0, X(t), y0 + h); if (axis) txt(svg, X(t), y0 + h + 16, t + '%', { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12 }); });
+    rows.forEach((r, j) => { const y = y0 + j * r2, s = 100 * r.k[f] / r.n;
+      if (!wide || i === 0) txt(svg, lw - 8, y + r2 / 2 + 4.5, r.g, { 'text-anchor': 'end', 'font-size': 13 });
+      el('rect', { x: x0, y: y + r2 * 0.15, width: X(s) - x0, height: r2 * 0.7, fill: `var(--f-${f})` }, svg);
+      txt(svg, X(s) + 5, y + r2 / 2 + 4.5, pct(s), { 'font-size': 13 });
+      onTip(el('rect', { x: wide && i ? x0 : 0, y, width: wide && i ? pw + 30 : x0 + pw + 30, height: r2, fill: 'transparent' }, svg), `<b>${FNAME[f]} provisions</b><br>${r.g}: ${r.k[f]} of ${r.n} agreements (${pct(s)})`); });
+  });
+}
+
+// ===================== SIGNING PARTNER =====================
+const ALL = '__ALL__';
+const P = { mode: 'individual', country: ALL, region: D.regions[0].n };
+const pList = () => P.mode === 'region' ? ofRegion(P.region) : P.country === ALL ? D.ag : ofParty(P.country);
+const isAll = () => P.mode === 'individual' && P.country === ALL;
+function syncPartner() {
+  document.querySelectorAll('[name=pmode]').forEach(r => { r.checked = r.value === P.mode; });
+  $('p-ind').hidden = P.mode !== 'individual'; $('p-reg').hidden = P.mode !== 'region'; $('p-country').value = P.country; $('p-region').value = P.region;
+}
+function partnerCharts() {
+  const L = pList(), sel = P.mode === 'region' ? P.region : P.country;
+  famTimeline($('c-ptime'), L, isAll() ? 'all signing parties' : sel);
+  if (isAll()) return;
+  const co = cosigners(L, P.mode === 'region' ? REG[P.region] : new Set([PID[P.country]]));
+  if (!co.length) { $('c-cos').innerHTML = '<p class="empty">No partners with 2+ shared PTAs</p>'; return; }
+  const max = co[0].n;
+  hbars($('c-cos'), co.map(x => ({ n: x.name, v: x.n, tip: `${esc(x.name)}: ${x.n} shared PTAs` })), { max, ticks: intBreaks(max), row: 22, xlab: P.mode === 'region' ? 'Shared PTAs (counterparties outside region)' : 'Shared PTAs', label: `Bar chart of the most frequent co-signers of ${sel}.` });
+}
+function drawPartner() {
+  syncPartner(); const L = pList(); $('p-detail').hidden = true;
+  kpis($('p-kpis'), [[L.length, 'PTAs']].concat(FAMS.map(f => [withFam(L, f).length, `<span class="badge ${f}">${f.toUpperCase()}</span>`])));
+  $('p-cos').hidden = isAll();
+  if (isAll()) {
+    $('p-title').textContent = 'Signing parties, ranked by PTAs'; $('p-hint').textContent = 'Click a row to drill into that partner.';
+    const n = {}; FAMS.forEach(f => { n[f] = new Map(partyCounts(withFam(D.ag, f)).map(x => [x.p, x.n])); });
+    table($('p-table'), { caption: 'Signing parties, ranked by number of PTAs', size: 15, barKey: 'n', pick: r => { if (r) go('partner:' + encodeURIComponent(r.name)); },
+      cols: [{ k: 'name', l: 'Signing party', main: 1 }, { k: 'n', l: 'PTAs', w: '30%' }, { k: 'mobility', l: 'Mobility', num: 1 }, { k: 'rights', l: 'Rights', num: 1 }, { k: 'control', l: 'Control', num: 1 }],
+      rows: partyCounts(D.ag).map(x => ({ name: x.name, n: x.n, mobility: n.mobility.get(x.p) || 0, rights: n.rights.get(x.p) || 0, control: n.control.get(x.p) || 0 })) });
+  } else {
+    $('p-title').textContent = P.mode === 'region' ? `Agreements involving ${P.region}` : `Agreements: ${P.country}`; $('p-hint').textContent = 'Click a row to see the provision detail below.';
+    table($('p-table'), { caption: $('p-title').textContent, size: 10, pick: r => showDetail(r && r.a), pressed: true,
+      cols: [{ k: 'i', l: 'ID', num: 1 }, { k: 'n', l: 'Agreement', main: 1 }, { k: 'y', l: 'Year', num: 1 }, { k: 'm', l: 'Mob', num: 1 }, { k: 'r', l: 'Rgt', num: 1 }, { k: 'c', l: 'Ctrl', num: 1 }],
+      rows: byYearDesc(L).map(a => ({ a, i: a.i, n: a.n, y: a.y, m: a.c.mobility, r: a.c.rights, c: a.c.control })) });
+  }
+  partnerCharts();
+}
+function showDetail(a) {
+  const h = $('p-detail'); if (!a) { h.hidden = true; return; }
+  h.innerHTML = `<h2>${esc(a.n)}</h2><p><strong>Year:</strong> ${a.y}</p><p><strong>Parties:</strong> ${a.p.map(p => esc(D.parties[p])).join(' | ')}</p><p><strong>Counts:</strong> mobility=${a.c.mobility}, rights=${a.c.rights}, control=${a.c.control}</p>` +
+    '<div class="fams">' + FAMS.map(f => { const v = D.fam[f].map(x => [D.lab[x], has(a, x), D.def[x]]).sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0], 'en'));
+      return `<div class="${f}"><span class="badge ${f}">${f.toUpperCase()}</span><ul>${v.map(x => `<li class="${x[1] ? 'y' : ''}" title="${esc(x[2])}"><i aria-hidden="true"></i><span>${esc(x[0])}<span class="visually-hidden">: ${x[1] ? 'present' : 'absent'}</span></span></li>`).join('')}</ul></div>`; }).join('') + '</div>';
+  h.hidden = false; h.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+}
+
+// ===================== PROVISION =====================
+let V = D.fam.mobility[0];
+function provCharts() {
+  const L = D.ag.filter(a => has(a, V)), t = $('c-vtime'), v = perYear(L), [svg, W] = svgIn(t, 220, `Bar chart of the PTAs signed per year with the provision ${D.lab[V]}.`);
+  yearPanel(svg, 28, 8, W - 36, 184, v, Math.max(...v), 'var(--bar)', W < 420 ? 20 : 10, {});
+  const top = partyCounts(L).slice(0, 10);
+  if (top.length) hbars($('c-vtop'), top.map(x => ({ n: x.name, v: x.n, tip: `${esc(x.name)}: ${x.n} PTAs` })), { max: top[0].n, ticks: intBreaks(top[0].n), row: 22, xlab: 'PTAs', label: `Bar chart of the ten parties with most PTAs that contain the provision ${D.lab[V]}.` });
+  else $('c-vtop').innerHTML = '<p class="empty">No agreements</p>';
+}
+function drawProvision() {
+  const f = FAM_OF[V], L = D.ag.filter(a => has(a, V)); $('v-fam').value = f; options($('v-var'), D.fam[f].map(v => [v, D.lab[v]]), V);
+  $('v-strip').innerHTML = `<div class="strip-top"><div><h2 style="margin:0">${esc(D.lab[V])}</h2><small class="note">MITA variable: ${V}</small></div><div style="text-align:right"><div class="share">${(100 * L.length / N).toFixed(1)}%</div><small>of all PTAs (${L.length} of ${N})</small></div></div><div class="def">${esc(D.def[V])}</div>`;
+  table($('v-table'), { caption: 'Agreements containing the provision ' + D.lab[V], size: 15, cols: [{ k: 'i', l: 'ID', num: 1 }, { k: 'n', l: 'Agreement' }, { k: 'y', l: 'Year', num: 1 }], rows: byYearDesc(L) });
+  provCharts();
+}
+
+// ===================== COMPARE =====================
+const K = { mode: 'individual', individual: ['EU', 'United States'], region: ['ASEAN', 'Mercosur'], metric: 'share' };
+const kSel = () => K[K.mode].map(n => { const l = K.mode === 'region' ? ofRegion(n) : ofParty(n); return Object.assign(summary(n, l), { list: l }); });
+function cmpCharts() {
+  const S = kSel(), share = K.metric === 'share', host = $('c-cmp'), Wh = host.getBoundingClientRect().width;
+  const nc = Math.min(S.length, Math.max(1, Math.floor((Wh - 44) / (Wh < 600 ? 140 : 150)))), nr = Math.ceil(S.length / nc), ph = nr > 1 ? 250 : 380;
+  const maxv = share ? 1.05 : (Math.max(...S.flatMap(s => FAMS.map(f => s[f + '_depth']))) || 1) * 1.15;
+  const [svg, W] = svgIn(host, nr * ph + 6, `Bar charts comparing ${S.map(s => s.label).join(', ')}: ${share ? 'share of agreements with' : 'average number of'} mobility, rights and control provisions.`);
+  const l = 52, g = 10, pw = (W - l - (nc - 1) * g) / nc;
+  const ticks = share ? [0, .25, .5, .75, 1] : (() => { const st = [0.5, 1, 2, 2.5, 5, 10].find(s => maxv / s <= 5) || 10, t = []; for (let v = 0; v <= maxv; v += st) t.push(v); return t; })();
+  S.forEach((s, i) => {
+    const c = i % nc, r = Math.floor(i / nc), x0 = l + c * (pw + g), y0 = r * ph, y1 = y0 + 34, y2 = y0 + ph - 28, Yv = v => y2 - v / maxv * (y2 - y1), bw = pw / 3;
+    const hd = el('rect', { x: x0, y: y0 + 1, width: pw, height: 27, fill: 'var(--soft)', stroke: 'var(--line)' }, svg); hd.setAttribute('stroke-width', 1);
+    const fs = Math.min(14, 14 * (pw - 10) / tw(s.unit, 14, true)); txt(svg, x0 + pw / 2, y0 + 19, s.unit, { 'text-anchor': 'middle', 'font-weight': 700, 'font-size': Math.max(9.5, fs) });
+    ticks.forEach(t => { line(svg, x0, Yv(t), x0 + pw, Yv(t)); if (c === 0) txt(svg, l - 7, Yv(t) + 4, share ? 100 * t + '%' : t, { 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 12 }); });
+    FAMS.forEach((f, j) => { const v = s[f + (share ? '_share' : '_depth')], x = x0 + j * bw, lab = share ? pct(100 * v) : v.toFixed(1);
+      el('rect', { x: x + bw * 0.15, y: Yv(v), width: bw * 0.7, height: y2 - Yv(v), fill: `var(--f-${f})` }, svg);
+      txt(svg, x + bw / 2, Yv(v) - 6, lab, { 'text-anchor': 'middle', 'font-size': 13 });
+      txt(svg, x + bw / 2, y2 + 17, FNAME[f], { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12 });
+      onTip(el('rect', { x, y: y1, width: bw, height: y2 - y1, fill: 'transparent' }, svg), `<b>${esc(s.label)}</b><br>${FNAME[f]}: ${lab}`); });
+    if (c === 0) txt(svg, 12, (y1 + y2) / 2, share ? 'Share of agreements' : 'Average number of provisions', { 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 12, transform: `rotate(-90 12 ${(y1 + y2) / 2})` });
+  });
+  // over time: the same scale in every panel
+  const T = S.map(s => FAMS.map(f => perYear(withFam(s.list, f)))), mx = Math.max(...T.flat(2)), bh = 340;
+  const [s2, W2] = svgIn($('c-cmpt'), nr * bh, `Bar charts of the agreements signed per year with each kind of provision: ${S.map(s => s.label).join(', ')}.`), fp = (bh - 34 - 26) / 3, step = pw < 170 ? 30 : 20;
+  S.forEach((s, i) => { const c = i % nc, x0 = l + c * (pw + g), y0 = Math.floor(i / nc) * bh;
+    el('rect', { x: x0, y: y0 + 1, width: pw, height: 27, fill: 'var(--soft)', stroke: 'var(--line)' }, s2);
+    const fs = Math.min(14, 14 * (pw - 10) / tw(s.unit, 14, true)); txt(s2, x0 + pw / 2, y0 + 19, s.unit, { 'text-anchor': 'middle', 'font-weight': 700, 'font-size': Math.max(9.5, fs) });
+    FAMS.forEach((f, j) => { const y = y0 + 34 + j * fp; if (c === 0) txt(s2, 12, y + fp / 2, FNAME[f], { 'text-anchor': 'middle', 'font-weight': 700, 'font-size': 12.5, transform: `rotate(-90 12 ${y + fp / 2})` });
+      yearPanel(s2, x0 + 4, y + 6, pw - 8, fp - 12, T[i][j], mx, `var(--f-${f})`, step, { yl: c === 0, xl: j === 2, name: `${s.label}, ${FNAME[f]}` }); }); });
+}
+function drawCompare() {
+  const sel = K[K.mode], reg = K.mode === 'region', list = reg ? D.regions.map(r => r.n) : D.parties;
+  document.querySelectorAll('[name=cmode]').forEach(r => { r.checked = r.value === K.mode; }); document.querySelectorAll('[name=cmetric]').forEach(r => { r.checked = r.value === K.metric; });
+  $('k-lab').textContent = reg ? 'Regions (2-5)' : 'Signing partners (2-5)';
+  $('k-picked').innerHTML = sel.map(n => `<button type="button" data-n="${esc(n)}" aria-label="Remove ${esc(n)}">${esc(n)}<span aria-hidden="true">×</span></button>`).join('');
+  options($('k-add'), [['', sel.length >= 5 ? 'Five selected' : reg ? 'Add a region…' : 'Add a partner…']].concat(list.filter(n => !sel.includes(n)).map(n => [n, n])), ''); $('k-add').disabled = sel.length >= 5;
+  cmpCharts();
+}
+const cmpHash = () => (K.mode === 'region' ? 'compare-regions:' : 'compare:') + K[K.mode].map(encodeURIComponent).join(';');
+
+// ===================== wiring =====================
+const go = h => { if (location.hash.slice(1) === h) route(); else location.hash = h; };
+const keep = h => history.replaceState(null, '', '#' + h);
+options($('p-country'), [[ALL, 'All signing parties']].concat(D.parties.map(p => [p, p])), ALL); options($('p-region'), D.regions.map(r => [r.n, r.n]), P.region);
+const pHash = () => P.mode === 'region' ? 'region:' + encodeURIComponent(P.region) : 'partner' + (P.country === ALL ? '' : ':' + encodeURIComponent(P.country));
+document.querySelectorAll('[name=pmode]').forEach(r => r.addEventListener('change', () => { P.mode = r.value; keep(pHash()); drawPartner(); }));
+$('p-country').addEventListener('change', e => { P.country = e.target.value; keep(pHash()); drawPartner(); });
+$('p-region').addEventListener('change', e => { P.region = e.target.value; keep(pHash()); drawPartner(); });
+$('v-fam').addEventListener('change', e => { V = D.fam[e.target.value][0]; keep('provision:' + V); drawProvision(); });
+$('v-var').addEventListener('change', e => { V = e.target.value; keep('provision:' + V); drawProvision(); });
+document.querySelectorAll('[name=cmode]').forEach(r => r.addEventListener('change', () => { K.mode = r.value; keep(cmpHash()); drawCompare(); }));
+document.querySelectorAll('[name=cmetric]').forEach(r => r.addEventListener('change', () => { K.metric = r.value; cmpCharts(); }));
+$('k-add').addEventListener('change', e => { if (e.target.value && K[K.mode].length < 5) { K[K.mode].push(e.target.value); keep(cmpHash()); drawCompare(); $('k-add').focus(); } });
+$('k-picked').addEventListener('click', e => { const b = e.target.closest('[data-n]'); if (b && K[K.mode].length > 1) { K[K.mode] = K[K.mode].filter(n => n !== b.dataset.n); keep(cmpHash()); drawCompare(); $('k-add').focus(); } });
+
+$('p-csv').addEventListener('click', () => {
+  const lab = P.mode === 'region' ? 'region_' + P.region.replace(/[^A-Za-z0-9]/g, '_') : isAll() ? 'all_partners' : P.country.replace(/[^A-Za-z0-9_]/g, '_');
+  const sel = P.mode === 'region' ? 'Region: ' + P.region : isAll() ? 'All signing parties' : P.country;
+  csv(lab, ['mita_id', 'name', 'year', 'mobility', 'rights', 'control', 'mobility_count', 'rights_count', 'control_count', 'selection'],
+    pList().map(a => [a.i, a.n, a.y, ...FAMS.map(f => a.c[f] > 0 ? 1 : 0), ...FAMS.map(f => a.c[f]), sel]));
+});
+$('v-csv').addEventListener('click', () => csv(V, ['mita_id', 'name', 'year', 'parties', 'mobility_count', 'rights_count', 'control_count', V],
+  D.ag.filter(a => has(a, V)).map(a => [a.i, a.n, a.y, a.p.map(p => D.parties[p]).join(' | '), ...FAMS.map(f => a.c[f]), 1])));
+$('k-csv').addEventListener('click', () => { const c = ['share', 'depth'].flatMap(m => FAMS.map(f => `${f}_${m}`)); csv('compare', ['unit', ...c], kSel().map(s => [s.unit, ...c.map(k => s[k])])); });
+
+function drawCodebook() { if (matchMedia('(min-width: 901px)').matches && !$('cb-host').firstChild) $('cb-host').innerHTML = '<iframe src="codebook.pdf" class="codebook-frame" title="MITA codebook (PDF)"></iframe>'; }
+const DRAW = { overview: drawOverview, partner: drawPartner, provision: drawProvision, compare: drawCompare, codebook: drawCodebook, about: () => {} };
+const REDRAW = { overview: drawOverview, partner: partnerCharts, provision: provCharts, compare: cmpCharts, codebook: drawCodebook, about: () => {} };
+let current = null;
+function route() {
+  let [tab, arg] = (location.hash.slice(1) || 'overview').split(':'), anchor = null;
+  if (arg !== undefined && !tab.startsWith('compare')) { try { arg = decodeURIComponent(arg); } catch (e) { arg = undefined; } }
+  if (tab === 'region') { tab = 'partner'; if (REG[arg]) { P.mode = 'region'; P.region = arg; } }
+  else if (tab === 'partner') { P.mode = 'individual'; P.country = arg in PID ? arg : ALL; }
+  else if (tab === 'provision' && arg in VIDX) V = arg;
+  else if (tab.startsWith('compare')) {
+    const m = tab === 'compare-regions' ? 'region' : 'individual'; tab = 'compare';
+    if (arg) { let a = []; try { a = arg.split(';').map(decodeURIComponent); } catch (e) {} a = [...new Set(a)].filter(n => m === 'region' ? REG[n] : n in PID).slice(0, 5); if (a.length) { K.mode = m; K[m] = a; } }
+  } else if (tab.startsWith('about-')) { anchor = tab; tab = 'about'; }
+  if (!DRAW[tab]) tab = 'overview';
+  document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.dataset.panel !== tab; });
+  document.querySelectorAll('.app-nav a').forEach(a => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  const changed = current !== tab; current = tab; hideTip(); DRAW[tab]();
+  if (anchor && $(anchor)) $(anchor).scrollIntoView(); else if (changed || tab === 'partner') scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+let rt = null, lastW = innerWidth;
+addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rt); rt = setTimeout(() => { if (current) REDRAW[current](); }, 120); });
+
+const themeBtn = $('themeBtn');
+function setTheme(m, save) { document.documentElement.setAttribute('data-theme', m); themeBtn.setAttribute('aria-pressed', String(m === 'dark')); if (save) { try { localStorage.setItem('pl-theme', m); } catch (e) {} } }
+themeBtn.addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true));
+setTheme(document.documentElement.getAttribute('data-theme') || 'light', false);
+route();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (current) REDRAW[current](); });   // label widths with the site font
+})();
+
+</script>
+</body>
+</html>
