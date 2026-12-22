@@ -161,7 +161,7 @@ Most liberal democracies allow labour mobility while preventing permanent settle
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 - Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) [Migration governance through trade agreements: Insights from the MITA dataset](https://philipplutz.org/publications/migration-governance-through-trade-agreements.html). *The Review of International Organizations*, 19(1): 147–173.
 Migration governance through trade agreements perpetuates global divides, with high-skilled mobility between developed economies and migration control in North–South agreements.
-[PDF](https://philipplutz.org/publications/lavenex_et_al2023.pdf) · [DOI](https://doi.org/10.1007/s11558-023-09493-5) · [Dataset](https://zenodo.org/records/7837954) · [Data explorer](https://philipplutz.shinyapps.io/MITA/) · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM1_ESM.docx) · [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip) · [Blog post (Migration Policy Centre)](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) · [Blog post (nccr – on the move)](https://nccr-onthemove.ch/blog/how-trade-agreements-shape-immigration-policy/)
+[PDF](https://philipplutz.org/publications/lavenex_et_al2023.pdf) · [DOI](https://doi.org/10.1007/s11558-023-09493-5) · [Dataset](https://zenodo.org/records/7837954) · [Data explorer](https://philipplutz.org/mita/) · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM1_ESM.docx) · [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip) · [Blog post (Migration Policy Centre)](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) · [Blog post (nccr – on the move)](https://nccr-onthemove.ch/blog/how-trade-agreements-shape-immigration-policy/)
 
   Abstract: States struggle to establish multilateral cooperation on migration – yet they include more and more migration provisions in preferential trade agreements (PTAs). This article sheds light on this phenomenon by introducing the Migration Provisions in Preferential Trade Agreements (MITA) dataset. Covering 797 agreements signed between 1960 and 2020, this dataset offers a fine-grained coding of three types of migration provisions: those that facilitate the international mobility of service providers and labor migrants, protect migrant rights, and control unauthorized migration. Against the backdrop of limping multilateralism, we examine PTAs’ migration policy content with regard to two key cooperation dilemmas: conflicts of interest within developed countries and between them and developing countries. Facilitating business and labor mobility might be a possible way around the first dilemma, commonly referred to as the ‘liberal paradox': the tension between economic demands for openness and political calls for closure. Nevertheless, this facilitation is largely limited to highly skilled migrants and agreements between developed economies. Provisions for migration control tend to be included in agreements between developed and developing countries, which signals that states use issue-linkages to address the second dilemma, i.e. interest asymmetries. Finally, provisions for migrant rights stand out because they do not deepen over time. Our findings suggest that while PTAs have become an increasingly common venue for migration governance, the issue-linkage between trade and migration cooperation perpetuates entrenched divisions in the international system. The MITA dataset will allow researchers and policymakers to track the evolution of the trade-migration nexus and systematically investigate the motives for and effects of various migration provisions in PTAs.
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
@@ -470,7 +470,7 @@ Business migration. Temporary stays of workers who remain employed abroad are a 
 
 The MITA Explorer
 Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
-[Open the app](https://philipplutz.shinyapps.io/MITA/)
+[Open the app](https://philipplutz.org/mita/)
 
 Project description
 
@@ -649,7 +649,7 @@ Publications using the data (3)
 
 The MITA Explorer
 Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
-[Open the app](https://philipplutz.shinyapps.io/MITA/)
+[Open the app](https://philipplutz.org/mita/)
 
 The Dublin Explorer
 Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.
