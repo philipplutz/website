@@ -33,6 +33,7 @@
 
   /* Site palette; Okabe-Ito colours for the three provision families */
   :root {
+    color-scheme: light;
     --bg: #f4f6f9; --card: #ffffff; --text: #212529; --muted: #5f6670; --line: #dde2ea; --soft: #eef2f7;
     --card-bg: #ffffff; --border: #dde2ea; --text-light: #4a5058;
     --accent: #22508f; --accent-hover: #163a6b; --on-accent: #ffffff; --accent-bg: rgba(34,80,143,0.08);
@@ -44,6 +45,7 @@
     --sans: 'Source Sans 3', -apple-system, 'Segoe UI', Roboto, sans-serif;
   }
   [data-theme="dark"] {
+    color-scheme: dark;
     --bg: #111a28; --card: #19253a; --text: #dce3ec; --muted: #a3afc0; --line: #2b3a52; --soft: #22314a;
     --card-bg: #19253a; --border: #2b3a52; --text-light: #c3ccd8;
     --accent: #8fb6ec; --accent-hover: #b5cff3; --on-accent: #0f1b2d; --accent-bg: rgba(143,182,236,0.12);
@@ -233,7 +235,7 @@
     <a href="#about" data-tab="about">About &amp; cite</a>
   </nav>
   <div class="app-bar-right">
-    <a class="home-link" href="https://philipplutz.org/">philipplutz.org</a>
+    <a class="home-link" href="https://philipplutz.org/" target="_top">philipplutz.org</a>
     <button class="theme-toggle" id="themeBtn" type="button" aria-label="Dark mode" aria-pressed="false"><svg class="sun" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.66-5.66a.5.5 0 0 1 0 .71l-1.41 1.41a.5.5 0 1 1-.71-.7l1.41-1.42a.5.5 0 0 1 .71 0zM4.46 11.54a.5.5 0 0 1 0 .7l-1.41 1.42a.5.5 0 0 1-.71-.71l1.41-1.41a.5.5 0 0 1 .71 0zm9.2 2.12a.5.5 0 0 1-.71 0l-1.41-1.41a.5.5 0 0 1 .7-.71l1.42 1.41a.5.5 0 0 1 0 .71zM4.46 4.46a.5.5 0 0 1-.71 0L2.34 3.05a.5.5 0 1 1 .71-.71l1.41 1.41a.5.5 0 0 1 0 .71z"/></svg><svg class="moon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278z"/></svg></button>
   </div>
 </header>
@@ -424,7 +426,7 @@
     <div class="cite-box">
       <p><strong>Article: </strong>Lavenex, S., Lutz, P., &amp; Hoffmeyer-Zlotnik, P. (2024). Migration governance through trade agreements: Insights from the MITA dataset. <em>The Review of International Organizations</em>, 19(1), 147–173. <a href="https://doi.org/10.1007/s11558-023-09493-5" target="_blank" rel="noopener">https://doi.org/10.1007/s11558-023-09493-5</a></p>
       <p><strong>Dataset: </strong>Lavenex, S., Lutz, P., &amp; Hoffmeyer-Zlotnik, P. (2026). Migration Provisions in Preferential Trade Agreements (MITA) Dataset (Version 2). Zenodo. <a href="https://doi.org/10.5281/zenodo.20692494" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.20692494</a></p>
-      <p class="note">App updated 22 December 2026. Report an error: <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>. More research: <a href="https://philipplutz.org/">philipplutz.org</a>.</p>
+      <p class="note">App updated 22 December 2026. Report an error: <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>. More research: <a href="https://philipplutz.org/" target="_top">philipplutz.org</a>.</p>
     </div>
   </div>
 </section>
@@ -440,7 +442,8 @@
     <a href="https://doi.org/10.1007/s11558-023-09493-5" target="_blank" rel="noopener">Dataset article</a> ·
     <a href="https://doi.org/10.5281/zenodo.20692494" target="_blank" rel="noopener">Dataset (Zenodo)</a> ·
     <a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project page</a> ·
-    <a href="https://philipplutz.org/">philipplutz.org</a>
+    <a href="https://philipplutz.org/" target="_top">philipplutz.org</a> ·
+    <a href="mailto:p.lutz@vu.nl?subject=MITA%20Explorer%3A%20error%20report" id="report">Report an error</a>
   </div>
 </footer>
 <div class="tip" id="tip" role="presentation"></div>
@@ -774,6 +777,8 @@ addEventListener('hashchange', route);
 let rt = null, lastW = innerWidth;
 addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rt); rt = setTimeout(() => { if (current) REDRAW[current](); }, 120); });
 
+// "Report an error": an e-mail with the address of the current view, so the reported number can be found
+$('report').addEventListener('click', e => { e.currentTarget.href = 'mailto:p.lutz@vu.nl?subject=' + encodeURIComponent('MITA Explorer: error report') + '&body=' + encodeURIComponent('View: ' + location.href + '\n\nWhat seems wrong:\n'); });
 const themeBtn = $('themeBtn');
 function setTheme(m, save) { document.documentElement.setAttribute('data-theme', m); themeBtn.setAttribute('aria-pressed', String(m === 'dark')); if (save) { try { localStorage.setItem('pl-theme', m); } catch (e) {} } }
 themeBtn.addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true));
