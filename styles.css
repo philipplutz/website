@@ -1219,12 +1219,39 @@ details.proj-pubs[open] { display: block; margin-right: 0; }
 /* Policy papers and short articles: the same distance between entries, whether or not an entry has a fold-out */
 body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
 
+/* Publications page: timeline of all publications by research line, opened with the button beside the filter */
+.pm-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.2rem 1.2rem; margin: -0.6rem 0 1.4rem; }
+.pm-line .pub-sections { margin: 0; }
+.pm-toggle { border: 0; padding: 0; background: none; color: #22508f; font-size: 0.9rem; white-space: nowrap; cursor: pointer; }
+.pm-toggle:hover span { text-decoration: underline; } .quarto-dark .pm-toggle { color: #8fb6ec; }
+.pm-toggle .bi { display: inline-block; margin-right: 0.3rem; font-size: 0.75rem; transition: transform .15s; } .pm-toggle[aria-expanded="true"] .bi { transform: rotate(90deg); }
+.pm { margin: -0.7rem 0 1.6rem; padding: 0.55rem 1rem 0.2rem; background: #f8f9fa; border-radius: 8px; } .pm[hidden] { display: none; }
+.quarto-dark .pm { background: #19253a; }
+.pm-key { margin: 0 0 0.3rem; text-align: right; font-size: 0.8rem; color: var(--bs-secondary-color); } .pm-key .pm-dot { margin: 0 0.3rem 0 0.8rem; vertical-align: -0.05rem; cursor: default; }
+.pm-row { display: grid; grid-template-columns: 9.6rem repeat(var(--pm-n), minmax(0, 1fr)); align-items: center; border-top: 1px solid #dde2e8; min-height: 2rem; }
+.quarto-dark .pm-row { border-top-color: #2b3a52; }
+.pm-name { font-size: 0.9rem; } .pm-row.sel .pm-name { font-weight: 700; }
+.pm-cell { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; padding: 3px 1px; }
+.pm-dot { display: inline-block; box-sizing: border-box; width: 10px; height: 10px; border-radius: 50%; background: #22508f; border: 2px solid #22508f; cursor: pointer; transition: transform .1s; }
+.quarto-dark .pm-dot { background: #8fb6ec; border-color: #8fb6ec; }
+.pm-dot.pm-ring, .quarto-dark .pm-dot.pm-ring { background: transparent; }
+.pm-dot.pm-start { background: #d4951f; border-color: #d4951f; } .quarto-dark .pm-dot.pm-start { background: #e3aa45; border-color: #e3aa45; }
+.pm-dot.on { transform: scale(1.45); }
+.pm-filtered .pm-row[data-row]:not(.sel) .pm-dot { opacity: .28; }
+.pm-axis { min-height: 1.5rem; font-size: 0.74rem; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
+li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
+@media (max-width: 767.98px) {   /* phones: the name of the line above its dots */
+  .pm { padding: 0.55rem 0.6rem 0.2rem; } .pm-key { text-align: left; } .pm-key .pm-dot:first-child { margin-left: 0; }
+  .pm-row { grid-template-columns: repeat(var(--pm-n), minmax(0, 1fr)); padding: 0.25rem 0; } .pm-name { grid-column: 1 / -1; font-size: 0.85rem; } .pm-axis .pm-name { display: none; }
+  .pm-cell { gap: 2px; } .pm-axis { font-size: 0.62rem; }
+}
+
 /* ---------- Printing: content only, in dark ink on white ---------- */
 .print-only { display: none; }
 @media print {
   @page { margin: 15mm; }
   .print-only { display: block; }
-  #quarto-header, footer.footer, #quarto-back-to-top, .pub-sections, .agenda-filter, .pub-search, .ss-alert, .yr-more,
+  #quarto-header, footer.footer, #quarto-back-to-top, .pub-sections, .agenda-filter, .pm, .pm-toggle, .pub-search, .ss-alert, .yr-more,
   .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .app-actions { display: none !important; }
   main details:not([open]):not(.print-open) { display: none !important; }   /* closed extras stay out; lists of earlier items are opened (pub-icons.html) */
   body.yrs-short .yr-old { display: block !important; }                     /* all years, also those folded in on narrow screens */
