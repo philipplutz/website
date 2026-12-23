@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1588,19 +1588,42 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* Anchors on project and dataset sections: on phones these sections are laid out with display: contents
-   (tile beside the heading), so they have no box and the browser cannot scroll to them. Scroll to their row instead. */
+/* Links to a section (page.html#section): the browser jumps there while the page is still being built, and scripts
+   then add content above it (buttons, figures, media lists), which pushed the section out of place. The section is
+   therefore kept at the top until the page has settled, or until the visitor scrolls, clicks or types.
+   On phones, project and dataset sections are laid out with display: contents (tile beside the heading), so they
+   have no box to scroll to: their row is used instead. */
 (function () {
-  function go() {
+  function place() {
     var id = decodeURIComponent(location.hash.slice(1));
-    if (!id || id.indexOf("=") >= 0) return;
+    if (!id || id.indexOf("=") >= 0) return null;                       // #agenda=..., #project=..., #lang=... are filters
     var t = document.getElementById(id);
-    if (!t || getComputedStyle(t).display !== "contents") return;
-    var row = t.closest(".agenda-row") || t.firstElementChild;
-    if (row) row.scrollIntoView();
+    if (!t) return null;
+    if (getComputedStyle(t).display === "contents") return t.closest(".agenda-row") || t.firstElementChild;
+    return (t.tagName === "SPAN" && t.closest("li")) || t;              // publications: the whole entry
   }
-  window.addEventListener("load", function () { setTimeout(go, 50); });
-  window.addEventListener("hashchange", go);
+  function jump(el) { el.scrollIntoView({ block: "start", behavior: "instant" }); }
+  window.addEventListener("hashchange", function () {
+    var id = decodeURIComponent(location.hash.slice(1)), t = id && document.getElementById(id), el = place();
+    if (el && getComputedStyle(t).display === "contents") el.scrollIntoView();
+  });
+  var nav = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || {};
+  if (location.hash.length < 2 || nav.type === "back_forward" || nav.type === "reload") return;   // there the browser restores the old position
+  var start = location.hash, end = Infinity, on = true;
+  function stop() { on = false; }
+  ["wheel", "touchstart", "mousedown", "keydown"].forEach(function (e) { window.addEventListener(e, stop, { passive: true, once: true }); });
+  window.addEventListener("load", function () { end = performance.now() + 4000; });
+  (function keep() {
+    if (!on || location.hash !== start || performance.now() > end) return;
+    var el = document.readyState === "loading" ? null : place();
+    if (el) {
+      var gap = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      gap += parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+      var off = el.getBoundingClientRect().top - gap, room = document.documentElement.scrollHeight - innerHeight - scrollY;
+      if (off < -2 || (off > 2 && room > 2)) jump(el);
+    }
+    requestAnimationFrame(keep);
+  })();
 })();
 </script>
 
