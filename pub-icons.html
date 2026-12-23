@@ -1314,3 +1314,21 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
+
+<script>
+/* Printing: lists of earlier items and papers under review are folded in on screen and opened for the printout (styles.css: @media print) */
+(function () {
+  var opened = [];
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll("main details").forEach(function (d) {
+      var s = d.querySelector("summary");
+      if (d.classList.contains("wip") || (s && /^\s*(Earlier|Fr\u00fchere)\b/.test(s.textContent))) d.classList.add("print-open");
+    });
+  });
+  window.addEventListener("beforeprint", function () {
+    opened = [].slice.call(document.querySelectorAll("details.print-open:not([open])"));
+    opened.forEach(function (d) { d.open = true; });
+  });
+  window.addEventListener("afterprint", function () { opened.forEach(function (d) { d.open = false; }); opened = []; });
+})();
+</script>

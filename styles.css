@@ -1218,3 +1218,20 @@ details.proj-pubs[open] { display: block; margin-right: 0; }
 @media (min-width: 768px) { .app-card:not(.video-card) { grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); } }
 /* Policy papers and short articles: the same distance between entries, whether or not an entry has a fold-out */
 body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
+
+/* ---------- Printing: content only, in dark ink on white ---------- */
+.print-only { display: none; }
+@media print {
+  @page { margin: 15mm; }
+  .print-only { display: block; }
+  #quarto-header, footer.footer, #quarto-back-to-top, .pub-sections, .agenda-filter, .pub-search, .ss-alert, .yr-more,
+  .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .app-actions { display: none !important; }
+  main details:not([open]):not(.print-open) { display: none !important; }   /* closed extras stay out; lists of earlier items are opened (pub-icons.html) */
+  body.yrs-short .yr-old { display: block !important; }                     /* all years, also those folded in on narrow screens */
+  li, .agenda-tile, .app-card, .proj-findings, .pub-takeaway { break-inside: avoid; }
+  h1, h2, h3, h4 { break-after: avoid; }
+  .engagement-photo { float: right; width: 45mm !important; margin: 0 0 4mm 6mm; }
+  .quarto-dark, .quarto-dark * { color: #1f2937 !important; background: none !important; border-color: #cfd4da !important; }
+  .quarto-dark a, .quarto-dark a * { color: #22508f !important; }
+  .quarto-dark img { filter: none !important; }
+}
