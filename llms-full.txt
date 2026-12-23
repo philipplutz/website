@@ -543,7 +543,7 @@ Downloads: 256 on Zenodo, all versions (November 2026)
 
 Publications using the data (1)
 
-- Rausis, F., Bachelet, M., & **Lutz, P.** (2024) [UN refugee agencies: Vulnerable funding structures and a looming legitimacy crisis](https://www.fmreview.org/financing-displacement-response/rausis-bachelet-lutz/). *Forced Migration Review*, 74.
+- Rausis, F., Bachelet, M., & **Lutz, P.** (2024) [UN refugee agencies: Vulnerable funding structures and a looming legitimacy crisis](https://www.fmreview.org/financing-displacement-response/rausis-bachelet-lutz/). *Forced Migration Review*, 74: 98–101.
 
 #### Migration Provisions in Preferential Trade Agreements (MITA) Dataset
 Lavenex, S., Lutz, P., & Hoffmeyer-Zlotnik, P. (2026)
