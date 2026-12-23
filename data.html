@@ -1552,6 +1552,8 @@ document.addEventListener("DOMContentLoaded", function () {
         if (proj) k = null; else if (k !== "all" && !NAMES[k]) k = "all";
         cur = { k: k, proj: proj };
         bar.querySelectorAll("button[data-ag]").forEach(function (b) { b.classList.toggle("active", b.dataset.ag === k); });
+        tl.classList.toggle("pm-filtered", !!k && k !== "all");
+        tl.querySelectorAll(".pm-row[data-row]").forEach(function (r) { r.classList.toggle("sel", r.dataset.row === k); });
         var q = search.value.trim().toLowerCase();
         var hit = function (el) { return !q || el.textContent.toLowerCase().indexOf(q) >= 0; };
         var narrowed = q;
@@ -1603,6 +1605,48 @@ document.addEventListener("DOMContentLoaded", function () {
         });
         bar.appendChild(b);
       });
+      /* Timeline: one row per research line, one column per year, one dot per publication. Folded in; the button opens it. */
+      var pub = items.filter(function (i) { return !i.tr && !i.el.closest("#work-in-progress, #thesis"); }).map(function (i) {
+        var m = i.el.textContent.match(/\((\d{4})[a-z]?\)/), t = i.el.cloneNode(true), st = i.el.querySelector('[id^="start-"]');
+        t.querySelectorAll("details, .pub-takeaway, .pub-btn, button").forEach(function (x) { x.remove(); });
+        return { i: i, y: m ? +m[1] : null, art: !!i.el.closest("#articles"), text: t.textContent.replace(/\s+/g, " ").trim(),
+                 start: st ? { policy: "policy", opinion: "opinion", governance: "sharing", trade: "trade" }[st.id.slice(6)] : null };
+      }).filter(function (p) { return p.y; });                                // forthcoming: once it has appeared
+      var ys = pub.map(function (p) { return p.y; }), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+      var tl = document.createElement("div"); tl.className = "pm"; tl.id = "pub-map"; tl.hidden = true; tl.style.setProperty("--pm-n", y1 - y0 + 1);
+      tl.innerHTML = '<p class="pm-key" aria-hidden="true"><i class="pm-dot pm-start"></i>where to start <i class="pm-dot"></i>article <i class="pm-dot pm-ring"></i>book or chapter</p>';
+      var pmRow = function (k, name) { var r = document.createElement("div"); r.className = "pm-row" + (k ? "" : " pm-axis"); if (k) r.dataset.row = k; var n = document.createElement("span"); n.className = "pm-name"; n.textContent = name; r.appendChild(n); tl.appendChild(r); return r; };
+      ["policy", "opinion", "sharing", "trade"].forEach(function (k) {
+        var r = pmRow(k, SHORT[k]);
+        for (var y = y0; y <= y1; y++) {
+          var c = document.createElement("span"); c.className = "pm-cell"; c.setAttribute("aria-hidden", "true");
+          pub.forEach(function (p, n) {
+            if (p.y !== y || p.i.tags.indexOf(k) < 0) return;
+            var d = document.createElement("i"); d.className = "pm-dot" + (p.art ? "" : " pm-ring") + (p.start === k ? " pm-start" : ""); d.dataset.n = n; d.title = p.text; c.appendChild(d);
+          });
+          r.appendChild(c);
+        }
+      });
+      var ax = pmRow(null, ""); ax.setAttribute("aria-hidden", "true");
+      for (var yy = y0; yy <= y1; yy++) { var yl = document.createElement("span"); yl.className = "pm-cell"; yl.textContent = yy; ax.appendChild(yl); }
+      var tb = document.createElement("button"); tb.type = "button"; tb.className = "pm-toggle"; tb.setAttribute("aria-expanded", "false"); tb.setAttribute("aria-controls", "pub-map");
+      tb.innerHTML = '<i class="bi bi-chevron-right" aria-hidden="true"></i><span>Show timeline</span>';
+      tb.addEventListener("click", function () { tl.hidden = !tl.hidden; tb.setAttribute("aria-expanded", tl.hidden ? "false" : "true"); tb.lastChild.textContent = tl.hidden ? "Show timeline" : "Hide timeline"; });
+      var jump = content.querySelector("nav.pub-sections");                    // the button stands at the right end of the "Jump to" line
+      if (jump) {
+        var jl = document.createElement("div"); jl.className = "pm-line"; jump.parentNode.insertBefore(jl, jump);
+        jl.appendChild(jump); jl.appendChild(tb); jl.parentNode.insertBefore(tl, jl.nextSibling);
+      }
+      tl.addEventListener("click", function (e) {
+        var d = e.target.closest(".pm-dot[data-n]"); if (!d) return;
+        var it = pub[+d.dataset.n].i; if (it.el.closest(".yr-old")) yrOpen = true;
+        search.value = ""; apply(cur.k && cur.k !== "all" && it.tags.indexOf(cur.k) >= 0 ? cur.k : "all", null); writeHash();
+        it.el.scrollIntoView({ block: "start" }); it.el.classList.remove("pm-flash"); void it.el.offsetWidth; it.el.classList.add("pm-flash");
+      });
+      ["mouseover", "mouseout"].forEach(function (ev) { tl.addEventListener(ev, function (e) {   // a paper in two lines: both dots light up
+        var d = e.target.closest(".pm-dot[data-n]"); if (!d) return;
+        tl.querySelectorAll('.pm-dot[data-n="' + d.dataset.n + '"]').forEach(function (x) { x.classList.toggle("on", ev === "mouseover"); });
+      }); });
       var statsRow = document.getElementById("scholar-stats");   // search sits at the right end of the citation line
       if (statsRow) statsRow.classList.add("ss-loading");        // fallback sentence hidden while the citation figures load
       (statsRow || bar).appendChild(search);
