@@ -1241,39 +1241,38 @@ Policy papers
    werden?, 2016)
 1. Kaufmann, David, and Philipp Lutz (2015) Gefangen im Nullsummenspiel: Eine Bewertung der
    MEI‑Umsetzungsvorschläge. foraus Discussion Paper No. 23. Zurich/Geneva: foraus. [in German]
-
 Selected short articles and blog posts
-10. Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation
-   was better than its unfair reputation. EUobserver, 3 June 2026.
-9. Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
-   Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
-8. Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair –
-   but oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
+Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation was
+  better than its unfair reputation. EUobserver, 3 June 2026.
+
+Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
+  Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
+
+Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair – but
+  oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
 
    9/10
 
-7. Lutz, Philipp, and Maud Bachelet (2026) The New Pact on Migration and Asylum: Political developments
-   and implications for European responsibility‑sharing. ASYL, 01/2026: 8–14.
-6. Lutz, Philipp, and Marco Bitschnau (2026) Why we need to rethink what we know about public views on
+Lutz, Philipp, and Maud Bachelet (2026) The New Pact on Migration and Asylum: Political developments and
+   implications for European responsibility‑sharing. ASYL, 01/2026: 8–14.
+Lutz, Philipp, and Marco Bitschnau (2026) Why we need to rethink what we know about public views on
    immigration. The Loop (ECPR), 20 January 2026. [German and French versions on the nccr – on the move
    blog]
-5. Manser‑Egli, Stefan, and Philipp Lutz (2025) Integration dispensation: Why immigrants face stronger
-   social norms. nccr – on the move blog, 4 November 2025. [also in French and German; reposts on
-   DeFacto and Sociale Vraagstukken]
-4. Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2024) UN refugee agencies: Vulnerable funding
-   structures and a looming legitimacy crisis. Forced Migration Review, 74.
-3. Lutz, Philipp, and Sandra Lavenex (2024) Switzerland comes to terms with being a country of
-   immigration. Migration Information Source, Migration Policy Institute, 18 September 2024.
-2. Bachelet, Maud, and Philipp Lutz (2024) A New Pact on Migration and Asylum: What changes for
+Manser‑Egli, Stefan, and Philipp Lutz (2025) Integration dispensation: Why immigrants face stronger social
+   norms. nccr – on the move blog, 4 November 2025. [also in French and German; reposts on DeFacto and
+   Sociale Vraagstukken]
+Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2024) UN refugee agencies: Vulnerable funding structures
+   and a looming legitimacy crisis. Forced Migration Review, 74: 98–101.
+Lutz, Philipp, and Sandra Lavenex (2024) Switzerland comes to terms with being a country of immigration.
+   Migration Information Source, Migration Policy Institute, 18 September 2024.
+Bachelet, Maud, and Philipp Lutz (2024) A New Pact on Migration and Asylum: What changes for
    responsibility‑sharing in the European Union? nccr – on the move blog, 28 February 2024. [reposts on
    DeFacto in German, French and English]
-1. Lutz, Philipp (2021) How the 2015 migration crisis shaped the bordering preferences of EU citizens. LSE
+Lutz, Philipp (2021) How the 2015 migration crisis shaped the bordering preferences of EU citizens. LSE
    European Politics and Policy (EUROPP) blog, 25 February 2021.
-
 Media
 Research featured or quoted in SRF, Tages‑Anzeiger, Le Temps, NZZ, Die Zeit, Swissinfo, Nau.ch, Euractiv,
 EUobserver, The Telegraph, Kukmin Ilbo (South Korea) and Horizons (SNSF research magazine).
-
 Selected talks, panels and briefings
 “Wie kann Migrationspolitik gelingen?”, Die grosse Menschenschau – Das Festival,   19 Nov. 2025
 Neubad Luzern (CH). [in German]
@@ -1292,7 +1291,7 @@ Full lists of articles, events, media coverage and policy uptake, with links: ph
 Languages and skills
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 22 December 2026
+Last updated: 23 December 2026
 
    10/10
 ```
