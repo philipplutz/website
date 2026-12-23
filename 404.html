@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="/site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="/site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="/site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="/site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="/site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="/site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="/site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="/site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="/site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -511,7 +511,7 @@ document.addEventListener("DOMContentLoaded", function () {
         box.innerHTML = "<summary>Public engagement (" + entries.length + ")</summary>";
         var ul = document.createElement("ul"); entries.forEach(function (e) { ul.appendChild(e.li); }); box.appendChild(ul);
         var more = document.createElement("p"); more.className = "proj-pubs-more";
-        more.innerHTML = '<a href="' + plRoot("engagement.html") + '">All public engagement, with summaries</a>'; box.appendChild(more);
+        more.innerHTML = '<a href="' + plRoot("engagement.html") + '">All public engagement</a>, with summaries.'; box.appendChild(more);
         sec.appendChild(box);
       });
     }).catch(function () {});
@@ -739,7 +739,7 @@ document.addEventListener("DOMContentLoaded", function () {
     box.appendChild(ul);
     var more = document.createElement("p");
     more.className = "proj-pubs-more";
-    more.innerHTML = '<a href="' + plRoot("publications.html") + '#project=' + pr + '">The same list on the publications page, with summaries and abstracts</a>';
+    more.innerHTML = 'The same list on the <a href="' + plRoot("publications.html") + '#project=' + pr + '">publications page</a>, with summaries and abstracts.';
     box.appendChild(more);
     row.parentNode.insertBefore(box, row.nextSibling);
     var wrap = link.closest(".al") || link, icon = link.previousElementSibling, sep = wrap.nextElementSibling;   // the row keeps the other links
