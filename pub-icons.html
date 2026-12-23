@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", function () {
         box.innerHTML = "<summary>Public engagement (" + entries.length + ")</summary>";
         var ul = document.createElement("ul"); entries.forEach(function (e) { ul.appendChild(e.li); }); box.appendChild(ul);
         var more = document.createElement("p"); more.className = "proj-pubs-more";
-        more.innerHTML = '<a href="' + plRoot("engagement.html") + '">All public engagement, with summaries</a>'; box.appendChild(more);
+        more.innerHTML = '<a href="' + plRoot("engagement.html") + '">All public engagement</a>, with summaries.'; box.appendChild(more);
         sec.appendChild(box);
       });
     }).catch(function () {});
@@ -336,7 +336,7 @@ document.addEventListener("DOMContentLoaded", function () {
     box.appendChild(ul);
     var more = document.createElement("p");
     more.className = "proj-pubs-more";
-    more.innerHTML = '<a href="' + plRoot("publications.html") + '#project=' + pr + '">The same list on the publications page, with summaries and abstracts</a>';
+    more.innerHTML = 'The same list on the <a href="' + plRoot("publications.html") + '#project=' + pr + '">publications page</a>, with summaries and abstracts.';
     box.appendChild(more);
     row.parentNode.insertBefore(box, row.nextSibling);
     var wrap = link.closest(".al") || link, icon = link.previousElementSibling, sep = wrap.nextElementSibling;   // the row keeps the other links

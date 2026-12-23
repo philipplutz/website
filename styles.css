@@ -966,7 +966,11 @@ a.lang-hit:not(.pub-btn) { text-decoration-color: #22508f; text-decoration-thick
 .proj-row details.proj-pubs, details.proj-pubs { text-align: left; -webkit-hyphens: manual; hyphens: manual; }
 .proj-pubs ul { margin: 0; padding-left: 1.1rem; }
 .proj-pubs li { margin-bottom: 0.35rem; }
-.proj-pubs .proj-pubs-more { margin: 0.4rem 0 0; font-size: 0.88rem; }
+.proj-pubs .proj-pubs-more { margin: 0.75rem 0 0; padding-top: 0.5rem; border-top: 1px solid #dde2e8;   /* pointer to the full list: smaller, grey, set apart from the entries */
+  font-size: 0.8rem; line-height: 1.45; color: #5f6875; }
+.quarto-dark .proj-pubs .proj-pubs-more { color: #a3aebd; border-top-color: #2b3a52; }
+.proj-pubs .proj-pubs-more a { color: inherit; }
+.proj-pubs .proj-pubs-more a:hover, .proj-pubs .proj-pubs-more a:focus-visible { color: var(--bs-primary); }
 /* Projects page: key findings of each project, in the gold of the publication summaries */
 .proj-findings { margin: 0.5rem 0 0.8rem; padding: 0.55rem 0.8rem 0.45rem; border-left: 3px solid #d4951f; border-radius: 0 4px 4px 0; background-color: rgba(212, 149, 31, 0.09); font-size: 0.95rem; line-height: 1.45; }   /* same gold tint as the publication summaries: gold marks findings */
 .quarto-dark .proj-findings { border-left-color: #e3aa45; background-color: #46381a; }   /* labelled findings blocks keep a gold edge (no timeline here), like the gold rule of "Where to start" */
