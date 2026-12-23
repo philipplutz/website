@@ -100,6 +100,9 @@ nav.navbar { border-bottom: 1px solid #dde2e8; }
 html {
   scroll-padding-top: 80px;   /* anchors land below the sticky navbar (on html: the page scrolls there, not on body) */
 }
+/* Quarto adds an invisible block of the navbar's height to the section a link jumps to. The rule above already
+   makes that room, and on Projects and Data the block pulled the picture up, away from its heading. */
+section:target::before { content: none !important; display: none !important; }
 
 .publication-links {
   font-size: 0.9rem;
