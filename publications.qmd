@@ -265,7 +265,7 @@ The tensions between responsible and responsive government have increased in the
 ### 2019
 
 - []{#start-policy .ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) Variation in policy success: Radical right populism and migration policy. *West European Politics*, 42(3): 517–544.  
-<span class="pub-takeaway">Radical right parties shape migration policy only from within government, where they curb immigrants' rights but not their numbers.</span>
+<span class="pub-takeaway">Radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).</span>
 [PDF](publications/lutz2018.pdf){.pub-btn} · [DOI](https://doi.org/10.1080/01402382.2018.1504509){.pub-btn} · [Supplementary material](https://ndownloader.figstatic.com/files/13638401){.pub-btn}
 <details>
     <summary>Abstract</summary>

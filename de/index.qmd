@@ -20,7 +20,7 @@ anchor-sections: false
 
 <p class="home-quick"><a href="mailto:p.lutz@vu.nl"><i class="bi bi-envelope" aria-hidden="true"></i>E-Mail</a><a href="../cv.html"><i class="bi bi-file-earmark-person" aria-hidden="true"></i>CV</a><a href="https://scholar.google.com/citations?user=Ml32muAAAAAJ"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a></p>
 
-Liberale Demokratien stehen zwischen wirtschaftlichem Druck zur Öffnung und politischen Forderungen nach Schliessung. Ich untersuche, wie sie dieses liberale Paradox in der Migrationspolitik bewältigen: was migrationspolitische Entscheidungen prägt, wie Bürgerinnen und Bürger ihre Wahrnehmungen und Einstellungen zu Einwanderung und europäischer Integration bilden und wie Staaten Migration auf europäischer und internationaler Ebene gemeinsam steuern. Meine Arbeit verbindet eigene Messkonzepte und Datensätze mit Ländervergleichen, Umfragen und Experimenten.
+Liberale Demokratien stehen zwischen wirtschaftlichem Druck zur Öffnung und politischen Forderungen nach Schliessung. Ich untersuche, wie sie dieses liberale Paradox in der Migrationspolitik bewältigen: was migrationspolitische Entscheidungen prägt, wie Bürgerinnen und Bürger ihre Wahrnehmungen und Einstellungen zu Einwanderung und europäischer Integration bilden und wie Staaten Migration auf europäischer und internationaler Ebene gemeinsam steuern. Meine Arbeit verbindet eigene Messkonzepte und Datensätze mit vergleichenden Analysen, Umfragen und Experimenten.
 
 Für Medienanfragen, Vorträge oder Beratung schreiben Sie mir gerne eine [E-Mail](mailto:p.lutz@vu.nl). Eine [Kurzbiografie und ein Porträtfoto](../cv.qmd#bio) stehen für Programme und Artikel bereit.
 
@@ -49,7 +49,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 [PDF](../publications/armingeon_lutz2023.pdf){.pub-btn} · [Artikel](https://doi.org/10.1057/s41295-022-00306-4){.pub-btn}
 
 - **Lutz, P.** (2019) Variation in policy success: Radical right populism and migration policy. *West European Politics*, 42(3): 517–544.
-<span class="pub-takeaway">Rechtspopulistische Parteien prägen die Migrationspolitik nur aus der Regierung heraus; dort schränken sie die Rechte von Eingewanderten ein, nicht aber deren Zahl.</span>
+<span class="pub-takeaway">Rechtspopulistische Parteien prägen die Migrationspolitik nur aus der Regierung heraus; dort verschärfen sie die Integrationspolitik (Rechte), nicht aber die Zulassungspolitik (Zahlen).</span>
 [PDF](../publications/lutz2018.pdf){.pub-btn} · [Artikel](https://doi.org/10.1080/01402382.2018.1504509){.pub-btn}
 
 :::

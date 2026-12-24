@@ -109,7 +109,7 @@ The project traces contributions at three levels: domestic legislation, particip
 ::: {.agenda-body}
 ## Perceptions and Misperceptions about Immigration {#misperceptions}
 
-<p class="proj-summary">Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.</p>
+<p class="proj-summary">Public perceptions of immigration are often inaccurate, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.</p>
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
@@ -130,7 +130,7 @@ The project traces contributions at three levels: domestic legislation, particip
 <details>
 <summary>Project description</summary>
 
-Immigration is a central political challenge for European democracies, and public views on it often rest on perceptions more than on facts. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
+Immigration is a central political challenge for European democracies, and public perceptions of it are often inaccurate. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
 
 The research agenda reviews the state of the art and systematises evidence scattered across disciplines, develops novel measurement instruments, collects survey data in different European countries and investigates the sources of misperceptions.
 
@@ -157,7 +157,7 @@ The research agenda reviews the state of the art and systematises evidence scatt
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Selective liberalisation.</strong> With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.</li>
+<li><strong>Selective liberalisation.</strong> With multilateral cooperation stalling, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.</li>
 <li><strong>Trade logic.</strong> Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.</li>
 <li><strong>Business migration.</strong> Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.</li>
 </ul></div>
@@ -201,8 +201,8 @@ The project compiled the MITA dataset of migration-related content in preferenti
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Liberal paradox.</strong> Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.</li>
-<li><strong>Party influence.</strong> Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.</li>
+<li><strong>Liberal paradox.</strong> Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission policy became more liberal regardless of who governed, while integration policy became more partisan.</li>
+<li><strong>Party influence.</strong> Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).</li>
 <li><strong>Responsiveness.</strong> When Swiss voters backed a popular initiative to curb EU immigration that clashed with the free movement agreement, politicians eventually put the agreement first and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.</li>
 </ul></div>
 
