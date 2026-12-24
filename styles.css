@@ -1237,6 +1237,7 @@ body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
 .pm-dot.pm-ring, .quarto-dark .pm-dot.pm-ring { background: transparent; }
 .pm-dot.pm-start { background: #d4951f; border-color: #d4951f; } .quarto-dark .pm-dot.pm-start { background: #e3aa45; border-color: #e3aa45; }
 .pm-dot.on { transform: scale(1.45); }
+@media (hover: none), (pointer: coarse) { .pm-dot { pointer-events: none; } }  /* touch screens: the timeline is a picture, the dots are too small to tap */
 .pm-filtered .pm-row[data-row]:not(.sel) .pm-dot { opacity: .28; }
 .pm-axis { min-height: 1.5rem; font-size: 0.74rem; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
 li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
