@@ -1242,7 +1242,10 @@ body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
 .pm-axis { min-height: 1.5rem; font-size: 0.74rem; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
 li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 @media (max-width: 767.98px) {   /* phones: the name of the line in the free corner above the early years */
-  .pm { padding: 0.55rem 0.6rem 0.2rem; } .pm-key { text-align: left; } .pm-key .pm-dot:first-child { margin-left: 0; }
+  /* the fold-out timeline as a bar of its own, so that it doesn't read as one more jump link */
+  .pm-toggle { flex: 1 0 100%; margin-top: 0.7rem; padding: 0.5rem 0.6rem; text-align: left; background: #f8f9fa; border-radius: 8px; } .quarto-dark .pm-toggle { background: #19253a; }
+  .pm-toggle[aria-expanded="true"] { border-radius: 8px 8px 0 0; } .pm { margin-top: -1.4rem; border-radius: 0 0 8px 8px; }
+  .pm { padding: 0.1rem 0.6rem 0.2rem; } .pm-key { text-align: left; } .pm-key .pm-dot:first-child { margin-left: 0; }
   .pm-row { grid-template-columns: repeat(var(--pm-n), minmax(0, 1fr)); padding: 0.25rem 0; } .pm-name { grid-area: 1 / 1 / 2 / -1; align-self: start; padding: 0; font-size: 0.85rem; line-height: 1.3; pointer-events: none; } .pm-cell { grid-area: 1 / var(--c, auto); } .pm-under { padding-top: 1.35rem !important; } .pm-axis .pm-name { display: none; }
   .pm-cell { gap: 2px; padding: 3px 0 5px; } .pm-axis { font-size: 0.62rem; } .pm-skip-s { visibility: hidden; }
 }
