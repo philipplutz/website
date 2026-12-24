@@ -4,13 +4,13 @@ Source: https://philipplutz.org (generated from the site's pages at each build)
 
 ## Short bio
 
-Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens perceive immigration and form attitudes towards it, and how European states cooperate on migration. He holds a PhD in political science from the University of Bern.
+Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens perceive and evaluate immigration, and how European states cooperate on migration. He holds a PhD in political science from the University of Bern.
 
 Philipp Lutz is a political scientist working in Switzerland and the Netherlands, at the [University of Geneva](https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz) (SNSF Ambizione Fellow) and the [Vrije Universiteit Amsterdam](https://research.vu.nl/en/persons/philipp-lutz/) (Senior Assistant Professor).
 
 [Email](mailto:p.lutz@vu.nl)[CV](https://philipplutz.org/cv.html)[Google Scholar](https://scholar.google.com/citations?user=Ml32muAAAAAJ)
 
-Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens perceive immigration and European integration and form attitudes towards them, and how states cooperate to govern migration at the European and international levels. My work combines original measures and datasets with comparative analysis, surveys and experiments.
+Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens perceive and evaluate immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original measures and datasets with comparative analysis, surveys and experiments.
 
 ## Research agendas
 
@@ -404,7 +404,7 @@ Interactive dashboard on Dublin transfers between 31 European states, accompanyi
 
 Project description
 
-Growing immigration has led to a mounting political crisis in Europe, as adequate governance responses are missing. Open borders within Europe and exposure to external immigration require collective efforts, while contributions to them are contested in domestic politics. The project asks how these two pressures, functional interdependence and domestic contestation, shape when and how European countries contribute to responsibility-sharing in refugee protection and migration control, and which interests and ideas drive their choices.
+Open borders within Europe and exposure to external immigration require collective efforts, while contributions to them are contested in domestic politics. The project asks how these two pressures, functional interdependence and domestic contestation, shape when and how European countries contribute to responsibility-sharing in refugee protection and migration control, and which interests and ideas drive their choices.
 
 The project traces contributions at three levels: domestic legislation, participation in the common European migration policy and cooperation with third countries. Explanations combine an interest-based perspective on exposure to migration with an idea-based perspective on the values and identities mobilised in response to it. The project builds a responsibility-sharing index covering 31 European countries from 1990 to 2020. Survey experiments in six European countries and analyses of national parliamentary debates examine how citizens and parties form preferences on responsibility-sharing.
 
@@ -785,9 +785,9 @@ Research profle
 
 Liberal democracies are caught between economic pressures for openness and political demands for closure.
 I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy‑
-making, how citizens perceive immigration and European integration and form attitudes towards them, and
-how states cooperate to govern migration at the European and international levels. I develop concepts and
-measures, build original datasets, and test explanations with comparative analysis, surveys and experiments.
+making, how citizens perceive and evaluate immigration and European integration, and how states cooperate
+to govern migration at the European and international levels. I develop concepts and measures, build original
+datasets, and test explanations with comparative analysis, surveys and experiments.
 
 Current positions
 Senior Researcher and Principal Investigator (SNSF Ambizione Fellow), 80%   04/2023 – present
