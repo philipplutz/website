@@ -10,7 +10,7 @@ Philipp Lutz is a political scientist working in Switzerland and the Netherlands
 
 [Email](mailto:p.lutz@vu.nl)[CV](https://philipplutz.org/cv.html)[Google Scholar](https://scholar.google.com/citations?user=Ml32muAAAAAJ)
 
-Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.
+Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original measures and datasets with cross-national comparisons, surveys and experiments.
 
 ## Research agendas
 
@@ -783,11 +783,12 @@ Boulevard du Pont d’Arve 40, 1205 Genève   De Boelelaan 1105, 1081 HV Amsterd
 
 Research profle
 
-Liberal democracies are caught between economic pressures for openness and political demands for closure.
-I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy‑
-making, how citizens form perceptions and attitudes on immigration and European integration, and how
-states cooperate to govern migration at the European and international levels. Methodologically, I combine
-original datasets, comparative analysis and survey experiments.
+Liberal democracies are caught between economic pressures for openness and political demands for
+closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration
+policy‑making, how citizens form perceptions and attitudes on immigration and European integration, and
+how states cooperate to govern migration at the European and international levels. I develop concepts
+and measures, build original datasets, and test explanations with cross‑national comparisons, surveys and
+experiments.
 
 Current positions
 Senior Researcher and Principal Investigator (SNSF Ambizione Fellow), 80%   04/2023 – present
