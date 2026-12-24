@@ -1183,7 +1183,7 @@ nccr – on the move, University of Neuchâtel
 Co‑organiser, Doc/Post‑Doc Colloquium   09/2019 – 05/2022
 University of Geneva
 Expert consultant, Chapel Hill Expert Survey (CHES)   2025, 2026
-Reviewer for 59 journals
+Reviewer for 60 journals
 Acta Politica, Acta Sociologica, American Political Science Review, British Journal of Political Science, Comparative Euro‑
 peanPolitics,ComparativeMigrationStudies,ElectoralStudies,EuropeanJournalofPoliticalEconomy,EuropeanJournal
 of Political Research, European Policy Analysis, European Political Science Review, European Politics and Society, Euro‑
@@ -1195,11 +1195,12 @@ Journal of International Migration and Integration, Journal of Politics, Journal
 and Politics, Journal of Refugee Studies, Migration Studies, Nations and Nationalism, Nature Communications, Nature
 Sustainability, New Perspectives, Organization, Party Politics, Policy and Politics, Political Behavior, Political Psychology,
 Political Studies Review, Populism, Public Choice, Public Opinion Quarterly, Refugee Survey Quarterly, Regional Studies,
-Review of International Studies, Scandinavian Political Studies, Social Forces, Socius, Sustainability, Swiss Political Sci‑
-ence Review, The International Spectator, Theory and Society, Third World Quarterly, World Trade Review.
+Regulation and Governance, Review of International Studies, Scandinavian Political Studies, Social Forces, Socius, Sus‑
+tainability, Swiss Political Science Review, The International Spectator, Theory and Society, Third World Quarterly, World
 
    8/10
 
+Trade Review.
 Reviewer for publishers, funders and conferences
 Palgrave Macmillan; European Science Foundation (College of Expert Reviewers); Research Foundation Flanders (FWO);
 Dutch Research Council (NWO), Open Competition SSH XS; IMISCOE Annual Conference (2023, 2024, 2025, 2026).
@@ -1225,6 +1226,7 @@ Carnegie Endowment, the Egmont Institute, ESRI, the ifo Institute, the Martens C
 Policy papers
 7. Trauner, Florian, Philipp Lutz, and Philipp Stutz (2025) Towards a fairer EU asylum policy: Lessons from
    the Dublin system for the EU’s Solidarity Mechanism. Discussion Paper. Brussels: European Policy Centre.
+
 6. Bachelet, Maud, and Philipp Lutz (2025) Europe’s divide on immigration: Making responsibility‑sharing
    work. Policy Brief in a Nutshell #26. Neuchâtel: nccr – on the move. [also in French and German]
 5. Herrmann, Michael, Philipp Zogg, and Philipp Lutz (2025) Analyse des Algorithmus und seiner Nutzung
@@ -1232,6 +1234,7 @@ Policy papers
    Administration. Ostermundigen: PrivatePublicConsulting. [in German]
 4. Lutz, Philipp, Nicolas Solenthaler, and Noah Sutter (2020) Die Zirkulär‑Bewilligung: Das brachliegende
    Potenzial der Drittstaatenmigration. foraus Discussion Paper. Zurich: foraus. [in German]
+
 3. Brantschen, Stefan, Nathalie Faoro, Philipp Lutz, Lea Portmann, and Flurina Wäspi (2019) Swiss Refugee
    Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen. foraus Discussion Paper.
    Zurich/Geneva: foraus. [in German]
@@ -1241,18 +1244,17 @@ Policy papers
    werden?, 2016)
 1. Kaufmann, David, and Philipp Lutz (2015) Gefangen im Nullsummenspiel: Eine Bewertung der
    MEI‑Umsetzungsvorschläge. foraus Discussion Paper No. 23. Zurich/Geneva: foraus. [in German]
+
 Selected short articles and blog posts
 Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation was
   better than its unfair reputation. EUobserver, 3 June 2026.
-
 Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
   Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
 
-Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair – but
-  oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
-
    9/10
 
+Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair – but
+   oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
 Lutz, Philipp, and Maud Bachelet (2026) The New Pact on Migration and Asylum: Political developments and
    implications for European responsibility‑sharing. ASYL, 01/2026: 8–14.
 Lutz, Philipp, and Marco Bitschnau (2026) Why we need to rethink what we know about public views on
@@ -1270,9 +1272,11 @@ Bachelet, Maud, and Philipp Lutz (2024) A New Pact on Migration and Asylum: What
    DeFacto in German, French and English]
 Lutz, Philipp (2021) How the 2015 migration crisis shaped the bordering preferences of EU citizens. LSE
    European Politics and Policy (EUROPP) blog, 25 February 2021.
+
 Media
 Research featured or quoted in SRF, Tages‑Anzeiger, Le Temps, NZZ, Die Zeit, Swissinfo, Nau.ch, Euractiv,
 EUobserver, The Telegraph, Kukmin Ilbo (South Korea) and Horizons (SNSF research magazine).
+
 Selected talks, panels and briefings
 “Wie kann Migrationspolitik gelingen?”, Die grosse Menschenschau – Das Festival,   19 Nov. 2025
 Neubad Luzern (CH). [in German]
@@ -1291,7 +1295,7 @@ Full lists of articles, events, media coverage and policy uptake, with links: ph
 Languages and skills
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 23 December 2026
+Last updated: 24 December 2026
 
    10/10
 ```
