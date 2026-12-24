@@ -1231,7 +1231,7 @@ body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
 .pm-row { display: grid; grid-template-columns: 9.6rem repeat(var(--pm-n), minmax(0, 1fr)); align-items: center; border-top: 1px solid #dde2e8; min-height: 2rem; }
 .quarto-dark .pm-row { border-top-color: #2b3a52; }
 .pm-name { font-size: 0.9rem; } .pm-row.sel .pm-name { font-weight: 700; }
-.pm-cell { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; padding: 3px 1px; }
+.pm-cell { display: flex; flex-wrap: wrap; justify-content: center; gap: 3px; padding: 3px; } .pm-skip { visibility: hidden; }
 .pm-dot { display: inline-block; box-sizing: border-box; width: 10px; height: 10px; border-radius: 50%; background: #22508f; border: 2px solid #22508f; cursor: pointer; transition: transform .1s; }
 .quarto-dark .pm-dot { background: #8fb6ec; border-color: #8fb6ec; }
 .pm-dot.pm-ring, .quarto-dark .pm-dot.pm-ring { background: transparent; }
@@ -1244,7 +1244,7 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 @media (max-width: 767.98px) {   /* phones: the name of the line above its dots */
   .pm { padding: 0.55rem 0.6rem 0.2rem; } .pm-key { text-align: left; } .pm-key .pm-dot:first-child { margin-left: 0; }
   .pm-row { grid-template-columns: repeat(var(--pm-n), minmax(0, 1fr)); padding: 0.25rem 0; } .pm-name { grid-column: 1 / -1; font-size: 0.85rem; } .pm-axis .pm-name { display: none; }
-  .pm-cell { gap: 2px; } .pm-axis { font-size: 0.62rem; }
+  .pm-cell { gap: 2px; padding: 3px 1px; } .pm-axis { font-size: 0.62rem; } .pm-skip-s { visibility: hidden; }
 }
 
 /* ---------- Printing: content only, in dark ink on white ---------- */

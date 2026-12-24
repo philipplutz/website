@@ -471,7 +471,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
       });
       var ax = pmRow(null, ""); ax.setAttribute("aria-hidden", "true");
-      for (var yy = y0; yy <= y1; yy++) { var yl = document.createElement("span"); yl.className = "pm-cell"; yl.textContent = yy; ax.appendChild(yl); }
+      for (var yy = y0; yy <= y1; yy++) { var yl = document.createElement("span"); yl.className = "pm-cell" + ((y1 - yy) % Math.ceil((y1 - y0 + 1) / 20) ? " pm-skip" : "") + ((y1 - yy) % Math.ceil((y1 - y0 + 1) / 11) ? " pm-skip-s" : ""); yl.textContent = yy; ax.appendChild(yl); }   // more years: every second, third ... label
       var tb = document.createElement("button"); tb.type = "button"; tb.className = "pm-toggle"; tb.setAttribute("aria-expanded", "false"); tb.setAttribute("aria-controls", "pub-map");
       tb.innerHTML = '<i class="bi bi-chevron-right" aria-hidden="true"></i><span>Show timeline</span>';
       tb.addEventListener("click", function () { tl.hidden = !tl.hidden; tb.setAttribute("aria-expanded", tl.hidden ? "false" : "true"); tb.lastChild.textContent = tl.hidden ? "Show timeline" : "Hide timeline"; });
