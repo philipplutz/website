@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -996,7 +996,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
       });
       var ax = pmRow(null, ""); ax.setAttribute("aria-hidden", "true");
-      for (var yy = y0; yy <= y1; yy++) { var yl = document.createElement("span"); yl.className = "pm-cell"; yl.textContent = yy; ax.appendChild(yl); }
+      for (var yy = y0; yy <= y1; yy++) { var yl = document.createElement("span"); yl.className = "pm-cell" + ((y1 - yy) % Math.ceil((y1 - y0 + 1) / 20) ? " pm-skip" : "") + ((y1 - yy) % Math.ceil((y1 - y0 + 1) / 11) ? " pm-skip-s" : ""); yl.textContent = yy; ax.appendChild(yl); }   // more years: every second, third ... label
       var tb = document.createElement("button"); tb.type = "button"; tb.className = "pm-toggle"; tb.setAttribute("aria-expanded", "false"); tb.setAttribute("aria-controls", "pub-map");
       tb.innerHTML = '<i class="bi bi-chevron-right" aria-hidden="true"></i><span>Show timeline</span>';
       tb.addEventListener("click", function () { tl.hidden = !tl.hidden; tb.setAttribute("aria-expanded", tl.hidden ? "false" : "true"); tb.lastChild.textContent = tl.hidden ? "Show timeline" : "Hide timeline"; });
