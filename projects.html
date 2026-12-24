@@ -1232,12 +1232,12 @@ document.addEventListener("DOMContentLoaded", function () {
       ["policy", "opinion", "sharing", "trade"].forEach(function (k) {
         var r = pmRow(k, SHORT[k]);
         for (var y = y0; y <= y1; y++) {
-          var c = document.createElement("span"); c.className = "pm-cell"; c.setAttribute("aria-hidden", "true");
+          var c = document.createElement("span"); c.className = "pm-cell" + ((y - y0) * 270 / (y1 - y0 + 1) < SHORT[k].length * 7.2 ? " pm-under" : ""); c.setAttribute("aria-hidden", "true");
           pub.forEach(function (p, n) {
             if (p.y !== y || p.i.tags.indexOf(k) < 0) return;
-            var d = document.createElement("i"); d.className = "pm-dot" + (p.art ? "" : " pm-ring") + (p.start === k ? " pm-start" : ""); d.dataset.n = n; d.title = p.text; c.appendChild(d);
+            var d = document.createElement("i"); d.className = "pm-dot" + (p.art ? "" : " pm-ring") + (p.start === k ? " pm-start" : ""); d.dataset.n = n; d.title = p.text; if (p.start === k) c.prepend(d); else c.appendChild(d);
           });
-          r.appendChild(c);
+          c.style.setProperty("--c", y - y0 + 1); r.appendChild(c);
         }
       });
       var ax = pmRow(null, ""); ax.setAttribute("aria-hidden", "true");
