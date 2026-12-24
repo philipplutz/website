@@ -4,13 +4,13 @@ Source: https://philipplutz.org (generated from the site's pages at each build)
 
 ## Short bio
 
-Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens form attitudes and perceptions on immigration, and how European states cooperate on migration. He holds a PhD in political science from the University of Bern.
+Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens perceive immigration and form attitudes towards it, and how European states cooperate on migration. He holds a PhD in political science from the University of Bern.
 
 Philipp Lutz is a political scientist working in Switzerland and the Netherlands, at the [University of Geneva](https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz) (SNSF Ambizione Fellow) and the [Vrije Universiteit Amsterdam](https://research.vu.nl/en/persons/philipp-lutz/) (Senior Assistant Professor).
 
 [Email](mailto:p.lutz@vu.nl)[CV](https://philipplutz.org/cv.html)[Google Scholar](https://scholar.google.com/citations?user=Ml32muAAAAAJ)
 
-Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original measures and datasets with cross-national comparisons, surveys and experiments.
+Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens perceive immigration and European integration and form attitudes towards them, and how states cooperate to govern migration at the European and international levels. My work combines original measures and datasets with comparative analysis, surveys and experiments.
 
 ## Research agendas
 
@@ -22,9 +22,9 @@ Through migration policies, states decide who may enter, under which conditions 
 
 ### Public opinion and perceptions
 
-*What shapes public preferences and perceptions on immigration?*
+*What shapes public opinion and perceptions of immigration?*
 
-Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form preferences and perceptions on immigration and European integration.
+Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens perceive immigration and European integration and form their preferences.
 
 ### European migration governance
 
@@ -252,7 +252,7 @@ Caught between popular demand and international obligations, politicians eventua
 #### 2019
 
 - **Lutz, P.** (2019) [Variation in policy success: Radical right populism and migration policy](https://philipplutz.org/publications/variation-in-policy-success.html). *West European Politics*, 42(3): 517–544.
-Radical right parties shape migration policy only from within government, where they curb immigrants' rights but not their numbers.
+Radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).
 [PDF](https://philipplutz.org/publications/lutz2018.pdf) · [DOI](https://doi.org/10.1080/01402382.2018.1504509) · [Supplementary material](https://ndownloader.figstatic.com/files/13638401)
 
   Abstract: How do radical right populist parties influence government policies in their core issue of immigration? This article provides a systematic analysis of the direct and indirect effects of radical right anti-immigration parties on migration policy reforms in 17 West European countries from 1990 to 2014. Insights from migration policy theory serve to explain variations in the migration policy success of the radical right. While previous studies mostly treat migration policy as uniform, it is argued that this approach neglects the distinct political logics of immigration and integration policy. This article reveals significant variations in policy success by policy area. While immigration policies have become more liberal despite the electoral success of the radical right, when the radical right is in government office it enacts more restrictions in integration policies. Accordingly, anti-immigrant mobilisation is more likely to influence immigrants’ rights than their actual numbers.
@@ -430,7 +430,7 @@ Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
 
 ### Perceptions and Misperceptions about Immigration
 
-Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
+Public perceptions of immigration are often inaccurate, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
 
 Key findings
 
@@ -444,7 +444,7 @@ Interactive self-test: estimate what Germans and different social groups think a
 
 Project description
 
-Immigration is a central political challenge for European democracies, and public views on it often rest on perceptions more than on facts. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
+Immigration is a central political challenge for European democracies, and public perceptions of it are often inaccurate. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
 
 The research agenda reviews the state of the art and systematises evidence scattered across disciplines, develops novel measurement instruments, collects survey data in different European countries and investigates the sources of misperceptions.
 
@@ -464,7 +464,7 @@ States increasingly use trade agreements to facilitate mobility, control migrati
 
 Key findings
 
-Selective liberalisation. With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
+Selective liberalisation. With multilateral cooperation stalling, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
 Trade logic. Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
 Business migration. Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.
 
@@ -494,8 +494,8 @@ Liberal democracies face a tension between economic needs to remain open to migr
 
 Key findings
 
-Liberal paradox. Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.
-Party influence. Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.
+Liberal paradox. Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission policy became more liberal regardless of who governed, while integration policy became more partisan.
+Party influence. Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).
 Responsiveness. When Swiss voters backed a popular initiative to curb EU immigration that clashed with the free movement agreement, politicians eventually put the agreement first and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.
 
 Project description
@@ -783,12 +783,11 @@ Boulevard du Pont d’Arve 40, 1205 Genève   De Boelelaan 1105, 1081 HV Amsterd
 
 Research profle
 
-Liberal democracies are caught between economic pressures for openness and political demands for
-closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration
-policy‑making, how citizens form perceptions and attitudes on immigration and European integration, and
-how states cooperate to govern migration at the European and international levels. I develop concepts
-and measures, build original datasets, and test explanations with cross‑national comparisons, surveys and
-experiments.
+Liberal democracies are caught between economic pressures for openness and political demands for closure.
+I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy‑
+making, how citizens perceive immigration and European integration and form attitudes towards them, and
+how states cooperate to govern migration at the European and international levels. I develop concepts and
+measures, build original datasets, and test explanations with comparative analysis, surveys and experiments.
 
 Current positions
 Senior Researcher and Principal Investigator (SNSF Ambizione Fellow), 80%   04/2023 – present
