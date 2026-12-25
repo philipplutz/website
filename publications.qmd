@@ -309,7 +309,7 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 :::
 
 ::: {.book-text}
-[]{.ag data-ag="policy"}**Lutz, P.** (Ed.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*]{lang="de"}. Zurich: NZZ Libro. [In German]
+[]{.ag data-ag="policy" data-overview="no"}**Lutz, P.** (Ed.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*]{lang="de"}. Zurich: NZZ Libro. [In German]
 
 [Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn}  
   
@@ -329,7 +329,7 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 - []{.cite data-key="Lutzforthcomingpoliticised"}[]{.ag data-ag="policy"} **Lutz, P.** & Chueri, J. (forthcoming) When is immigration politicised as a labour market issue? An analysis of party manifestos. In P. Odmalm (Ed.), *Immigration in Western Europe: Challenges, Contradictions and Opportunities*. Edinburgh: Edinburgh University Press.  
 <span class="pub-takeaway">Labour market concerns dominated parties' immigration discourse until the 1970s before cultural ones took over; on jobs, mainstream parties have grown more positive while the radical right stays negative.</span>
 
-- []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth, & P. Zwicky (Eds.), [*Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*]{lang="de"}. Zurich: edition 8, pp. 39–50. [In German]  
+- []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy" data-overview="no"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth, & P. Zwicky (Eds.), [*Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*]{lang="de"}. Zurich: edition 8, pp. 39–50. [In German]  
 <span class="pub-takeaway">Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.</span>
 [PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn} 
 
@@ -384,7 +384,7 @@ of an ageing population. <figure class="pub-fig fig-narrow" style="max-width:480
 <span class="pub-takeaway">Swiss direct democracy, federalism and consensus put weight on input legitimacy, which can sideline evidence; evaluations across the policy process help secure output legitimacy.</span>
 [PDF](publications/sager_et_al2017.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/evaluation-im-politischen-system-der-schweiz-9783038103059-t-13624){.pub-btn}
 
-- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In [*Migrationsland Schweiz*]{lang="de"}. Zurich: Hier und Jetzt. [In German]  
+- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy" data-overview="no"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt. [In German]  
 <span class="pub-takeaway">An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.</span>
 [PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
 
