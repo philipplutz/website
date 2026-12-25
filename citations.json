@@ -1368,6 +1368,6 @@
  },
  "key:Schlegel2016gebuehr": {
   "key": "Schlegel2016gebuehr",
-  "bibtex": "@incollection{Schlegel2016gebuehr,\n  author = {Schlegel, S. and Lutz, Philipp and Kaufmann, D.},\n  title = {{Migration mit einer Gebühr schrittweise liberalisieren}},\n  booktitle = {{Migrationsland Schweiz}},\n  publisher = {Hier und Jetzt},\n  address = {Zürich},\n  year = {2016},\n  language = {german}\n}"
+  "bibtex": "@incollection{Schlegel2016gebuehr,\n  author = {Schlegel, S. and Lutz, Philipp and Kaufmann, D.},\n  title = {{Migration mit einer Gebühr schrittweise liberalisieren}},\n  booktitle = {{Migrationsland Schweiz: 15 Vorschläge für die Zukunft}},\n  editor = {Abbt, Christine and Rochel, Johan},\n  publisher = {Hier und Jetzt},\n  address = {Baden},\n  year = {2016},\n  language = {german}\n}"
  }
 }
