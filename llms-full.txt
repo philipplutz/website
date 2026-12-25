@@ -965,8 +965,8 @@ Books and book chapters
 2. Lutz, Philipp (ed.) (2017) Neuland: Schweizer Migrationspolitik im 21. Jahrhundert. Zurich: NZZ Libro.
    (Editor and co‑author of several chapters) [in German]
 1. Schlegel, Stefan, Philipp Lutz, and David Kaufmann (2016) Migration mit einer Gebühr schrittweise
-   liberalisieren. In: Migrationsland Schweiz: 15 Vorschläge für die Zukunf, edited by Johan Rochel and
-   Christine Abbt. Baden: Hier und Jetzt. [in German]
+   liberalisieren. In: Migrationsland Schweiz: 15 Vorschläge für die Zukunf, edited by Christine Abbt and
+   Johan Rochel. Baden: Hier und Jetzt. [in German]
 
 Datasets
 6. Lavenex, Sandra, Philipp Lutz, and Paula Hofmeyer‑Zlotnik (2026) Migration Provisions in Preferential
@@ -1295,7 +1295,7 @@ Full lists of articles, events, media coverage and policy uptake, with links: ph
 Languages and skills
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 24 December 2026
+Last updated: 25 December 2026
 
    10/10
 ```
