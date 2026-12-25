@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -940,8 +940,8 @@ document.addEventListener("DOMContentLoaded", function () {
         });
         bar.appendChild(b);
       });
-      /* Timeline: one row per research line, one column per year, one dot per publication. Folded in; the button opens it. */
-      var pub = items.filter(function (i) { return !i.tr && !i.el.closest("#work-in-progress, #thesis"); }).map(function (i) {
+      /* Timeline: one row per research line, one column per year, one dot per publication (data-overview="no" on the research-line marker leaves out policy books and essays). Folded in; the button opens it. */
+      var pub = items.filter(function (i) { return !i.tr && !i.el.closest("#work-in-progress, #thesis") && !i.el.querySelector('.ag[data-overview="no"]'); }).map(function (i) {
         var m = i.el.textContent.match(/\((\d{4})[a-z]?\)/), t = i.el.cloneNode(true), st = i.el.querySelector('[id^="start-"]');
         t.querySelectorAll("details, .pub-takeaway, .pub-btn, button").forEach(function (x) { x.remove(); });
         return { i: i, y: m ? +m[1] : null, art: !!i.el.closest("#articles"), text: t.textContent.replace(/\s+/g, " ").trim(),
@@ -949,7 +949,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }).filter(function (p) { return p.y; });                                // forthcoming: once it has appeared
       var ys = pub.map(function (p) { return p.y; }), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
       var tl = document.createElement("div"); tl.className = "pm"; tl.id = "pub-map"; tl.hidden = true; tl.style.setProperty("--pm-n", y1 - y0 + 1);
-      tl.innerHTML = '<p class="pm-key" aria-hidden="true"><i class="pm-dot pm-start"></i>where to start <i class="pm-dot"></i>article <i class="pm-dot pm-ring"></i>book or chapter</p>';
+      tl.innerHTML = '<p class="pm-key" aria-hidden="true"><i class="pm-dot pm-start"></i>where to start <i class="pm-dot"></i>article <i class="pm-dot pm-ring"></i>' + (pub.some(function (p) { return p.i.el.closest("#books"); }) ? "book or chapter" : "chapter") + "</p>";
       var pmRow = function (k, name) { var r = document.createElement("div"); r.className = "pm-row" + (k ? "" : " pm-axis"); if (k) r.dataset.row = k; var n = document.createElement("span"); n.className = "pm-name"; n.textContent = name; r.appendChild(n); tl.appendChild(r); return r; };
       ["policy", "opinion", "sharing", "trade"].forEach(function (k) {
         var r = pmRow(k, SHORT[k]);
