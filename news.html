@@ -623,7 +623,7 @@ document.addEventListener("DOMContentLoaded", function () {
    New buttons get an icon automatically; unknown labels get a generic one. */
 document.addEventListener("DOMContentLoaded", function () {
   var rules = [
-    [/^pdf$|accepted version/i,            "bi-file-earmark-pdf"],
+    [/^pdf\b|accepted version/i,            "bi-file-earmark-pdf"],
     [/^order|^buy/i,                       "bi-cart"],
     [/^doi$/i,                             "bi-link-45deg"],
     [/supplement|appendix/i,               "bi-paperclip"],
