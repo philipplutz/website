@@ -1,0 +1,18 @@
+name: Archive own posts
+
+# Run by hand under Actions ("Run workflow"): saves Philipp's own posts, short articles and policy papers
+# in the Internet Archive, so that a copy remains if an outlet's website disappears. Changes nothing on the site.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save pages in the Internet Archive
+        run: python3 -u .github/scripts/archive_links.py
