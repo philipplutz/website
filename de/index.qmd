@@ -136,7 +136,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, online first.
 <span class="pub-takeaway">Dass Handelsabkommen immer häufiger Bestimmungen zur Erleichterung der Arbeitsmobilität enthalten, folgt einer handelspolitischen Logik wirtschaftlicher Verflechtung, nicht einer Logik der Migrationskontrolle.</span>
-[PDF](https://rdcu.be/TfLEyduaBCPa){.pub-btn} · [Artikel](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn}
+[PDF](../publications/lutz_et_al2026_RIO.pdf){.pub-btn} · [Artikel](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn}
 
 - Lavenex, S., Hoffmeyer-Zlotnik, P., Alvarado, M. & **Lutz, P.** (2025) Attracting migrants through the backdoor: Business migration in Switzerland. *Migration Studies*, 13(3): mnaf028.
 <span class="pub-takeaway">Über unternehmensbezogene Migration, also konzerninterne Transfers, Geschäftsreisende und Dienstleistungserbringer, können Regierungen die Nachfrage nach Arbeitskräften decken, ohne politischen Widerstand auszulösen: durch befristete Zulassung, eingeschränkte Rechte und geringe öffentliche Aufmerksamkeit.</span>
