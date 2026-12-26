@@ -21,6 +21,11 @@ The same run (in the build only, nothing is committed):
   - links each title on publications.qmd to its page;
   - adds the page URL, the "In brief" sentence and the abstract to the articles in pub-ld.html.
 
+Each article page also has a "Data" line, and its hidden metadata carry the keywords, the licence,
+the funding, the supplementary material and the replication data (pub-meta.json, by DOI; the last three from
+the buttons and the funding line on publications.qmd). An article without a row in pub-meta.json simply
+gets no such line.
+
 Sources: publications.qmd (texts and buttons), citations.json (Crossref metadata for DOIs),
 _scripts/citations_manual.bib (thesis and chapters), scholar.json and mentions.yml. Nothing has to be written by hand:
 a new entry on publications.qmd gets its page at the next build.
@@ -36,6 +41,7 @@ QMD = ROOT / "publications.qmd"
 CIT = ROOT / "citations.json"
 SCHOLAR = ROOT / "scholar.json"
 MENTIONS = ROOT / "mentions.yml"
+PUBMETA = ROOT / "pub-meta.json"   # DOI -> data (visible line), keywords, license
 MANUAL = Path(__file__).resolve().parent / "citations_manual.bib"
 LD = ROOT / "pub-ld.html"
 OUTDIR = ROOT / "publications"
@@ -279,6 +285,7 @@ def scholar_tags(e, m, url):
     t.append(("citation_abstract_html_url", url))
     if e["lang"] != "en":
         t.append(("citation_language", e["lang"]))
+    t += [("citation_keywords", k) for k in e["meta"].get("keywords", [])]
     return "\n".join(f'<meta name="{k}" content="{attr(v)}">' for k, v in t if v)
 
 
@@ -308,8 +315,34 @@ def jsonld(e, m, url, abstract):
         d["isPartOf"] = {"@type": "Book", "name": m["book"]}
         if m["publisher"]:
             d["isPartOf"]["publisher"] = {"@type": "Organization", "name": m["publisher"]}
-    elif e["kind"] == "thesis":
+    d.update(open_science(e))
+    if e["kind"] == "thesis":
         d["sourceOrganization"] = {"@type": "CollegeOrUniversity", "name": "University of Bern"}
+    return d
+
+
+def site_url(u):
+    return u if re.match(r"^https?:", u) else f"{SITE}/{u.lstrip('/')}"
+
+
+def open_science(e):
+    """Keywords and licence (pub-meta.json), funding, supplementary material and replication data for schema.org."""
+    d, meta = {}, e["meta"]
+    if meta.get("keywords"):
+        d["keywords"] = meta["keywords"]
+    if meta.get("license"):
+        d["license"] = meta["license"]
+        d["isAccessibleForFree"] = True
+    fund = re.search(r'<p class="pub-funding">\s*Funding:\s*(.*?)</p>', e["abstract"], re.S)
+    if fund:
+        d["funding"] = {"@type": "Grant", "name": strip_md(fund.group(1)).rstrip(".")}
+    btn = " ".join(e["buttons"])
+    sup = re.search(r"\[Supplementary material[^\]]*\]\(\s*([^)\s]+)\s*\)", btn)
+    if sup:
+        d["associatedMedia"] = {"@type": "MediaObject", "name": "Supplementary material", "contentUrl": site_url(sup.group(1))}
+    data = re.findall(r"\[((?:Replication|Dataset)[^\]]*)\]\(\s*([^)\s]+)\s*\)", btn)
+    if data:
+        d["isBasedOn"] = [{"@type": "CreativeWork", "name": html.unescape(n) + ": " + e["title"], "url": site_url(u)} for n, u in data]
     return d
 
 
@@ -506,6 +539,8 @@ def page(e, m, slug, card=None, extra=None):
         out += [fix_paths(" · ".join(e["buttons"])), ""]
     for x in e["extra"]:
         out += [fix_paths(x), ""]
+    if e["meta"].get("data"):
+        out += [f'<p class="pp-data"><span class="pp-label">Data:</span> {html.escape(e["meta"]["data"])}</p>', ""]
     if e["abstract"]:
         out += ["## " + (e["summary"] or "Abstract"), "", '::: {.pp-abstract}', fix_paths(e["abstract"]), ":::", ""]
     if extra and extra.get("reception"):
@@ -554,11 +589,17 @@ def main():
     manual = bib_entries()
     scholar, updated = load_scholar()
     mentions = load_mentions()
+    pubmeta = json.loads(PUBMETA.read_text(encoding="utf-8")) if PUBMETA.exists() else {}
+    pubmeta = {k.lower(): v for k, v in pubmeta.items()}
+    no_meta = []
     used, done, skipped, cards = set(), [], [], 0
     for kind, idx, ls in blocks(lines):
         e = parse(kind, idx, ls)
         if not e:
             skipped.append(ls[0][:80]); continue
+        e["meta"] = pubmeta.get((e["doi"] or "").lower(), {})
+        if kind == "article" and (e["doi"] or "").lower() not in pubmeta:
+            no_meta.append(e["title"])
         slug = slug_for(e["title"], used)
         m = metadata(e, cit, manual)
         card = None if dry else og_card(e, slug)
@@ -571,6 +612,8 @@ def main():
                   f"abstract={'y' if ab else '-'} authors={len(m['authors'])}")
         else:
             (OUTDIR / f"{slug}.qmd").write_text(text, encoding="utf-8")
+    for t in no_meta:
+        print("No row in pub-meta.json (no data line):", t)
     for s in skipped:
         print("Not parsed, no page:", s)
     if dry:

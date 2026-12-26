@@ -1136,6 +1136,7 @@ span.pub-funding { margin-top: 0.35rem; }
 .pub-page .pp-abstract { line-height: 1.6; }
 .pub-page .pp-cites { margin: 0 0 0.9rem; }
 .pub-page .pp-label { font-weight: 600; }
+.pub-page .pp-data { margin: 0.9rem 0 0.9rem; }
 /* Abstracts justified with hyphenation on wider screens, left-aligned on phones, as on the Publications page */
 @media (min-width: 768px) {
   .pub-page .pp-abstract { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
