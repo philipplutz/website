@@ -710,7 +710,7 @@ Publications using the data (2)
 
 ### Replication files
 
-Replication packages for 13 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Ten of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+Replication packages for 14 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
 
 ## Teaching
 
