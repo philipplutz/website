@@ -729,11 +729,11 @@ Introduction: [Conceptualising and measuring migration policies](https://philipp
 
 Overviews: [Schmid (forthcoming)](https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law) · [Solano & Huddleston (2022)](https://doi.org/10.1007/978-3-030-92377-8_24) · [Migration Research Hub](https://migrationresearch.com/migration-policy-indicators)
 
-Migration policies: [IMPIC](https://doi.org/10.7802/2786) · [DEMIG POLICY](https://migrationinstitute.org/data/demig-data/demig-policy-1) · [MIPEX](https://www.mipex.eu) · [GLOBALCIT](https://globalcit.eu/globalcit-citizenship-law-dataset/) · [DWRAP](https://datacatalog.worldbank.org/search/dataset/0066171/dataset-of-world-refugee-and-asylum-policies-dwrap)
+Migration policies: [IMPIC](https://doi.org/10.7802/2786) · [DEMIG POLICY](https://migrationinstitute.org/data/demig-data/demig-policy-1) · [MIPEX](https://www.mipex.eu) · [GLOBALCIT](https://globalcit.eu/globalcit-citizenship-law-dataset/)
 
 Migration statistics: [Eurostat](https://ec.europa.eu/eurostat/web/migration-asylum) · [UNHCR](https://www.unhcr.org/refugee-statistics/) · [Migration Data Portal](https://www.migrationdataportal.org)
 
-Politics and institutions: [CPDS](https://cpds-data.org) · [CHES](https://www.chesdata.eu) · [Manifesto Project](https://manifesto-project.wzb.eu) · [V-Dem](https://www.v-dem.net) · [Demscore](https://www.demscore.se)
+Politics and institutions: [CPDS](https://cpds-data.org) · [CHES](https://www.chesdata.eu) · [Manifesto Project](https://manifesto-project.wzb.eu) · [V-Dem](https://www.v-dem.net)
 
 Public opinion: [European Social Survey](https://www.europeansocialsurvey.org) · [Eurobarometer](https://europa.eu/eurobarometer)
 
