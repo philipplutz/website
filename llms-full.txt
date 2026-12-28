@@ -726,11 +726,9 @@ Migration policies: [IMPIC](https://doi.org/10.7802/2786) · [DEMIG POLICY](http
 
 Migration statistics: [Eurostat](https://ec.europa.eu/eurostat/web/migration-asylum) · [UNHCR](https://www.unhcr.org/refugee-statistics/) · [Migration Data Portal](https://www.migrationdataportal.org)
 
-Parties and governments: [CPDS](https://cpds-data.org) · [CHES](https://www.chesdata.eu) · [Manifesto Project](https://manifesto-project.wzb.eu)
+Politics and institutions: [CPDS](https://cpds-data.org) · [CHES](https://www.chesdata.eu) · [Manifesto Project](https://manifesto-project.wzb.eu) · [V-Dem](https://www.v-dem.net) · [Demscore](https://www.demscore.se)
 
 Public opinion: [European Social Survey](https://www.europeansocialsurvey.org) · [Eurobarometer](https://europa.eu/eurobarometer)
-
-Democracy and institutions: [V-Dem](https://www.v-dem.net) · [Quality of Government](https://www.gu.se/en/quality-government) · [Demscore](https://www.demscore.se) (combines these and other datasets)
 
 ## Teaching
 
