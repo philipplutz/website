@@ -356,9 +356,9 @@ Replication packages for 15 publications are linked from their entries on the [p
 <dl class="res-list">
 <dt>Introduction</dt><dd><a href="files/measuring_migration_policies.pdf">Conceptualising and measuring migration policies</a> (PDF, one page)</dd>
 <dt>Overviews</dt><dd><a href="https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law">Schmid (forthcoming)</a> · <a href="https://doi.org/10.1007/978-3-030-92377-8_24">Solano &amp; Huddleston (2022)</a> · <a href="https://migrationresearch.com/migration-policy-indicators">Migration Research Hub</a></dd>
-<dt>Migration policies</dt><dd><a href="https://doi.org/10.7802/2786">IMPIC</a> · <a href="https://migrationinstitute.org/data/demig-data/demig-policy-1">DEMIG POLICY</a> · <a href="https://www.mipex.eu">MIPEX</a> · <a href="https://globalcit.eu/globalcit-citizenship-law-dataset/">GLOBALCIT</a> · <a href="https://datacatalog.worldbank.org/search/dataset/0066171/dataset-of-world-refugee-and-asylum-policies-dwrap">DWRAP</a></dd>
+<dt>Migration policies</dt><dd><a href="https://doi.org/10.7802/2786">IMPIC</a> · <a href="https://migrationinstitute.org/data/demig-data/demig-policy-1">DEMIG POLICY</a> · <a href="https://www.mipex.eu">MIPEX</a> · <a href="https://globalcit.eu/globalcit-citizenship-law-dataset/">GLOBALCIT</a></dd>
 <dt>Migration statistics</dt><dd><a href="https://ec.europa.eu/eurostat/web/migration-asylum">Eurostat</a> · <a href="https://www.unhcr.org/refugee-statistics/">UNHCR</a> · <a href="https://www.migrationdataportal.org">Migration Data Portal</a></dd>
-<dt>Politics and institutions</dt><dd><a href="https://cpds-data.org">CPDS</a> · <a href="https://www.chesdata.eu">CHES</a> · <a href="https://manifesto-project.wzb.eu">Manifesto Project</a> · <a href="https://www.v-dem.net">V-Dem</a> · <a href="https://www.demscore.se">Demscore</a></dd>
+<dt>Politics and institutions</dt><dd><a href="https://cpds-data.org">CPDS</a> · <a href="https://www.chesdata.eu">CHES</a> · <a href="https://manifesto-project.wzb.eu">Manifesto Project</a> · <a href="https://www.v-dem.net">V-Dem</a></dd>
 <dt>Public opinion</dt><dd><a href="https://www.europeansocialsurvey.org">European Social Survey</a> · <a href="https://europa.eu/eurobarometer">Eurobarometer</a></dd>
 </dl>
 :::
