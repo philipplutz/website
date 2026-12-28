@@ -76,7 +76,7 @@ Integration has become a dominant framework in the governance of immigration, in
   <p class="pub-funding">Funding: nccr – on the move (collaborative project grant).</p>
   </details>
 - []{#pub-public-good .ag data-ag="sharing" data-pr="ambizione"} **Lutz, P.** & Caballero-Vélez, D. (2026) Refugee protection as a public good: What benefits do states derive? *Perspectives on Politics*, 24(2): 555–570.  
-<span class="pub-takeaway">The benefits states derive from refugee protection (legitimacy, security, reputation and development) depend on how they define their interests and which norms they follow.</span>
+<span class="pub-takeaway">The benefits states derive from refugee protection (legitimacy, security, reputation and development) are politically constructed: they rest on contested interpretations of interests and norms.</span>
 [PDF](publications/lutz_caballero2024.pdf){.pub-btn} · [DOI](https://doi.org/10.1017/S1537592724001014){.pub-btn} 
 <details>
     <summary>Abstract</summary>

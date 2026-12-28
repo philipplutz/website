@@ -52,7 +52,7 @@ The project asks how normative expectations differ for immigrants compared with 
 
 <div class="proj-findings"><p class="pf-label">Key findings</p>
 <ul>
-<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically, states minimising their intake and refugees seeking their preferred destination; the benefits states derive from protection depend on how they define their interests and which norms they follow.</li>
+<li><strong>Collective action.</strong> Refugee protection is a collective action problem in which states and refugees both act strategically: states minimise their intake, and refugees seek their preferred destination. What states see as the benefits of protection is politically constructed, as interests and norms are interpreted and contested in domestic and international politics.</li>
 <li><strong>Dublin system.</strong> Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.</li>
 <li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.</li>
 </ul></div>
