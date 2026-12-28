@@ -536,8 +536,9 @@ def page(e, m, slug, card=None, extra=None):
         out += [fix_paths(e["award"]), ""]
     if e["takeaway"]:
         out += [e["takeaway"], ""]
-    if e["buttons"]:
-        out += [fix_paths(" · ".join(e["buttons"])), ""]
+    row = e["buttons"] + (["[Cite](#cite){.pub-btn}"] if m["bibtex"] else [])     # Cite jumps to the box at the end of the page
+    if row:
+        out += [fix_paths(" · ".join(row)), ""]
     for x in e["extra"]:
         out += [fix_paths(x), ""]
     if e["meta"].get("data"):
