@@ -870,7 +870,8 @@ Peer‑reviewed journal articles
 22. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, Mariana Alvarado, and Philipp Lutz (2025) Attracting
    migrants through the backdoor: Business migration in Switzerland. Migration Studies, 13(3): mnaf028.
 21. Alvarado, Mariana, Paula Hofmeyer‑Zlotnik, Sandra Lavenex, and Philipp Lutz (2025) Business
-   migration between labour and trade: Evidence from Switzerland. Comparative Migration Studies, 13: 60.
+   migration between labour and trade: Evidence from Switzerland. Comparative Migration Studies, 13(1):
+   60.
 20. Lutz, Philipp (2025) Do immigrants at bay keep the xenophobes away? Post‑entry rights and public
    opposition to immigrant admission. European Political Science Review, 17(1): 128–142.
 
@@ -879,11 +880,12 @@ Peer‑reviewed journal articles
 18. Lutz, Philipp (2024) Allowing mobility and preventing migration? The combination of entry and stay in
    immigration policies. West European Politics, 47(4): 840–866.
 17. Lavenex, Sandra, Philipp Lutz, and Paula Hofmeyer‑Zlotnik (2024) Migration governance through trade
-   agreements: Insights from the MITA dataset. The Review of International Organizations, 19: 147–173.
+   agreements: Insights from the MITA dataset. The Review of International Organizations, 19(1): 147–173.
 
 16. Hofmeyer‑Zlotnik, Paula, Sandra Lavenex, and Philipp Lutz (2024) The limits of EU market power in
    migration externalization: Explaining migration control provisions in EU preferential trade agreements.
    Journal of Common Market Studies, 62(5): 1351–1378.
+
 15. Lavenex, Sandra, and Philipp Lutz (2023) Third country access to EU agencies: Exploring spaces for
    influence. Journal of Common Market Studies, 61(6): 1563–1586.
 
@@ -897,13 +899,13 @@ Peer‑reviewed journal articles
    motivations and determinants. British Journal of Political Science, 53(2): 674–689.
 
 12. Armingeon, Klaus, and Philipp Lutz (2023) Citizens’ response to a non‑responsive government: The case
-   of the Swiss initiative on mass immigration. Comparative European Politics, 21: 133–151.
+   of the Swiss initiative on mass immigration. Comparative European Politics, 21(2): 133–151.
 11. Lutz, Philipp, and Lea Portmann (2022) Why do states admit refugees? A comparative analysis of
    resettlement policies in OECD countries. Journal of Ethnic and Migration Studies, 48(11): 2515–2539.
 
-10. Schultz, Caroline, Philipp Lutz, and Stephan Simon (2021) Explaining the immigration policy mix: The
-   relative openness towards asylum and labour migration. European Journal of Political Research, 60(4):
-   763–784.
+10. Schultz, Caroline, Philipp Lutz, and Stephan Simon (2021) Explaining the immigration policy mix:
+   Countries’ relative openness to asylum and labour migration. European Journal of Political Research,
+   60(4): 763–784.
 9. Lutz, Philipp, Anna Stünzi, and Stefan Manser‑Egli (2021) Responsibility‑sharing in refugee protection:
    Lessons from climate governance. International Studies Quarterly, 65(2): 476–487.
 
@@ -919,7 +921,8 @@ Peer‑reviewed journal articles
 5. Lutz, Philipp, David Kaufmann, and Anna Stünzi (2020) Humanitarian protection as a European public
    good: The strategic role of states and refugees. Journal of Common Market Studies, 58(3): 757–775.
 4. Armingeon, Klaus, and Philipp Lutz (2020) Muddling between responsiveness and responsibility: The
-   Swiss case of a non‑implementation of a constitutional rule. Comparative European Politics, 18: 256–280.
+   Swiss case of a non‑implementation of a constitutional rule. Comparative European Politics, 18(2):
+   256–280.
 
 3. Lutz, Philipp (2019) Variation in policy success: Radical right populism and migration policy. West
    European Politics, 42(3): 517–544.
@@ -927,7 +930,7 @@ Peer‑reviewed journal articles
    policies: A framing experiment. Land Use Policy, 73: 225–238.
 
 1. Lutz, Philipp (2017) Two logics of policy intervention in immigrant integration: An institutionalist
-   framework based on capabilities and aspirations. Comparative Migration Studies, 5(1): 1–19.
+   framework based on capabilities and aspirations. Comparative Migration Studies, 5(1): 19.
 
 Books and book chapters
 13. Lutz, Philipp, and Juliana Chueri (forthcoming) When is immigration politicised as a labour market
@@ -1306,7 +1309,7 @@ Full lists of articles, events, media coverage and policy uptake, with links: ph
 Languages and skills
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 25 December 2026
+Last updated: 28 December 2026
 
    10/10
 ```
