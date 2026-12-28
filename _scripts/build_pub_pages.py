@@ -529,6 +529,7 @@ def page(e, m, slug, card=None, extra=None):
            "  - text: |",
            indent(head),
            "---", "", MARK, "",
+           f'<p class="pp-top"><a href="{back}"><i class="bi bi-arrow-left" aria-hidden="true"></i> All publications</a></p>', "",
            f'<p class="pp-kind">{kind_label}' + (f' · {agenda}' if agenda else "") + "</p>", "",
            f'<p class="pp-ref">{fix_paths(e["ref_md"])}</p>', ""]
     if e["award"]:
