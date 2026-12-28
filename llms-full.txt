@@ -364,7 +364,7 @@ Papers under review (8)
 
 ## Projects
 
-The funded projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
+The projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
 
 Jump to:[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
   var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
