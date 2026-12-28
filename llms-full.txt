@@ -22,9 +22,9 @@ Through migration policies, states decide who may enter, under which conditions 
 
 ### Public opinion and perceptions
 
-*What shapes public opinion and perceptions of immigration?*
+*What do citizens think about immigration, and why?*
 
-Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens perceive immigration and European integration and form their preferences.
+Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form these preferences and perceptions, on immigration as well as on European integration.
 
 ### European migration governance
 
@@ -73,7 +73,7 @@ Jump to:[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https:
 #### 2026
 
 - **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) [Trading migration? Explaining mobility provisions in preferential trade agreements](https://philipplutz.org/publications/trading-migration.html). *The Review of International Organizations*, online first.
-The proliferation of provisions facilitating labour mobility in preferential trade agreements follows a trade logic of economic interdependence, not a migration control logic.
+Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
 [PDF](https://philipplutz.org/publications/lutz_et_al2026_RIO.pdf) · [DOI](https://doi.org/10.1007/s11558-026-09654-2) · [Supplementary material](https://philipplutz.org/publications/lutz_et_al2026_RIO_supplementary.pdf) · [Replication files](https://zenodo.org/records/22900298)
 
   Abstract: Notwithstanding a generally unfavorable political climate regarding international migration, preferential trade agreements (PTAs) increasingly include provisions facilitating the temporary movement of specific categories of workers. Today, approximately seven in ten newly concluded PTAs contain clauses that enable the mobility of workers and businesspeople—particularly business visitors and intra-corporate transferees, who constitute a substantial share of skilled temporary migration in advanced industrial economies. This trend is striking given states’ longstanding emphasis on preserving sovereign control over migration policy. This article investigates the drivers of mobility provisions in PTAs and the implications for broader economic and migration policy. We develop and test three theoretical logics: (1) a trade logic grounded in interests resulting from economic interdependence; (2) a politics logic centered on migration control objectives; and (3) an institutional logic emphasizing path dependence and diffusion. Drawing on the MITA dataset, which codes mobility provisions in PTAs globally from 1960 to 2020, we find that economic interdependence and institutional path dependence are the primary forces behind mobility provisions, while migration control prerogatives have little explanatory power for either the presence, scope, or depth of these provisions. Our findings underscore the economic rationale behind mobility provisions in trade agreements, highlighting a pattern of selective liberalization for highly skilled workers and an increasingly fragmented landscape of migration governance. Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
@@ -518,7 +518,7 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 ## Data
 
-Much of my research relies on original data on government policies and public opinion. This page provides access to these datasets, with codebooks and documentation, for scholars, policymakers and the wider public. If you use these data or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
+Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
 Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
 
@@ -668,7 +668,7 @@ Interactive self-test: estimate what Germans and different social groups think a
 #### Immigration misperceptions module, MOSAiCH 2023
 Lutz, P., & Bitschnau, M. (2023)
 
-Our module in MOSAiCH 2023, the annual population survey of social attitudes in Switzerland run by FORS, measures misperceptions about immigration. The items measure misperceptions beyond innumeracy and distinguish them from guessing.
+Our module in MOSAiCH 2023, the annual population survey of social attitudes in Switzerland run by FORS, measures perceptions of immigration in four areas: demographics, culture, economy and security. Respondents also state how confident they are, which separates misperceptions from guessing.
 
 Survey: MOSAiCH 2023, population of Switzerland, push-to-web mixed mode in German, French and Italian
 
@@ -726,7 +726,7 @@ University Teaching Qualification (UTQ), Vrije Universiteit Amsterdam, 2023
 
 ### Thesis supervision
 
-I have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise theses in comparative and European politics, including on migration and public opinion, and I particularly welcome theses with a quantitative-comparative design. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+I have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise in comparative and European politics and particularly welcome quantitative-comparative designs. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
 
 ### Courses
 
