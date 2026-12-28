@@ -4,7 +4,9 @@ project:
   render:                 # figures.qmd is an unpublished draft: left out, so no blank page goes online
     - "**/*.qmd"
     - "!figures.qmd"
-  post-render: _scripts/fix_titles.py
+  post-render:
+    - _scripts/fix_titles.py
+    - _scripts/fix_sitemap.py
   resources:
     - fonts/
     - mentions.yml
