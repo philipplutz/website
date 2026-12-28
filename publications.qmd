@@ -392,10 +392,10 @@ of an ageing population. <figure class="pub-fig fig-narrow" style="max-width:480
 
 For outreach publications see [Engagement](engagement.qmd).
 
-## Work in progress {#work-in-progress}
+## Work in progress (8) {#work-in-progress}
 
 <details class="wip">
-<summary>Papers under review (8)</summary>
+<summary>Show titles</summary>
 
 - **Lutz, P.** Ignorant or biased? Immigration misperceptions as motivated social comparison.
 - **Lutz, P.** Refugees welcome, but not here? NIMBYism and responsibility-sharing in Europe.
@@ -425,5 +425,5 @@ sharing (European governance and responsibility-sharing), trade (trade agreement
 Example: - []{.ag data-ag="trade policy"} **Lutz, P.** (2027) ...
 The filter buttons and the publication counts on the homepage use these tags.
 Translations of an entry get data-tr="1" as well, so the homepage counts them only once.
-Work in progress: titles and co-authors only, no journals; when a paper is accepted, move it up to the journal articles.
+Work in progress: titles and co-authors only, no journals; when a paper is accepted, move it up to the journal articles and lower the number in the heading.
 -->
