@@ -527,7 +527,7 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)[Further resources](https://philipplutz.org/#further-resources)
+Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
 
 ### Policy datasets
 
@@ -723,20 +723,6 @@ Publications using the data (2)
 
 Replication packages for 15 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
 
-### Further resources
-
-Introduction: [Conceptualising and measuring migration policies](https://philipplutz.org/files/measuring_migration_policies.pdf) (PDF, one page)
-
-Overviews: [Schmid (forthcoming)](https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law) · [Solano & Huddleston (2022)](https://doi.org/10.1007/978-3-030-92377-8_24) · [Migration Research Hub](https://migrationresearch.com/migration-policy-indicators)
-
-Migration policies: [IMPIC](https://doi.org/10.7802/2786) · [DEMIG POLICY](https://migrationinstitute.org/data/demig-data/demig-policy-1) · [MIPEX](https://www.mipex.eu) · [GLOBALCIT](https://globalcit.eu/globalcit-citizenship-law-dataset/)
-
-Migration statistics: [Eurostat](https://ec.europa.eu/eurostat/web/migration-asylum) · [UNHCR](https://www.unhcr.org/refugee-statistics/) · [Migration Data Portal](https://www.migrationdataportal.org)
-
-Politics and institutions: [CPDS](https://cpds-data.org) · [CHES](https://www.chesdata.eu) · [Manifesto Project](https://manifesto-project.wzb.eu) · [V-Dem](https://www.v-dem.net)
-
-Public opinion: [European Social Survey](https://www.europeansocialsurvey.org) · [Eurobarometer](https://europa.eu/eurobarometer)
-
 ## Teaching
 
 I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German.
@@ -790,7 +776,7 @@ I also host visiting researchers in Amsterdam and Geneva and work closely with j
 
 - Guest lecture “Migration” (2025, 2026). Course “The Governance and Politics of Social Problems”, Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam
 - Guest lecture “Connecting Countries and Dividing People: What Solution to Refugee Protection in the European Union?” (2025). John Stuart Mill College, Vrije Universiteit Amsterdam
-- PhD workshop “How to Conceptualise and Measure Migration Policies?” (2023). nccr – on the move, University of Neuchâtel
+- PhD workshop “How to Conceptualise and Measure Migration Policies?” (2023). nccr – on the move, University of Neuchâtel · [One-page overview (PDF)](https://philipplutz.org/files/measuring_migration_policies.pdf)
 - Guest lecture “Migration and Asylum Policies: Measurement and Indices” (2019, 2021). MA seminar “Global Migration Governance” (2019, 2021) and Geneva Summer School “Global and Regional Migration Governance” (2019), University of Geneva
 - PhD workshop “Migration Policy Data across Time and Space: Measurement, Analysis, and the Migration-Mobility Nexus” (2019). University of Neuchâtel, with Carlo Knotz
 
