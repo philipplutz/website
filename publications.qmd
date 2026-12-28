@@ -32,7 +32,7 @@ For the most up-to-date list and citation counts, see my [Google Scholar profile
 ### 2026
 
 - []{#pub-trading-migration .ag data-ag="trade" data-pr="mobilities"} **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, online first.  
-<span class="pub-takeaway">The proliferation of provisions facilitating labour mobility in preferential trade agreements follows a trade logic of economic interdependence, not a migration control logic.</span>
+<span class="pub-takeaway">Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.</span>
 [PDF](publications/lutz_et_al2026_RIO.pdf){.pub-btn} · [DOI](https://doi.org/10.1007/s11558-026-09654-2){.pub-btn} · [Supplementary material](publications/lutz_et_al2026_RIO_supplementary.pdf){.pub-btn} · [Replication files](https://zenodo.org/records/22900298){.pub-btn}
 <details> 
     <summary>Abstract</summary>

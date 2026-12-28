@@ -48,9 +48,9 @@ Through migration policies, states decide who may enter, under which conditions 
 ::: {.agenda-body}
 ### Public opinion and perceptions
 
-<p class="agenda-q">What shapes public opinion and perceptions of immigration?</p>
+<p class="agenda-q">What do citizens think about immigration, and why?</p>
 
-Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens perceive immigration and European integration and form their preferences.
+Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form these preferences and perceptions, on immigration as well as on European integration.
 
 <p class="agenda-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-ag="opinion" href="publications.html#agenda=opinion">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-folder2-open" aria-hidden="true"></i><a href="projects.html#nwo">NWO project</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mosaich-2023">Survey data</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><a href="projects.html#bias-explorer">Bias Explorer</a></span></p>
 :::
@@ -93,7 +93,7 @@ I teach comparative and European politics, research design and migration policy 
 
 ## Public engagement {.home-section}
 
-My research engages with public and policy debates on migration, asylum and European integration through public talks, think-tank work, policy advice and media commentary.
+I contribute to policy and public debates on migration, asylum and European integration through talks, think-tank work, policy advice and media commentary.
 
 <p class="agenda-links"><span class="al"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><a href="engagement.html#policy-papers">Policy papers</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bank2" aria-hidden="true"></i><a href="engagement.html#policy-uptake">Policy uptake</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-newspaper" aria-hidden="true"></i><a href="engagement.html#recent-media">Media</a></span></p>
 
