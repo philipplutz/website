@@ -366,7 +366,14 @@ Papers under review (8)
 
 The funded projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
 
-Jump to:[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)
+Jump to:[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
+  var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
+  function set(open) { n.classList.toggle("ps-open", open); b.setAttribute("aria-expanded", open); }
+  n.classList.add("ps-js");
+  b.addEventListener("click", function () { set(!n.classList.contains("ps-open")); });
+  n.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  n.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); b.focus(); } });
+})();
 
 ### The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies
 
