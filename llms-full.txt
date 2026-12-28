@@ -66,7 +66,7 @@ Department of Political Science and International RelationsBoulevard du Pont d'A
 
 ## Publications
 
-Jump to:[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Books](https://philipplutz.org/#books)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
+Jump to[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Books](https://philipplutz.org/#books)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
 
 ### Peer-reviewed journal articles (31)
 
@@ -366,7 +366,7 @@ Show titles
 
 The projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
 
-Jump to:[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
+Jump to[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
   var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
   function set(open) { n.classList.toggle("ps-open", open); b.setAttribute("aria-expanded", open); }
   n.classList.add("ps-js");
@@ -527,7 +527,7 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
+Jump to[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
 
 ### Policy datasets
 
