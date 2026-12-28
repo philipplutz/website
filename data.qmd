@@ -8,7 +8,7 @@ include-in-header: data-ld.html
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#policy-datasets">Policy datasets</a><a href="#interactive-tools">Interactive tools</a><a href="#survey-data">Survey data</a><a href="#replication">Replication files</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#policy-datasets">Policy datasets</a><a href="#interactive-tools">Interactive tools</a><a href="#survey-data">Survey data</a><a href="#replication">Replication files</a><a href="#further-resources">Further resources</a></nav>
 
 ## Policy datasets
 
@@ -349,3 +349,15 @@ Our items on business migration are part of the Migration-Mobility Survey, the â
 ## Replication files {#replication}
 
 Replication packages for 15 publications are linked from their entries on the [publications page](publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+
+::: {.further-box}
+## Further resources {#further-resources}
+
+Many more datasets measure migration policies. These overviews and platforms are good places to start:
+
+- [Quantitative data and methods for comparative immigration law](https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law) (Schmid, forthcoming in the *Oxford Handbook of Comparative Immigration Law*; preprint): introduction to the main datasets, how they measure immigration law and how to analyse them.
+- [Migration policy indicators](https://doi.org/10.1007/978-3-030-92377-8_24) (Solano & Huddleston 2022): open-access chapter comparing existing indices, their methods and their coverage.
+- [Migration Research Hub](https://migrationresearch.com/migration-policy-indicators): list of migration policy indices by policy area, from admission to citizenship.
+- [Migration Data Portal](https://www.migrationdataportal.org/themes/migration-policies-and-governance): introduction to data on migration policies and governance, with the main sources.
+- [Demscore](https://www.demscore.se): Swedish research infrastructure with harmonised data on democracy, migration, social policy and conflict, including V-Dem and Quality of Government.
+:::
