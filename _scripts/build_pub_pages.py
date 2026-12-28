@@ -249,7 +249,7 @@ def fix_paths(s):
             return path[len("publications/"):]
         return "../" + path
     s = re.sub(r"\]\(\s*([^)\s]+)\s*\)", lambda m: "](" + one(m.group(1)) + ")", s)
-    s = re.sub(r'((?:href|src)=")([^"]+)(")', lambda m: m.group(1) + one(m.group(2)) + m.group(3), s)
+    s = re.sub(r'((?:href|src|poster)=")([^"]+)(")', lambda m: m.group(1) + one(m.group(2)) + m.group(3), s)
     return s
 
 

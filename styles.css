@@ -565,6 +565,8 @@ footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bott
   .pub-fig a.fig-zoom:is(:hover, :focus-visible)::after { opacity: 1; }
   .quarto-dark .pub-fig a.fig-zoom::after { color: #0f1b2d; background: rgba(143, 182, 236, 0.95); }
 }
+.pub-fig video { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 4px;
+  border: 1px solid var(--bs-border-color, #e5e7eb); background: #fff; }
 /* Figure title above the figure, notes (source, intervals) below in smaller grey type */
 .pub-fig figcaption { margin: 0 0 0.45rem; font-size: 0.85rem; line-height: 1.45; font-weight: 500;
   color: var(--bs-body-color); hyphens: manual; }
