@@ -520,7 +520,7 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
+Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)[Further resources](https://philipplutz.org/#further-resources)
 
 ### Policy datasets
 
@@ -716,6 +716,16 @@ Publications using the data (2)
 
 Replication packages for 15 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
 
+### Further resources
+
+Many more datasets measure migration policies. These overviews and platforms are good places to start:
+
+- [Quantitative data and methods for comparative immigration law](https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law) (Schmid, forthcoming in the *Oxford Handbook of Comparative Immigration Law*; preprint): introduction to the main datasets, how they measure immigration law and how to analyse them.
+- [Migration policy indicators](https://doi.org/10.1007/978-3-030-92377-8_24) (Solano & Huddleston 2022): open-access chapter comparing existing indices, their methods and their coverage.
+- [Migration Research Hub](https://migrationresearch.com/migration-policy-indicators): list of migration policy indices by policy area, from admission to citizenship.
+- [Migration Data Portal](https://www.migrationdataportal.org/themes/migration-policies-and-governance): introduction to data on migration policies and governance, with the main sources.
+- [Demscore](https://www.demscore.se): Swedish research infrastructure with harmonised data on democracy, migration, social policy and conflict, including V-Dem and Quality of Government.
+
 ## Teaching
 
 I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German.
@@ -727,6 +737,8 @@ University Teaching Qualification (UTQ), Vrije Universiteit Amsterdam, 2023
 ### Thesis supervision
 
 I have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise in comparative and European politics and particularly welcome quantitative-comparative designs. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+
+For students: [Thesis writing advice (PDF)](https://philipplutz.org/files/thesis_writing_advice.pdf), one page on research questions, structure and writing.
 
 ### Courses
 

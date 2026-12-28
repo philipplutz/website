@@ -11,7 +11,7 @@
     "href": "teaching.html#theses",
     "title": "Teaching",
     "section": "Thesis supervision",
-    "text": "Thesis supervision\nI have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise in comparative and European politics and particularly welcome quantitative-comparative designs. Please send me a short email with your research question and the data you plan to use."
+    "text": "Thesis supervision\nI have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise in comparative and European politics and particularly welcome quantitative-comparative designs. Please send me a short email with your research question and the data you plan to use.\nFor students: Thesis writing advice (PDF), one page on research questions, structure and writing."
   },
   {
     "objectID": "teaching.html#courses",
@@ -670,6 +670,13 @@
     "title": "Data",
     "section": "Replication files",
     "text": "Replication files\nReplication packages for 15 publications are linked from their entries on the publications page. Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets."
+  },
+  {
+    "objectID": "data.html#further-resources",
+    "href": "data.html#further-resources",
+    "title": "Data",
+    "section": "Further resources",
+    "text": "Further resources\nMany more datasets measure migration policies. These overviews and platforms are good places to start:\n\nQuantitative data and methods for comparative immigration law (Schmid, forthcoming in the Oxford Handbook of Comparative Immigration Law; preprint): introduction to the main datasets, how they measure immigration law and how to analyse them.\nMigration policy indicators (Solano & Huddleston 2022): open-access chapter comparing existing indices, their methods and their coverage.\nMigration Research Hub: list of migration policy indices by policy area, from admission to citizenship.\nMigration Data Portal: introduction to data on migration policies and governance, with the main sources.\nDemscore: Swedish research infrastructure with harmonised data on democracy, migration, social policy and conflict, including V-Dem and Quality of Government."
   },
   {
     "objectID": "engagement.html",
