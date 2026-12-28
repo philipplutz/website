@@ -8,7 +8,7 @@ include-in-header: data-ld.html
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#policy-datasets">Policy datasets</a><a href="#interactive-tools">Interactive tools</a><a href="#survey-data">Survey data</a><a href="#replication">Replication files</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-datasets">Policy datasets</a><a href="#interactive-tools">Interactive tools</a><a href="#survey-data">Survey data</a><a href="#replication">Replication files</a></nav>
 
 ## Policy datasets
 
