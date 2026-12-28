@@ -63,7 +63,7 @@ My courses go beyond the textbook: I bring current research, including my own, a
 - <span class="teach-title">Conceptualising and measuring migration policies</span><span class="teach-years">2019–2023</span><span class="teach-meta">PhD workshops at the University of Neuchâtel (2019 with Carlo Knotz, 2023) and guest lectures at the University of Geneva (2019, 2021)<br><a href="files/measuring_migration_policies.pdf">One-page overview (PDF)</a></span>
 :::
 
-## Research team and mentoring
+## Mentoring early-career researchers
 
 ::: {.teach-list}
 - <span class="teach-title">Guido Priem</span><span class="teach-years">since 2026</span><span class="teach-meta">Postdoctoral researcher in the NWO project “The Normative Integration Regime”, Vrije Universiteit Amsterdam</span>
