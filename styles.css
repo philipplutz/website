@@ -1283,5 +1283,8 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 /* Data page: pointers to other people's overviews and platforms, set apart in the grey used for supplementary material */
 .further-box { margin: 2.6rem 0 1rem; padding: 1rem 1.2rem 0.5rem; background: #f5f7fa; border: 1px solid var(--bs-border-color, #e5e7eb); border-radius: 8px; font-size: 0.95rem; }
 .further-box h2 { margin-top: 0; padding-bottom: 0; border-bottom: 0; font-size: 1.25rem; }
-.further-box li { margin-bottom: 0.45rem; }
+.res-list { display: grid; grid-template-columns: max-content 1fr; column-gap: 1.4rem; row-gap: 0.4rem; margin: 0 0 0.6rem; }
+.res-list dt { font-weight: 600; }
+.res-list dd { margin: 0; }
+@media (max-width: 575.98px) { .res-list { display: block; } .res-list dd { margin: 0 0 0.6rem; } }
 .quarto-dark .further-box { background: #19253a; border-color: #2b3a52; }
