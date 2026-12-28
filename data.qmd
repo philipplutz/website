@@ -353,11 +353,13 @@ Replication packages for 15 publications are linked from their entries on the [p
 ::: {.further-box}
 ## Further resources {#further-resources}
 
-Many more datasets measure migration policies. These overviews and platforms are good places to start:
-
-- [Quantitative data and methods for comparative immigration law](https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law) (Schmid, forthcoming in the *Oxford Handbook of Comparative Immigration Law*; preprint): introduction to the main datasets, how they measure immigration law and how to analyse them.
-- [Migration policy indicators](https://doi.org/10.1007/978-3-030-92377-8_24) (Solano & Huddleston 2022): open-access chapter comparing existing indices, their methods and their coverage.
-- [Migration Research Hub](https://migrationresearch.com/migration-policy-indicators): list of migration policy indices by policy area, from admission to citizenship.
-- [Migration Data Portal](https://www.migrationdataportal.org/themes/migration-policies-and-governance): introduction to data on migration policies and governance, with the main sources.
-- [Demscore](https://www.demscore.se): Swedish research infrastructure with harmonised data on democracy, migration, social policy and conflict, including V-Dem and Quality of Government.
+<dl class="res-list">
+<dt>Introduction</dt><dd><a href="files/measuring_migration_policies.pdf">Conceptualising and measuring migration policies</a> (PDF, one page)</dd>
+<dt>Overviews</dt><dd><a href="https://www.samdschmid.com/publications/63958-quantitative-data-and-methods-for-comparative-immigration-law">Schmid (forthcoming)</a> · <a href="https://doi.org/10.1007/978-3-030-92377-8_24">Solano &amp; Huddleston (2022)</a> · <a href="https://migrationresearch.com/migration-policy-indicators">Migration Research Hub</a></dd>
+<dt>Migration policies</dt><dd><a href="https://doi.org/10.7802/2786">IMPIC</a> · <a href="https://migrationinstitute.org/data/demig-data/demig-policy-1">DEMIG POLICY</a> · <a href="https://www.mipex.eu">MIPEX</a> · <a href="https://globalcit.eu/globalcit-citizenship-law-dataset/">GLOBALCIT</a> · <a href="https://datacatalog.worldbank.org/search/dataset/0066171/dataset-of-world-refugee-and-asylum-policies-dwrap">DWRAP</a></dd>
+<dt>Migration statistics</dt><dd><a href="https://ec.europa.eu/eurostat/web/migration-asylum">Eurostat</a> · <a href="https://www.unhcr.org/refugee-statistics/">UNHCR</a> · <a href="https://www.migrationdataportal.org">Migration Data Portal</a></dd>
+<dt>Parties and governments</dt><dd><a href="https://cpds-data.org">CPDS</a> · <a href="https://www.chesdata.eu">CHES</a> · <a href="https://manifesto-project.wzb.eu">Manifesto Project</a></dd>
+<dt>Public opinion</dt><dd><a href="https://www.europeansocialsurvey.org">European Social Survey</a> · <a href="https://europa.eu/eurobarometer">Eurobarometer</a></dd>
+<dt>Democracy and institutions</dt><dd><a href="https://www.v-dem.net">V-Dem</a> · <a href="https://www.gu.se/en/quality-government">Quality of Government</a> · <a href="https://www.demscore.se">Demscore</a> (combines these and other datasets)</dd>
+</dl>
 :::
