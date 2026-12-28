@@ -366,6 +366,8 @@ Papers under review (8)
 
 The funded projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
 
+Jump to:[Integration norms](https://philipplutz.org/#nwo)[European governance](https://philipplutz.org/#ambizione)[Trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions](https://philipplutz.org/#misperceptions)[Trade mobilities](https://philipplutz.org/#trade-mobilities)[Policy-making](https://philipplutz.org/#phd)
+
 ### The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies
 
 Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.
@@ -517,6 +519,8 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 ## Data
 
 Much of my research relies on original data on government policies and public opinion. This page provides access to these datasets, with codebooks and documentation, for scholars, policymakers and the wider public. If you use these data or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
+
+Jump to:[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
 
 ### Policy datasets
 
