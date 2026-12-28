@@ -8,7 +8,7 @@ anchor-sections: false   # no link icon after project headings; #ambizione etc. 
 
 <p class="proj-intro">The funded projects behind my <a href="index.html#research">research agendas</a>, with their funding, people and outputs.</p>
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#nwo">Integration norms</a><a href="#ambizione">European governance</a><a href="#trade-technology">Trade and technology</a><a href="#misperceptions">Misperceptions</a><a href="#trade-mobilities">Trade mobilities</a><a href="#phd">Policy-making</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#nwo">Normative integration regime</a><a href="#ambizione">Burden-sharing in Europe</a><a href="#trade-technology">Migration, trade and technology</a><a href="#misperceptions">Misperceptions about immigration</a><a href="#trade-mobilities">Migration in trade agreements</a><a href="#phd">Migration policy and democracy</a></nav>
 
 ::: {.agenda-row .proj-row}
 <a class="agenda-tile" href="publications.html#project=nwo" tabindex="-1" aria-hidden="true" title="Migration bias in integration norms: stronger expectations towards immigrants (Manser-Egli &amp; Lutz 2026)"><img src="figures/tile_nwo.svg" alt="" loading="lazy" width="120" height="120"></a>
