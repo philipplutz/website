@@ -8,7 +8,14 @@ anchor-sections: false   # no link icon after project headings; #ambizione etc. 
 
 <p class="proj-intro">The funded projects behind my <a href="index.html#research">research agendas</a>, with their funding, people and outputs.</p>
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#nwo">Normative integration regime</a><a href="#ambizione">Burden-sharing in Europe</a><a href="#trade-technology">Migration, trade and technology</a><a href="#misperceptions">Misperceptions about immigration</a><a href="#trade-mobilities">Migration in trade agreements</a><a href="#phd">Migration policy and democracy</a></nav>
+<nav class="pub-sections ps-menu" id="jump" aria-label="Projects on this page"><button type="button" class="ps-toggle" aria-expanded="false" aria-controls="jump">Jump to a project<i class="bi bi-chevron-down" aria-hidden="true"></i></button><span class="ps-lead" aria-hidden="true">Jump to:</span><a href="#nwo">Normative integration regime</a><a href="#ambizione">Burden-sharing in Europe</a><a href="#trade-technology">Migration, trade and technology</a><a href="#misperceptions">Misperceptions about immigration</a><a href="#trade-mobilities">Migration in trade agreements</a><a href="#phd">Migration policy and democracy</a></nav><script>(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
+  var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
+  function set(open) { n.classList.toggle("ps-open", open); b.setAttribute("aria-expanded", open); }
+  n.classList.add("ps-js");
+  b.addEventListener("click", function () { set(!n.classList.contains("ps-open")); });
+  n.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  n.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); b.focus(); } });
+})();</script>
 
 ::: {.agenda-row .proj-row}
 <a class="agenda-tile" href="publications.html#project=nwo" tabindex="-1" aria-hidden="true" title="Migration bias in integration norms: stronger expectations towards immigrants (Manser-Egli &amp; Lutz 2026)"><img src="figures/tile_nwo.svg" alt="" loading="lazy" width="120" height="120"></a>
