@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1276,6 +1276,22 @@ document.addEventListener("DOMContentLoaded", function () {
     return fetch(url).then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
   }
 
+  /* Engagement page on phones: only short articles of the latest two years stay in view, older ones join "Earlier pieces" */
+  document.addEventListener("DOMContentLoaded", function () {
+    var sec = document.getElementById("short-articles-blog-posts");
+    if (!sec || !window.matchMedia("(max-width: 575.98px)").matches) return;
+    var ul = sec.querySelector(":scope > ul"), fold = sec.querySelector(":scope > details");
+    var old = fold && fold.querySelector("ul"), sum = fold && fold.querySelector("summary");
+    if (!ul || !old) return;
+    var year = function (li) { var m = li.textContent.match(/\((20\d\d)\)/); return m ? +m[1] : 0; };
+    var all = [].slice.call(ul.children), top = Math.max.apply(null, all.map(year));
+    var move = all.filter(function (li) { return year(li) && year(li) < top - 1; });
+    if (!move.length) return;
+    var frag = document.createDocumentFragment(); move.forEach(function (li) { frag.appendChild(li); });
+    old.insertBefore(frag, old.firstChild);
+    [].forEach.call(sum.childNodes, function (n) { if (n.nodeType === 3) n.nodeValue = n.nodeValue.replace(/[\u2013-]\s*20\d\d/, "\u2013" + year(move[0])); });
+  });
+
   document.addEventListener("DOMContentLoaded", function () {
     var pol = document.getElementById("mentions-policy");
     var med = document.getElementById("mentions-media");
@@ -1319,13 +1335,21 @@ document.addEventListener("DOMContentLoaded", function () {
         var groups = [["public", "Public bodies and international organisations"],
                       ["thinktank", "Think tanks and research institutes"]];
         if (prows.some(function (r) { return r.body; })) {
-          groups.forEach(function (g) {
-            var sub = prows.filter(function (r) { return (r.body || "thinktank") === g[0]; });
+          var yr = function (r) { var m = String(r.date).match(/(20\d\d)/); return m ? +m[1] : 0; };
+          var top = Math.max.apply(null, prows.map(yr)), recent = function (r) { return yr(r) >= top - 1; };
+          groups.forEach(function (g) {                       // the latest two years stay in view, in both groups
+            var sub = prows.filter(function (r) { return recent(r) && (r.body || "thinktank") === g[0]; });
             if (!sub.length) return;
             var h = document.createElement("h3");
             h.className = "mentions-group"; h.textContent = g[1];
             pol.appendChild(h); pol.appendChild(list(sub, plain));
           });
+          var older = prows.filter(function (r) { return !recent(r); });
+          if (older.length) {
+            var fold = document.createElement("details"), sum = document.createElement("summary");
+            sum.textContent = "Earlier uptake (" + Math.min.apply(null, older.map(yr)) + "\u2013" + (top - 2) + ")";
+            fold.appendChild(sum); fold.appendChild(list(older, plain)); pol.appendChild(fold);
+          }
         } else pol.appendChild(list(prows, plain));
       }
       if (med) med.appendChild(list(rows.filter(function (r) { return r.section === "media"; }), full));
