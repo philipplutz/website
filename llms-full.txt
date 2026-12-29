@@ -856,9 +856,9 @@ Peer‑reviewed journal articles
 
 13. Lutz, Philipp, and Marco Bitschnau (2023) Misperceptions about immigration: Reviewing their nature,
    motivations and determinants. British Journal of Political Science, 53(2): 674–689.
-
 12. Armingeon, Klaus, and Philipp Lutz (2023) Citizens’ response to a non‑responsive government: The case
    of the Swiss initiative on mass immigration. Comparative European Politics, 21(2): 133–151.
+
 11. Lutz, Philipp, and Lea Portmann (2022) Why do states admit refugees? A comparative analysis of
    resettlement policies in OECD countries. Journal of Ethnic and Migration Studies, 48(11): 2515–2539.
 
@@ -873,7 +873,6 @@ Peer‑reviewed journal articles
    370–388.
 7. Lutz, Philipp (2021) Loved and feared: Citizens’ ambivalence towards free movement in the European
    Union. Journal of European Public Policy, 28(2): 268–288.
-
 6. Lutz, Philipp (2021) Reassessing the gap‑hypothesis: Tough talk and weak action in migration policy?
    Party Politics, 27(1): 174–186.
 
@@ -885,70 +884,61 @@ Peer‑reviewed journal articles
 
 3. Lutz, Philipp (2019) Variation in policy success: Radical right populism and migration policy. West
    European Politics, 42(3): 517–544.
+
 2. Pleger, Lyn, Philipp Lutz, and Fritz Sager (2018) Public acceptance of incentive‑based spatial planning
    policies: A framing experiment. Land Use Policy, 73: 225–238.
-
 1. Lutz, Philipp (2017) Two logics of policy intervention in immigrant integration: An institutionalist
    framework based on capabilities and aspirations. Comparative Migration Studies, 5(1): 19.
 
-Books and book chapters
-13. Lutz, Philipp, and Juliana Chueri (forthcoming) When is immigration politicised as a labour market
+Book chapters
+10. Lutz, Philipp, and Juliana Chueri (forthcoming) When is immigration politicised as a labour market
    issue? An analysis of party manifestos. In: Immigration in Western Europe: Challenges, Contradictions and
    Opportunities, edited by Pontus Odmalm. Edinburgh: Edinburgh University Press.
 
-12. Lutz, Philipp (2026) Warum das Migrationsland Schweiz eine (neue) Erzählung braucht. In:
-   Migrationsland Schweiz. Mythen, Realitäten und Perspektiven, edited by Sanija Ameti, Lisa Mazzone,
-   Nadja Mosimann, Cédric Wermuth and Pascal Zwicky. Zurich: edition 8, pp. 39–50. [in German]
-11. Lavenex, Sandra, Mariana Alvarado, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2025) Business mobility
+9. Lavenex, Sandra, Mariana Alvarado, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2025) Business mobility
    as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In:
    Temporary Labour Migration: Towards Social Justice?, edited by Christiane Kuptsch and Fabiola Mieres.
    Geneva: International Labour Organization, pp. 107–128.
-
-10. Hofmeyer‑Zlotnik, Paula, Sandra Lavenex, and Philipp Lutz (2024) Migration governance through trade
+8. Hofmeyer‑Zlotnik, Paula, Sandra Lavenex, and Philipp Lutz (2024) Migration governance through trade
    agreements: A two‑level analysis. In: Drawing Boundaries and Crossing Borders: Migration in Theorie und
    Praxis. Jahrbuch Migrationsforschung 7, edited by Wiebke Sievers, Rainer Bauböck, Mathias Czaika and
    Albert Kraler. Vienna: Verlag der Österreichischen Akademie der Wissenschafen, pp. 169–184.
 
    3/10
 
-9. Lutz, Philipp, and Carlo Knotz (2022) The legitimacy of the welfare state in the age of migration. In: De
+7. Lutz, Philipp, and Carlo Knotz (2022) The legitimacy of the welfare state in the age of migration. In: De
    Gruyter Handbook of Contemporary Welfare States, edited by Bent Greve. Berlin/Boston: De Gruyter,
    pp. 271–284.
 
-8. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2022) Migration: Conflicts between foreign
+6. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2022) Migration: Conflicts between foreign
    and domestic policy. In: A Swiss Foreign Policy for the 21st Century, edited by Thomas Bernauer, Katja
    Gentinetta and Joëlle Kuntz. Zurich: NZZ Libro, pp. 205–219.
-7. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2021) Migration: Une source de conflits
+5. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2021) Migration: Une source de conflits
    entre les politiques extérieure et intérieure. In: La politique extérieure suisse au défi du XXIe siècle, edited
    by Thomas Bernauer, Katja Gentinetta and Joëlle Kuntz. Geneva: Slatkine, pp. 185–198. [in French]
-6. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2021) Migration: Im Konflikt zwischen
+4. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2021) Migration: Im Konflikt zwischen
    Aussen‑ und Innenpolitik. In: Eine Aussenpolitik für die Schweiz im 21. Jahrhundert, edited by Thomas
    Bernauer, Katja Gentinetta and Joëlle Kuntz. Zurich: NZZ Libro. [in German]
-
-5. Lutz, Philipp (2020) Welfare states, demographic transition and immigration policies. In: The European
+3. Lutz, Philipp (2020) Welfare states, demographic transition and immigration policies. In: The European
    Social Model under Pressure, edited by Romana Careja, Patrick Emmenegger and Nathalie Giger.
    Springer, pp. 331–347.
-4. Lutz, Philipp (2019) The radical right in power: A comparative analysis of their migration policy
+
+2. Lutz, Philipp (2019) The radical right in power: A comparative analysis of their migration policy
    influence. In: Do They Make a Diference? The Policy Influence of Radical Right Populist Parties in Western
    Europe, edited by Benjamin Biard, Laurent Bernhard and Hans‑Georg Betz. Colchester: ECPR Press.
-3. Sager, Fritz, Johanna Künzler, and Philipp Lutz (2017) Das politische System der Schweiz und seine
+
+1. Sager, Fritz, Johanna Künzler, and Philipp Lutz (2017) Das politische System der Schweiz und seine
    Kontaktpunkte zur Evaluation. In: Evaluation im politischen System der Schweiz, edited by Fritz Sager,
    Thomas Widmer and Andreas Balthasar. Zurich: NZZ Libro, pp. 23–48. [in German]
-
-2. Lutz, Philipp (ed.) (2017) Neuland: Schweizer Migrationspolitik im 21. Jahrhundert. Zurich: NZZ Libro.
-   (Editor and co‑author of several chapters) [in German]
-1. Schlegel, Stefan, Philipp Lutz, and David Kaufmann (2016) Migration mit einer Gebühr schrittweise
-   liberalisieren. In: Migrationsland Schweiz: 15 Vorschläge für die Zukunf, edited by Christine Abbt and
-   Johan Rochel. Baden: Hier und Jetzt. [in German]
 
 Datasets
 6. Lavenex, Sandra, Philipp Lutz, and Paula Hofmeyer‑Zlotnik (2026) Migration Provisions in Preferential
    Trade Agreements (MITA) Dataset, version 2. Migration‑related content of preferential trade agreements
    worldwide, 1960–2024. Available on Zenodo.
+
 5. Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2026) UN Refugee Agencies Funding (URAF) Dataset.
    Financial contributions of all 193 UN member states and the European Union to UNHCR and UNRWA,
    1990–2025. Available on Zenodo.
-
 4. Bartl, Walter, and Philipp Lutz (2025) Refugee Dispersal Policy (RDP) Dataset. Refugee dispersal
    policies in 32 European countries in 2020. Available on SADAR.
 3. Armingeon, Klaus, and Philipp Lutz (2024) Analysis of Media Content on the Initiative against Mass
@@ -964,13 +954,12 @@ Interactive tools
 3. Lutz, Philipp (2026) MITA Explorer. Interactive dashboard on migration provisions in preferential trade
    agreements, based on the MITA Dataset.
 
-   4/10
-
 2. Lutz, Philipp (2026) Dublin Explorer. Interactive dashboard on the distribution of asylum seekers in and
    through the Dublin system.
-
 1. Lutz, Philipp (2026) Bias Explorer. Interactive bilingual tool accompanying “Seeing divides” (Political
    Behavior, 2026).
+
+   4/10
 
 Grants
 
@@ -1016,13 +1005,13 @@ Workshop “Lef and Right Political Radicalisms”, MIDEM/HAIT, TU Dresden (DE) 
 MPC GLOBALCIT Conference “Contested Boundaries”, European University   8–9 May 2025
 Institute (IT)
 Workshop “European Migration Control”, University of Bern (CH)   21 Oct. 2024
-
-   5/10
-
 ERCOMER Seminar, Utrecht University (NL)   5 Feb. 2024
 Pre‑EPSA Political Economy Workshop, University of Glasgow (UK)   21 Jun. 2023
 Discussion on the benefits of free movement and refugee protection, Migration Policy   23 Feb. 2023
 Centre, European University Institute (IT)
+
+   5/10
+
 Workshop “Return and Readmission: A Normative Approach”, Norwegian Institute for   1–2 Dec. 2022
 Social Research, Oslo (NO)
 Europe@LSE series, London School of Economics and Political Science (UK)   8 Feb. 2022
@@ -1065,13 +1054,13 @@ Research workshop and keynote lecture “Politics of Redistribution in the Era o
 Artificial Intelligence in Europe and Beyond”, Vrije Universiteit Amsterdam (NL), with
 Juliana Chueri and Ben Crum
 Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam (NL)   18 Apr. 2024
-
-   6/10
-
 Research workshop and keynote lecture “Representative Democracy in Times of   Jan. 2023
 Globalization”, Vrije Universiteit Amsterdam (NL), with Wynand Kastart
 Research workshop “The Frontiers of EU External Migration Governance”, London   Mar. 2022
 School of Economics and Political Science (UK), with Natascha Zaun
+
+   6/10
+
 Research workshop “Trade and Other International Agreements in Migration   26 Nov. 2021
 Governance”, European University Institute (IT), with Martin Ruhs, Bernard Hoekman,
 Sandra Lavenex and Paula Hofmeyer‑Zlotnik
@@ -1118,14 +1107,13 @@ Protection in the European Union?”, John Stuart Mill College, Vrije Universite
 Amsterdam.
 PhD workshop: “How to Conceptualise and Measure Migration Policies?”, nccr – on   28 Sep. 2023
 the move, University of Neuchâtel.
-
-   7/10
-
 Guest lecture: “Migration and Asylum Policies: Measurement and Indices”, MA   2019, 2021
 seminar “Global Migration Governance”, University of Geneva (2019, 2021), and
 Geneva Summer School “Global and Regional Migration Governance” (2019).
 PhD workshop: “Migration Policy Data across Time and Space: Measurement, Analysis,   20 Nov. 2019
 and the Migration‑Mobility Nexus”, University of Neuchâtel (with Carlo Knotz).
+
+   7/10
 
 Supervision and mentoring
 Postdoctoral researcher: Guido Priem   11/2026 – present
@@ -1170,13 +1158,13 @@ Sustainability, New Perspectives, Organization, Party Politics, Policy and Polit
 Political Studies Review, Populism, Public Choice, Public Opinion Quarterly, Refugee Survey Quarterly, Regional Studies,
 Regulation and Governance, Review of International Studies, Scandinavian Political Studies, Social Forces, Socius, Sus‑
 tainability, Swiss Political Science Review, The International Spectator, Theory and Society, Third World Quarterly, World
-
-   8/10
-
 Trade Review.
+
 Reviewer for publishers, funders and conferences
 Palgrave Macmillan; European Science Foundation (College of Expert Reviewers); Research Foundation Flanders (FWO);
 Dutch Research Council (NWO), Open Competition SSH XS; IMISCOE Annual Conference (2023, 2024, 2025, 2026).
+
+   8/10
 
 Public engagement and policy advice
 Evaluation mandate on refugee dispersal policy   08/2023 – 06/2024
@@ -1205,9 +1193,9 @@ Policy papers
 5. Herrmann, Michael, Philipp Zogg, and Philipp Lutz (2025) Analyse des Algorithmus und seiner Nutzung
    zur Verteilung der Asylsuchenden auf die Kantone. Report for the Parliamentary Control of the
    Administration. Ostermundigen: PrivatePublicConsulting. [in German]
+
 4. Lutz, Philipp, Nicolas Solenthaler, and Noah Sutter (2020) Die Zirkulär‑Bewilligung: Das brachliegende
    Potenzial der Drittstaatenmigration. foraus Discussion Paper. Zurich: foraus. [in German]
-
 3. Brantschen, Stefan, Nathalie Faoro, Philipp Lutz, Lea Portmann, and Flurina Wäspi (2019) Swiss Refugee
    Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen. foraus Discussion Paper.
    Zurich/Geneva: foraus. [in German]
@@ -1215,24 +1203,36 @@ Policy papers
    How to reform the Common European Asylum System? foraus Discussion Paper No. 32. Zurich/Geneva:
    foraus. (German version: Gefangen im Dublin‑Dilemma: Wie kann die europäische Asylpolitik reformiert
    werden?, 2016)
+
 1. Kaufmann, David, and Philipp Lutz (2015) Gefangen im Nullsummenspiel: Eine Bewertung der
    MEI‑Umsetzungsvorschläge. foraus Discussion Paper No. 23. Zurich/Geneva: foraus. [in German]
 
-Selected short articles and blog posts
-Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation was
-  better than its unfair reputation. EUobserver, 3 June 2026.
-Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
-  Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
+Book and book chapters
+3. Lutz, Philipp (2026) Warum das Migrationsland Schweiz eine (neue) Erzählung braucht. In:
+   Migrationsland Schweiz. Mythen, Realitäten und Perspektiven, edited by Sanija Ameti, Lisa Mazzone,
+   Nadja Mosimann, Cédric Wermuth and Pascal Zwicky. Zurich: edition 8, pp. 39–50. [in German]
+2. Lutz, Philipp (ed.) (2017) Neuland: Schweizer Migrationspolitik im 21. Jahrhundert. Zurich: NZZ Libro.
+   (Editor and co‑author of three chapters) [in German]
+
+1. Schlegel, Stefan, Philipp Lutz, and David Kaufmann (2016) Migration mit einer Gebühr schrittweise
+   liberalisieren. In: Migrationsland Schweiz: 15 Vorschläge für die Zukunf, edited by Christine Abbt and
+   Johan Rochel. Baden: Hier und Jetzt. [in German]
 
    9/10
+
+Selected short articles and blog posts
+Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation was
+   better than its unfair reputation. EUobserver, 3 June 2026.
+Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
+   Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
 
 Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair – but
    oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
 Lutz, Philipp, and Maud Bachelet (2026) The New Pact on Migration and Asylum: Political developments and
    implications for European responsibility‑sharing. ASYL, 01/2026: 8–14.
 Lutz, Philipp, and Marco Bitschnau (2026) Why we need to rethink what we know about public views on
-   immigration. The Loop (ECPR), 20 January 2026. [German and French versions on the nccr – on the move
-   blog]
+   immigration. The Loop (ECPR), 20 January 2026. [also in German and French: nccr – on the move blog]
+
 Manser‑Egli, Stefan, and Philipp Lutz (2025) Integration dispensation: Why immigrants face stronger social
    norms. nccr – on the move blog, 4 November 2025. [also in French and German; reposts on DeFacto and
    Sociale Vraagstukken]
@@ -1240,6 +1240,7 @@ Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2024) UN refugee agencies: Vuln
    and a looming legitimacy crisis. Forced Migration Review, 74: 98–101.
 Lutz, Philipp, and Sandra Lavenex (2024) Switzerland comes to terms with being a country of immigration.
    Migration Information Source, Migration Policy Institute, 18 September 2024.
+
 Bachelet, Maud, and Philipp Lutz (2024) A New Pact on Migration and Asylum: What changes for
    responsibility‑sharing in the European Union? nccr – on the move blog, 28 February 2024. [reposts on
    DeFacto in German, French and English]
@@ -1266,9 +1267,9 @@ europäischen Asylsystem”, State Secretariat for Migration, Bern (CH). [in Ger
 Full lists of articles, events, media coverage and policy uptake, with links: philipplutz.org/engagement
 
 Languages and skills
+
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 28 December 2026
-
+Last updated: 29 December 2026
    10/10
 ```
