@@ -7,6 +7,7 @@ project:
   post-render:
     - _scripts/fix_titles.py
     - _scripts/fix_sitemap.py
+    - _scripts/version_css.py
   resources:
     - fonts/
     - mentions.yml
