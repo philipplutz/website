@@ -1293,3 +1293,6 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 /* Projects: status and period under the title */
 .proj-status { margin: -0.35rem 0 0.7rem; font-size: 0.85rem; color: var(--bs-secondary-color, #6b7280); }
 @media (max-width: 575.98px) { .proj-status { margin-top: 0.55rem; } }   /* the tile beside the title leaves less room there */
+
+/* German page: jump links on phones only (on computers the page is short enough to scan) */
+@media (min-width: 576px) { .ps-phone { display: none; } }
