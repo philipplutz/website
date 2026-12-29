@@ -298,7 +298,17 @@ The effectiveness of immigrant integration policies has gained considerable atte
 - []{.no-cites}[]{.cite data-key="Lutz2019inside"}[]{.ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) *Inside the Migration State: The Quest for Democratic Legitimacy*. Doctoral dissertation, Institute of Political Science, University of Bern.  
 <span class="pub-takeaway">Studying immigration policy-making from the perspective of democratic legitimacy, the thesis asks how liberal democracies reconcile the economic imperative for open borders with the political imperative for closed borders. The argument is that governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and respond to political demands in integration policy, where they have more discretion. The empirical implications are tested in a comparative analysis of 18 West European democracies (1980–2014) and a case study of the 2014 Swiss popular initiative against mass immigration. The findings show that governments liberalised admission to meet economic needs despite a critical public and turned to integration policy to answer political demands, making integration the main arena of democratic responsiveness on immigration.</span>
 Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).  
-[Full text](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e){.pub-btn} · [DOI](https://doi.org/10.48549/4882){.pub-btn} 
+[Full text](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e){.pub-btn} · [DOI](https://doi.org/10.48549/4882){.pub-btn}
+<details class="thesis-pubs">
+<summary>Publications from the thesis (5)</summary>
+<ul>
+<li><a href="publications/citizens-response-to-a-non-responsive.html">Citizens’ response to a non-responsive government</a> (<em>Comparative European Politics</em>, 2023)</li>
+<li><a href="publications/reassessing-the-gap-hypothesis.html">Reassessing the gap-hypothesis</a> (<em>Party Politics</em>, 2021)</li>
+<li><a href="publications/muddling-between-responsiveness-and-responsibility.html">Muddling between responsiveness and responsibility</a> (<em>Comparative European Politics</em>, 2020)</li>
+<li><a href="publications/variation-in-policy-success.html">Variation in policy success</a> (<em>West European Politics</em>, 2019)</li>
+<li><a href="publications/the-radical-right-in-power.html">The radical right in power</a> (book chapter, 2019)</li>
+</ul>
+</details>
 
 ## Book chapters (8) {#chapters}
 
