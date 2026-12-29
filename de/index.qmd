@@ -117,7 +117,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 [PDF](../publications/lutz_bachelet2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1080/13501763.2026.2636284){.pub-btn} · [Policy Brief auf Deutsch](https://nccr-onthemove.ch/wp-content/uploads/2025/08/Policy-Brief-nccr-on-the-move-26-DE-Web.pdf){.pub-btn hreflang="de"}
 
 - **Lutz, P.** & Caballero-Vélez, D. (2026) Refugee protection as a public good: What benefits do states derive? *Perspectives on Politics*, 24(2): 555–570.
-<span class="pub-takeaway">Welchen Nutzen Staaten aus dem Flüchtlingsschutz ziehen (Legitimität, Sicherheit, Ansehen und Entwicklung), hängt davon ab, wie sie ihre Interessen definieren und welchen Normen sie folgen.</span>
+<span class="pub-takeaway">Der Nutzen, den Staaten aus dem Flüchtlingsschutz ziehen (Legitimität, Sicherheit, Ansehen und Entwicklung), wird durch umstrittene Interessen und Normen politisch konstruiert.</span>
 [PDF](../publications/lutz_caballero2024.pdf){.pub-btn} · [Artikel](https://doi.org/10.1017/S1537592724001014){.pub-btn}
 
 :::
