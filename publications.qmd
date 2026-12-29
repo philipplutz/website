@@ -313,7 +313,22 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 
 [Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn}  
   
-<p class="book-meta">With contributions by Martina von Arx, Stefan Egli, Nicola Forster, David Kaufmann, Walter Leimgruber, Philipp Lutz, Joanna Menet, Jonas Nakonz, Johan Rochel, Seraina Rohner, Stefan Schlegel, Heike Scholten and Fabienne Tissot. Hardcover, 208 pages, ISBN 978-3-03810-245-8.</p>
+<details>
+<summary>Chapters and authors</summary>
+
+<ol class="book-chapters">
+<li><span lang="de">Prolog: Auch das ist die Schweiz</span> <span class="bc-by">Seraina Rohner</span></li>
+<li><span lang="de">Aufbruch ins Neuland!</span> <span class="bc-by">Nicola Forster, Johan Rochel</span></li>
+<li><span lang="de">Die Migration und wir</span> <span class="bc-by">Martina von Arx, Stefan Egli, <strong>Philipp Lutz</strong>, Joanna Menet</span></li>
+<li><span lang="de">Thesen zum Migrationsland Schweiz: Der diskursive Test als Teil der Narrationsentwicklung</span> <span class="bc-by">Heike Scholten, Fabienne Tissot</span></li>
+<li><span lang="de">Vision Migrationsland Schweiz</span> <span class="bc-by">David Kaufmann, <strong>Philipp Lutz</strong></span></li>
+<li><span lang="de">Regulierte Offenheit</span> <span class="bc-by">Stefan Schlegel, <strong>Philipp Lutz</strong>, Stefan Egli</span></li>
+<li><span lang="de">Wie weiter? Zivilgesellschaftliche Impulse für die Migrationspolitik</span> <span class="bc-by">Jonas Nakonz</span></li>
+<li><span lang="de">Epilog: Heimat ist Neuland</span> <span class="bc-by">Walter Leimgruber</span></li>
+</ol>
+<p class="book-meta">Hardcover, 208 pages, ISBN 978-3-03810-245-8.</p>
+
+</details>
 
 <details>
     <summary>Description</summary>
@@ -335,13 +350,11 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 
 - []{.cite data-key="Lavenex2025mobility"}[]{.ag data-ag="trade" data-pr="mobilities"} Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In C. Kuptsch & F. Mieres (Eds.), *Temporary labour migration: Towards social justice?* Geneva: International Labour Organization, pp. 107–128.  
 <span class="pub-takeaway">Temporary migration with limited rights extends to the highly skilled: business migrants make up to 45 per cent of third-country labour migrants in Switzerland.</span>
-[PDF](publications/ilo_chapter.pdf){.pub-btn} · [Entire book](https://www.ilo.org/sites/default/files/2025-02/Temporary%20labour%20migration%20-%20towards%20social%20justice.pdf){.pub-btn}  
-<span class="pub-funding">Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).</span>
+[PDF](publications/ilo_chapter.pdf){.pub-btn} · [Entire book](https://www.ilo.org/sites/default/files/2025-02/Temporary%20labour%20migration%20-%20towards%20social%20justice.pdf){.pub-btn}
 
 - []{.cite data-key="HoffmeyerZlotnik2024twolevel"}[]{.ag data-ag="trade" data-pr="mobilities"} Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) Migration governance through trade agreements: A two-level analysis. In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.  
 <span class="pub-takeaway">Trade agreements facilitate mobility mainly for highly skilled business migrants between rich countries; in two developed economies, implementation amplifies skill selectivity and privileges multinationals.</span>
-[PDF](publications/mita_twolevel.pdf){.pub-btn} · [Entire book](https://doi.org/10.1553/978OEAW95559){.pub-btn}  
-<span class="pub-funding">Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).</span>
+[PDF](publications/mita_twolevel.pdf){.pub-btn} · [Entire book](https://doi.org/10.1553/978OEAW95559){.pub-btn}
 
 - []{.cite data-key="Lutz2022legitimacy"}[]{.ag data-ag="opinion policy"} **Lutz, P.** & Knotz, C. (2022) The legitimacy of the welfare state in the age of migration. In B. Greve (Ed.), *De Gruyter Handbook of Contemporary Welfare States*. Berlin/Boston: De Gruyter, pp. 271–284.  
 <span class="pub-takeaway">Welfare states often need migration to remain fiscally sustainable, yet migration may erode the political support for inclusive welfare states; research on prejudice points to remedies.</span>
@@ -349,8 +362,7 @@ Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 
 - []{.cite data-key="Lavenex2022conflicts"}[]{.ag data-ag="policy sharing"} Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2022) Migration: Conflicts between foreign and domestic policy. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *A Swiss foreign policy for the 21st century*. Zurich: NZZ Libro, pp. 205–219.  
 <span class="pub-takeaway">Swiss foreign policy on migration pursues humanitarian goals multilaterally, economic and border interests with the EU and returns bilaterally, while domestic opposition narrows its room for action.</span>
-[PDF](publications/ch_foreign2021.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074){.pub-btn} · [French version](https://www.slatkine.com/fr/editions-slatkine/75232-book-07211088-9782832110881.html){.pub-btn hreflang="fr"} · [German version](publications/ch_migration2021.pdf){.pub-btn hreflang="de"}  
-<span class="pub-funding">Funding: nccr – on the move (Swiss National Science Foundation).</span>
+[PDF](publications/ch_foreign2021.pdf){.pub-btn} · [Website publisher](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074){.pub-btn} · [French version](https://www.slatkine.com/fr/editions-slatkine/75232-book-07211088-9782832110881.html){.pub-btn hreflang="fr"} · [German version](publications/ch_migration2021.pdf){.pub-btn hreflang="de"}
 
 - []{.cite data-key="Lutz2020welfare"}[]{.ag data-ag="policy"} **Lutz, P.** (2020) Welfare states, demographic transition and immigration policies. In R. Careja, P. Emmenegger, & N. Giger (Eds.), *The European social model under pressure*. Springer, pp. 331–347.  
 <span class="pub-takeaway">Ageing societies liberalise labour immigration in liberal and conservative welfare states, while social-democratic welfare states expand female employment instead.</span>

@@ -1015,7 +1015,7 @@ p + .pub-sections { margin-top: 1.2rem; }   /* Data and Projects: straight after
 .pub-sections a:not([hidden]) ~ a:not([hidden])::before { content: "\00b7"; }
 .pub-sections .ps-lead { position: absolute; z-index: 2; left: 0.9rem; top: 0.42rem; font-size: 0.72rem; line-height: 1.35rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6472; }   /* "Jump to" (screen readers hear the nav label instead) */
 .quarto-dark .pub-sections { --ps-bg: #19253a; } .quarto-dark .pub-sections .ps-lead { color: #a9b4c6; }
-@media (max-width: 575.98px) { .pub-sections { --ps-x: 0.9rem; --ps-dot: 0.9rem; padding: 0.55rem 0.7rem 0.55rem 0; row-gap: 0.3rem; } .pub-sections::before { border-radius: 7px 0 0 7px; } .pub-sections .ps-lead { position: relative; left: 0; top: 0; padding-left: 0.9rem; } }
+@media (max-width: 575.98px) { .pub-sections { --ps-x: 0.9rem; --ps-dot: 0.9rem; padding: 0.45rem 0.7rem 0.45rem 0; row-gap: 0.15rem; } .pub-sections::before { border-radius: 7px 0 0 7px; } .pub-sections .ps-lead { position: relative; left: 0; top: 0; padding-left: 0.9rem; } }
 
 /* Jumps within a page scroll smoothly (switched on after loading, so links from other pages land at once);
    visitors who have reduced motion in their system settings keep instant jumps */
@@ -1300,3 +1300,11 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 
 /* German page: jump links on phones only (on computers the page is short enough to scan) */
 @media (min-width: 576px) { .ps-phone { display: none; } }
+
+/* Edited book: chapters with their authors */
+.book-chapters { text-align: left; hyphens: manual; margin: 0.6rem 0 0.7rem; padding-left: 1.2rem; font-size: 0.92rem; line-height: 1.45; }
+.book-chapters li { margin-bottom: 0.4rem; } .book-chapters li::marker { color: var(--bs-secondary-color, #6b7280); }
+.book-chapters .bc-by { display: block; font-size: 0.87rem; color: var(--bs-secondary-color, #6b7280); }
+
+/* An entry whose only button is "Cite" (no links yet): same distance to the next entry as elsewhere */
+li > p + .cite-btn:last-child { margin-top: -0.45rem; margin-bottom: 1.05rem; }
