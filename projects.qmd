@@ -22,6 +22,8 @@ anchor-sections: false   # no link icon after project headings; #ambizione etc. 
 
 ::: {.agenda-body}
 ## The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies {#nwo}
+<p class="proj-status">Ongoing · 2026–2027</p>
+
 
 <p class="proj-summary">Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.</p>
 
@@ -54,6 +56,8 @@ The project asks how normative expectations differ for immigrants compared with 
 
 ::: {.agenda-body}
 ## Connecting Countries and Dividing People: The Politics of Burden-Sharing in European Migration Governance {#ambizione}
+<p class="proj-status">Ongoing · 2023–2027</p>
+
 
 <p class="proj-summary">European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.</p>
 
@@ -64,14 +68,6 @@ The project asks how normative expectations differ for immigrants compared with 
 <li><strong>Public preferences.</strong> Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.</li>
 </ul></div>
 
-<div class="app-card" id="dublin-explorer">
-<a class="app-shot" href="https://philipplutz.org/dublin/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_dublin_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_dublin_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
-<div class="app-text">
-<p class="app-title">The Dublin Explorer</p>
-<p>Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.</p>
-<p class="app-actions"><a class="app-open" href="https://philipplutz.org/dublin/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
-</div>
-</div>
 
 <details>
 <summary>Project description</summary>
@@ -89,7 +85,7 @@ The project traces contributions at three levels: domestic legislation, particip
 <dt>Organised events</dt><dd class="pm-list"><span>Symposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026</span><span>Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025</span></dd>
 </dl>
 
-<p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><a href="projects.html#dublin-explorer">Dublin Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#uraf">URAF dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#rdp">RDP dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></span></p>
+<p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="ambizione" href="publications.html#project=ambizione">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><a id="dublin-explorer" href="https://philipplutz.org/dublin/" target="_blank" rel="noopener">Dublin Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#uraf">URAF dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#rdp">RDP dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://data.snf.ch/grants/grant/208858" target="_blank" rel="noopener">SNSF grant page</a></span></p>
 :::
 :::
 
@@ -98,6 +94,8 @@ The project traces contributions at three levels: domestic legislation, particip
 
 ::: {.agenda-body}
 ## Migration, Trade and Technology: Responsibility Attribution in a Global Economy {#trade-technology}
+<p class="proj-status">Ongoing · since 2024</p>
+
 
 <p class="proj-summary">How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.</p>
 
@@ -117,6 +115,8 @@ The project traces contributions at three levels: domestic legislation, particip
 
 ::: {.agenda-body}
 ## Perceptions and Misperceptions about Immigration {#misperceptions}
+<p class="proj-status">Ongoing · since 2021</p>
+
 
 <p class="proj-summary">Public perceptions of immigration are often inaccurate, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.</p>
 
@@ -127,14 +127,6 @@ The project traces contributions at three levels: domestic legislation, particip
 <li><strong>Perceived divides.</strong> Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is on the issue.</li>
 </ul></div>
 
-<div class="app-card" id="bias-explorer">
-<a class="app-shot" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_bias_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_bias_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
-<div class="app-text">
-<p class="app-title">The Bias Explorer</p>
-<p>Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in <em>Political Behavior</em>; in English and German.</p>
-<p class="app-actions"><a class="app-open" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
-</div>
-</div>
 
 <details>
 <summary>Project description</summary>
@@ -152,7 +144,7 @@ The research agenda reviews the state of the art and systematises evidence scatt
 <dt>Organised events</dt><dd class="pm-list"><span>Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024</span><span>Panel “Perceptions and Misperceptions about Immigration”, ECPR General Conference, Charles University, Prague, September 2023</span></dd>
 </dl>
 
-<p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-people" aria-hidden="true"></i><a href="projects.html#bias-explorer">Bias Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mosaich-2023">MOSAiCH 2023 module</a></span></p>
+<p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="misperceptions" href="publications.html#project=misperceptions">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-people" aria-hidden="true"></i><a id="bias-explorer" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener">Bias Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mosaich-2023">MOSAiCH 2023 module</a></span></p>
 :::
 :::
 
@@ -161,6 +153,8 @@ The research agenda reviews the state of the art and systematises evidence scatt
 
 ::: {.agenda-body}
 ## Migration Governance through Trade Mobilities {#trade-mobilities}
+<p class="proj-status">Completed · 2019–2022</p>
+
 
 <p class="proj-summary">States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.</p>
 
@@ -171,14 +165,6 @@ The research agenda reviews the state of the art and systematises evidence scatt
 <li><strong>Business migration.</strong> Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.</li>
 </ul></div>
 
-<div class="app-card" id="mita-explorer">
-<a class="app-shot" href="https://philipplutz.org/mita/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_mita_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_mita_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
-<div class="app-text">
-<p class="app-title">The MITA Explorer</p>
-<p>Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.</p>
-<p class="app-actions"><a class="app-open" href="https://philipplutz.org/mita/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
-</div>
-</div>
 
 <details>
 <summary>Project description</summary>
@@ -196,7 +182,7 @@ The project compiled the MITA dataset of migration-related content in preferenti
 <dt>Organised events</dt><dd class="pm-list"><span>Research workshop “Trade and Other International Agreements in Migration Governance”, European University Institute, Florence, November 2021</span><span>Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020</span></dd>
 </dl>
 
-<p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mita">MITA dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mms">Business migration survey items</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><a href="projects.html#mita-explorer">MITA Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></span></p>
+<p class="agenda-links proj-links"><span class="al"><i class="bi bi-journal-text" aria-hidden="true"></i><a class="agenda-pubs" data-pr="mobilities" href="publications.html#project=mobilities">Publications</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mita">MITA dataset</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-database" aria-hidden="true"></i><a href="data.html#mms">Business migration survey items</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-bar-chart-line" aria-hidden="true"></i><a id="mita-explorer" href="https://philipplutz.org/mita/" target="_blank" rel="noopener">MITA Explorer</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i><a href="publications/IP24.pdf" target="_blank" rel="noopener">Project poster</a></span>&nbsp;<span class="sep" aria-hidden="true">·</span> <span class="al"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i><a href="https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/" target="_blank" rel="noopener">Project website</a></span></p>
 :::
 :::
 
@@ -205,6 +191,8 @@ The project compiled the MITA dataset of migration-related content in preferenti
 
 ::: {.agenda-body}
 ## Inside the Migration State: The Quest for Democratic Legitimacy {#phd}
+<p class="proj-status">Completed · 2015–2019</p>
+
 
 <p class="proj-summary">Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off.</p>
 
