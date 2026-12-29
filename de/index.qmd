@@ -24,9 +24,11 @@ Liberale Demokratien stehen zwischen wirtschaftlichem Druck zur Öffnung und pol
 
 Für Medienanfragen, Vorträge oder Beratung schreiben Sie mir gerne eine [E-Mail](mailto:p.lutz@vu.nl). Eine [Kurzbiografie und ein Porträtfoto](../cv.qmd#bio) stehen für Programme und Artikel bereit.
 
+<nav class="pub-sections ps-phone" id="jump" aria-label="Abschnitte dieser Seite"><span class="ps-lead" aria-hidden="true">Direkt zu</span><a href="#migrationspolitik">Migrationspolitik</a><a href="#öffentliche-meinung-und-wahrnehmungen">Öffentliche Meinung</a><a href="#europäische-migrationsgovernance">Europäische Governance</a><a href="#migration-in-handelsabkommen">Handelsabkommen</a><a href="#bücher-und-buchkapitel">Bücher und Kapitel</a><a href="#policy-papiere">Policy-Papiere</a><a href="#artikel-und-blogbeiträge">Artikel und Blogbeiträge</a><a href="#kontakt">Kontakt</a></nav>
+
 ## Ausgewählte Forschung {.home-section}
 
-Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebnisse auf Deutsch zusammen.
+Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebnisse auf Deutsch zusammen. Die vollständige Liste finden Sie auf der englischen Seite [Publications](../publications.qmd).
 
 ::: {.agenda-row}
 <a class="agenda-tile" href="../publications.html#agenda=policy" tabindex="-1" aria-hidden="true"><img src="../figures/tile_policy.svg" alt="" loading="lazy" width="120" height="120"></a>
