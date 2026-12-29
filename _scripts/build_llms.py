@@ -110,11 +110,11 @@ def cv_text():
 
 def main():
     lead, bio, agendas = home()
-    links = [("Publications", "publications.html", "journal articles, books and book chapters with abstracts, PDFs, DOIs and replication files"),
+    links = [("Publications", "publications.html", "journal articles and book chapters with abstracts, PDFs, DOIs and replication files"),
              ("Projects", "projects.html", "research projects and their funding"),
              ("Data", "data.html", "policy datasets (URAF, MITA, RDP, RESET-OECD), survey modules and replication files"),
              ("Teaching", "teaching.html", "courses, supervision and PhD workshops"),
-             ("Engagement", "engagement.html", "media coverage, policy uptake, public talks and blog posts"),
+             ("Engagement", "engagement.html", "policy papers, a book and book chapters, public events, blog posts, media coverage and policy uptake"),
              ("CV", "cv.pdf", "curriculum vitae (PDF; its text is also in llms-full.txt)"),
              ("Deutsch", "de/", "page in German: introduction, selected research with German summaries, and texts in German")]
     machine = [("llms-full.txt", "the content of this site as plain Markdown, including every publication with its abstract"),

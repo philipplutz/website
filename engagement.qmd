@@ -14,7 +14,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 ::: {#eng-filter .agenda-filter}
 :::
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-papers">Policy papers</a><a href="#public-events">Public events</a><a href="#short-articles-blog-posts">Short articles &amp; blog posts</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-papers">Policy papers</a><a href="#book">Book and book chapters</a><a href="#public-events">Public events</a><a href="#short-articles-blog-posts">Short articles &amp; blog posts</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a></nav>
 
 ## Policy papers
 
@@ -99,6 +99,55 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <li>Full implementation is impossible, so policymakers should decide quickly which goal takes priority: economic prosperity or autonomous control of immigration.</li>
 </ul>
 </details>
+
+## Book and book chapters {#book}
+
+::: {.grid .book-entry}
+
+::: {.book-cover}
+![](neuland.jpg){fig-alt="Cover of the book Neuland – Schweizer Migrationspolitik im 21. Jahrhundert"}
+:::
+
+::: {.book-text}
+**Lutz, P.** (Ed.) (2017) [*Neuland – Schweizer Migrationspolitik im 21. Jahrhundert*]{lang="de"}. Zurich: NZZ Libro. [In German]
+
+[Editor and co-author of three chapters]{.book-role}
+
+[Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn}  
+  
+<details>
+<summary>Chapters and authors</summary>
+
+<ol class="book-chapters">
+<li><span lang="de">Prolog: Auch das ist die Schweiz</span> <span class="bc-by">Seraina Rohner</span></li>
+<li><span lang="de">Aufbruch ins Neuland!</span> <span class="bc-by">Nicola Forster, Johan Rochel</span></li>
+<li><span lang="de">Die Migration und wir</span> <span class="bc-by">Martina von Arx, Stefan Egli, <strong>Philipp Lutz</strong>, Joanna Menet</span></li>
+<li><span lang="de">Thesen zum Migrationsland Schweiz: Der diskursive Test als Teil der Narrationsentwicklung</span> <span class="bc-by">Heike Scholten, Fabienne Tissot</span></li>
+<li><span lang="de">Vision Migrationsland Schweiz</span> <span class="bc-by">David Kaufmann, <strong>Philipp Lutz</strong></span></li>
+<li><span lang="de">Regulierte Offenheit</span> <span class="bc-by">Stefan Schlegel, <strong>Philipp Lutz</strong>, Stefan Egli</span></li>
+<li><span lang="de">Wie weiter? Zivilgesellschaftliche Impulse für die Migrationspolitik</span> <span class="bc-by">Jonas Nakonz</span></li>
+<li><span lang="de">Epilog: Heimat ist Neuland</span> <span class="bc-by">Walter Leimgruber</span></li>
+</ol>
+<p class="book-meta">Hardcover, 208 pages, ISBN 978-3-03810-245-8.</p>
+
+</details>
+
+<details>
+    <summary>Description</summary>
+<span lang="de">Die Schweiz ist ein Migrationsland, global vernetzt und mit einer erstaunlichen gesellschaftlichen Vielfalt. Diese Modernität hat noch nicht Eingang gefunden ins helvetische Selbstverständnis. Noch wird Migration als ein zu lösendes Problem betrachtet statt als Taktgeberin, die längst unseren Alltag bestimmt. Der Think-Tank foraus – Forum Aussenpolitik liefert ein komplett neues Narrativ für die Schweiz. Seine Vision für die Schweiz der Zukunft legt faktenreich dar, dass Migration kein Störfaktor der helvetischen Gemütlichkeit darstellt, sondern Ausdruck ist einer erfolgreichen Schweiz, die ihren Bewohnerinnen und Bewohnern einzigartige Freiheiten und Perspektiven ermöglicht. Die Publikation wird abgerundet mit konkreten migrationspolitischen Reformideen, mit denen die Schweiz ein chancenreiches Land wird, das sich nicht vor der Welt fürchtet.
+  </span>
+</details>
+:::
+
+:::
+
+- []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth, & P. Zwicky (Eds.), [*Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*]{lang="de"}. Zurich: edition 8, pp. 39–50. [In German]  
+<span class="pub-takeaway">Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.</span>
+[PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn}
+
+- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt. [In German]  
+<span class="pub-takeaway">An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.</span>
+[PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
 
 ## Public events
 

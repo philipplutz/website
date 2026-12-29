@@ -534,10 +534,11 @@ document.addEventListener("DOMContentLoaded", function () {
           if (tr) t.setAttribute("lang", lang); else t.removeAttribute("lang");
         });
         esecs.forEach(function (sec) {
-          var units = [].slice.call(sec.querySelectorAll("li, .eng-event"));
+          var units = [].slice.call(sec.querySelectorAll("li:not(.book-chapters li), .eng-event, .book-entry"));
           units.forEach(function (u) { u.style.display = (!lang || langsOf(u).indexOf(lang) >= 0) ? "" : "none"; });
           var shown = function (u) { return u.style.display !== "none"; };
           sec.querySelectorAll("details").forEach(function (d) {
+            if (d.closest(".book-entry")) return;   // the book is shown or hidden as a whole
             var any = [].some.call(d.querySelectorAll("li"), shown);
             d.style.display = (!lang || any) ? "" : "none";
             if (d.plButton) d.plButton.style.display = d.style.display;   // its button in the button row goes with it

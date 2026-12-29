@@ -16,6 +16,7 @@ import datetime, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 AUTHOR_ID = "Ml32muAAAAAJ"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QMD = os.path.join(ROOT, "publications.qmd")
+ENG = os.path.join(ROOT, "engagement.qmd")   # its chapters for a wider audience are matched too
 OUT = os.path.join(ROOT, "scholar.json")
 
 
@@ -64,7 +65,8 @@ def fetch(key):
 def entries():
     """List items of publications.qmd: citation line (link targets removed), DOI, year."""
     out, cur = [], None
-    for line in open(QMD, encoding="utf-8"):
+    eng = re.search(r"^## [^\n]*\{#book\}\n.*?(?=^## )", open(ENG, encoding="utf-8").read(), re.S | re.M)
+    for line in open(QMD, encoding="utf-8").read().splitlines(True) + ["## \n"] + (eng.group(0).splitlines(True) if eng else []):
         if line.startswith("- "):
             text = re.sub(r"\]\([^)]*\)", "]", line)            # drop link targets
             text = re.sub(r"\{[^}]*\}", "", text)                # drop attributes such as {.ag}
