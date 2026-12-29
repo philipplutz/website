@@ -47,6 +47,8 @@ DATA = ROOT / "data.qmd"
 # Pages that show an app: the card (picture, text, button) is taken over from "Interactive tools" on data.qmd
 APPS = {"seeing-divides": "bias-explorer", "towards-more-fairness-among-states": "dublin-explorer",
         "migration-governance-through-trade-agreements": "mita-explorer", "trading-migration": "mita-explorer"}
+TILES = {"policy": "tile_policy.svg", "opinion": "tile_opinion.webp", "sharing": "tile_governance.webp",
+         "trade": "tile_trade.svg"}     # the pictures of the four research lines on the landing page
 NEXT = ROOT / "pub-next.json"        # page -> page suggested under "Read next", chosen by hand
 PUBMETA = ROOT / "pub-meta.json"   # DOI -> data (visible line), keywords, license
 MANUAL = Path(__file__).resolve().parent / "citations_manual.bib"
@@ -604,8 +606,12 @@ def add_next(done):
             main, sub = cut.groups() if cut else (title, "")
             sub = sub[:1].upper() + sub[1:]
             fig = re.search(r'<figure class="pub-fig[^>]*>.*?<img src="([^"]+)"', e["abstract"], re.S)
-            img = (f'<a class="pp-next-fig" href="{to}.html" tabindex="-1" aria-hidden="true"><img src="../{fig.group(1)}" alt="" loading="lazy"></a>'
-                   if fig else "")
+            tile = next((TILES[a] for a in e["ag"] if a in TILES), "")      # phones: the small picture of its research line
+            img = ""
+            if fig or tile:
+                img = (f'<a class="pp-next-fig{"" if fig else " tile-only"}" href="{to}.html" tabindex="-1" aria-hidden="true"><picture>'
+                       + (f'<source media="(max-width: 575.98px)" srcset="../figures/{tile}">' if tile else "")
+                       + f'<img src="../{fig.group(1) if fig else "figures/" + tile}" alt="" loading="lazy"></picture></a>')
             box = (f'<div class="pp-next">{img}<p><span class="pp-next-label">Read next</span> <a href="{to}.html">{main}</a>'
                    + f'<span class="pp-next-sub">{sub}' + (f' ({ref.group(1)})' if ref else "") + "</span>" + "</p></div>")
         f.write_text(f.read_text(encoding="utf-8").replace(f"<!--next:{slug}-->", box), encoding="utf-8")
