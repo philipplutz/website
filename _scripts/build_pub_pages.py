@@ -43,6 +43,10 @@ ENG = ROOT / "engagement.qmd"      # chapters for a wider audience, in its secti
 CIT = ROOT / "citations.json"
 SCHOLAR = ROOT / "scholar.json"
 MENTIONS = ROOT / "mentions.yml"
+DATA = ROOT / "data.qmd"
+# Pages that show an app: the card (picture, text, button) is taken over from "Interactive tools" on data.qmd
+APPS = {"seeing-divides": "bias-explorer", "towards-more-fairness-among-states": "dublin-explorer",
+        "migration-governance-through-trade-agreements": "mita-explorer", "trading-migration": "mita-explorer"}
 NEXT = ROOT / "pub-next.json"        # page -> page suggested under "Read next", chosen by hand
 PUBMETA = ROOT / "pub-meta.json"   # DOI -> data (visible line), keywords, license
 MANUAL = Path(__file__).resolve().parent / "citations_manual.bib"
@@ -483,7 +487,7 @@ def cite_box(e, m):
 def og_card(e, slug):
     """Link-preview image from the paper's figure: fitted into 1200 x 630 on white. Returns the path
     relative to the page, or None (no figure, or the image libraries are missing)."""
-    fig = re.search(r'<figure class="pub-fig">.*?<img src="([^"]+)"[^>]*?alt="([^"]*)"', e["abstract"], re.S)
+    fig = re.search(r'<figure class="pub-fig[^>]*>.*?<img src="([^"]+)"[^>]*?alt="([^"]*)"', e["abstract"], re.S)
     if not fig:
         return None
     src = ROOT / fig.group(1)
@@ -552,6 +556,7 @@ def page(e, m, slug, card=None, extra=None):
         out += [f'<p class="pp-data"><span class="pp-label">Data:</span> {html.escape(e["meta"]["data"])}</p>', ""]
     if e["abstract"]:
         out += ["## " + (e["summary"] or "Abstract"), "", '::: {.pp-abstract}', fix_paths(e["abstract"]), ":::", ""]
+    out += app_card(slug)
     if extra and extra.get("reception"):
         out += extra["reception"]
     if m["bibtex"]:
@@ -571,6 +576,17 @@ def link_titles(lines, done):
     return lines
 
 
+def app_card(slug):
+    """The app that goes with a publication, as a card with its picture, or nothing."""
+    if slug not in APPS:
+        return []
+    m = re.search(r'<div class="app-card" id="' + APPS[slug] + r'">.*?\n</div>\n</div>', DATA.read_text(encoding="utf-8"), re.S)
+    if not m:
+        print(f"data.qmd: no app card {APPS[slug]} (for {slug})")
+        return []
+    return ["## Explore interactively", "", "```{=html}", fix_paths(m.group(0)), "```", ""]
+
+
 def add_next(done):
     """The "Read next" link of each page, from pub-next.json. A page without a pair gets no link.
     Scholarly publications only: the chapters on engagement.qmd neither get a link nor are suggested."""
@@ -584,8 +600,14 @@ def add_next(done):
             e = by_slug[to]
             ref = re.search(r"\((\d{4}|forthcoming)\)", e["ref_md"])
             title = html.escape(strip_md(e["title_md"])).rstrip(".")
-            box = (f'<p class="pp-next"><span class="pp-next-label">Read next</span> <a href="{to}.html">{title}</a>'
-                   + (f' <span class="pp-next-year">({ref.group(1)})</span>' if ref else "") + "</p>")
+            cut = re.match(r"(.+?(?:\?|(?=: )))(?::? )(.+)$", title)          # title in the first line, subtitle below
+            main, sub = cut.groups() if cut else (title, "")
+            sub = sub[:1].upper() + sub[1:]
+            fig = re.search(r'<figure class="pub-fig[^>]*>.*?<img src="([^"]+)"', e["abstract"], re.S)
+            img = (f'<a class="pp-next-fig" href="{to}.html" tabindex="-1" aria-hidden="true"><img src="../{fig.group(1)}" alt="" loading="lazy"></a>'
+                   if fig else "")
+            box = (f'<div class="pp-next">{img}<p><span class="pp-next-label">Read next</span> <a href="{to}.html">{main}</a>'
+                   + f'<span class="pp-next-sub">{sub}' + (f' ({ref.group(1)})' if ref else "") + "</span>" + "</p></div>")
         f.write_text(f.read_text(encoding="utf-8").replace(f"<!--next:{slug}-->", box), encoding="utf-8")
     for slug in [s for s in by_slug if s not in pairs]:
         print("No \"Read next\" in pub-next.json:", slug)
