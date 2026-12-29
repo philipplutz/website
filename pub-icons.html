@@ -744,10 +744,10 @@ document.addEventListener("DOMContentLoaded", function () {
     return fetch(url).then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
   }
 
-  /* Engagement page on phones: only short articles of the latest two years stay in view, older ones join "Earlier pieces" */
+  /* Engagement page: only short articles of the latest two years stay in view, older ones join "Earlier pieces" */
   document.addEventListener("DOMContentLoaded", function () {
     var sec = document.getElementById("short-articles-blog-posts");
-    if (!sec || !window.matchMedia("(max-width: 575.98px)").matches) return;
+    if (!sec) return;
     var ul = sec.querySelector(":scope > ul"), fold = sec.querySelector(":scope > details");
     var old = fold && fold.querySelector("ul"), sum = fold && fold.querySelector("summary");
     if (!ul || !old) return;
