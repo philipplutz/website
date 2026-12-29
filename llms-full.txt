@@ -66,7 +66,7 @@ Department of Political Science and International RelationsBoulevard du Pont d'A
 
 ## Publications
 
-Jump to[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Books](https://philipplutz.org/#books)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
+Jump to[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
 
 ### Peer-reviewed journal articles (31)
 
@@ -281,16 +281,10 @@ Studying immigration policy-making from the perspective of democratic legitimacy
 Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 [Full text](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e) · [DOI](https://doi.org/10.48549/4882)
 
-### Books
-
-### Book chapters (10)
+### Book chapters (8)
 
 - **Lutz, P.** & Chueri, J. (forthcoming) [When is immigration politicised as a labour market issue? An analysis of party manifestos](https://philipplutz.org/publications/when-is-immigration-politicised-as-a.html). In P. Odmalm (Ed.), *Immigration in Western Europe: Challenges, Contradictions and Opportunities*. Edinburgh: Edinburgh University Press.
 Labour market concerns dominated parties' immigration discourse until the 1970s before cultural ones took over; on jobs, mainstream parties have grown more positive while the radical right stays negative.
-
-- **Lutz, P.** (2026) [[Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}](https://philipplutz.org/publications/warum-das-migrationsland-schweiz-eine-neue.html). In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth, & P. Zwicky (Eds.), [*Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*]{lang="de"}. Zurich: edition 8, pp. 39–50. [In German]
-Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.
-[PDF](https://philipplutz.org/publications/narrative.pdf) · [Entire book](https://www.denknetz.ch/migration/) · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/)
 
 - Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) [Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland](https://philipplutz.org/publications/business-mobility-as-a-privileged-form.html). In C. Kuptsch & F. Mieres (Eds.), *Temporary labour migration: Towards social justice?* Geneva: International Labour Organization, pp. 107–128.
 Temporary migration with limited rights extends to the highly skilled: business migrants make up to 45 per cent of third-country labour migrants in Switzerland.
@@ -338,13 +332,9 @@ Governments with radical right support pass more migration reforms than mainstre
 Swiss direct democracy, federalism and consensus put weight on input legitimacy, which can sideline evidence; evaluations across the policy process help secure output legitimacy.
 [PDF](https://philipplutz.org/publications/sager_et_al2017.pdf) · [Website publisher](https://www.nzz-libro.ch/produkt/evaluation-im-politischen-system-der-schweiz-9783038103059-t-13624)
 
-- Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [[Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}](https://philipplutz.org/publications/migration-mit-einer-gebuhr-schrittweise-liberalisieren.html). In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt. [In German]
-An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.
-[PDF](https://philipplutz.org/publications/Migrationsland2016.pdf) · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/)
-
 ---
 
-For outreach publications see [Engagement](https://philipplutz.org/engagement.html).
+For outreach publications, including the book [*Neuland*]{lang="de"} and two book chapters, see [Engagement](https://philipplutz.org/engagement.html).
 
 ### Work in progress (8)
 
