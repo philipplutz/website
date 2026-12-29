@@ -43,6 +43,7 @@ ENG = ROOT / "engagement.qmd"      # chapters for a wider audience, in its secti
 CIT = ROOT / "citations.json"
 SCHOLAR = ROOT / "scholar.json"
 MENTIONS = ROOT / "mentions.yml"
+NEXT = ROOT / "pub-next.json"        # page -> page suggested under "Read next", chosen by hand
 PUBMETA = ROOT / "pub-meta.json"   # DOI -> data (visible line), keywords, license
 MANUAL = Path(__file__).resolve().parent / "citations_manual.bib"
 LD = ROOT / "pub-ld.html"
@@ -555,6 +556,8 @@ def page(e, m, slug, card=None, extra=None):
         out += extra["reception"]
     if m["bibtex"]:
         out += cite_box(e, m)
+    if extra and extra.get("next"):
+        out += [extra["next"], ""]
     out += [f'<p class="pp-back"><a href="{back}"><i class="bi bi-arrow-left" aria-hidden="true"></i> {back_text}</a></p>', ""]
     return "\n".join(out), url, abstract
 
@@ -566,6 +569,28 @@ def link_titles(lines, done):
         if e["title_md"] in l and f"publications/{slug}.qmd" not in l:
             lines[e["line"]] = l.replace(e["title_md"], f"[{e['title_md']}](publications/{slug}.qmd){{.pub-title}}", 1)
     return lines
+
+
+def add_next(done):
+    """The "Read next" link of each page, from pub-next.json. A page without a pair gets no link.
+    Scholarly publications only: the chapters on engagement.qmd neither get a link nor are suggested."""
+    pairs = json.loads(NEXT.read_text(encoding="utf-8")) if NEXT.exists() else {}
+    by_slug = {slug: e for e, slug, _, _ in done if e["src"] == QMD}
+    for _, slug, _, _ in done:
+        f, to, box = OUTDIR / f"{slug}.qmd", pairs.get(slug) if slug in by_slug else None, ""
+        if to and to not in by_slug:
+            print(f"pub-next.json: no page {to} (suggested on {slug})")
+        elif to:
+            e = by_slug[to]
+            ref = re.search(r"\((\d{4}|forthcoming)\)", e["ref_md"])
+            title = html.escape(strip_md(e["title_md"])).rstrip(".")
+            box = (f'<p class="pp-next"><span class="pp-next-label">Read next</span> <a href="{to}.html">{title}</a>'
+                   + (f' <span class="pp-next-year">({ref.group(1)})</span>' if ref else "") + "</p>")
+        f.write_text(f.read_text(encoding="utf-8").replace(f"<!--next:{slug}-->", box), encoding="utf-8")
+    for slug in [s for s in by_slug if s not in pairs]:
+        print("No \"Read next\" in pub-next.json:", slug)
+    for slug in [s for s in pairs if s not in by_slug]:
+        print("pub-next.json: unknown page", slug)
 
 
 def enrich_ld(done):
@@ -612,7 +637,7 @@ def main():
         slug = slug_for(e["title"], used)
         m = metadata(e, cit, manual)
         card = None if dry else og_card(e, slug)
-        extra = {"reception": reception(e, mentions, cites_line(e, scholar, updated))}
+        extra = {"reception": reception(e, mentions, cites_line(e, scholar, updated)), "next": f"<!--next:{slug}-->"}
         text, url, ab = page(e, m, slug, card, extra)
         cards += bool(card)
         done.append((e, slug, url, ab))
@@ -621,6 +646,8 @@ def main():
                   f"abstract={'y' if ab else '-'} authors={len(m['authors'])}")
         else:
             (OUTDIR / f"{slug}.qmd").write_text(text, encoding="utf-8")
+    if not dry:
+        add_next(done)
     for t in no_meta:
         print("No row in pub-meta.json (no data line):", t)
     for s in skipped:
