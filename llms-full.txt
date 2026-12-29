@@ -295,12 +295,10 @@ Without an alternative, the threat narrative dominates Swiss migration politics;
 - Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) [Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland](https://philipplutz.org/publications/business-mobility-as-a-privileged-form.html). In C. Kuptsch & F. Mieres (Eds.), *Temporary labour migration: Towards social justice?* Geneva: International Labour Organization, pp. 107–128.
 Temporary migration with limited rights extends to the highly skilled: business migrants make up to 45 per cent of third-country labour migrants in Switzerland.
 [PDF](https://philipplutz.org/publications/ilo_chapter.pdf) · [Entire book](https://www.ilo.org/sites/default/files/2025-02/Temporary%20labour%20migration%20-%20towards%20social%20justice.pdf)
-Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [Migration governance through trade agreements: A two-level analysis](https://philipplutz.org/publications/migration-governance-through-trade-agreements-a-two-level.html). In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.
 Trade agreements facilitate mobility mainly for highly skilled business migrants between rich countries; in two developed economies, implementation amplifies skill selectivity and privileges multinationals.
 [PDF](https://philipplutz.org/publications/mita_twolevel.pdf) · [Entire book](https://doi.org/10.1553/978OEAW95559)
-Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 
 - **Lutz, P.** & Knotz, C. (2022) [The legitimacy of the welfare state in the age of migration](https://philipplutz.org/publications/the-legitimacy-of-the-welfare-state.html). In B. Greve (Ed.), *De Gruyter Handbook of Contemporary Welfare States*. Berlin/Boston: De Gruyter, pp. 271–284.
 Welfare states often need migration to remain fiscally sustainable, yet migration may erode the political support for inclusive welfare states; research on prejudice points to remedies.
@@ -309,7 +307,6 @@ Welfare states often need migration to remain fiscally sustainable, yet migratio
 - Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2022) [Migration: Conflicts between foreign and domestic policy](https://philipplutz.org/publications/migration-conflicts-between-foreign-and-domestic-policy.html). In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *A Swiss foreign policy for the 21st century*. Zurich: NZZ Libro, pp. 205–219.
 Swiss foreign policy on migration pursues humanitarian goals multilaterally, economic and border interests with the EU and returns bilaterally, while domestic opposition narrows its room for action.
 [PDF](https://philipplutz.org/publications/ch_foreign2021.pdf) · [Website publisher](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074) · [French version](https://www.slatkine.com/fr/editions-slatkine/75232-book-07211088-9782832110881.html) · [German version](https://philipplutz.org/publications/ch_migration2021.pdf)
-Funding: nccr – on the move (Swiss National Science Foundation).
 
 - **Lutz, P.** (2020) [Welfare states, demographic transition and immigration policies](https://philipplutz.org/publications/welfare-states-demographic-transition-and-immigration.html). In R. Careja, P. Emmenegger, & N. Giger (Eds.), *The European social model under pressure*. Springer, pp. 331–347.
 Ageing societies liberalise labour immigration in liberal and conservative welfare states, while social-democratic welfare states expand female employment instead.

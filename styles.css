@@ -1004,15 +1004,18 @@ body:not(.quarto-dark) span.pub-btn.pub-multi:hover { color: #22508f; background
 @media (max-width: 359px) { #agenda-filter { min-height: 159px; } }
 
 /* Publications: links to the sections below the filters; a link whose section a filter hides is hidden too */
-/* Jump links: a pale band of its own, so they do not read as part of the text around them; the label keeps its own column when the links wrap */
-.pub-sections { position: relative; display: flex; flex-wrap: wrap; gap: 0.3rem 1.4rem; margin: 0.2rem 0 1.8rem; padding: 0.6rem 1rem 0.6rem 5.4rem; background: #f5f7fa; border-radius: 8px; font-size: 0.93rem; line-height: 1.5; }
-p + .pub-sections { margin-top: 1.3rem; }   /* Data and Projects: straight after the introduction, no filters in between */
+/* Jump links: a slim pale band of its own, so they do not read as part of the text around them. The label keeps its own column when the links wrap.
+   Every link starts with a dot; a dot that starts a line lies under a strip in the colour of the band (.pub-sections::before), so none is left over at a line break */
+.pub-sections { --ps-bg: #f5f7fa; --ps-x: 5.1rem; --ps-dot: 1.05rem; position: relative; display: flex; flex-wrap: wrap; row-gap: 0.1rem; margin: 0.2rem 0 1.6rem; padding: 0.42rem 0.9rem 0.42rem calc(var(--ps-x) - var(--ps-dot)); background: var(--ps-bg); border-radius: 7px; font-size: 0.9rem; line-height: 1.5; }
+p + .pub-sections { margin-top: 1.2rem; }   /* Data and Projects: straight after the introduction, no filters in between */
+.pub-sections::before { content: ""; position: absolute; z-index: 1; top: 0; bottom: 0; left: calc(var(--ps-x) - var(--ps-dot)); width: calc(var(--ps-dot) - 0.1rem); background: var(--ps-bg); }
 .pub-sections a { text-decoration: none; white-space: nowrap; }
 .pub-sections a:hover { text-decoration: underline; }
-.pub-sections .ps-lead { position: absolute; left: 1rem; top: 0.6rem; font-size: 0.74rem; line-height: 1.4rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6472; }   /* "Jump to" (screen readers hear the nav label instead) */
-.quarto-dark .pub-sections { background: #19253a; } .quarto-dark .pub-sections .ps-lead { color: #a9b4c6; }
-@media (min-width: 992px) { .ps-menu { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; } }   /* Projects: six long labels in two rows, in columns */
-@media (max-width: 575.98px) { .pub-sections { padding: 0.7rem 1rem; gap: 0.45rem 1.4rem; } .pub-sections .ps-lead { position: static; flex: 1 0 100%; } }
+.pub-sections a::before { content: ""; display: inline-block; width: var(--ps-dot); text-align: center; color: var(--bs-tertiary-color, #6b7280); text-decoration: none; }
+.pub-sections a:not([hidden]) ~ a:not([hidden])::before { content: "\00b7"; }
+.pub-sections .ps-lead { position: absolute; z-index: 2; left: 0.9rem; top: 0.42rem; font-size: 0.72rem; line-height: 1.35rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6472; }   /* "Jump to" (screen readers hear the nav label instead) */
+.quarto-dark .pub-sections { --ps-bg: #19253a; } .quarto-dark .pub-sections .ps-lead { color: #a9b4c6; }
+@media (max-width: 575.98px) { .pub-sections { --ps-x: 0.9rem; --ps-dot: 0.9rem; padding: 0.45rem 0.7rem 0.45rem 0; row-gap: 0.15rem; } .pub-sections::before { border-radius: 7px 0 0 7px; } .pub-sections .ps-lead { position: relative; left: 0; top: 0; padding-left: 0.9rem; } }
 
 /* Jumps within a page scroll smoothly (switched on after loading, so links from other pages land at once);
    visitors who have reduced motion in their system settings keep instant jumps */
@@ -1279,6 +1282,7 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 /* Projects page on phones: the jump links fold into a one-line menu (the labels are too long to share lines) */
 .ps-toggle { display: none; }
 @media (max-width: 575.98px) {
+  .ps-menu.ps-js::before, .ps-menu.ps-js a::before { display: none !important; }
   .ps-menu.ps-js { display: block; margin: 1.1rem 0 1.6rem; padding: 0; border: 1px solid #c9d6ec; }
   .ps-menu.ps-js .ps-lead { display: none; }
   .ps-menu.ps-js .ps-toggle { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 2.75rem; padding: 0.4rem 0.9rem; border: 0; border-radius: 8px; background: none; color: #22508f; text-align: left; }
@@ -1296,3 +1300,11 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 
 /* German page: jump links on phones only (on computers the page is short enough to scan) */
 @media (min-width: 576px) { .ps-phone { display: none; } }
+
+/* Edited book: chapters with their authors */
+.book-chapters { text-align: left; hyphens: manual; margin: 0.6rem 0 0.7rem; padding-left: 1.2rem; font-size: 0.92rem; line-height: 1.45; }
+.book-chapters li { margin-bottom: 0.4rem; } .book-chapters li::marker { color: var(--bs-secondary-color, #6b7280); }
+.book-chapters .bc-by { display: block; font-size: 0.87rem; color: var(--bs-secondary-color, #6b7280); }
+
+/* An entry whose only button is "Cite" (no links yet): same distance to the next entry as elsewhere */
+li > p + .cite-btn:last-child { margin-top: -0.45rem; margin-bottom: 1.05rem; }
