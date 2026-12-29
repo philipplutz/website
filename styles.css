@@ -1289,3 +1289,7 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
   .quarto-dark .ps-menu.ps-js { border-color: #3a4d6b; } .quarto-dark .ps-menu.ps-js .ps-toggle { color: #8fb6ec; } .quarto-dark .ps-menu.ps-js a { border-top-color: #2b3a52; }
 }
 @media print { .ps-toggle { display: none !important; } }
+
+/* Projects: status and period under the title */
+.proj-status { margin: -0.35rem 0 0.7rem; font-size: 0.85rem; color: var(--bs-secondary-color, #6b7280); }
+@media (max-width: 575.98px) { .proj-status { margin-top: 0.55rem; } }   /* the tile beside the title leaves less room there */

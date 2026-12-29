@@ -376,6 +376,7 @@ Jump to[Normative integration regime](https://philipplutz.org/#nwo)[Burden-shari
 })();
 
 ### The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies
+Ongoing · 2026–2027
 
 Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.
 
@@ -398,6 +399,7 @@ Team & collaborators: Guido Priem, Stefan Manser-Egli
 [Publications](https://philipplutz.org/publications.html#project=nwo)
 
 ### Connecting Countries and Dividing People: The Politics of Burden-Sharing in European Migration Governance
+Ongoing · 2023–2027
 
 European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.
 
@@ -406,10 +408,6 @@ Key findings
 Collective action. Refugee protection is a collective action problem in which states and refugees both act strategically: states minimise their intake, and refugees seek their preferred destination. What states see as the benefits of protection is politically constructed, as interests and norms are interpreted and contested in domestic and international politics.
 Dublin system. Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.
 Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.
-
-The Dublin Explorer
-Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.
-[Open the app](https://philipplutz.org/dublin/)
 
 Project description
 
@@ -425,9 +423,10 @@ Team & collaborators: Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Dieg
 
 Organised eventsSymposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025
 
-[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [URAF dataset](https://philipplutz.org/data.html#uraf) · [RDP dataset](https://philipplutz.org/data.html#rdp) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
+[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/dublin/) · [URAF dataset](https://philipplutz.org/data.html#uraf) · [RDP dataset](https://philipplutz.org/data.html#rdp) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
 
 ### Migration, Trade and Technology: Responsibility Attribution in a Global Economy
+Ongoing · since 2024
 
 How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.
 
@@ -438,6 +437,7 @@ Role: Co-principal investigator
 Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
 
 ### Perceptions and Misperceptions about Immigration
+Ongoing · since 2021
 
 Public perceptions of immigration are often inaccurate, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
 
@@ -446,10 +446,6 @@ Key findings
 Motivated reasoning. Misperceptions about immigration lean negative: driven by group identity, self-interest and security concerns, they paint immigration in darker colours than reality warrants.
 Guessing. Much of what looks like misperception is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.
 Perceived divides. Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is on the issue.
-
-The Bias Explorer
-Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
-[Open the app](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
 Project description
 
@@ -465,9 +461,10 @@ Team & collaborators: Marco Bitschnau, Serena Does
 
 Organised eventsLecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024Panel “Perceptions and Misperceptions about Immigration”, ECPR General Conference, Charles University, Prague, September 2023
 
-[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
 
 ### Migration Governance through Trade Mobilities
+Completed · 2019–2022
 
 States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.
 
@@ -476,10 +473,6 @@ Key findings
 Selective liberalisation. With multilateral cooperation stalling, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
 Trade logic. Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
 Business migration. Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.
-
-The MITA Explorer
-Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
-[Open the app](https://philipplutz.org/mita/)
 
 Project description
 
@@ -495,9 +488,10 @@ Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado,
 
 Organised eventsResearch workshop “Trade and Other International Agreements in Migration Governance”, European University Institute, Florence, November 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
 
-[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.org/projects.html#mita-explorer) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
+[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.org/mita/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
 ### Inside the Migration State: The Quest for Democratic Legitimacy
+Completed · 2015–2019
 
 Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off.
 
