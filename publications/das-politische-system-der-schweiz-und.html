@@ -141,7 +141,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=32058aad">
+<link rel="stylesheet" href="../styles.css?v=e46e795c">
 <meta property="og:title" content="Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation – Philipp Lutz">
 <meta property="og:description" content="Swiss direct democracy, federalism and consensus put weight on input legitimacy, which can sideline evidence; evaluations across the policy process help secure output legitimacy.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1039,6 +1039,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);

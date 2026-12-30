@@ -149,7 +149,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=32058aad">
+<link rel="stylesheet" href="../styles.css?v=e46e795c">
 <meta property="og:title" content="Two logics of policy intervention in immigrant integration: An institutionalist framework based on capabilities and aspirations – Philipp Lutz">
 <meta property="og:description" content="Integration policy follows two logics: assimilation uses incentives to raise immigrants’ aspirations, multiculturalism opportunities to raise their capabilities.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/two-logics-of-policy-intervention-in.png">
@@ -1077,6 +1077,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);

@@ -168,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=32058aad">
+<link rel="stylesheet" href="../styles.css?v=e46e795c">
 <meta property="og:title" content="Integration for whom? The migration bias in social norms – Philipp Lutz">
 <meta property="og:description" content="In Switzerland, immigrants face stronger integration norms than society at large, above all on social participation and respect for traditions and laws, but only in the German-speaking part.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/integration-for-whom.png">
@@ -1108,6 +1108,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);

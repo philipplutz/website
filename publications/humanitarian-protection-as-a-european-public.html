@@ -150,7 +150,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=32058aad">
+<link rel="stylesheet" href="../styles.css?v=e46e795c">
 <meta property="og:title" content="Humanitarian protection as a European public good: The strategic role of states and refugees – Philipp Lutz">
 <meta property="og:description" content="Refugees act strategically in European asylum as states do: states seek to minimise their intake and refugees to reach their preferred destination, so protection works only if both contribute.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1061,6 +1061,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);

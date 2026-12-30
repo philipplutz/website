@@ -145,7 +145,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=32058aad">
+<link rel="stylesheet" href="../styles.css?v=e46e795c">
 <meta property="og:title" content="Responsibility-sharing in refugee protection: Lessons from climate governance – Philipp Lutz">
 <meta property="og:description" content="The principle of common but differentiated responsibilities from climate governance can guide responsibility-sharing for refugees, though allocation mechanisms involve trade-offs.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1056,6 +1056,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);

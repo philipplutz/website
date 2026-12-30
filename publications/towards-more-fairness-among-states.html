@@ -179,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=32058aad">
+<link rel="stylesheet" href="../styles.css?v=e46e795c">
 <meta property="og:title" content="Towards more fairness among states: How Dublin transfers redistribute asylum responsibility – Philipp Lutz">
 <meta property="og:description" content="Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/towards-more-fairness-among-states.png">
@@ -1133,6 +1133,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);

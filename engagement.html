@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 <script data-goatcounter="https://philipplutz.goatcounter.com/count" async="" src="https://gc.zgo.at/count.js"></script>
 
 
-<link rel="stylesheet" href="styles.css?v=32058aad">
+<link rel="stylesheet" href="styles.css?v=e46e795c">
 <meta property="og:title" content="Public engagement – Philipp Lutz">
 <meta property="og:description" content="Policy papers, public events, short articles, media coverage and policy uptake of Philipp Lutz on migration and European integration.">
 <meta property="og:image" content="https://philipplutz.org/nccr4.jpg">
@@ -402,12 +402,14 @@ ul.task-list li input[type="checkbox"] {
 <p>Immigration has become one of the most contested issues in European politics. I bring my research into policy-making and public debate through policy papers, events, short articles and media commentary.</p>
 <p>For media requests, talks or advisory work, please <a href="mailto:p.lutz@vu.nl">email me</a>.</p>
 <p>A <a href="cv.html#bio">short bio and portrait photo</a> are ready to use for programmes and articles.</p>
+<div class="pub-nav">
 <div id="eng-filter" class="agenda-filter">
 
 </div>
 <nav class="pub-sections" aria-label="Sections of this page">
 <span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-papers">Policy papers</a><a href="#book">Book &amp; book chapters</a><a href="#public-events">Public events</a><a href="#short-articles-blog-posts">Short articles</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a>
 </nav>
+</div>
 <section id="policy-papers" class="level2">
 <h2 data-anchor-id="policy-papers">Policy papers</h2>
 <ul>
@@ -1257,6 +1259,10 @@ document.addEventListener("DOMContentLoaded", function () {
           a.hidden = !sec || sec.style.display === "none";
         });
         markLang(econtent, lang);
+      }
+      if (ebar.closest(".pub-nav")) {   // same panel as on the publications page: "Filter by" with pills, then "Jump to"
+        ebar.insertAdjacentHTML("afterbegin", '<span class="ag-lead" aria-hidden="true">Filter by</span>');
+        elang.el.querySelector("button").textContent = "All"; elang.el.querySelector("button").setAttribute("aria-label", "All languages");
       }
       ebar.appendChild(elang.el);
       ebar.appendChild(eempty);
