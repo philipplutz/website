@@ -496,7 +496,7 @@ body.pub-timeline section.level3 > ul > li::before {
 /* Buttons of a publication in lines with a small grey header (built by pub-icons.html); every line starts at the text edge */
 .btn-lines { display: flex; flex-direction: column; gap: 0.35rem; margin: 0.15rem 0 0; }
 .btn-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
-.btn-line::before { content: attr(data-h); content: attr(data-h) / ""; margin-right: 0.15rem; font-size: 0.78rem; line-height: 1.4; color: var(--bs-secondary-color, #6b7280); }
+.btn-line[data-h]::before { content: attr(data-h); content: attr(data-h) / ""; margin-right: 0.15rem; font-size: 0.78rem; line-height: 1.4; color: var(--bs-secondary-color, #6b7280); }
 .btn-line .pub-btn { margin: 0; line-height: 1.5; white-space: nowrap; }
 .btn-line .share-btn::after { content: "Share"; content: "Share" / ""; }   /* not as text, or the search for "shar" would find every entry */
 .btn-line .pub-btn.share-btn { padding: 0.15rem 0.6rem; }
