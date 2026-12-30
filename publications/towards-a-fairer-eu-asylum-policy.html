@@ -130,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=9945842b">
+<link rel="stylesheet" href="../styles.css?v=9222e53e">
 <meta property="og:title" content="Towards a fairer EU asylum policy: Lessons from the Dublin system for the EU’s Solidarity Mechanism – Philipp Lutz">
 <meta property="og:description" content="Lessons from the Dublin system for the EU’s new solidarity mechanism: make fairness a transparent criterion for responsibility transfers and prioritise transfers from more to less pressured member states.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/towards-a-fairer-eu-asylum-policy.png">
@@ -708,6 +708,7 @@ document.addEventListener("DOMContentLoaded", function () {
     [/interview/i,                         "bi-mic"],
     [/repost|reprint/i,                    "bi-arrow-repeat"],
     [/explorer|dashboard/i,                "bi-bar-chart-line"],
+    [/self-?test/i,                        "bi-card-checklist"],
     [/report an error/i,                   "bi-flag"],
     [/codebook/i,                          "bi-book"],
     [/questionnaire/i,                     "bi-card-checklist"],
@@ -994,9 +995,10 @@ document.addEventListener("DOMContentLoaded", function () {
         var d = e.target.closest(".pm-dot[data-n]"); if (!d) return;
         tl.querySelectorAll('.pm-dot[data-n="' + d.dataset.n + '"]').forEach(function (x) { x.classList.toggle("on", ev === "mouseover"); });
       }); });
-      var statsRow = document.getElementById("scholar-stats");   // search sits at the right end of the citation line
+      var statsRow = document.getElementById("scholar-stats");
       if (statsRow) statsRow.classList.add("ss-loading");        // fallback sentence hidden while the citation figures load
-      (statsRow || bar).appendChild(search);
+      var titleRow = document.getElementById("title-block-header");   // beside the page title (styles.css)
+      (titleRow || bar).appendChild(search);
       search.addEventListener("input", function () { apply(cur.k, cur.proj); });
       bar.appendChild(note);
       var empty = emptyNote("No publications match this selection.");
@@ -1179,8 +1181,8 @@ document.addEventListener("DOMContentLoaded", function () {
       return esc(n) + " " + g.map(function (r, i) { return docLink(r, dates[i]); }).join(", ");
     }).join(", ");
   }
-  function part(icon, html, cls) {
-    return '<span class="rc ' + cls + '"><i class="bi ' + icon + '" aria-hidden="true"></i><span>' + html + "</span></span>";
+  function part(html, cls) {
+    return '<span class="rc ' + cls + '">' + html + "</span>";
   }
   function reception(li, rows, cites) {
     var a = li.querySelector('a[href*="doi.org/10."]');
@@ -1213,8 +1215,8 @@ document.addEventListener("DOMContentLoaded", function () {
       return bx - by || byDate(x, y); });
     var med = hits.filter(function (r) { return r.section === "media"; }).sort(byDate);
     var parts = [];
-    if (pol.length) parts.push(part("bi-bank2", '<span class="rc-label">Policy uptake:</span> ' + grouped(pol), "rc-policy"));
-    if (med.length) parts.push(part("bi-newspaper", '<span class="rc-label">Media:</span> ' + grouped(med), "rc-media"));
+    if (pol.length) parts.push(part('<span class="rc-label">Policy uptake:</span> ' + grouped(pol), "rc-policy"));
+    if (med.length) parts.push(part('<span class="rc-label">Media:</span> ' + grouped(med), "rc-media"));
     if (!parts.length) return;
     var div = document.createElement("div");
     div.className = "reception";
@@ -1286,20 +1288,10 @@ document.addEventListener("DOMContentLoaded", function () {
           '<span class="ss ss-src"><a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i>Follow for email alerts</a>' +
           '<a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
           (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") + "</span>");
-        // The alerts link uses the empty space above "Google Scholar" when the year chart stands to its left
-        // on the same row (wide screens); otherwise it stays in the text flow as the first line of the block.
-        var al = box.querySelector(".ss-alert"), src = al && al.parentNode, chart = box.querySelector(".ss-chart");
-        var placeAlert = function () {
-          if (!src) return;
-          src.classList.remove("ss-src-up");
-          src.style.minWidth = Math.ceil(al.getBoundingClientRect().width) + "px";
-          if (!chart) return;
-          var c = chart.getBoundingClientRect(), r = src.getBoundingClientRect();
-          src.classList.toggle("ss-src-up", c.right <= r.left + 1 && c.bottom > r.top && c.top < r.bottom);
-        };
-        placeAlert();
-        if (document.fonts && document.fonts.ready) document.fonts.ready.then(placeAlert);
-        var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(placeAlert, 120); });
+        // Wide screens: in the right margin, above the citation counts of the entries (styles.css). Elsewhere: at the end of the page.
+        var home = box.parentNode, wide = window.matchMedia("(min-width: 1200px)");
+        var seat = function () { if (wide.matches) home.appendChild(box); else (document.getElementById("quarto-document-content") || document.body).appendChild(box); box.classList.toggle("ss-side", wide.matches); };
+        seat(); wide.addEventListener("change", seat);
       }
       if (pol) {
         var prows = rows.filter(function (r) {
@@ -1374,7 +1366,7 @@ document.addEventListener("DOMContentLoaded", function () {
   if (!content || !content.querySelector('li a.pub-btn[href*="doi.org/10."], li span.cite[data-key]')) return;
   /* The reference as the entry shows it (authors, year, title, outlet), followed by its DOI link */
   function reference(li) {
-    var STOP = ".pub-takeaway, .pub-btn, .pub-multi, details, .pub-award, .cite-box, .rc-policy, .pub-funding, figure, ul, ol";
+    var STOP = ".pub-takeaway, .pub-btn, .pub-multi, .btn-lines, .reception, details, .pub-award, .cite-box, .pub-funding, figure, ul, ol";
     var t = "", root = li.querySelector(":scope > p") || li;   // chapters: the entry text sits in a paragraph
     for (var n = root.firstChild; n; n = n.nextSibling) {
       if (n.nodeType === 1) {
@@ -1708,7 +1700,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var s = "";
     for (var n = li.firstChild; n; n = n.nextSibling) {
       if (n.nodeType === 1) {
-        if (n.matches(".pub-takeaway, .pub-btn, .pub-multi, details, .pub-award, ul, ol, figure, br")) { if (/\)\s*\S/.test(s)) break; continue; }
+        if (n.matches(".pub-takeaway, .pub-btn, .pub-multi, .btn-lines, .reception, details, .pub-award, ul, ol, figure, br")) { if (/\)\s*\S/.test(s)) break; continue; }
         if (n.matches("em, i") && /\)\s*\S/.test(s)) break;
         if (n.matches("a") && !n.classList.contains("pub-btn") && /\)\s*$/.test(s) && clean(n.textContent).length > 12) return clean(n.textContent);
       }
@@ -1890,6 +1882,54 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!sum || (!points && !/^(Abstract|Zusammenfassung)$/.test(sum.textContent.trim()))) return;
     var first = [].filter.call(li.querySelectorAll(".pub-btn"), function (b) { return !b.closest("details, .pub-takeaway"); })[0];
     attach(det, points ? "points" : "abstract", first ? null : newRow(det), first);
+  });
+});
+</script>
+
+<script>
+/* Publications page and publication pages: the buttons of an entry in up to three lines, each with a small grey header:
+   the publication itself, "Data and materials" and "Dissemination" (apps first). Sorted by the button's label, so a new
+   button finds its line by itself. Runs after the scripts that add the icons, Abstract and Share; the Cite button arrives
+   later and goes behind the DOI. The headers are written by styles.css from data-h: as text of the page, the search for
+   "data" or "article" would find every entry. */
+document.addEventListener("DOMContentLoaded", function () {
+  var PAGE = document.body.classList.contains("pub-page"), content = document.getElementById("quarto-document-content");
+  if (!content || (!PAGE && !document.getElementById("articles"))) return;
+  var APP = /explorer|self-?test|dashboard/i,
+      OUT = /explorer|self-?test|dashboard|blog|short article|policy brief|discussion paper|press release|op-?ed\b|interview|video|podcast/i,
+      DATA = /supplement|appendix|pre-?registration|replication|dataset|\bdata\b|codebook|questionnaire/i;
+  function own(root) {
+    return [].filter.call(root.querySelectorAll(".pub-btn, .pub-multi"), function (b) {
+      return !b.closest("details, .cite-box, .pub-takeaway, .btn-lines") && !b.parentElement.closest(".pub-multi"); });
+  }
+  function group(root, name) {
+    var btns = own(root);
+    if (!btns.length || !btns.some(function (b) { return b.tagName === "A" || b.classList.contains("pub-multi"); })) return;
+    var lines = [[name, []], ["Data and materials", []], ["Dissemination", []]], apps = [];
+    btns.forEach(function (b) {
+      var t = b.tagName === "BUTTON" ? "" : b.textContent.trim();
+      if (APP.test(t)) apps.push(b); else lines[OUT.test(t) ? 2 : DATA.test(t) ? 1 : 0][1].push(b);
+    });
+    lines[2][1] = apps.concat(lines[2][1]);
+    var box = document.createElement("span"); box.className = "btn-lines";
+    btns[0].parentNode.insertBefore(box, btns[0]);
+    btns.forEach(function (b) { var n = b.nextSibling; if (n && n.nodeType === 3 && /^[\s\u00b7]*$/.test(n.nodeValue)) n.remove(); });
+    lines.forEach(function (l) {
+      if (!l[1].length) return;
+      var row = document.createElement("span"); row.className = "btn-line"; row.dataset.h = l[0];
+      row.setAttribute("role", "group"); row.setAttribute("aria-label", l[0]);
+      l[1].forEach(function (b) { row.appendChild(b); }); box.appendChild(row);
+    });
+  }
+  if (PAGE) {
+    var row = [].filter.call(content.querySelectorAll("p"), function (p) { return p.querySelector("a.pub-btn") && !p.closest("section"); })[0];
+    var kind = (content.querySelector(".pp-kind") || content).textContent;
+    if (row) group(row, /chapter/i.test(kind.slice(0, 20)) ? "Chapter" : /thesis/i.test(kind.slice(0, 20)) ? "Thesis" : /policy paper/i.test(kind.slice(0, 20)) ? "Paper" : "Article");
+    return;
+  }
+  [["articles", "Article"], ["thesis", "Thesis"], ["chapters", "Chapter"]].forEach(function (s) {
+    var sec = document.getElementById(s[0]);
+    if (sec) sec.querySelectorAll("li").forEach(function (li) { if (!li.closest("details")) group(li, s[1]); });
   });
 });
 </script>
