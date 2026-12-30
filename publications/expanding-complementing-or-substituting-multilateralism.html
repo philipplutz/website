@@ -172,7 +172,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=bbcfb5f8">
+<link rel="stylesheet" href="../styles.css?v=e0acac02">
 <meta property="og:title" content="Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex – Philipp Lutz">
 <meta property="og:description" content="EU trade agreements mostly substitute multilateral migration norms, pursuing objectives that depart from those of existing international institutions.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/expanding-complementing-or-substituting-multilateralism.png">
@@ -1207,10 +1207,8 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.title = "Citing works on Google Scholar";
       chip.textContent = c.cites + (c.cites === 1 ? " citation" : " citations");   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
-      if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: behind the Share button
-        chip.classList.add("cite-top");
-        var share = li.querySelector(".btn-line .share-btn"), row = li.querySelector(".btn-line");
-        if (share) share.after(chip); else if (row) row.appendChild(chip); else li.insertBefore(chip, li.firstChild);
+      if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
+        chip.classList.add("cite-top"); var topChip = chip;
         if (getComputedStyle(li).position === "static") li.style.position = "relative";
       }
       else if (CITE_POS === "abstract" && sum) { chip.classList.add("cite-abs"); sum.appendChild(chip); }
@@ -1228,10 +1226,11 @@ document.addEventListener("DOMContentLoaded", function () {
     var parts = [];
     if (pol.length) parts.push(part('<span class="rc-label">Policy uptake:</span> ' + grouped(pol), "rc-policy"));
     if (med.length) parts.push(part('<span class="rc-label">Media:</span> ' + grouped(med), "rc-media"));
-    if (!parts.length) return;
+    if (!parts.length && !topChip) return;
     var div = document.createElement("div");
-    div.className = "reception";
+    div.className = "reception" + (parts.length ? "" : " rc-only");
     div.innerHTML = parts.join("");
+    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.appendChild(topChip); div.insertBefore(rc, div.firstChild); }
     li.insertBefore(div, details);
   }
   /* Small bar chart of citations per year for the totals line: one series, no legend;
