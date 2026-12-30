@@ -7,10 +7,7 @@ image-alt: "Portrait of Philipp Lutz"
 include-in-header: pub-ld.html
 ---
 
-::: {#scholar-stats .scholar-stats}
-For the most up-to-date list and citation counts, see my [Google Scholar profile](https://scholar.google.com/citations?user=Ml32muAAAAAJ), where you can also follow my work to get an email for each new publication.
-:::
-
+::::: {.start-row}
 ::: {.read-path}
 <p class="rp-label">Where to start</p>
 <p class="rp-sub">One article for each line of my research.</p>
@@ -21,6 +18,11 @@ For the most up-to-date list and citation counts, see my [Google Scholar profile
 <div class="rp-item"><span class="rp-line">Migration in trade agreements</span><a href="#start-trade">Migration governance through trade agreements</a><span class="rp-subt">How do trade agreements govern migration?</span><span class="rp-venue">Review of International Organizations, 2024</span></div>
 </div>
 :::
+
+::: {#scholar-stats .scholar-stats}
+For the most up-to-date list and citation counts, see my [Google Scholar profile](https://scholar.google.com/citations?user=Ml32muAAAAAJ), where you can also follow my work to get an email for each new publication.
+:::
+:::::
 
 ::: {#agenda-filter .agenda-filter}
 :::

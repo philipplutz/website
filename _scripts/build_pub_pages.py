@@ -13,6 +13,9 @@ the Google Scholar citation count (scholar.json, linked to the citing works) and
 media that use the paper, in full (mentions.yml, matched by DOI); and a Cite box with the reference and
 BibTeX to copy.
 
+Each page ends with "Related": the project of the publication (its data-pr tag), the datasets it uses (as listed under
+"Publications using the data" on data.qmd) and what to read next (pub-next.json), as cards with a picture.
+
 Policy papers get the same page with their key points, the first page of their PDF as the cover (left margin
 and link preview) and, where the entry has a "Research article" button, a box with that article.
 
@@ -47,6 +50,8 @@ CIT = ROOT / "citations.json"
 SCHOLAR = ROOT / "scholar.json"
 MENTIONS = ROOT / "mentions.yml"
 DATA = ROOT / "data.qmd"
+PROJECTS = ROOT / "projects.qmd"
+PROJECT_PICS = {"mobilities": "figures/tile_mobilities.webp"}   # instead of the tile, which the MITA dataset uses too
 # Pages that show an app: the card (picture, text, button) is taken over from "Interactive tools" on data.qmd
 APPS = {"seeing-divides": "bias-explorer", "towards-more-fairness-among-states": "dublin-explorer",
         "migration-governance-through-trade-agreements": "mita-explorer", "trading-migration": "mita-explorer"}
@@ -707,13 +712,18 @@ def app_card(slug):
     return ["## Explore interactively", "", "```{=html}", fix_paths(m.group(0)), "```", ""]
 
 
+def split_title(e):
+    """Title and subtitle of a publication, for the boxes and cards that name it."""
+    title = html.escape(strip_md(e["title_md"])).rstrip(".")
+    cut = re.match(r"(.+?(?:\?|(?=: )))(?::? )(.+)$", title)
+    main, sub = cut.groups() if cut else (title, "")
+    return main, sub[:1].upper() + sub[1:]
+
+
 def link_box(e, slug, label):
     """A publication in a box: small picture of its research line, title, subtitle and year."""
     ref = re.search(r"\((\d{4}|forthcoming)\)", e["ref_md"])
-    title = html.escape(strip_md(e["title_md"])).rstrip(".")
-    cut = re.match(r"(.+?(?:\?|(?=: )))(?::? )(.+)$", title)          # title in the first line, subtitle below
-    main, sub = cut.groups() if cut else (title, "")
-    sub = sub[:1].upper() + sub[1:]
+    main, sub = split_title(e)
     tile = next((TILES[a] for a in e["ag"] if a in TILES), "")      # the small picture of its research line
     img = (f'<a class="pp-next-fig" href="{slug}.html" tabindex="-1" aria-hidden="true">'
            f'<img src="../figures/{tile}" alt="" loading="lazy"></a>' if tile else "")
@@ -721,17 +731,101 @@ def link_box(e, slug, label):
            + f'<span class="pp-next-sub">{sub}' + (f' ({ref.group(1)})' if ref else "") + "</span>" + "</p></div>")
 
 
+def page_rows(f):
+    """The entries of projects.qmd and data.qmd: the text from one picture row to the next."""
+    return re.split(r"(?=^::: \{\.agenda-row )", f.read_text(encoding="utf-8"), flags=re.M)[1:] if f.exists() else []
+
+
+def load_projects():
+    """projects.qmd: project tag (data-pr of an entry) -> title, subtitle and picture of its card. The title is the
+    short name of the project in the jump links of that page."""
+    out = {}
+    names = dict(re.findall(r'<a href="#([\w-]+)">([^<]+)</a>', PROJECTS.read_text(encoding="utf-8"))) if PROJECTS.exists() else {}
+    for r in page_rows(PROJECTS):
+        pr = re.search(r'publications\.html#project=([\w-]+)"', r)
+        h = re.search(r"^## (.+?) \{#([\w-]+)\}", r, re.M)
+        if not pr or not h:
+            continue
+        years = re.search(r'class="proj-status">[^<]*?·\s*([^<]+)</p>', r)
+        full, anchor = h.group(1).split(": ")[0], h.group(2)
+        out[pr.group(1)] = ("Project", names.get(anchor, full), full + (f" ({years.group(1).strip()})" if years else ""),
+                            f"../projects.html#{anchor}", PROJECT_PICS.get(pr.group(1)) or tile_of(r))
+    return out
+
+
+def tile_of(row):
+    m = re.search(r'<img src="(figures/tile_[^"]+)"', row)
+    return m.group(1) if m else ""
+
+
+def load_datasets():
+    """data.qmd: the datasets with the publications listed under "Publications using the data" (DOI or PDF). Only an
+    article in that list gets the card of the dataset."""
+    out = []
+    for r in page_rows(DATA):
+        h = re.search(r"^### (.+?) \{#([\w-]+)\}", r, re.M)
+        use = re.search(r"<summary>Publications using the data.*?</details>", r, re.S)
+        if not h or not use:
+            continue
+        cov = re.search(r"<dt>Coverage</dt><dd>(.*?)</dd>", r)
+        svy = re.search(r"<dt>Survey</dt><dd>(.*?)</dd>", r)
+        info = cov.group(1) if cov else (svy.group(1).split(", ") + [""])[1] if svy else ""
+        links = re.findall(r"\]\(([^)\s]+)\)", use.group(0))
+        out.append({"card": ("Survey data" if svy else "Dataset", re.sub(r" Dataset$", "", h.group(1)), info[:1].upper() + info[1:],
+                             f"../data.html#{h.group(2)}", tile_of(r)),
+                    "uses": {re.sub(r"^https?://(dx\.)?doi\.org/", "", l).lower() for l in links}})
+    return out
+
+
+def next_picture(e, slug):
+    """Picture of the "Read next" card: the figure of that publication, else the cover of its journal or book, else the
+    picture of its research line."""
+    fig = re.search(r'<figure class="pub-fig[^>]*>.*?<img src="([^"]+)"', e["abstract"], re.S)
+    if fig:
+        f = Path(fig.group(1))
+        small = [f.with_name(f.stem + x) for x in ("_sm.webp", ".webp")]
+        return str(next((x for x in small if (ROOT / x).exists()), f))
+    venue = re.search(r"\*([^*]+)\*", e["venue_md"])
+    box = (cover(venue.group(1), e["year"]) if venue else []) if e["kind"] == "article" else book_cover(slug)
+    if box:
+        return re.search(r"\.\./(covers/[^\"]+)", box[0]).group(1)
+    return next(("figures/" + TILES[a] for a in e["ag"] if a in TILES), "")
+
+
+def related(e, to, to_slug, projects, datasets):
+    """The section "Related" at the end of a page: the project of the publication, the datasets it uses and what to read
+    next. Without a project or dataset, the page keeps the "Read next" box."""
+    pr = re.search(r'data-pr="([\w -]+)"', e["attrs"])
+    cards = [projects[p] for p in (pr.group(1).split() if pr else []) if p in projects]
+    ids = {(e["doi"] or "").lower()} | {u.lower() for u in re.findall(r"\]\((publications/[^)\s]+)\)", " ".join(e["buttons"]))}
+    cards += [d["card"] for d in datasets if d["uses"] & (ids - {""})]
+    if not cards:
+        return link_box(to, to_slug, "Read next") if to else ""
+    if to:
+        year = re.search(r"\((\d{4}|forthcoming)\)", to["ref_md"])
+        main, sub = split_title(to)
+        cards.append(("Read next", main, sub + (f" ({year.group(1)})" if year else ""), f"{to_slug}.html", next_picture(to, to_slug)))
+    out = ["## Related", "", "```{=html}", f'<div class="rel-grid rel-{len(cards)}">']
+    for label, title, sub, url, img in cards:
+        fit = " rel-fill" if img.endswith(("tile_governance.webp", "tile_rdp.webp")) else ""      # maps fill their frame
+        pic = f'<span class="rel-fig{fit}"><img src="../{img}" alt="" loading="lazy"></span>' if img else ""
+        out.append(f'<div class="rel-card">{pic}<span class="rel-label">{label}</span><a href="{url}">{title}</a>'
+                   f'<span class="rel-sub">{sub}</span></div>')
+    return "\n".join(out + ["</div>", "```"])
+
+
 def add_next(done):
-    """The "Read next" link of each page, from pub-next.json. A page without a pair gets no link.
+    """The end of each page: "Related" with the project, the datasets and the publication to read next (pub-next.json).
     Scholarly publications only: the chapters on engagement.qmd neither get a link nor are suggested."""
+    projects, datasets = load_projects(), load_datasets()
     pairs = json.loads(NEXT.read_text(encoding="utf-8")) if NEXT.exists() else {}
     by_slug = {slug: e for e, slug, _, _ in done if e["src"] == QMD}
-    for _, slug, _, _ in done:
+    for e, slug, _, _ in done:
         f, to, box = OUTDIR / f"{slug}.qmd", pairs.get(slug) if slug in by_slug else None, ""
         if to and to not in by_slug:
             print(f"pub-next.json: no page {to} (suggested on {slug})")
-        elif to:
-            box = link_box(by_slug[to], to, "Read next")
+        elif slug in by_slug:
+            box = related(e, by_slug.get(to), to, projects, datasets)
         f.write_text(f.read_text(encoding="utf-8").replace(f"<!--next:{slug}-->", box), encoding="utf-8")
     for slug in [s for s in by_slug if s not in pairs]:
         print("No \"Read next\" in pub-next.json:", slug)
