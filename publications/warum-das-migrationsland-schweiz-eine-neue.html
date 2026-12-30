@@ -129,7 +129,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=9222e53e">
+<link rel="stylesheet" href="../styles.css?v=a0414de8">
 <meta property="og:title" content="Warum das Migrationsland Schweiz eine (neue) Erzählung braucht – Philipp Lutz">
 <meta property="og:description" content="Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1867,7 +1867,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 /* Publications page and publication pages: the buttons of an entry in up to three lines, each with a small grey header:
-   the publication itself, "Data and materials" and "Dissemination" (apps first). Sorted by the button's label, so a new
+   "Article", "Data and materials" and "Dissemination" (apps first); the first line of the thesis and of chapters has none. Sorted by the button's label, so a new
    button finds its line by itself. Runs after the scripts that add the icons, Abstract and Share; the Cite button arrives
    later and goes behind the DOI. The headers are written by styles.css from data-h: as text of the page, the search for
    "data" or "article" would find every entry. */
@@ -1895,7 +1895,8 @@ document.addEventListener("DOMContentLoaded", function () {
     btns.forEach(function (b) { var n = b.nextSibling; if (n && n.nodeType === 3 && /^[\s\u00b7]*$/.test(n.nodeValue)) n.remove(); });
     lines.forEach(function (l) {
       if (!l[1].length) return;
-      var row = document.createElement("span"); row.className = "btn-line"; row.dataset.h = l[0];
+      var row = document.createElement("span"); row.className = "btn-line";
+      if (!/^(Thesis|Chapter|Paper)$/.test(l[0])) row.dataset.h = l[0];   /* the heading above already says what these are */
       row.setAttribute("role", "group"); row.setAttribute("aria-label", l[0]);
       l[1].forEach(function (b) { row.appendChild(b); }); box.appendChild(row);
     });
