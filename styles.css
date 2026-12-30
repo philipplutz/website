@@ -973,7 +973,6 @@ li:has(> .ag[id]:target) { animation: rp-flash 2.4s ease-out; border-radius: 4px
 @media (max-width: 575.98px) {   /* phones: a shorter top, so the list starts sooner */
   .read-path .rp-sub { display: none; }
   .read-path .rp-grid { margin-top: 0.55rem; gap: 0; }
-  .agenda-filter .ag-lead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }   /* still read out by screen readers */
 }
 /* Figure gallery (figures.qmd, built by _scripts/build_figures.py) */
 .fig-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.1rem; margin: 0.6rem 0 1.8rem; align-items: start; }
@@ -1046,10 +1045,6 @@ body:not(.quarto-dark) span.pub-btn.pub-multi:hover { color: #22508f; background
 /* Publications: space for the filter bar, which a script fills after the page appears;
    reserving their height stops the list from jumping down while loading (heights measured per width) */
 .scholar-stats.ss-loading > p { display: none; }
-#agenda-filter { min-height: 34px; }
-@media (max-width: 640px) { #agenda-filter { min-height: 76px; } }
-@media (max-width: 374px) { #agenda-filter { min-height: 117px; } }
-@media (max-width: 359px) { #agenda-filter { min-height: 159px; } }
 
 /* Publications: links to the sections below the filters; a link whose section a filter hides is hidden too */
 /* Jump links: a slim pale band of its own, so they do not read as part of the text around them. The label keeps its own column when the links wrap.
@@ -1277,35 +1272,24 @@ details.proj-pubs[open] { display: block; margin-right: 0; }
 /* Policy papers and short articles: the same distance between entries, whether or not an entry has a fold-out */
 body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
 
-/* Publications page: timeline of all publications by research line, opened with the button beside the filter */
-.pm-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.2rem 1.2rem; margin: 0.2rem 0 1.8rem; }
-.pm-line .pub-sections { flex: 1 1 30rem; margin: 0; }
-.pm-toggle { border: 0; padding: 0; background: none; color: #22508f; font-size: 0.9rem; white-space: nowrap; cursor: pointer; }
-.pm-toggle:hover span { text-decoration: underline; } .quarto-dark .pm-toggle { color: #8fb6ec; }
-.pm-toggle .bi { display: inline-block; margin-right: 0.3rem; font-size: 0.75rem; transition: transform .15s; } .pm-toggle[aria-expanded="true"] .bi { transform: rotate(90deg); }
-.pm { margin: -0.7rem 0 1.6rem; padding: 0.55rem 1rem 0.2rem; background: #f8f9fa; border-radius: 8px; } .pm[hidden] { display: none; }
-.quarto-dark .pm { background: #19253a; }
-.pm-key { margin: 0 0 0.3rem; text-align: right; font-size: 0.8rem; color: var(--bs-secondary-color); } .pm-key .pm-dot { margin: 0 0.3rem 0 0.8rem; vertical-align: -0.05rem; cursor: default; }
-.pm-row { display: grid; grid-template-columns: 9.6rem repeat(var(--pm-n), minmax(0, 1fr)); align-items: center; border-top: 1px solid #dde2e8; min-height: 2rem; }
-.quarto-dark .pm-row { border-top-color: #2b3a52; }
-.pm-name { font-size: 0.9rem; align-self: end; padding-bottom: 0.2rem; } .pm-row.sel .pm-name { font-weight: 700; }
-.pm-cell { display: flex; flex-direction: column-reverse; align-items: center; align-self: end; gap: 3px; padding: 6px 0 9px; } .pm-axis .pm-cell { padding: 3px 0; } .pm-skip { visibility: hidden; }
-.pm-dot { display: inline-block; box-sizing: border-box; width: 10px; height: 10px; border-radius: 50%; background: #22508f; border: 2px solid #22508f; cursor: pointer; transition: transform .1s; }
-.quarto-dark .pm-dot { background: #8fb6ec; border-color: #8fb6ec; }
-.pm-dot.pm-ring, .quarto-dark .pm-dot.pm-ring { background: transparent; }
-.pm-dot.pm-start { background: #d4951f; border-color: #d4951f; } .quarto-dark .pm-dot.pm-start { background: #e3aa45; border-color: #e3aa45; }
-.pm-dot.on { transform: scale(1.45); }
-@media (hover: none), (pointer: coarse) { .pm-dot { pointer-events: none; } }  /* touch screens: the timeline is a picture, the dots are too small to tap */
-.pm-filtered .pm-row[data-row]:not(.sel) .pm-dot { opacity: .28; }
-.pm-axis { min-height: 1.5rem; font-size: 0.74rem; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
-li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
-@media (max-width: 767.98px) {   /* phones: the name of the line in the free corner above the early years */
-  /* the fold-out timeline as a bar of its own, so that it doesn't read as one more jump link */
-  .pm-toggle { flex: 1 0 100%; margin-top: 0.7rem; padding: 0.5rem 0.6rem; text-align: left; background: #f8f9fa; border-radius: 8px; } .quarto-dark .pm-toggle { background: #19253a; }
-  .pm-toggle[aria-expanded="true"] { border-radius: 8px 8px 0 0; } .pm { margin-top: -1.4rem; border-radius: 0 0 8px 8px; }
-  .pm { padding: 0.1rem 0.6rem 0.2rem; } .pm-key { text-align: left; } .pm-key .pm-dot:first-child { margin-left: 0; }
-  .pm-row { grid-template-columns: repeat(var(--pm-n), minmax(0, 1fr)); padding: 0.25rem 0; } .pm-name { grid-area: 1 / 1 / 2 / -1; align-self: start; padding: 0; font-size: 0.85rem; line-height: 1.3; pointer-events: none; } .pm-cell { grid-area: 1 / var(--c, auto); } .pm-under { padding-top: 1.35rem !important; } .pm-axis .pm-name { display: none; }
-  .pm-cell { gap: 2px; padding: 3px 0 5px; } .pm-axis { font-size: 0.62rem; } .pm-skip-s { visibility: hidden; }
+/* Publications page: filter and section links in one grey panel; both labels in one column */
+.pub-nav { --nl: 4.9rem; background: #f5f7fa; border-radius: 7px; padding: 0.45rem 0.9rem 0.4rem; margin: 0 0 1.6rem; }
+.quarto-dark .pub-nav { background: #19253a; }
+.pub-nav #agenda-filter { position: relative; margin: 0 0 0.2rem; padding-left: var(--nl); gap: 0.3rem 0.35rem; min-height: 1.65rem; }
+.pub-nav .agenda-filter button { padding: 0.06rem 0.68rem; font-size: 0.86rem; line-height: 1.5; background: var(--bs-body-bg, #fff); }
+.pub-nav .agenda-filter button.active { background: #22508f; }
+.pub-nav .agenda-filter .ag-lead { position: absolute; left: 0; top: 0; margin: 0; font-size: 0.72rem; line-height: 1.65rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #5b6472; }
+.quarto-dark .pub-nav .agenda-filter .ag-lead { color: #a9b4c6; }
+.pub-nav .pub-sections { --ps-x: var(--nl); margin: 0; padding: 0 0 0 calc(var(--ps-x) - var(--ps-dot)); border-radius: 0; }
+.pub-nav .pub-sections .ps-lead { left: 0; top: 0; }
+.pub-nav .pub-sections:not(:has(a:not([hidden]))) { display: none; }   /* nothing found: no empty "Jump to" */
+@media (max-width: 575.98px) {   /* phones: no filter label, the links wrap from the left edge */
+  .pub-nav { padding: 0.6rem 0.8rem 0.5rem; }
+  .pub-nav #agenda-filter { padding-left: 0; margin-bottom: 0.4rem; min-height: 3.6rem; }
+  .pub-nav .agenda-filter .ag-lead { display: none; }
+  .pub-nav .agenda-filter button { padding: 0.06rem 0.62rem; }
+  .pub-nav .pub-sections { --ps-x: 0.8rem; --ps-dot: 0.8rem; margin-left: -0.8rem; padding: 0; row-gap: 0; }
+  .pub-nav .pub-sections::before { border-radius: 0; }
 }
 
 /* ---------- Printing: content only, in dark ink on white ---------- */
@@ -1314,7 +1298,7 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
   @page { margin: 15mm; }
   .print-only { display: block; }
   .scholar-stats .ss-date::after { content: none; }
-  #quarto-header, footer.footer, #quarto-back-to-top, .pub-sections, .agenda-filter, .pm, .pm-toggle, .pub-search, .ss-alert, .yr-more,
+  #quarto-header, footer.footer, #quarto-back-to-top, .pub-nav, .pub-sections, .agenda-filter, .pub-search, .ss-alert, .yr-more,
   .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .btn-lines, main .app-actions { display: none !important; }
   main details:not([open]):not(.print-open) { display: none !important; }   /* closed extras stay out; lists of earlier items are opened (pub-icons.html) */
   body.yrs-short .yr-old { display: block !important; }                     /* all years, also those folded in on narrow screens */
