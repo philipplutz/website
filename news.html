@@ -87,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
 <script data-goatcounter="https://philipplutz.goatcounter.com/count" async="" src="https://gc.zgo.at/count.js"></script>
 
 
-<link rel="stylesheet" href="styles.css?v=a2feb12e">
+<link rel="stylesheet" href="styles.css?v=9945842b">
 <meta property="og:title" content="News – Philipp Lutz">
 <meta property="og:description" content="News on publications, projects and grants of Philipp Lutz.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1269,7 +1269,8 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* Figures: clicking a figure opens it large; click, Escape or the close button closes it. */
+/* Figures: clicking a figure opens it large; click, Escape or the close button closes it.
+   On a phone it opens as large as on a computer (styles.css: .fig-pan) and is moved with the finger. */
 document.addEventListener("click", function (e) {
   var a = e.target.closest && e.target.closest("a.fig-zoom");
   if (!a) return;
@@ -1282,6 +1283,11 @@ document.addEventListener("click", function (e) {
   box.innerHTML = '<button class="fig-close" aria-label="Close">&times;</button><img alt="">';
   box.querySelector("img").src = a.getAttribute("href");
   box.querySelector("img").alt = img ? img.alt : "";
+  var fig = a.closest("figure"), full = Math.min(720, parseFloat(fig && fig.style.maxWidth) || 720);
+  if (window.matchMedia("(pointer: coarse)").matches && a.offsetWidth < full * 0.85) {
+    box.classList.add("fig-pan");
+    box.querySelector("img").style.width = full + "px";
+  }
   function close() { box.remove(); document.removeEventListener("keydown", onKey); a.focus(); }
   function onKey(ev) { if (ev.key === "Escape") close(); }
   box.addEventListener("click", close);

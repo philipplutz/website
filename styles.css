@@ -607,6 +607,19 @@ body.quarto-dark .pub-fig .fig-note { color: #8b94a1; }
 .fig-lightbox .fig-close { position: absolute; top: 0.8rem; right: 1.1rem; font-size: 2rem; line-height: 1;
   color: #fff; background: none; border: 0; cursor: pointer; }
 
+/* Phones: the figure opens as large as on a computer and is moved with the finger */
+.fig-lightbox.fig-pan { padding: 3.6rem 0.8rem 0.8rem; overflow: auto; overscroll-behavior: contain; align-items: flex-start; justify-content: flex-start; }
+.fig-lightbox.fig-pan img { flex: none; max-width: none; max-height: none; height: auto; margin: auto; }
+.fig-lightbox.fig-pan .fig-close { position: fixed; top: 0.6rem; right: 0.7rem; width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  background: rgba(17, 24, 39, 0.85); }
+@media (hover: none) and (max-width: 640px) {
+  .pub-fig a.fig-zoom { text-decoration: none; }
+  .pub-fig a.fig-zoom::after { content: "\f62c\2002 Tap to enlarge"; content: "\f62c\2002 Tap to enlarge" / "";
+    font-family: "bootstrap-icons", var(--bs-body-font-family); display: block; margin-top: 0.3rem; text-align: right;
+    font-size: 0.72rem; line-height: 1.4; color: var(--bs-secondary-color, #6b7280); }
+  .de-page .pub-fig a.fig-zoom::after { content: "\f62c\2002 Tippen zum Vergrössern"; }
+}
+
 /* CV page: embedded PDFs are awkward on phones; there the download button is enough */
 @media (max-width: 767.98px) { .cv-frame { display: none; } }
 /* Phones: preview of page 1 linking to the PDF, in place of the embedded CV (built by _scripts/build_cv_preview.py) */
