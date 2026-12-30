@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1872,7 +1872,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 /* Publications page and publication pages: the buttons of an entry in up to three lines, each with a small grey header:
-   "Article", "Data and materials" and "Dissemination" (apps first); the first line of the thesis and of chapters has none. Sorted by the button's label, so a new
+   "Article", "Data & materials" and "Dissemination" (apps first); the first line of the thesis and of chapters has none. Sorted by the button's label, so a new
    button finds its line by itself. Runs after the scripts that add the icons, Abstract and Share; the Cite button arrives
    later and goes behind the DOI. The headers are written by styles.css from data-h: as text of the page, the search for
    "data" or "article" would find every entry. */
@@ -1889,7 +1889,7 @@ document.addEventListener("DOMContentLoaded", function () {
   function group(root, name) {
     var btns = own(root);
     if (!btns.length || !btns.some(function (b) { return b.tagName === "A" || b.classList.contains("pub-multi"); })) return;
-    var lines = [[name, []], ["Data and materials", []], ["Dissemination", []]], apps = [];
+    var lines = [[name, []], ["Data & materials", []], ["Dissemination", []]], apps = [];
     btns.forEach(function (b) {
       var t = b.tagName === "BUTTON" ? "" : b.textContent.trim();
       if (APP.test(t)) apps.push(b); else lines[OUT.test(t) ? 2 : DATA.test(t) ? 1 : 0][1].push(b);
