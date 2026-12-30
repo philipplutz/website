@@ -305,7 +305,7 @@ ul.task-list li input[type="checkbox"] {
 <script data-goatcounter="https://philipplutz.goatcounter.com/count" async="" src="https://gc.zgo.at/count.js"></script>
 
 
-<link rel="stylesheet" href="styles.css?v=a0414de8">
+<link rel="stylesheet" href="styles.css?v=302243f0">
 <meta property="og:title" content="Data – Philipp Lutz">
 <meta property="og:description" content="Datasets, survey data and replication files by Philipp Lutz on migration policy, public opinion and migration governance.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1877,13 +1877,9 @@ document.addEventListener("DOMContentLoaded", function () {
           Number(t.citations).toLocaleString("en-US") + "</strong> citations</span>" +
           (t.h_index ? '<span class="ss">h-index <strong>' + t.h_index + "</strong></span>" : "") +
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
-          '<span class="ss ss-src"><a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i>Follow for email alerts</a>' +
+          '<span class="ss ss-src"><a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i><span class="ss-long">Follow for email alerts</span><span class="ss-short">Email alerts</span></a>' +
           '<a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
           (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") + "</span>");
-        // Wide screens: in the right margin, above the citation counts of the entries (styles.css). Elsewhere: at the end of the page.
-        var home = box.parentNode, wide = window.matchMedia("(min-width: 1200px)");
-        var seat = function () { if (wide.matches) home.appendChild(box); else (document.getElementById("quarto-document-content") || document.body).appendChild(box); box.classList.toggle("ss-side", wide.matches); };
-        seat(); wide.addEventListener("change", seat);
       }
       if (pol) {
         var prows = rows.filter(function (r) {
