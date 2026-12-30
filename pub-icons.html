@@ -23,6 +23,23 @@ window.plAfterLoad = function (fn) {
 };
 </script>
 <script>
+/* Publications list: the abstract opens as text only. Figure, notes and funding stay in publications.qmd as the source for the article pages
+   (_scripts/build_pub_pages.py) and are shown there; the abstract ends with a link to that page. Runs first, so search and other scripts see the short version. */
+document.addEventListener("DOMContentLoaded", function () {
+  if (document.body.classList.contains("pub-page")) return;
+  document.querySelectorAll("main li > details").forEach(function (d) {
+    var extra = d.querySelectorAll("figure, .pub-funding");
+    if (!extra.length) return;
+    var page = [].filter.call(d.parentElement.querySelectorAll(":scope > a, :scope > p > a"), function (a) { return /(^|\/)publications\/[^\/]+\.html$/.test(a.getAttribute("href") || ""); })[0];
+    if (!page) return;
+    extra.forEach(function (x) { x.remove(); });
+    var p = document.createElement("p"); p.className = "abs-more";
+    p.innerHTML = '<a href="' + page.getAttribute("href") + '">More on the article page</a>';
+    d.appendChild(p);
+  });
+});
+</script>
+<script>
 /* Back to top: once the footer scrolls into view, the button rides just above it, so it never covers "Get in touch."
    Without this script the button keeps its corner. */
 document.addEventListener("DOMContentLoaded", function () {
