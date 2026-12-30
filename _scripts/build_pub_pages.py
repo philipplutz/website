@@ -543,6 +543,7 @@ def page(e, m, slug, card=None, extra=None):
            indent(head),
            "---", "", MARK, "",
            f'<p class="pp-top"><a href="{back}"><i class="bi bi-arrow-left" aria-hidden="true"></i> {back_text}</a></p>', "",
+           *cover(m["journal"] if e["kind"] == "article" else "", e["year"]),
            f'<p class="pp-kind">{kind_label}' + (f' · {agenda}' if agenda else "") + "</p>", "",
            f'<p class="pp-ref">{fix_paths(e["ref_md"])}</p>', ""]
     if e["award"]:
@@ -576,6 +577,16 @@ def link_titles(lines, done):
         if e["title_md"] in l and f"publications/{slug}.qmd" not in l:
             lines[e["line"]] = l.replace(e["title_md"], f"[{e['title_md']}](publications/{slug}.qmd){{.pub-title}}", 1)
     return lines
+
+
+def cover(journal, year=""):
+    """The journal's cover for the left margin (wide screens only), in the design of the time: covers/<journal>-<year>.webp
+    for one year, else covers/<journal>.webp. No file, no cover."""
+    name = re.sub(r"[^a-z0-9]+", "-", re.sub(r"^(jcms: |the )", "", journal.lower())).strip("-")
+    for f in (f"{name}-{year}.webp", f"{name}.webp"):
+        if name and (ROOT / "covers" / f).exists():
+            return [f'<div class="pp-cover"><img src="../covers/{f}" alt="" width="224"></div>', ""]
+    return []
 
 
 def app_card(slug):

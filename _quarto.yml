@@ -15,6 +15,7 @@ project:
     - zenodo.json
     - skyline.svg
     - figures/
+    - covers/                # journal covers for the article pages
     - surveys/
     - mita/                 # MITA Explorer, web version
     - dublin/               # Dublin Explorer, web version
