@@ -91,7 +91,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.pol-key data-key="Kaufmann2015nullsummenspiel"}Kaufmann, D. & **Lutz, P.** (February 2015) [*Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge*](https://foraus.ch/wp-content/uploads/2026/05/foraus-Gefangen-Im-Nullsummenspiel.pdf){lang="de" hreflang="de"}. foraus Discussion Paper No. 23. Zurich/Geneva. [In German]
 <span class="pub-takeaway" data-de="Eine Analyse von vier Wegen zur Umsetzung der Masseneinwanderungsinitiative: Kontingente und Inländervorrang erhöhen die Kosten für Unternehmen, Migrantinnen und Migranten sowie den Staat, weshalb der Gesetzgeber zwischen den widersprüchlichen Zielen der Initiative wählen muss.">An assessment of four ways to implement the mass immigration initiative: quotas and domestic priority raise costs for firms, migrants and the state, so lawmakers must choose among its conflicting goals.</span>
-[PDF](publications/kaufmann_lutz2015.pdf){.pub-btn hreflang="de"} · [Interview (SRF)](https://www.srf.ch/news/schweiz/schweiz-schweiz-im-dilemma-wie-soll-zuwanderungsstopp-umgesetzt-werden){.pub-btn hreflang="de"}
+[PDF](publications/kaufmann_lutz2015.pdf){.pub-btn hreflang="de"} · [Research article (CEP)](publications.html#pub-muddling){.pub-btn} · [Interview (SRF)](https://www.srf.ch/news/schweiz/schweiz-schweiz-im-dilemma-wie-soll-zuwanderungsstopp-umgesetzt-werden){.pub-btn hreflang="de"}
 <details class="pol-points">
     <summary>Key points</summary>
 <ul>
