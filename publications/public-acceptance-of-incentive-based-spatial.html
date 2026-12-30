@@ -168,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=e0acac02">
+<link rel="stylesheet" href="../styles.css?v=082610da">
 <meta property="og:title" content="Public acceptance of incentive-based spatial planning policies: A framing experiment – Philipp Lutz">
 <meta property="og:description" content="The wider public accepts incentive-based spatial planning more when the instrument is framed as a reward, landowners when its goal is framed as protecting the landscape.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/public-acceptance-of-incentive-based-spatial.png">
@@ -1221,7 +1221,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var div = document.createElement("div");
     div.className = "reception" + (parts.length ? "" : " rc-only");
     div.innerHTML = parts.join("");
-    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.appendChild(topChip); div.insertBefore(rc, div.firstChild); }
+    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.innerHTML = '<span class="rc-label">Academic uptake:</span> '; rc.appendChild(topChip);   /* label only below 1100px (styles.css); "research uptake" would mean use by policy-makers */ div.insertBefore(rc, div.firstChild); }
     li.insertBefore(div, details);
   }
   /* Small bar chart of citations per year for the totals line: one series, no legend;

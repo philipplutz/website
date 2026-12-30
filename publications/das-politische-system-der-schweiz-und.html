@@ -141,7 +141,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=e0acac02">
+<link rel="stylesheet" href="../styles.css?v=082610da">
 <meta property="og:title" content="Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation – Philipp Lutz">
 <meta property="og:description" content="Swiss direct democracy, federalism and consensus put weight on input legitimacy, which can sideline evidence; evaluations across the policy process help secure output legitimacy.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1181,7 +1181,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var div = document.createElement("div");
     div.className = "reception" + (parts.length ? "" : " rc-only");
     div.innerHTML = parts.join("");
-    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.appendChild(topChip); div.insertBefore(rc, div.firstChild); }
+    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.innerHTML = '<span class="rc-label">Academic uptake:</span> '; rc.appendChild(topChip);   /* label only below 1100px (styles.css); "research uptake" would mean use by policy-makers */ div.insertBefore(rc, div.firstChild); }
     li.insertBefore(div, details);
   }
   /* Small bar chart of citations per year for the totals line: one series, no legend;

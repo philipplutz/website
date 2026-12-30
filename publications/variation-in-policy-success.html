@@ -150,7 +150,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=e0acac02">
+<link rel="stylesheet" href="../styles.css?v=082610da">
 <meta property="og:title" content="Variation in policy success: Radical right populism and migration policy – Philipp Lutz">
 <meta property="og:description" content="Radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).">
 <meta property="og:image" content="https://philipplutz.org/publications/og/variation-in-policy-success.png">
@@ -1220,7 +1220,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var div = document.createElement("div");
     div.className = "reception" + (parts.length ? "" : " rc-only");
     div.innerHTML = parts.join("");
-    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.appendChild(topChip); div.insertBefore(rc, div.firstChild); }
+    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.innerHTML = '<span class="rc-label">Academic uptake:</span> '; rc.appendChild(topChip);   /* label only below 1100px (styles.css); "research uptake" would mean use by policy-makers */ div.insertBefore(rc, div.firstChild); }
     li.insertBefore(div, details);
   }
   /* Small bar chart of citations per year for the totals line: one series, no legend;
