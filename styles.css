@@ -569,7 +569,9 @@ footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bott
 @media (min-width: 1100px) {
   .cite-chip.cite-top { position: absolute; left: 100%; top: 0.3rem; margin: 0 0 0 1.25rem; white-space: nowrap; }
 }
-@media (max-width: 1099.98px) { .reception .cite-chip.cite-top { display: inline; margin: 0; font-size: inherit; line-height: inherit; border-bottom: 1px solid var(--bs-border-color, #cfd4da); border-radius: 0; } }
+@media (max-width: 1099.98px) { .reception .cite-chip.cite-top { display: inline; margin: 0; font-size: inherit; line-height: inherit; position: relative; border-bottom: 1px solid var(--bs-border-color, #cfd4da); border-radius: 0; }
+  .cite-top .cc-word { display: none; }                                              /* "Citations: 206" */
+  .reception .cite-chip.cite-top::after { content: ""; position: absolute; inset: -0.35rem -1.5rem -0.05rem -4rem; } }   /* the whole line can be tapped, a single digit would be too small */
 @media (min-width: 1100px) { .reception.rc-only { margin: 0; } }
 @media (min-width: 1100px) { .rc-cites .rc-label { display: none; } .reception .cite-chip.cite-top { border: 0; } }   /* in the margin the count stands alone */
 /* option "abstract": on the line of the Abstract toggle */

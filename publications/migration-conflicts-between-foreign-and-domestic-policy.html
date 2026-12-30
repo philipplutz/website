@@ -136,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=082610da">
+<link rel="stylesheet" href="../styles.css?v=db05568e">
 <meta property="og:title" content="Migration: Conflicts between foreign and domestic policy – Philipp Lutz">
 <meta property="og:description" content="Swiss foreign policy on migration pursues humanitarian goals multilaterally, economic and border interests with the EU and returns bilaterally, while domestic opposition narrows its room for action.">
 <meta property="og:image" content="https://philipplutz.org/prof_pic.jpg">
@@ -1143,7 +1143,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.textContent = c.cites + (c.cites === 1 ? " citation" : " citations");   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;
@@ -1168,7 +1168,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var div = document.createElement("div");
     div.className = "reception" + (parts.length ? "" : " rc-only");
     div.innerHTML = parts.join("");
-    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.innerHTML = '<span class="rc-label">Academic uptake:</span> '; rc.appendChild(topChip);   /* label only below 1100px (styles.css); "research uptake" would mean use by policy-makers */ div.insertBefore(rc, div.firstChild); }
+    if (topChip) { var rc = document.createElement("span"); rc.className = "rc rc-cites"; rc.innerHTML = '<span class="rc-label">Citations:</span> '; rc.appendChild(topChip); div.insertBefore(rc, div.firstChild); }
     li.insertBefore(div, details);
   }
   /* Small bar chart of citations per year for the totals line: one series, no legend;
