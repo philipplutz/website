@@ -193,7 +193,7 @@ def main():
             manual.append(e)
     OUT_JSON.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     OUT_BIB.write_text("% Publications of Philipp Lutz. Source: https://philipplutz.org/publications.html\n"
-                       "% Journal articles: Crossref metadata. Thesis and book chapters: from the publications page.\n\n" +
+                       "% Journal articles: Crossref metadata. Thesis, book chapters and policy papers: from this website.\n\n" +
                        "\n\n".join(c["bibtex"] for _, c in items) + "\n\n" + "\n\n".join(manual) + "\n", encoding="utf-8")
     OUT_LD.write_text(jsonld(items), encoding="utf-8")
     print("Wrote", len(items), "Crossref entries and", len(manual), "manual entries")

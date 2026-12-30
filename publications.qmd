@@ -93,7 +93,7 @@ Public perceptions of immigration are often inaccurate, yet research lacks conce
 
 ### 2025
 
-- []{.ag data-ag="policy" data-pr="ambizione"} Bartl, W. & **Lutz, P.** (2025) Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe. *Governance*, 38(4): e70072.  
+- []{#pub-dispersal .ag data-ag="policy" data-pr="ambizione"} Bartl, W. & **Lutz, P.** (2025) Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe. *Governance*, 38(4): e70072.  
 <span class="pub-takeaway">Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; those with high past arrivals and strong local autonomy are more restrictive.</span>
 [PDF](publications/bartl_lutz2025.pdf){.pub-btn} · [DOI](https://doi.org/10.1111/gove.70072){.pub-btn} · [Supplementary material](publications/bartl_lutz2025_supplementary.pdf){.pub-btn} · [Dataset & Replication](http://dx.doi.org/10.25673/1914118-10.2){.pub-btn}
 <details>

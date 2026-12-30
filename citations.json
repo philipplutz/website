@@ -1369,5 +1369,33 @@
  "key:Schlegel2016gebuehr": {
   "key": "Schlegel2016gebuehr",
   "bibtex": "@incollection{Schlegel2016gebuehr,\n  author = {Schlegel, S. and Lutz, Philipp and Kaufmann, D.},\n  title = {{Migration mit einer Gebühr schrittweise liberalisieren}},\n  booktitle = {{Migrationsland Schweiz: 15 Vorschläge für die Zukunft}},\n  editor = {Abbt, Christine and Rochel, Johan},\n  publisher = {Hier und Jetzt},\n  address = {Baden},\n  year = {2016},\n  language = {german}\n}"
+ },
+ "key:Trauner2025fairer": {
+  "key": "Trauner2025fairer",
+  "bibtex": "@techreport{Trauner2025fairer,\n  author = {Trauner, Florian and Lutz, Philipp and Stutz, Philipp},\n  title = {Towards a fairer {EU} asylum policy: Lessons from the {Dublin} system for the {EU's} {Solidarity} {Mechanism}},\n  institution = {European Policy Centre},\n  address = {Brussels},\n  year = {2025},\n  month = nov,\n  type = {Discussion Paper}\n}"
+ },
+ "key:Bachelet2025divide": {
+  "key": "Bachelet2025divide",
+  "bibtex": "@techreport{Bachelet2025divide,\n  author = {Bachelet, Maud and Lutz, Philipp},\n  title = {Europe's divide on immigration: Making responsibility-sharing work},\n  institution = {nccr – on the move},\n  address = {Neuchâtel},\n  year = {2025},\n  month = aug,\n  type = {Policy Brief in a Nutshell},\n  number = {26}\n}"
+ },
+ "key:Herrmann2025algorithmus": {
+  "key": "Herrmann2025algorithmus",
+  "bibtex": "@techreport{Herrmann2025algorithmus,\n  author = {Herrmann, Michael and Zogg, Philipp and Lutz, Philipp},\n  title = {{Analyse des Algorithmus und seiner Nutzung zur Verteilung der Asylsuchenden auf die Kantone}},\n  institution = {PrivatePublicConsulting},\n  address = {Ostermundigen},\n  year = {2025},\n  month = feb,\n  type = {Report for the Swiss Parliamentary Administrative Control},\n  language = {german}\n}"
+ },
+ "key:Lutz2020zirkular": {
+  "key": "Lutz2020zirkular",
+  "bibtex": "@techreport{Lutz2020zirkular,\n  author = {Lutz, Philipp and Solenthaler, Nicolas and Sutter, Noah},\n  title = {{Die Zirkulär-Bewilligung: Das brachliegende Potenzial der Drittstaatenmigration}},\n  institution = {foraus},\n  address = {Zürich},\n  year = {2020},\n  month = mar,\n  type = {Policy Brief},\n  language = {german}\n}"
+ },
+ "key:Brantschen2019refugee": {
+  "key": "Brantschen2019refugee",
+  "bibtex": "@techreport{Brantschen2019refugee,\n  author = {Brantschen, Stefan and Faoro, Nathalie and Lutz, Philipp and Portmann, Lea and Wäspi, Flurina},\n  title = {{Swiss Refugee Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen}},\n  institution = {foraus},\n  address = {Zürich/Genf},\n  year = {2019},\n  month = feb,\n  type = {Discussion Paper},\n  number = {38},\n  language = {german}\n}"
+ },
+ "key:Lutz2017dublin": {
+  "key": "Lutz2017dublin",
+  "bibtex": "@techreport{Lutz2017dublin,\n  author = {Lutz, Philipp and Kaufmann, David and Stünzi, Anna and Egli, Stefan},\n  title = {Prisoners of the {Dublin} Dilemma: How to reform the {Common European Asylum System}?},\n  institution = {foraus},\n  address = {Zurich/Geneva},\n  year = {2017},\n  month = aug,\n  type = {Discussion Paper},\n  number = {32}\n}"
+ },
+ "key:Kaufmann2015nullsummenspiel": {
+  "key": "Kaufmann2015nullsummenspiel",
+  "bibtex": "@techreport{Kaufmann2015nullsummenspiel,\n  author = {Kaufmann, David and Lutz, Philipp},\n  title = {{Gefangen im Nullsummenspiel: Eine Bewertung der MEI-Umsetzungsvorschläge}},\n  institution = {foraus},\n  address = {Zürich/Genf},\n  year = {2015},\n  month = feb,\n  type = {Discussion Paper},\n  number = {23},\n  language = {german}\n}"
  }
 }
