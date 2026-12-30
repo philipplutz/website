@@ -1173,6 +1173,7 @@ body:not(.quarto-dark) .pub-btn[aria-expanded="true"] { background-color: var(--
 /* Funding statement of a publication: at the end of its abstract, or under the buttons where there is no abstract */
 .pub-funding { display: block; margin: 0.6rem 0 0; font-size: 0.8rem; line-height: 1.45; color: var(--bs-secondary-color, #6b7280); }
 span.pub-funding { margin-top: 0.35rem; }
+.abs-more { margin: 0.6rem 0 0; font-size: 0.8rem; }   /* last line of an abstract in the publications list */
 
 /* Engagement page: key points of policy papers, folded under the summary */
 .pol-points { margin-top: 0.35rem; }

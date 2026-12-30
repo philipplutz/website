@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-8e8d4fa20a75bec2f27fde3a981cb182.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-71f845eb8be93d2a368ee39c65c6953c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -172,7 +172,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=db05568e">
+<link rel="stylesheet" href="../styles.css?v=762a1e6f">
 <meta property="og:title" content="Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex – Philipp Lutz">
 <meta property="og:description" content="EU trade agreements mostly substitute multilateral migration norms, pursuing objectives that depart from those of existing international institutions.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/expanding-complementing-or-substituting-multilateralism.png">
@@ -576,6 +576,23 @@ window.plAfterLoad = function (fn) {
   var run = function () { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(fn); };
   if (document.readyState === "complete") run(); else window.addEventListener("load", run);
 };
+</script>
+<script>
+/* Publications list: the abstract opens as text only. Figure, notes and funding stay in publications.qmd as the source for the article pages
+   (_scripts/build_pub_pages.py) and are shown there; the abstract ends with a link to that page. Runs first, so search and other scripts see the short version. */
+document.addEventListener("DOMContentLoaded", function () {
+  if (document.body.classList.contains("pub-page")) return;
+  document.querySelectorAll("main li > details").forEach(function (d) {
+    var extra = d.querySelectorAll("figure, .pub-funding");
+    if (!extra.length) return;
+    var page = [].filter.call(d.parentElement.querySelectorAll(":scope > a, :scope > p > a"), function (a) { return /(^|\/)publications\/[^\/]+\.html$/.test(a.getAttribute("href") || ""); })[0];
+    if (!page) return;
+    extra.forEach(function (x) { x.remove(); });
+    var p = document.createElement("p"); p.className = "abs-more";
+    p.innerHTML = '<a href="' + page.getAttribute("href") + '">More on the article page</a>';
+    d.appendChild(p);
+  });
+});
 </script>
 <script>
 /* Back to top: once the footer scrolls into view, the button rides just above it, so it never covers "Get in touch."
