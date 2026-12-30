@@ -508,16 +508,28 @@ body.pub-timeline section.level3 > ul > li::before {
   .btn-lines { gap: 0.5rem; } .btn-line .pub-btn { max-width: 100%; white-space: normal; }
 }
 
-/* Citation totals of the publications page (filled from scholar.json): in the right margin beside "Where to start", in line
-   with the counts of the entries (wide screens); at the end of the page elsewhere (moved there by pub-icons.html) */
+/* Citation totals of the publications page (filled from scholar.json). Wide screens: in the right margin beside "Where to
+   start", in line with the counts of the entries. Elsewhere: one small grey line below "Where to start", without the chart */
 .start-row { position: relative; margin: 1rem 0 1.5rem; }
 .start-row > .read-path { margin: 0; }
-.scholar-stats { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.6rem 1.6rem; margin: 2.2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--bs-border-color, #dee2e6);
-  font-size: 0.88rem; line-height: 1.45; color: var(--bs-secondary-color, #6b7280); }
-.scholar-stats.ss-side { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; position: absolute; left: 100%; top: 0.2rem; width: 9.6rem; margin: 0 0 0 1.25rem; padding: 0; border: 0; }
-.scholar-stats.ss-side .ss-chart { margin: 0.6rem 0 0.5rem; }
+.scholar-stats { font-size: 0.88rem; line-height: 1.45; color: var(--bs-secondary-color, #6b7280); }
 .scholar-stats .ss strong { font-size: 1.15rem; font-weight: 600; color: var(--bs-body-color, #1f2937); margin: 0 0.1rem 0 0; }
-.scholar-stats.ss-side .ss:nth-child(2) strong { font-size: 1em; }
+@media (min-width: 1200px) {
+  .scholar-stats { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; position: absolute; left: 100%; top: 0.2rem; width: 9.6rem; margin: 0 0 0 1.25rem; }
+  .scholar-stats .ss-chart { margin: 0.6rem 0 0.5rem; }
+  .scholar-stats .ss:nth-child(2) strong { font-size: 1em; }
+  .scholar-stats .ss-short { display: none; }
+}
+@media (max-width: 1199.98px) {
+  .scholar-stats { display: flex; flex-wrap: wrap; align-items: baseline; margin: 0.6rem 0 0; font-size: 0.8rem; }
+  .scholar-stats .ss strong { font-size: 1em; font-weight: 500; color: inherit; margin: 0; }
+  .scholar-stats .ss.ss-src { display: contents; }
+  .scholar-stats .ss.ss-chart, .scholar-stats .ss-long, .scholar-stats .ss-alert .bi { display: none; }
+  .scholar-stats .ss:not(.ss-src)::after, .scholar-stats .ss-date::after { content: "\00b7"; margin: 0 0.4em; }
+  .scholar-stats a:not(.ss-alert) { border-bottom: 0; text-decoration: underline dotted from-font; text-underline-offset: 0.2em; }
+  .scholar-stats a:not(.ss-alert)::after { content: ","; display: inline-block; margin-right: 0.25em; }
+  .scholar-stats a.ss-alert { order: 1; margin: 0; }
+}
 .scholar-stats .bi { color: var(--bs-tertiary-color, #9aa3ae); margin-right: 0.35rem; }
 .scholar-stats .ss-src { font-size: 0.85rem; line-height: 1.4; }
 .scholar-stats .ss-date { display: block; }
@@ -1296,6 +1308,7 @@ li.pm-flash { animation: rp-flash 2.4s ease-out; border-radius: 4px; }
 @media print {
   @page { margin: 15mm; }
   .print-only { display: block; }
+  .scholar-stats .ss-date::after { content: none; }
   #quarto-header, footer.footer, #quarto-back-to-top, .pub-sections, .agenda-filter, .pm, .pm-toggle, .pub-search, .ss-alert, .yr-more,
   .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .btn-lines, main .app-actions { display: none !important; }
   main details:not([open]):not(.print-open) { display: none !important; }   /* closed extras stay out; lists of earlier items are opened (pub-icons.html) */
