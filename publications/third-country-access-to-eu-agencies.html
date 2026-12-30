@@ -167,7 +167,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=762a1e6f">
+<link rel="stylesheet" href="../styles.css?v=50677917">
 <meta property="og:title" content="Third country access to EU agencies: Exploring spaces for influence – Philipp Lutz">
 <meta property="og:description" content="EU agencies increasingly open up to third countries, creating overlooked opportunities to influence EU policy, mostly for democratic, capable and wealthy states.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/third-country-access-to-eu-agencies.png">
@@ -492,25 +492,38 @@ Lavenex, S. &amp; <strong>Lutz, P.</strong> (2023) Third country access to EU ag
 </p>
 <p><span class="pub-takeaway">EU agencies increasingly open up to third countries, creating overlooked opportunities to influence EU policy, mostly for democratic, capable and wealthy states.</span></p>
 <p><a href="lavenex_lutz2023.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1111/jcms.13455" class="pub-btn">DOI</a> · <a href="lavenex_lutz2023_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="#cite" class="pub-btn">Cite</a></p>
-<p class="pp-data">
-<span class="pp-label">Data:</span> Third country access to 26 EU agencies (original DITE dataset)
-</p>
 <section id="abstract" class="level2">
 <h2 data-anchor-id="abstract">Abstract</h2>
 <div class="pp-abstract">
-EU decentralised agencies dispose of a wide network of external relations giving third countries various degrees of access to their management boards, secondary bodies and/or operational cooperation. These venues constitute hitherto under-explored opportunities for third country influence on EU laws and policies. Based on an original dataset, this article maps the widening scope and depth of third country de jure access to 26 EU agencies over time and provides first explanations for the variation across agencies and countries. We find that agency autonomy and international mandate as well as third country democracy, regulatory capacity, and wealth are positively correlated with access. Whilst the de jure provisions examined in this article capture the formal institutional scope for third country influence, they underline the potential for more detailed case studies on de facto third country influence and its determinants.
+<p>EU decentralised agencies dispose of a wide network of external relations giving third countries various degrees of access to their management boards, secondary bodies and/or operational cooperation. These venues constitute hitherto under-explored opportunities for third country influence on EU laws and policies. Based on an original dataset, this article maps the widening scope and depth of third country de jure access to 26 EU agencies over time and provides first explanations for the variation across agencies and countries. We find that agency autonomy and international mandate as well as third country democracy, regulatory capacity, and wealth are positively correlated with access. Whilst the de jure provisions examined in this article capture the formal institutional scope for third country influence, they underline the potential for more detailed case studies on de facto third country influence and its determinants.</p>
+</div>
+<dl class="pp-facts">
+<dt>
+Data
+</dt>
+<dd>
+Third country access to 26 EU agencies (original DITE dataset)
+</dd>
+<dt>
+Funding
+</dt>
+<dd>
+Horizon 2020 project EU-IDEA and Swiss National Science Foundation (grant 204548)
+</dd>
+</dl>
+</section>
+<section id="in-one-figure" class="level2">
+<h2 data-anchor-id="in-one-figure">In one figure</h2>
+<div class="pp-figure">
 <figure class="pub-fig figure">
 <figcaption>
-Figure 2. Scope and Depth of Third Country Access in EU Agencies.
+Scope and Depth of Third Country Access in EU Agencies
 </figcaption>
 <a class="fig-zoom" href="../figures/lavenex_lutz2023.webp"><img src="../figures/lavenex_lutz2023.webp" alt="Scope and Depth of Third Country Access in EU Agencies." loading="lazy" width="1400" height="620" class="figure-img"></a>
 <p class="fig-note">
-Shows the scope panel of the published figure.
+Shows the scope panel of the published figure. Figure 2 in the article.
 </p>
 </figure>
-<p class="pub-funding">
-Funding: Horizon 2020 project EU-IDEA and Swiss National Science Foundation (grant 204548).
-</p>
 </div>
 </section>
 <section id="reception" class="level2">
@@ -1227,7 +1240,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = '<span class="cc-n">' + c.cites + '</span><span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;

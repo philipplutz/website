@@ -172,7 +172,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=762a1e6f">
+<link rel="stylesheet" href="../styles.css?v=50677917">
 <meta property="og:title" content="Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe – Philipp Lutz">
 <meta property="og:description" content="Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; those with high past arrivals and strong local autonomy are more restrictive.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/comparing-refugee-dispersal-policies.png">
@@ -497,25 +497,38 @@ Bartl, W. &amp; <strong>Lutz, P.</strong> (2025) Comparing refugee dispersal pol
 </p>
 <p><span class="pub-takeaway">Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; those with high past arrivals and strong local autonomy are more restrictive.</span></p>
 <p><a href="bartl_lutz2025.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1111/gove.70072" class="pub-btn">DOI</a> · <a href="bartl_lutz2025_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="http://dx.doi.org/10.25673/1914118-10.2" class="pub-btn">Dataset &amp; Replication</a> · <a href="#cite" class="pub-btn">Cite</a></p>
-<p class="pp-data">
-<span class="pp-label">Data:</span> Refugee dispersal policies in 32 European countries, 2020 (original dataset)
-</p>
 <section id="abstract" class="level2">
 <h2 data-anchor-id="abstract">Abstract</h2>
 <div class="pp-abstract">
-Many European countries are concerned about the asymmetric distribution of refugees within their territory. In response, they have developed policies to spatially disperse asylum seekers. Yet, we lack a comprehensive understanding of such refugee dispersal policies (RDPs). This article fills that gap with two contributions. First, we conceptualize RDPs as systems of subnational responsibility-sharing in asylum governance, defined along five policy attributes and three ideal types. Second, we introduce a novel dataset covering the dispersal policies of 32 European countries and develop an index of policy restrictiveness. We show that dispersal is widespread but varies in formality and design. Most countries adopt a negotiated model combining binding spatial allocation, material incentives, and discretionary dispersal criteria. Restrictiveness is higher in states with high past arrivals and strong local autonomy. Our findings offer new insights into the spatial governance of asylum and the institutional design of responsibility-sharing mechanisms.
-<figure class="pub-fig fig-narrow figure" style="max-width:560px">
+<p>Many European countries are concerned about the asymmetric distribution of refugees within their territory. In response, they have developed policies to spatially disperse asylum seekers. Yet, we lack a comprehensive understanding of such refugee dispersal policies (RDPs). This article fills that gap with two contributions. First, we conceptualize RDPs as systems of subnational responsibility-sharing in asylum governance, defined along five policy attributes and three ideal types. Second, we introduce a novel dataset covering the dispersal policies of 32 European countries and develop an index of policy restrictiveness. We show that dispersal is widespread but varies in formality and design. Most countries adopt a negotiated model combining binding spatial allocation, material incentives, and discretionary dispersal criteria. Restrictiveness is higher in states with high past arrivals and strong local autonomy. Our findings offer new insights into the spatial governance of asylum and the institutional design of responsibility-sharing mechanisms.</p>
+</div>
+<dl class="pp-facts">
+<dt>
+Data
+</dt>
+<dd>
+Refugee dispersal policies in 32 European countries, 2020 (original dataset)
+</dd>
+<dt>
+Funding
+</dt>
+<dd>
+Swiss National Science Foundation (grant 208858)
+</dd>
+</dl>
+</section>
+<section id="in-one-figure" class="level2">
+<h2 data-anchor-id="in-one-figure">In one figure</h2>
+<div class="pp-figure">
+<figure class="pub-fig fig-narrow figure" style="--fig:560px">
 <figcaption>
-Figure 1. Restrictiveness of refugee dispersal policy by country.
+Restrictiveness of refugee dispersal policy by country
 </figcaption>
 <a class="fig-zoom" href="../figures/bartl_lutz2025.webp"><img src="../figures/bartl_lutz2025.webp" alt="Restrictiveness of refugee dispersal policy by country." loading="lazy" width="956" height="778" class="figure-img"></a>
 <p class="fig-note">
-Shows the map panel of the published figure.
+Shows the map panel of the published figure. Figure 1 in the article.
 </p>
 </figure>
-<p class="pub-funding">
-Funding: Swiss National Science Foundation (grant 208858).
-</p>
 </div>
 </section>
 <section id="reception" class="level2">
@@ -1234,7 +1247,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = '<span class="cc-n">' + c.cites + '</span><span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;

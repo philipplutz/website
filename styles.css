@@ -501,7 +501,7 @@ body.pub-timeline section.level3 > ul > li::before {
 .btn-line .share-btn::after { content: "Share"; content: "Share" / ""; }   /* not as text, or the search for "shar" would find every entry */
 .btn-line .pub-btn.share-btn { padding: 0.15rem 0.6rem; }
 .btn-line .pub-btn.share-btn .bi { margin-right: 0.3rem; }
-.pub-page .btn-lines { margin-bottom: 1rem; }
+.pub-page .btn-lines { margin-bottom: 1.4rem; }
 @media (max-width: 575.98px) {   /* phones: higher buttons, to tap them easily */
   .btn-line .pub-btn, .btn-line .pub-btn.share-btn { padding: 0.32rem 0.5rem; }
   .btn-lines { gap: 0.5rem; } .btn-line .pub-btn { max-width: 100%; white-space: normal; }
@@ -573,7 +573,8 @@ footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bott
   .cite-top .cc-word { display: none; }                                              /* "Citations: 206" */
   .reception .cite-chip.cite-top::after { content: ""; position: absolute; inset: -0.35rem -1.5rem -0.05rem -4rem; } }   /* the whole line can be tapped, a single digit would be too small */
 @media (min-width: 1100px) { .reception.rc-only { margin: 0; } }
-@media (min-width: 1100px) { .rc-cites .rc-label { display: none; } .reception .cite-chip.cite-top { border: 0; } }   /* in the margin the count stands alone */
+@media (min-width: 1100px) { .cite-top .cc-n { font-size: 0.92rem; font-weight: 600; color: var(--bs-body-color, #1f2937); }   /* same style as the total at the top of the page */
+  .rc-cites .rc-label { display: none; } .reception .cite-chip.cite-top { border: 0; } }   /* in the margin the count stands alone */
 /* option "abstract": on the line of the Abstract toggle */
 .cite-chip.cite-abs { margin-left: 0.9rem; padding: 0.05rem 0.55rem; font-size: 0.76rem; vertical-align: 0.05rem; }
 
@@ -1195,14 +1196,27 @@ span.pub-funding { margin-top: 0.35rem; }
 .pub-page .pp-abstract { line-height: 1.6; }
 .pub-page .pp-cites { margin: 0 0 0.9rem; }
 .pub-page .pp-label { font-weight: 600; }
-.pub-page .pp-data { margin: 0.9rem 0 0.9rem; }
+/* Data and funding: two quiet lines that close the abstract */
+.pub-page .pp-facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.15rem 0.9rem; margin: 1.1rem 0 0; padding: 0.75rem 0 0;
+  border-top: 1px solid var(--bs-border-color, #e3e7ec); font-size: 0.88rem; line-height: 1.5; }
+.pub-page .pp-facts dt { font-weight: 400; color: var(--bs-secondary-color, #6b7280); }
+.pub-page .pp-facts dd { margin: 0; }
+/* "In one figure": framed, centred, caption as title, note inside the frame */
+.pub-page .pp-figure .pub-fig { margin: 0; padding: 1.1rem 1.3rem 1rem; border: 1px solid var(--bs-border-color, #dfe4ea); border-radius: 8px; }
+.pub-page .pp-figure figcaption { margin: 0 0 1rem; font-size: 1rem; font-weight: 600; line-height: 1.45; text-align: left; }
+.pub-page .pp-figure a.fig-zoom { width: fit-content; max-width: min(100%, var(--fig, 720px)); margin: 0 auto; }
+.pub-page .pp-figure .pub-film { margin-top: 1.2rem; }
+.pub-page .pp-figure video { margin: 0 auto; border: 0; }
+.pub-page .pp-figure img { width: auto; max-width: 100%; max-height: 600px; border: 0; }
+.pub-page .pp-figure .fig-note { margin: 0.8rem 0 0; font-size: 0.78rem; text-align: left; }
+@media (max-width: 767.98px) { .pub-page .pp-figure .pub-fig { padding: 0.8rem 0.7rem 0.7rem; } .pub-page .pp-figure img { max-height: none; } }
 /* Abstracts justified with hyphenation on wider screens, left-aligned on phones, as on the Publications page */
 @media (min-width: 768px) {
   .pub-page .pp-abstract { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 }
 .pub-page .pp-reception { padding-left: 1.1rem; font-size: 0.95rem; line-height: 1.5; }
 .pub-page .pp-reception li { margin-bottom: 0.45rem; }
-.pub-page .pp-cite .pp-citeref { margin: 0 0 0.6rem; font-size: 0.9rem; line-height: 1.5; }
+.pub-page .pp-cite .pp-citeref { overflow-wrap: anywhere; margin: 0 0 0.6rem; font-size: 0.9rem; line-height: 1.5; }
 .pub-page .share-box { margin-top: 0.2rem; }
 /* "All publications" above the title (the link follows the title in the source, so it is placed by position) */
 .pub-page main.content { position: relative; }

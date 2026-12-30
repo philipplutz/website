@@ -130,7 +130,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=762a1e6f">
+<link rel="stylesheet" href="../styles.css?v=50677917">
 <meta property="og:title" content="Towards a fairer EU asylum policy: Lessons from the Dublin system for the EU’s Solidarity Mechanism – Philipp Lutz">
 <meta property="og:description" content="Lessons from the Dublin system for the EU’s new solidarity mechanism: make fairness a transparent criterion for responsibility transfers and prioritise transfers from more to less pressured member states.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/towards-a-fairer-eu-asylum-policy.png">
@@ -1169,7 +1169,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = '<span class="cc-n">' + c.cites + '</span><span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;

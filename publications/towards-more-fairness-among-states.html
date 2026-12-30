@@ -179,7 +179,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=762a1e6f">
+<link rel="stylesheet" href="../styles.css?v=50677917">
 <meta property="og:title" content="Towards more fairness among states: How Dublin transfers redistribute asylum responsibility – Philipp Lutz">
 <meta property="og:description" content="Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/towards-more-fairness-among-states.png">
@@ -504,25 +504,38 @@ Journal article · <a href="../publications.html#agenda=sharing">European migrat
 </p>
 <p><span class="pub-takeaway">Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.</span></p>
 <p><a href="lutz_et_al2026_EUP.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1177/14651165261446534" class="pub-btn">DOI</a> · <a href="lutz_et_al2026_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="../EUP_replication_files.zip" class="pub-btn">Replication files</a> · <a href="https://philipplutz.org/dublin/" class="pub-btn">Data explorer</a> · <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" class="pub-btn">Blog post (LSE EUROPP)</a> · <a href="https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/" class="pub-btn">Discussion paper (EPC)</a> · <a href="https://vu.nl/en/news/2026/dublin-asylum-system-fairer-than-assumed-but-not-by-design" class="pub-btn">Press release</a> · <a href="https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/" class="pub-btn">Op-ed (EUobserver)</a> · <a href="#cite" class="pub-btn">Cite</a></p>
-<p class="pp-data">
-<span class="pp-label">Data:</span> Dublin transfers between 31 European countries, 2008–2024 (Eurostat)
-</p>
 <section id="abstract" class="level2">
 <h2 data-anchor-id="abstract">Abstract</h2>
 <div class="pp-abstract">
-Solidarity and fairness in allocating refugee protection responsibilities is a central challenge in European asylum governance. The Dublin Regulation, assigning responsibility primarily to first countries of entry, has been criticised for exacerbating unequal burdens to member states. Yet systematic evidence on how Dublin transfers affect the distribution of responsibilities remains scarce. This article analyses Dublin statistics from 2008 to 2024 using a distribution key based on member states’ size and wealth as normative benchmark. We assess whether Dublin transfers reduce or exacerbate asymmetries between member states. Contrary to common perceptions, Dublin transfers modestly reduce inequitable distribution of asylum responsibilities, resulting from geographic arrival patterns paired with partial implementation. These findings challenge prevailing critiques and offer insights for evaluating the EU’s solidarity mechanism.
+<p>Solidarity and fairness in allocating refugee protection responsibilities is a central challenge in European asylum governance. The Dublin Regulation, assigning responsibility primarily to first countries of entry, has been criticised for exacerbating unequal burdens to member states. Yet systematic evidence on how Dublin transfers affect the distribution of responsibilities remains scarce. This article analyses Dublin statistics from 2008 to 2024 using a distribution key based on member states’ size and wealth as normative benchmark. We assess whether Dublin transfers reduce or exacerbate asymmetries between member states. Contrary to common perceptions, Dublin transfers modestly reduce inequitable distribution of asylum responsibilities, resulting from geographic arrival patterns paired with partial implementation. These findings challenge prevailing critiques and offer insights for evaluating the EU’s solidarity mechanism.</p>
+</div>
+<dl class="pp-facts">
+<dt>
+Data
+</dt>
+<dd>
+Dublin transfers between 31 European countries, 2008–2024 (Eurostat)
+</dd>
+<dt>
+Funding
+</dt>
+<dd>
+Swiss National Science Foundation (grant 208858) and Research Foundation – Flanders (FWO)
+</dd>
+</dl>
+</section>
+<section id="in-one-figure" class="level2">
+<h2 data-anchor-id="in-one-figure">In one figure</h2>
+<div class="pp-figure">
 <figure class="pub-fig figure">
 <figcaption>
-Countries’ deviation from their fair share and net Dublin transfers, 2008–2024 average.
+Countries’ deviation from their fair share and net Dublin transfers, 2008–2024 average
 </figcaption>
 <a class="fig-zoom" href="../figures/lutz_et_al2026_dublin.svg"><img src="../figures/lutz_et_al2026_dublin.svg" alt="Scatter plot of 31 states: net Dublin transfers per year against the deviation from the fair share. Most states are fair senders, such as Germany, Greece and Sweden, or fair receivers, such as Italy, Poland and Spain; the United Kingdom, the Netherlands, Denmark and Hungary are among the seven others." loading="lazy" width="947" height="773" class="figure-img"></a>
 <p class="fig-note">
 Bubble size: total transfers per year. United Kingdom until 2020, Croatia from 2013. Not named: Bulgaria, Czechia, Estonia, Finland, Iceland, Ireland, Latvia, Lithuania, Luxembourg, Portugal, Slovakia and Slovenia. Data: <a href="https://philipplutz.org/dublin/">Dublin Explorer</a>.
 </p>
 </figure>
-<p class="pub-funding">
-Funding: Swiss National Science Foundation (grant 208858) and Research Foundation – Flanders (FWO).
-</p>
 </div>
 </section>
 <section id="explore-interactively" class="level2">
@@ -1254,7 +1267,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = '<span class="cc-n">' + c.cites + '</span><span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;

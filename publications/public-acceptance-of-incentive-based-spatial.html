@@ -168,7 +168,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=762a1e6f">
+<link rel="stylesheet" href="../styles.css?v=50677917">
 <meta property="og:title" content="Public acceptance of incentive-based spatial planning policies: A framing experiment – Philipp Lutz">
 <meta property="og:description" content="The wider public accepts incentive-based spatial planning more when the instrument is framed as a reward, landowners when its goal is framed as protecting the landscape.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/public-acceptance-of-incentive-based-spatial.png">
@@ -493,25 +493,38 @@ Pleger, L., <strong>Lutz, P.</strong>, &amp; Sager, F. (2018) Public acceptance 
 </p>
 <p><span class="pub-takeaway">The wider public accepts incentive-based spatial planning more when the instrument is framed as a reward, landowners when its goal is framed as protecting the landscape.</span></p>
 <p><a href="pleger_et_al2018.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1016/j.landusepol.2018.01.022" class="pub-btn">DOI</a> · <a href="https://www.defacto.expert/2018/07/13/wie-ueber-raumplanungsinstrumente-kommuniziert-wird-kann-deren-akzeptanz-beeinflussen/" class="pub-btn" hreflang="de">Blog post (DeFacto, in German)</a> · <a href="#cite" class="pub-btn">Cite</a></p>
-<p class="pp-data">
-<span class="pp-label">Data:</span> Original survey experiment in Switzerland, 2016 (N = 644)
-</p>
 <section id="abstract" class="level2">
 <h2 data-anchor-id="abstract">Abstract</h2>
 <div class="pp-abstract">
-Sustainable spatial planning strongly depends on efficient policy measures. A successful implementation of efficient policies, in turn, crucially depends on their public acceptance. This paper examines whether the way the public is provided with information on spatial planning policies influences public acceptance. Policy makers employ policy frames to influence voters. In a survey experiment among 644 Swiss participants we test goal framing and attribute framing effects by combining framing theory with a causal model for public policies. We show that policy frames can increase public acceptance of market-based spatial planning policies. Moreover, we find evidence that the framing effect differs for the target group of landowners and argue that their personal involvement makes them respond to specific frames. We conclude that the effects of policy frames on public acceptance crucially depend on personal involvement and that target group populations react to frames differently compared to a less directly affected population.
-<figure class="pub-fig fig-narrow figure" style="max-width:560px">
+<p>Sustainable spatial planning strongly depends on efficient policy measures. A successful implementation of efficient policies, in turn, crucially depends on their public acceptance. This paper examines whether the way the public is provided with information on spatial planning policies influences public acceptance. Policy makers employ policy frames to influence voters. In a survey experiment among 644 Swiss participants we test goal framing and attribute framing effects by combining framing theory with a causal model for public policies. We show that policy frames can increase public acceptance of market-based spatial planning policies. Moreover, we find evidence that the framing effect differs for the target group of landowners and argue that their personal involvement makes them respond to specific frames. We conclude that the effects of policy frames on public acceptance crucially depend on personal involvement and that target group populations react to frames differently compared to a less directly affected population.</p>
+</div>
+<dl class="pp-facts">
+<dt>
+Data
+</dt>
+<dd>
+Original survey experiment in Switzerland, 2016 (N = 644)
+</dd>
+<dt>
+Funding
+</dt>
+<dd>
+Swiss National Science Foundation (grant 157851)
+</dd>
+</dl>
+</section>
+<section id="in-one-figure" class="level2">
+<h2 data-anchor-id="in-one-figure">In one figure</h2>
+<div class="pp-figure">
+<figure class="pub-fig fig-narrow figure" style="--fig:560px">
 <figcaption>
-Figure 2. Predicted Probabilities of Voting Decision by Framing Type.
+Predicted Probabilities of Voting Decision by Framing Type
 </figcaption>
 <a class="fig-zoom" href="../figures/pleger_et_al2018.webp"><img src="../figures/pleger_et_al2018.webp" alt="Predicted Probabilities of Voting Decision by Framing Type." loading="lazy" width="1324" height="501" class="figure-img"></a>
 <p class="fig-note">
-Based on the values reported in the text.
+Based on the values reported in the text. Figure 2 in the article.
 </p>
 </figure>
-<p class="pub-funding">
-Funding: Swiss National Science Foundation (grant 157851).
-</p>
 </div>
 </section>
 <section id="reception" class="level2">
@@ -1213,7 +1226,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = '<span class="cc-n">' + c.cites + '</span><span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;

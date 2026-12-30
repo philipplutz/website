@@ -172,7 +172,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=762a1e6f">
+<link rel="stylesheet" href="../styles.css?v=50677917">
 <meta property="og:title" content="Beyond innumeracy: Measuring public misperceptions about immigration – Philipp Lutz">
 <meta property="og:description" content="Much of what looks like public misperception about immigration is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/beyond-innumeracy.png">
@@ -497,18 +497,31 @@ Journal article · <a href="../publications.html#agenda=opinion">Public opinion 
 </p>
 <p><span class="pub-takeaway">Much of what looks like public misperception about immigration is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.</span></p>
 <p><a href="lutz_bitschnau2025.pdf" class="pub-btn">PDF</a> · <a href="https://doi.org/10.1017/psrm.2025.10055" class="pub-btn">DOI</a> · <a href="lutz_bitschnau2025_supplementary.pdf" class="pub-btn">Supplementary material</a> · <a href="https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/EPX9VY" class="pub-btn">Replication files</a> · <span class="pub-btn pub-multi">Blog post <a href="https://theloop.ecpr.eu/why-we-need-to-rethink-what-we-know-about-public-views-on-immigration/" hreflang="en" title="English">EN<span class="visually-hidden">(English)</span></a> <a href="https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/" hreflang="de" title="German">DE<span class="visually-hidden">(German)</span></a> <a href="https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/" hreflang="fr" title="French">FR<span class="visually-hidden">(French)</span></a></span> · <a href="#cite" class="pub-btn">Cite</a></p>
-<p class="pp-data">
-<span class="pp-label">Data:</span> Original survey module in Switzerland, 2023 (N = 2,119, MOSAiCH survey)
-</p>
 <section id="abstract" class="level2">
 <h2 data-anchor-id="abstract">Abstract</h2>
 <div class="pp-abstract">
-Public perceptions of immigration are often inaccurate, yet research lacks conceptual clarity and valid measurement of these misperceptions. Prior work focuses mainly on population innumeracy (misestimating immigrant shares) and cannot distinguish genuine misperceptions from mere guessing. We introduce a survey module that captures multiple dimensions of immigration-related perceptions alongside respondents’ confidence in their estimates. Using population survey data from Switzerland, we develop confidence-weighted indicators that separate misperception from guessing. Although inaccurate perceptions are widespread across several immigration domains, they are less prevalent than often assumed; guessing accounts for a substantial share of observed inaccuracy. This measurement strategy enables more precise empirical tests of theories linking perceptions to political attitudes and behavior.
-<figure class="pub-fig fig-narrow figure" style="max-width:560px">
+<p>Public perceptions of immigration are often inaccurate, yet research lacks conceptual clarity and valid measurement of these misperceptions. Prior work focuses mainly on population innumeracy (misestimating immigrant shares) and cannot distinguish genuine misperceptions from mere guessing. We introduce a survey module that captures multiple dimensions of immigration-related perceptions alongside respondents’ confidence in their estimates. Using population survey data from Switzerland, we develop confidence-weighted indicators that separate misperception from guessing. Although inaccurate perceptions are widespread across several immigration domains, they are less prevalent than often assumed; guessing accounts for a substantial share of observed inaccuracy. This measurement strategy enables more precise empirical tests of theories linking perceptions to political attitudes and behavior.</p>
+</div>
+<dl class="pp-facts">
+<dt>
+Data
+</dt>
+<dd>
+Original survey module in Switzerland, 2023 (N = 2,119, MOSAiCH survey)
+</dd>
+</dl>
+</section>
+<section id="in-one-figure" class="level2">
+<h2 data-anchor-id="in-one-figure">In one figure</h2>
+<div class="pp-figure">
+<figure class="pub-fig fig-narrow figure" style="--fig:560px">
 <figcaption>
-Figure 4. Association of guessing and misperceptions with anti-immigration attitudes.
+Association of guessing and misperceptions with anti-immigration attitudes
 </figcaption>
 <a class="fig-zoom" href="../figures/lutz_bitschnau2025.webp"><img src="../figures/lutz_bitschnau2025.webp" alt="LOESS curves of guessing and misperception scores across anti-immigration attitudes; misperception rises steeply among the most anti-immigration respondents." loading="lazy" width="807" height="560" class="figure-img"></a>
+<p class="fig-note">
+Figure 4 in the article.
+</p>
 </figure>
 </div>
 </section>
@@ -1220,7 +1233,7 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.className = "cite-chip";
       chip.href = c.link;
       chip.title = "Citing works on Google Scholar";
-      chip.innerHTML = c.cites + '<span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
+      chip.innerHTML = '<span class="cc-n">' + c.cites + '</span><span class="cc-word">' + (c.cites === 1 ? " citation" : " citations") + "</span>";   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
       if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: first line of the grey block below the buttons
         chip.classList.add("cite-top"); var topChip = chip;
