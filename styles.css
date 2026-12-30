@@ -1329,3 +1329,13 @@ li > p + .cite-btn:last-child { margin-top: -0.45rem; margin-bottom: 1.05rem; }
 .pub-page .pp-next + .pp-back { margin-top: 1.4rem; }
 body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgba(255, 255, 255, 0.05); }
 @media print { .pub-page .pp-next { display: none; } }
+
+/* Journal cover in the left margin of an article page, like the pictures on the landing page; wide screens only */
+.pp-cover { display: none; }
+@media (min-width: 1100px) {
+  main:has(> .pp-cover) { position: relative; }
+  .pp-cover { display: block; position: absolute; left: -139px; top: 2.45rem; width: 112px; }
+  .pp-cover img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 1px 6px rgba(31, 41, 55, 0.28); }
+  .quarto-dark .pp-cover img { filter: brightness(0.9); }
+}
+@media print { .pp-cover { display: none !important; } }
