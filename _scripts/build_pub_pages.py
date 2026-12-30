@@ -605,13 +605,9 @@ def add_next(done):
             cut = re.match(r"(.+?(?:\?|(?=: )))(?::? )(.+)$", title)          # title in the first line, subtitle below
             main, sub = cut.groups() if cut else (title, "")
             sub = sub[:1].upper() + sub[1:]
-            fig = re.search(r'<figure class="pub-fig[^>]*>.*?<img src="([^"]+)"', e["abstract"], re.S)
-            tile = next((TILES[a] for a in e["ag"] if a in TILES), "")      # phones: the small picture of its research line
-            img = ""
-            if fig or tile:
-                img = (f'<a class="pp-next-fig{"" if fig else " tile-only"}" href="{to}.html" tabindex="-1" aria-hidden="true"><picture>'
-                       + (f'<source media="(max-width: 575.98px)" srcset="../figures/{tile}">' if tile else "")
-                       + f'<img src="../{fig.group(1) if fig else "figures/" + tile}" alt="" loading="lazy"></picture></a>')
+            tile = next((TILES[a] for a in e["ag"] if a in TILES), "")      # the small picture of its research line
+            img = (f'<a class="pp-next-fig" href="{to}.html" tabindex="-1" aria-hidden="true">'
+                   f'<img src="../figures/{tile}" alt="" loading="lazy"></a>' if tile else "")
             box = (f'<div class="pp-next">{img}<p><span class="pp-next-label">Read next</span> <a href="{to}.html">{main}</a>'
                    + f'<span class="pp-next-sub">{sub}' + (f' ({ref.group(1)})' if ref else "") + "</span>" + "</p></div>")
         f.write_text(f.read_text(encoding="utf-8").replace(f"<!--next:{slug}-->", box), encoding="utf-8")
