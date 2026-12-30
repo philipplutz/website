@@ -159,7 +159,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=69e334e9">
+<link rel="stylesheet" href="../styles.css?v=bbcfb5f8">
 <meta property="og:title" content="Muddling between responsiveness and responsibility: The Swiss case of a non-implementation of a constitutional rule – Philipp Lutz">
 <meta property="og:description" content="Caught between popular demand and international obligations, politicians eventually put the obligations first and shift the blame to external scapegoats.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/muddling-between-responsiveness-and-responsibility.png">
@@ -1192,8 +1192,10 @@ document.addEventListener("DOMContentLoaded", function () {
       chip.title = "Citing works on Google Scholar";
       chip.textContent = c.cites + (c.cites === 1 ? " citation" : " citations");   // no icon: the words say it, and a quote mark would repeat the Cite button
       var sum = details && details.querySelector("summary");
-      if (CITE_POS === "top") {      // the count sits in the right margin, positioned against the entry
-        chip.classList.add("cite-top"); li.insertBefore(chip, li.firstChild);
+      if (CITE_POS === "top") {      // wide screens: in the right margin, positioned against the entry; elsewhere: behind the Share button
+        chip.classList.add("cite-top");
+        var share = li.querySelector(".btn-line .share-btn"), row = li.querySelector(".btn-line");
+        if (share) share.after(chip); else if (row) row.appendChild(chip); else li.insertBefore(chip, li.firstChild);
         if (getComputedStyle(li).position === "static") li.style.position = "relative";
       }
       else if (CITE_POS === "abstract" && sum) { chip.classList.add("cite-abs"); sum.appendChild(chip); }
@@ -1281,7 +1283,7 @@ document.addEventListener("DOMContentLoaded", function () {
           (sch.by_year && sch.by_year.length >= 3 ? '<span class="ss ss-chart">' + yearBars(sch.by_year, sch.updated) + "</span>" : "") +
           '<span class="ss ss-src"><a class="ss-alert" href="' + esc(sch.profile || "") + '" title="Opens my Google Scholar profile: click Follow and choose New articles to get an email for each new publication"><i class="bi bi-bell" aria-hidden="true"></i><span class="ss-long">Follow for email alerts</span><span class="ss-short">Email alerts</span></a>' +
           '<a href="' + esc(sch.profile || "") + '">Google Scholar</a>' +
-          (mo ? '<span class="ss-date">' + MONTHS[mo - 1] + " " + u[0] + "</span>" : "") + "</span>");
+          (mo ? '<span class="ss-date"><span class="ss-long">' + MONTHS[mo - 1] + '</span><span class="ss-short">' + MONTHS[mo - 1].slice(0, 3) + "</span> " + u[0] + "</span>" : "") + "</span>");
       }
       if (pol) {
         var prows = rows.filter(function (r) {
