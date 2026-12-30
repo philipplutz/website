@@ -45,7 +45,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 QMD = ROOT / "publications.qmd"
-ENG = ROOT / "engagement.qmd"      # chapters for a wider audience, in its section "Book and book chapters"
+ENG = ROOT / "engagement.qmd"      # chapters for a wider audience, in its section "Book & book chapters"
 CIT = ROOT / "citations.json"
 SCHOLAR = ROOT / "scholar.json"
 MENTIONS = ROOT / "mentions.yml"
