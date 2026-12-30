@@ -18,7 +18,7 @@ SHOW = False
 SECTIONS = [
     ("Migration policy-making", ["bartl_lutz2025.webp", "lutz2023_mobility.webp"]),
     ("Public opinion and perceptions", ["lutz_does2026.svg", "lutz_bitschnau2025.webp", "armingeon_lutz2023.svg"]),
-    ("European migration governance", ["dublin_scatter.webp", "lutz_crum2026.svg"]),
+    ("European migration governance", ["lutz_et_al2026_dublin.svg", "lutz_crum2026.svg"]),
     ("Migration in trade agreements", ["lavenex_et_al2023.svg", "lutz_et_al2026_rio.svg"]),
 ]
 
