@@ -1203,7 +1203,7 @@ Policy papers
    Administration. Ostermundigen: PrivatePublicConsulting. [in German]
 
 4. Lutz, Philipp, Nicolas Solenthaler, and Noah Sutter (2020) Die Zirkulär‑Bewilligung: Das brachliegende
-   Potenzial der Drittstaatenmigration. foraus Discussion Paper. Zurich: foraus. [in German]
+   Potenzial der Drittstaatenmigration. foraus Policy Brief. Zurich: foraus. [in German]
 3. Brantschen, Stefan, Nathalie Faoro, Philipp Lutz, Lea Portmann, and Flurina Wäspi (2019) Swiss Refugee
    Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen. foraus Discussion Paper.
    Zurich/Geneva: foraus. [in German]
@@ -1278,6 +1278,6 @@ Languages and skills
 
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 29 December 2026
+Last updated: 30 December 2026
    10/10
 ```
