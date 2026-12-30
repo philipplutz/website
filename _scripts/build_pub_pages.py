@@ -387,6 +387,36 @@ def open_science(e):
     return d
 
 
+def split_abstract(a):
+    """The abstract fold-out of publications.qmd as (text, figure, funding): on the page each has its own place.
+    "Figure 2. Title." becomes the title alone, and the note below the figure ends with "Figure 2 in the article."."""
+    fund = re.search(r'[ \t]*<p class="pub-funding">\s*Funding:\s*(.*?)\s*</p>', a, re.S)
+    if fund:
+        a = a.replace(fund.group(0), "")
+    film = re.search(r'[ \t]*`?(<figure class="pub-fig pub-film.*?</figure>)(`\{=html\})?', a, re.S)      # a short film follows its figure
+    if film:
+        a = a.replace(film.group(0), "")
+    fig = re.search(r'[ \t]*<figure class="pub-fig.*?</figure>', a, re.S)
+    if not fig:
+        return a, "", fund.group(1).rstrip(".") if fund else ""
+    a, f = a.replace(fig.group(0), ""), fig.group(0).strip()
+    num = re.search(r"(<figcaption[^>]*>\s*)(Figure (A?)\w+)\.\s+", f)
+    if num:
+        f = f.replace(num.group(0), num.group(1), 1)
+        where = num.group(2) + (" in the appendix." if num.group(3) else " in the article.")
+        if num.group(2) in f.split('class="fig-note">')[-1]:
+            pass                                                            # the note already names it
+        elif 'class="fig-note"' in f:
+            f = re.sub(r'(<p class="fig-note">.*?)\s*</p>', lambda m: m.group(1) + " " + where + "</p>", f, count=1, flags=re.S)
+        else:
+            f = f.replace("</figure>", f'<p class="fig-note">{where}</p></figure>')
+    f = re.sub(r"\.(\s*</figcaption>)", r"\1", f, count=1)
+    f = re.sub(r'^(<figure[^>]*style=")max-width:', r"\1--fig:", f)          # limits the picture; the frame keeps the full width
+    if film:
+        f += "\n\n" + re.sub(r"\.(\s*</figcaption>)", r"\1", film.group(1), count=1)
+    return a, f, fund.group(1).rstrip(".") if fund else ""
+
+
 def yaml_str(s):
     return json.dumps(s, ensure_ascii=False)
 
@@ -586,10 +616,14 @@ def page(e, m, slug, card=None, extra=None):
         out += [fix_paths(" · ".join(row)), ""]
     for x in e["extra"]:
         out += [fix_paths(x), ""]
-    if e["meta"].get("data"):
-        out += [f'<p class="pp-data"><span class="pp-label">Data:</span> {html.escape(e["meta"]["data"])}</p>', ""]
-    if e["abstract"]:
-        out += ["## " + (e["summary"] or "Abstract"), "", '::: {.pp-abstract}', fix_paths(e["abstract"]), ":::", ""]
+    text, figure, funding = split_abstract(e["abstract"])
+    if text.strip():
+        out += ["## " + (e["summary"] or "Abstract"), "", '::: {.pp-abstract}', fix_paths(text), ":::", ""]
+    facts = [(k, v) for k, v in (("Data", html.escape(e["meta"].get("data") or "")), ("Funding", funding)) if v]
+    if facts:       # what the study rests on, below the abstract: the button row above already has "Data & materials"
+        out += ['<dl class="pp-facts">' + "".join(f"<dt>{k}</dt><dd>{fix_paths(v)}</dd>" for k, v in facts) + "</dl>", ""]
+    if figure:
+        out += ["## In one figure", "", '::: {.pp-figure}', "", fix_paths(figure), "", ":::", ""]
     if extra and extra.get("behind"):
         out += [extra["behind"], ""]
     out += app_card(slug)
