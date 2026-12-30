@@ -563,13 +563,15 @@ footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bott
   background: url("skyline.svg") center bottom / auto 100% no-repeat; }
 
 /* Citation count, option "top": in the right margin next to the first line of the reference
-   (wide screens); on narrower screens a small line above the reference */
+   (wide screens); on narrower screens behind the Share button */
 .cite-chip.cite-top { display: block; width: fit-content; margin: 0 0 0.15rem; padding: 0; border: none;
   border-radius: 0; font-size: 0.8rem; line-height: 1.6; }
 .cite-chip.cite-top:hover { text-decoration: underline; }
 @media (min-width: 1100px) {
   .cite-chip.cite-top { position: absolute; left: 100%; top: 0.3rem; margin: 0 0 0 1.25rem; white-space: nowrap; }
 }
+.btn-line .cite-chip.cite-top { margin: 0 0 0 0.3rem; }
+@media (min-width: 1100px) { .btn-line .cite-chip.cite-top { margin: 0 0 0 1.25rem; } }
 /* option "abstract": on the line of the Abstract toggle */
 .cite-chip.cite-abs { margin-left: 0.9rem; padding: 0.05rem 0.55rem; font-size: 0.76rem; vertical-align: 0.05rem; }
 
@@ -939,6 +941,17 @@ a:hover { text-decoration-color: #d4951f; text-decoration-thickness: 2px; }
 .scholar-stats a.ss-alert:hover { color: #d4951f; }
 .quarto-dark .scholar-stats a.ss-alert:hover { color: #e3aa45; }
 .scholar-stats .ss-alert .bi { color: inherit; margin-right: 0.25rem; }
+@media (min-width: 576px) { .scholar-stats .ss-date .ss-long { display: inline; } .scholar-stats .ss-date .ss-short { display: none; } }
+@media (max-width: 575.98px) {   /* phones: figures on the left, citations per year on the right; no alerts link, it opens the same page as "Google Scholar" */
+  .scholar-stats { display: grid; grid-template-columns: auto auto 1fr; align-items: end; row-gap: 0.05rem; margin-top: 0.75rem; }
+  .scholar-stats .ss:nth-child(1) { grid-area: 1 / 1; } .scholar-stats .ss:nth-child(2) { grid-area: 1 / 2; }
+  .scholar-stats .ss.ss-chart { display: block; grid-area: 1 / 3 / 3 / 4; justify-self: end; line-height: 0; margin: 0; }
+  .scholar-stats .ss-chart svg { width: 122px; height: auto; }
+  .scholar-stats .ss.ss-src { display: block; grid-area: 2 / 1 / 3 / 3; font-size: inherit; white-space: nowrap; }
+  .scholar-stats .ss strong { font-weight: 600; color: var(--bs-body-color, #1f2937); }
+  .scholar-stats .ss-date { display: inline; } .scholar-stats a.ss-alert { display: none; }
+  .scholar-stats .ss:nth-child(n+2)::after, .scholar-stats .ss-date::after { content: none !important; }
+}
 /* Italic correction: a little room after an italic link title when a space follows (e.g. "System? foraus");
    before a full stop or comma no extra room. The class is set by pub-icons.html. */
 a > em.ital-gap { padding-right: 0.12em; }
@@ -1299,7 +1312,8 @@ body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
   .print-only { display: block; }
   .scholar-stats .ss-date::after { content: none; }
   #quarto-header, footer.footer, #quarto-back-to-top, .pub-nav, .pub-sections, .agenda-filter, .pub-search, .ss-alert, .yr-more,
-  .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .btn-lines, main .app-actions { display: none !important; }
+  .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .pub-multi, main .btn-lines:not(:has(.cite-top)), main .btn-line:not(:has(.cite-top)), main .app-actions { display: none !important; }
+  .btn-line::before { content: none !important; } .btn-line .cite-chip.cite-top { position: static; margin: 0; }   /* of the buttons only the citation count is printed */
   main details:not([open]):not(.print-open) { display: none !important; }   /* closed extras stay out; lists of earlier items are opened (pub-icons.html) */
   body.yrs-short .yr-old { display: block !important; }                     /* all years, also those folded in on narrow screens */
   li, .agenda-tile, .app-card, .proj-findings, .pub-takeaway { break-inside: avoid; }
