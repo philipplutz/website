@@ -16,8 +16,8 @@ BibTeX to copy.
 Each page ends with "Related": the project of the publication (its data-pr tag), the datasets it uses (as listed under
 "Publications using the data" on data.qmd) and what to read next (pub-next.json), as cards with a picture.
 
-Policy papers get the same page with their key points, the first page of their PDF as the cover (left margin
-and link preview) and, where the entry has a "Research article" button, a box with that article.
+Policy papers get the same page with their key points and the first page of their PDF as the cover (left margin
+and link preview). Where the entry has a "Research article" button, that article is the first card of "Related".
 
 Papers with a figure in their abstract also get a link-preview image (publications/og/<page>.png,
 1200 x 630: the figure on white), so posts of the page on social media show the figure. This needs
@@ -625,8 +625,6 @@ def page(e, m, slug, card=None, extra=None):
         out += ['<dl class="pp-facts">' + "".join(f"<dt>{k}</dt><dd>{fix_paths(v)}</dd>" for k, v in facts) + "</dl>", ""]
     if figure:
         out += ["## In one figure", "", '::: {.pp-figure}', "", fix_paths(figure), "", ":::", ""]
-    if extra and extra.get("behind"):
-        out += [extra["behind"], ""]
     out += app_card(slug)
     if extra and extra.get("reception"):
         out += extra["reception"]
@@ -726,14 +724,15 @@ def policy_buttons(e):
 
 
 def behind(e, done):
-    """The research article behind a policy paper, from its "Research article" button."""
+    """The research article behind a policy paper, from its "Research article" button: (entry, page name) or None.
+    It is the first card of "Related" at the end of the page."""
     a = re.search(r"\[Research article[^\]]*\]\(publications\.html#([\w-]+)\)", " ".join(e["buttons"]))
     hit = next(((x, s) for x, s, _, _ in done if a and x["anchor"] == a.group(1)), None)
     if a and not hit:
         print("No page for the research article of", e["title"])
     if hit:
         e["ag"] = hit[0]["ag"][:1]                       # the paper belongs to the research line of its article
-    return link_box(hit[0], hit[1], "Related research article") if hit else ""
+    return hit
 
 
 def app_card(slug):
@@ -821,25 +820,52 @@ def next_picture(e, slug):
         small = [f.with_name(f.stem + x) for x in ("_sm.webp", ".webp")]
         return str(next((x for x in small if (ROOT / x).exists()), f))
     venue = re.search(r"\*([^*]+)\*", e["venue_md"])
+    if e["kind"] == "policy":
+        return f"covers/policy/{slug}.webp" if (ROOT / "covers" / "policy" / f"{slug}.webp").exists() else ""
     box = (cover(venue.group(1), e["year"]) if venue else []) if e["kind"] == "article" else book_cover(slug)
     if box:
         return re.search(r"\.\./(covers/[^\"]+)", box[0]).group(1)
     return next(("figures/" + TILES[a] for a in e["ag"] if a in TILES), "")
 
 
+KINDS = {"policy": "Policy paper", "chapter": "Book chapter", "thesis": "PhD thesis"}      # second line of a card without a subtitle
+
+
+def pub_card(e, slug, label):
+    year = re.search(r"\((?:[A-Z][a-z]+ )?(\d{4}|forthcoming)\)", e["ref_md"])
+    main, sub = split_title(e)
+    if sub and " " not in main:                          # "Migration: Conflicts between ..." says too little when cut
+        main, sub = f"{main}: {sub}", ""
+    return (label, main, (sub or KINDS.get(e["kind"], "")) + (f" ({year.group(1)})" if year else ""), f"{slug}.html", next_picture(e, slug))
+
+
+def short_article(e):
+    """The short article of a policy paper ("Short article" button), with title and year from its entry on engagement.qmd."""
+    b = re.search(r"\[Short article[^\]]*\]\(([^)\s]+)\)", " ".join(e["buttons"])) if e["kind"] == "policy" else None
+    t = re.search(r"\((\d{4})\)\s+\[\*([^\n]+?)\*\]\(" + re.escape(b.group(1)) + r"\)", ENG.read_text(encoding="utf-8")) if b else None
+    if not t:
+        return []
+    main, _, sub = t.group(2).partition(": ")
+    return [("Short article", main, f"{sub} ({t.group(1)})".strip(), b.group(1), "figures/" + TILES["policy"])]
+
+
 def related(e, to, to_slug, projects, datasets):
-    """The section "Related" at the end of a page: the project of the publication, the datasets it uses and what to read
-    next. Without a project or dataset, the page keeps the "Read next" box."""
+    """The section "Related" at the end of a page: the research article behind a policy paper, the project of the
+    publication, the datasets it uses and what to read next. Without any of the first three, an article keeps the
+    "Read next" box."""
     pr = re.search(r'data-pr="([\w -]+)"', e["attrs"])
     cards = [projects[p] for p in (pr.group(1).split() if pr else []) if p in projects]
     ids = {(e["doi"] or "").lower()} | {u.lower() for u in re.findall(r"\]\((publications/[^)\s]+)\)", " ".join(e["buttons"]))}
     cards += [d["card"] for d in datasets if d["uses"] & (ids - {""})]
-    if not cards:
+    if e.get("behind"):
+        cards.insert(0, pub_card(*e["behind"], "Research article"))
+    if not cards and e["kind"] != "policy":
         return link_box(to, to_slug, "Read next") if to else ""
-    if to:
-        year = re.search(r"\((\d{4}|forthcoming)\)", to["ref_md"])
-        main, sub = split_title(to)
-        cards.append(("Read next", main, sub + (f" ({year.group(1)})" if year else ""), f"{to_slug}.html", next_picture(to, to_slug)))
+    if to:      # a policy paper without an article of its own can point to one: it is named for what it is
+        cards.append(pub_card(to, to_slug, "Research article" if e["kind"] == "policy" and to["kind"] == "article" else "Read next"))
+    cards += short_article(e)
+    if not cards:
+        return ""
     out = ["## Related", "", "```{=html}", f'<div class="rel-grid rel-{len(cards)}">']
     for label, title, sub, url, img in cards:
         fit = " rel-fill" if img.endswith(("tile_governance.webp", "tile_rdp.webp")) else ""      # maps fill their frame
@@ -851,10 +877,10 @@ def related(e, to, to_slug, projects, datasets):
 
 def add_next(done):
     """The end of each page: "Related" with the project, the datasets and the publication to read next (pub-next.json).
-    Scholarly publications only: the chapters on engagement.qmd neither get a link nor are suggested."""
+    Scholarly publications and policy papers; the chapters on engagement.qmd neither get a link nor are suggested."""
     projects, datasets = load_projects(), load_datasets()
     pairs = json.loads(NEXT.read_text(encoding="utf-8")) if NEXT.exists() else {}
-    by_slug = {slug: e for e, slug, _, _ in done if e["src"] == QMD}
+    by_slug = {slug: e for e, slug, _, _ in done if e["src"] == QMD or e["kind"] == "policy"}
     for e, slug, _, _ in done:
         f, to, box = OUTDIR / f"{slug}.qmd", pairs.get(slug) if slug in by_slug else None, ""
         if to and to not in by_slug:
@@ -911,9 +937,10 @@ def main():
             no_meta.append(e["title"])
         slug = slug_for(e["title"], used)
         m = metadata(e, cit, manual)
-        beh = behind(e, done) if kind == "policy" else ""
+        if kind == "policy":
+            e["behind"] = behind(e, done)
         card = None if dry else policy_card(e, slug) if kind == "policy" else og_card(e, slug)
-        extra = {"behind": beh, "reception": reception(e, mentions, cites_line(e, scholar, updated)), "next": f"<!--next:{slug}-->"}
+        extra = {"reception": reception(e, mentions, cites_line(e, scholar, updated)), "next": f"<!--next:{slug}-->"}
         text, url, ab = page(e, m, slug, card, extra)
         cards += bool(card)
         done.append((e, slug, url, ab))
