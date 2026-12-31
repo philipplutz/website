@@ -22,6 +22,7 @@ def absolute(url):
 def clean(md):
     """Quarto Markdown/HTML to plain Markdown: drop divs, tags, attributes; keep text, links and emphasis."""
     md = re.sub(r"<!--.*?-->", "", md, flags=re.S)
+    md = re.sub(r"`<figure.*?</figure>`\{=html\}", "", md, flags=re.S)       # films are raw HTML
     md = re.sub(r"<figure.*?</figure>", "", md, flags=re.S)
     md = re.sub(r"<iframe.*?</iframe>", "", md, flags=re.S)
     md = re.sub(r'<a [^>]*class="agenda-tile".*?</a>', "", md, flags=re.S)   # decorative tiles
@@ -80,6 +81,7 @@ def publications():
         out.append(line)
     md = "\n".join(out)
     md = re.sub(r"\n  Abstract: \n", "\n  Abstract: ", md)
+    md = re.sub(r"`<figure.*?</figure>`\{=html\}", "", md, flags=re.S)       # films are raw HTML
     md = re.sub(r"<figure.*?</figure>", "", md, flags=re.S)
     return clean(md)
 
