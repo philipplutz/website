@@ -920,6 +920,24 @@ def enrich_ld(done):
                   encoding="utf-8")
 
 
+# Entries of mentions.yml without a DOI: their "work" field -> page (a commissioned report, listed under Policy papers)
+WORKS = {"Herrmann, Zogg & Lutz (2024)": "analyse-des-algorithmus-und"}
+
+
+def write_short(done):
+    """pub-short.json: DOI -> [title without subtitle, year, page], for the "Draws on" lines under Policy uptake on Engagement."""
+    out = {}
+    for e, slug, _, _ in done:
+        y = re.search(r"\((?:[A-Z][a-z]+ )?(\d{4}|forthcoming)\)", e["ref_md"])
+        row = [html.unescape(split_title(e)[0]), y.group(1) if y else "", slug]
+        if e["doi"]:
+            out[e["doi"].lower()] = row
+        for w, start in WORKS.items():
+            if slug.startswith(start):
+                out[w] = row
+    (ROOT / "pub-short.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
     dry = "--dry-run" in sys.argv
     lines = {f: f.read_text(encoding="utf-8").split("\n") for f in (QMD, ENG)}
@@ -964,6 +982,7 @@ def main():
     for f in (QMD, ENG):
         f.write_text("\n".join(link_titles(lines[f], [(e, s) for e, s, _, _ in done if e["src"] == f])), encoding="utf-8")
     enrich_ld(done)
+    write_short(done)
     print("Wrote", len(done), "publication pages,", cards, "with a figure or cover as link preview")
 
 

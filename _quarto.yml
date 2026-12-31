@@ -12,6 +12,7 @@ project:
     - fonts/
     - mentions.yml
     - scholar.json
+    - pub-short.json        # written by _scripts/build_pub_pages.py
     - zenodo.json
     - skyline.svg
     - skyline-land.svg
