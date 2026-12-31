@@ -197,6 +197,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 ### Artikel und Blogbeiträge
 
+- **Lutz, P.** (2026) [*Der Stellschrauben-Trugschluss: Wohin ein Bevölkerungsdeckel die Zuwanderung verlagert*](stellschrauben-trugschluss.qmd). Kommentar zur Initiative «Keine 10-Millionen-Schweiz!», Mai.
 - **Lutz, P.**, & Bachelet, M. (2026) [*Soll sich die Schweiz am EU-Solidaritätsmechanismus in der Asylpolitik beteiligen?*](https://www.defacto.expert/2026/05/18/soll-sich-die-schweiz-am-eu-solidaritaetsmechanismus-in-der-asylpolitik-beteiligen/) *DeFacto*, 18. Mai.
 - **Lutz, P.**, & Bitschnau, M. (2026) [*Fehlannahmen oder blosses Raten? Einblicke in die öffentliche Sicht auf Migration*](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/). *nccr – on the move Blog*, 9. April.
 - Manser-Egli, S., & **Lutz, P.** (2025) [*Integrationsdispensation: warum für Migrant\*innen strengere soziale Normen gelten*](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/). *DeFacto*, 17. November.

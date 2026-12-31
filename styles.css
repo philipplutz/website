@@ -1521,3 +1521,34 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
   footer.footer::after { transform: translateX(calc(clamp(70px, 9vw, 135px) * -.35)); }      /* no transition here: out of sight it is back at once */
   footer.footer.sailing::after { transform: none; transition: transform 6s cubic-bezier(.25, .6, .3, 1); }
 }
+
+/* ---------- Commentary "Der Stellschrauben-Trugschluss" (de/stellschrauben-trugschluss.qmd) ---------- */
+.cap-page { --c-recht: #22508f; --c-raum: #2b7a5d; --c-zeit: #a86a00; --c-inst: #6d6a86; }
+.cap-page.quarto-dark { --c-recht: #8fb4ea; --c-raum: #7cc4a5; --c-zeit: #e3aa45; --c-inst: #b3b0cc; }
+.cap-note { font-size: .92rem; color: var(--bs-secondary-color); border-left: 3px solid rgba(34, 80, 143, .3); padding: .1rem 0 .1rem .9rem; margin: 0 0 1.4rem; }
+.cap-note p { margin: 0; }
+.cap-lead { display: block; font-family: "Source Serif 4", Georgia, serif; font-size: 1.3rem; line-height: 1.42; }
+.cap-flow { display: grid; grid-template-columns: 8rem minmax(4rem, 1fr) minmax(0, 23rem); margin: 1.6rem 0 2.2rem; }
+.cf-in { align-self: center; height: 26%; display: flex; align-items: center; justify-content: center; text-align: center; background: #1f3a5f; color: #fff; font-weight: 600; font-size: .92rem; line-height: 1.3; border-radius: 6px 0 0 6px; }
+.cap-flow { position: relative; }
+.cap-flow svg { width: 100%; height: 100%; min-height: 0; display: block; contain: size; }
+.f-recht { fill: var(--c-recht); } .f-raum { fill: var(--c-raum); } .f-zeit { fill: var(--c-zeit); } .f-inst { fill: var(--c-inst); }
+.cap-flow path { opacity: .3; }
+.cf-out { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: repeat(6, 4rem); }
+.cf-out li { margin: 0; display: flex; flex-direction: column; justify-content: center; padding-left: .8rem; border-left: 3px solid var(--c); position: relative; line-height: 1.25; margin-block: .45rem; }
+.cf-out a { font-weight: 600; text-decoration: none; }
+.cf-out a::after { content: ""; position: absolute; inset: 0; }
+.cf-out a:hover { text-decoration: underline; }
+.cf-out span { font-size: .84rem; color: var(--bs-secondary-color); }
+.c-recht { --c: var(--c-recht); } .c-raum { --c: var(--c-raum); } .c-zeit { --c: var(--c-zeit); } .c-inst { --c: var(--c-inst); }
+.cf-cap { grid-column: 1 / -1; font-size: .84rem; color: var(--bs-secondary-color); margin-top: .6rem; }
+.cap-n { display: inline-block; min-width: 1.1em; color: var(--c); }
+.cap-src { display: block; font-size: .88rem; color: var(--bs-secondary-color); margin-top: -.3rem; }
+.t-recht { color: var(--c-recht); font-weight: 600; } .t-raum { color: var(--c-raum); font-weight: 600; } .t-zeit { color: var(--c-zeit); font-weight: 600; }
+@media (max-width: 767px) {
+  .cap-flow { grid-template-columns: 5.4rem 2.6rem minmax(0, 1fr); }
+  .cf-in { font-size: .76rem; padding: 0 .2rem; }
+  .cf-out { grid-template-rows: repeat(6, 4.3rem); }
+  .cf-out a { font-size: .95rem; } .cf-out span { font-size: .8rem; }
+  .cap-lead { font-size: 1.15rem; }
+}

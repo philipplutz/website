@@ -1,0 +1,73 @@
+---
+title: "Der Stellschrauben-Trugschluss: Wohin ein Bevölkerungsdeckel die Zuwanderung verlagert"
+pagetitle: "Der Stellschrauben-Trugschluss – Philipp Lutz"
+description: "Was die Migrationsforschung über die wahrscheinlichen Folgen einer festen Obergrenze für die Wohnbevölkerung sagt: sechs Wege, auf denen sich Zuwanderung verlagert. Kommentar zur Initiative «Keine 10-Millionen-Schweiz!»."
+lang: de
+body-classes: "pub-page cap-page"
+image: ../figures/og_stellschrauben.png
+---
+
+<p class="pp-top"><a href="../engagement.html#short-articles-blog-posts"><i class="bi bi-arrow-left" aria-hidden="true"></i> Engagement</a></p>
+<p class="pp-kind">Kommentar · Mai 2026 · <a href="https://lnkd.in/p/eTDxQZpj">Zuerst auf LinkedIn</a></p>
+
+::: {.cap-note}
+Geschrieben vor der Abstimmung über die Volksinitiative «Keine 10-Millionen-Schweiz! (Nachhaltigkeitsinitiative)». Das Stimmvolk lehnte sie am 14. Juni 2026 mit 54,8 Prozent Nein ab.
+:::
+
+[Eine feste Obergrenze für die Wohnbevölkerung – was die Migrationsforschung über die wahrscheinlichen Folgen sagt.]{.cap-lead}
+
+Am 14. Juni stimmt die Schweiz über die Initiative «Keine 10-Millionen-Schweiz» ab – eine der drastischsten und folgenschwersten migrationspolitischen Initiativen der jüngeren Geschichte. Sie will eine feste Obergrenze für die ständige Wohnbevölkerung in der Verfassung verankern und in der Konsequenz die Einwanderung signifikant reduzieren. Sozialwissenschaftliche Forschung kann uns helfen, die wahrscheinlichen Auswirkungen auf die Einwanderung zu identifizieren.
+
+```{=html}
+<div class="cap-flow" role="figure" aria-labelledby="cap-cap">
+<div class="cf-in"><span>Zuwanderung<br>unter einem<br>Deckel</span></div>
+<svg viewBox="0 0 100 600" preserveAspectRatio="none" aria-hidden="true"><path class="f-recht" d="M0 222C55 222 45 33 100 33V67C45 67 55 248 0 248Z"/><path class="f-raum" d="M0 248C55 248 45 133 100 133V167C45 167 55 274 0 274Z"/><path class="f-recht" d="M0 274C55 274 45 233 100 233V267C45 267 55 300 0 300Z"/><path class="f-zeit" d="M0 300C55 300 45 333 100 333V367C45 367 55 326 0 326Z"/><path class="f-inst" d="M0 326C55 326 45 433 100 433V467C45 467 55 352 0 352Z"/><path class="f-recht" d="M0 352C55 352 45 533 100 533V567C45 567 55 378 0 378Z"/></svg>
+<ol class="cf-out">
+<li class="c-recht"><a href="#kurzaufenthalte">Mehr Kurzaufenthalte</a><span>dauerhaft → temporär</span></li>
+<li class="c-raum"><a href="#grenzgänger">Mehr Grenzgängerinnen und Grenzgänger</a><span>Inland → Grenze</span></li>
+<li class="c-recht"><a href="#bedarf">Weg vom wirtschaftlichen Bedarf</a><span>Arbeit → Asyl und Familie</span></li>
+<li class="c-zeit"><a href="#vorzieheffekt">Vorzieheffekt vor der Schwelle</a><span>später → jetzt</span></li>
+<li class="c-inst"><a href="#insel">Die asylpolitische Insel</a><span>Dublin → ohne Dublin</span></li>
+<li class="c-recht"><a href="#irregularität">Abdrängen in die Irregularität</a><span>legal → irregulär</span></li>
+</ol>
+<p class="cf-cap" id="cap-cap">Schematische Darstellung: Die Breite der Ströme sagt nichts über das Ausmass aus.</p>
+</div>
+```
+
+## [1]{.cap-n .c-recht} Mehr Kurzaufenthalte statt Integration {#kurzaufenthalte}
+
+Um den Anstieg der ständigen Wohnbevölkerung zu verlangsamen, läge es nahe, verstärkt Kurzaufenthalts- statt Aufenthaltsbewilligungen zu erteilen – eine rechtliche Substitution hin zu temporären, prekäreren Titeln. Genau das geschah bei der Aktivierung der Schutzklausel im Rahmen der Personenfreizügigkeit: Die Beschränkung der B-Bewilligungen wurde weitgehend über Kurzaufenthaltsbewilligungen (L) umgangen, sodass die Massnahme kaum Wirkung zeigte. Dabei bevorzugen Stimmende klar die dauerhafte, integrierte Migration gegenüber einer rotierenden Belegschaft.
+
+[Quellen: [Lutz (2025), *European Political Science Review*](../publications/do-immigrants-at-bay-keep-the.html); [NZZ (2013), «Bundesrat aktiviert das Ventil zur Hälfte»](https://www.nzz.ch/schweiz/bundesrat-aktiviert-das-ventil-zur-haelfte-ld.1041948)]{.cap-src}
+
+## [2]{.cap-n .c-raum} Mehr Grenzgängerinnen und Grenzgänger {#grenzgänger}
+
+Wird die Zuwanderung deutlich eingeschränkt, ist die Rekrutierung ins grenznahe Ausland eine wahrscheinliche Folge – Grenzgänger zählen nicht zur ständigen Wohnbevölkerung und sind damit das naheliegende Ausweichventil unter einem Bevölkerungsdeckel. Schon heute sind es rund 410'000, mehr als doppelt so viele wie 2000, zuletzt weiter wachsend, während die Nettozuwanderung zurückging. Befragungsdaten zeigen jedoch, dass ansässige Ausländerinnen und Ausländer deutlich positiver beurteilt werden als Grenzgänger.
+
+[Quellen: [Schaffer & Spilker (2026), «Migrating to stay or commuting to work?», *American Journal of Political Science*](https://doi.org/10.1111/ajps.70034); Bestand: BFS, Grenzgängerstatistik]{.cap-src}
+
+## [3]{.cap-n .c-recht} Weg vom wirtschaftlichen Bedarf {#bedarf}
+
+Asyl und Familiennachzug sind rechtebasierte, völkerrechtlich gebundene Bewilligungen mit geringem politischem Ermessen (Non-Refoulement, EMRK Art. 8, Genfer Flüchtlingskonvention). Der Staat wäre daher gezwungen, Einwanderung primär dort zu reduzieren, wo Spielraum besteht: bei der Arbeitsmigration – auch weil diese mengenmässig am stärksten ins Gewicht fällt. Genau das geschah nach der Masseneinwanderungsinitiative, als die Drittstaatenkontingente gekürzt wurden. Studien zeigen aber, dass Wähler hochqualifizierte Einwanderung deutlich bevorzugen.
+
+[Quelle: [Helbling & Kriesi (2014), *European Sociological Review*](https://doi.org/10.1093/esr/jcu061)]{.cap-src}
+
+## [4]{.cap-n .c-zeit} Der Vorzieheffekt vor der Schwelle {#vorzieheffekt}
+
+Ein fixer, rechtlich verbindlicher Auslöser bei einer bestimmten Bevölkerungsgrösse schafft ein Jetzt-oder-nie: Unternehmen dürften Rekrutierungen vorziehen, Familien den Nachzug beschleunigen, um der Schwelle zuvorzukommen. Dass angekündigte Statusänderungen solche antizipativen Schübe auslösen – beschleunigte Entscheide, das Sichern von Rechten, bevor sich das Fenster schliesst –, ist als intertemporale Substitution bzw. «now or never»-Migration gut dokumentiert. Paradoxerweise dürfte die Initiative die Zuwanderung folglich antreiben, zumindest kurzfristig.
+
+[Quelle: [de Haas et al. (2019), *Population and Development Review*](https://doi.org/10.1111/padr.12291)]{.cap-src}
+
+## [5]{.cap-n .c-inst} Die asylpolitische Insel {#insel}
+
+Weil die EU die Schweizer Teilnahme am Dublin-System politisch mit der Personenfreizügigkeit verknüpft, würde die Schweiz riskieren, zur asylpolitischen Insel in der Mitte Europas zu werden. Als grösster Nutzniesser dieses Systems wäre ein Ausschluss besonders kostspielig. Ohne Mechanismus zur Rücküberstellung könnten andernorts in Europa abgewiesene Personen in der Schweiz erneut ein Gesuch stellen. Das dürfte zu einem deutlichen Anstieg der Asylgesuche führen – insbesondere durch solche mit geringen Chancen auf einen positiven Asylentscheid.
+
+[Quelle: [Lutz, Trauner & Stutz (2026), *European Union Politics*](../publications/towards-more-fairness-among-states.html)]{.cap-src}
+
+## [6]{.cap-n .c-recht} Abdrängen in die Irregularität {#irregularität}
+
+Der Arbeitskräftebedarf in Gastgewerbe, Bau und Pflege verschwindet nicht. Verengt man die legalen Kanäle drastisch, dürfte ein Teil dieser Nachfrage in die Irregularität abwandern – Visa-Overstays, Schwarzarbeit. Verschärfend käme bei einem Schengen-Ausschluss der Verlust des Zugangs zu den europäischen Fahndungs- und Informationssystemen (SIS) hinzu – also gerade zu jenen Instrumenten, die heute zur Kontrolle irregulärer Migration beitragen.
+
+## Fazit: Der Stellschrauben-Trugschluss {#fazit}
+
+Migration lässt sich nicht so einfach reduzieren, wie es die Initiative suggeriert. Restriktionen senken die Zuwanderung selten einfach – sie verlagern sie: [räumlich]{.t-raum} (zu Grenzgängern), [rechtlich]{.t-recht} (von dauerhaften zu temporären Titeln, von Arbeits- zu Asyl- und Familienmigration, von legaler zu irregulärer Migration) und [zeitlich]{.t-zeit} (durch «now or never»-Schübe). Wie stark diese Effekte ausfallen, lässt sich schwer prognostizieren. Klar ist: Selbst wenn die Zahlen am Ende etwas sinken sollten, riskiert die Schweiz eine Zuwanderung, die weniger arbeitsmarktgetrieben, weniger integrationsorientiert, weniger qualifiziert und weniger kontrollierbar ist – und damit der gesellschaftlichen Akzeptanz von Migration kaum dienlich. Das ist das eigentliche Dilemma der Schweizer Migrationspolitik.
