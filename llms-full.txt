@@ -114,7 +114,7 @@ The benefits states derive from refugee protection (legitimacy, security, reputa
   Funding: Swiss National Science Foundation (grant 208858).
 - **Lutz, P.** & Bitschnau, M. (2026) [Beyond innumeracy: Measuring public misperceptions about immigration](https://philipplutz.org/publications/beyond-innumeracy.html). *Political Science Research and Methods*, 14(4): 1326–1343.
 Much of what looks like public misperception about immigration is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.
-[PDF](https://philipplutz.org/publications/lutz_bitschnau2025.pdf) · [DOI](https://doi.org/10.1017/psrm.2025.10055) · [Supplementary material](https://philipplutz.org/publications/lutz_bitschnau2025_supplementary.pdf) · [Replication files](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/EPX9VY) · [Blog post [EN[ (English)]{.visually-hidden}](https://theloop.ecpr.eu/why-we-need-to-rethink-what-we-know-about-public-views-on-immigration/) [DE[ (German)]{.visually-hidden}](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/) [FR[ (French)]{.visually-hidden}](https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/)]{.pub-btn .pub-multi}
+[PDF](https://philipplutz.org/publications/lutz_bitschnau2025.pdf) · [DOI](https://doi.org/10.1017/psrm.2025.10055) · [Supplementary material](https://philipplutz.org/publications/lutz_bitschnau2025_supplementary.pdf) · [Replication files](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/EPX9VY) · [Self-test](https://philipplutz.org/immigration-facts/?lang=en) · [Blog post [EN[ (English)]{.visually-hidden}](https://theloop.ecpr.eu/why-we-need-to-rethink-what-we-know-about-public-views-on-immigration/) [DE[ (German)]{.visually-hidden}](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/) [FR[ (French)]{.visually-hidden}](https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/)]{.pub-btn .pub-multi}
 
   Abstract: Public perceptions of immigration are often inaccurate, yet research lacks conceptual clarity and valid measurement of these misperceptions. Prior work focuses mainly on population innumeracy (misestimating immigrant shares) and cannot distinguish genuine misperceptions from mere guessing. We introduce a survey module that captures multiple dimensions of immigration-related perceptions alongside respondents’ confidence in their estimates. Using population survey data from Switzerland, we develop confidence-weighted indicators that separate misperception from guessing. Although inaccurate perceptions are widespread across several immigration domains, they are less prevalent than often assumed; guessing accounts for a substantial share of observed inaccuracy. This measurement strategy enables more precise empirical tests of theories linking perceptions to political attitudes and behavior.
 
@@ -456,7 +456,7 @@ Team & collaborators: Marco Bitschnau, Serena Does
 
 Organised eventsLecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024Panel “Perceptions and Misperceptions about Immigration”, ECPR General Conference, Charles University, Prague, September 2023
 
-[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Self-test: public opinion](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en) · [Self-test: immigration facts](https://philipplutz.org/immigration-facts/?lang=en) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
 
 ### Migration Governance through Trade Mobilities
 Completed · 2019–2022
@@ -625,17 +625,29 @@ Publications using the data (3)
 
 ### Interactive tools
 
-The MITA Explorer
-Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
+#### Dataset explorers
+
+[MITA Explorer](https://philipplutz.org/mita/)
+See which countries have signed trade agreements with which migration provisions, and how these have evolved since 1960.
+Based on the [MITA dataset](https://philipplutz.org/#mita)
 [Open the app](https://philipplutz.org/mita/)
 
-The Dublin Explorer
-Interactive dashboard on Dublin transfers between 31 European states, accompanying my work on the fairness of asylum responsibility-sharing.
+[Dublin Explorer](https://philipplutz.org/dublin/)
+Follow Dublin transfers between 31 European states since 2008 and see whether they make the distribution of asylum seekers fairer.
+Based on [Lutz, Trauner & Stutz (2026)](https://philipplutz.org/publications/towards-more-fairness-among-states.html)
 [Open the app](https://philipplutz.org/dublin/)
 
-The Bias Explorer
-Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
+#### Self-tests
+
+[What do Germans think about immigration?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
+Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.
+Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divides.html)
 [Open the app](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
+
+[What do you know about immigration?](https://philipplutz.org/immigration-facts/?lang=en)
+Estimate eight facts about immigration in Switzerland and find out whether you know, guess or misperceive. In English, German, French and Italian.
+Based on [Lutz & Bitschnau (2026)](https://philipplutz.org/publications/beyond-innumeracy.html)
+[Open the app](https://philipplutz.org/immigration-facts/?lang=en)
 
 ### Survey data
 
