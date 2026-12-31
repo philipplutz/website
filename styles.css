@@ -1571,3 +1571,20 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
   .cf-out a { font-size: .95rem; } .cf-out span { font-size: .8rem; }
   .cap-lead { font-size: 1.15rem; }
 }
+
+/* ---------- Page not found: the sailing boat of the footer, out on open water ---------- */
+.lost-page footer.footer { margin-top: 2rem; } .lost-page footer.footer::before, .lost-page footer.footer::after, .lost-page .house-lights { display: none !important; }
+.lost-sea { display: block; width: 100%; height: auto; margin: 0.6rem 0 1.4rem; overflow: hidden; fill: none; stroke: #8c96a3; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+.ls-far { opacity: .32; } .w1 { opacity: .55; } .w2 { opacity: .8; } .w3 { opacity: .5; }
+.ls-boat { stroke: #22508f; stroke-width: 2; } .ls-hull, .ls-sail { fill: var(--bs-body-bg, #fff); }
+.ls-lamp, .ls-glow { display: none; stroke: none; fill: #e3aa45; } .ls-glow { opacity: .22; }
+.quarto-dark .ls-boat { stroke: #b9cdec; } .quarto-dark .ls-lamp, .quarto-dark .ls-glow { display: block; }
+.lost-wrap { overflow: hidden; }
+@media (max-width: 767px) { .lost-sea { width: 150%; margin-left: -25%; } }
+@media (prefers-reduced-motion: no-preference) {
+  .ls-boat { transform-box: fill-box; transform-origin: 50% 100%; animation: ls-rock 7s ease-in-out infinite; }
+  .ls-wave { animation: ls-drift 9s linear infinite; } .w2 { animation-duration: 7s; } .w3 { animation-duration: 12s; animation-direction: reverse; }
+  @keyframes ls-rock { 0%, 100% { transform: translateY(0) rotate(-2.2deg); } 50% { transform: translateY(-3px) rotate(2.2deg); } }
+  @keyframes ls-drift { to { transform: translateX(80px); } }
+}

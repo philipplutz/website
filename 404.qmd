@@ -2,6 +2,19 @@
 title: "Page not found"
 description: "This page does not exist on philipplutz.org."
 search: false
+body-classes: "lost-page"
 ---
 
-The page you were looking for does not exist or has moved. Use the search in the top bar, or start again from the [homepage](/). The [publications page](/publications.html) lists all publications.
+```{=html}
+<div class="lost-wrap"><svg class="lost-sea" viewBox="0 0 800 230" aria-hidden="true">
+<g class="ls-far"><path d="M0 128L70 104L112 114L176 82L224 102L286 66L330 96L380 84L430 108L500 78L556 104L620 88L690 112L748 98L800 116"/></g>
+<g class="ls-wave w1"><path d="M-80 150q20-7 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>
+<g class="ls-boat"><path class="ls-hull" d="M362 158H438L426 174H374Z"/><path d="M400 158V82"/><path class="ls-sail" d="M400 86L364 148H400Z"/><path class="ls-sail" d="M406 94L434 148H406Z"/><circle class="ls-glow" cx="424" cy="153" r="13"/><circle class="ls-lamp" cx="424" cy="153" r="2.6"/></g>
+<g class="ls-wave w2"><path d="M-80 176q20-7 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>
+<g class="ls-wave w3"><path d="M-80 202q20-6 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0 40 0"/></g>
+</svg></div>
+```
+
+This address leads to open water: the page has moved or never existed.
+
+Back to shore: [homepage](/), [publications](/publications.html), [projects](/projects.html), [data](/data.html), or the search in the top bar.
