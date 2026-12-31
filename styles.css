@@ -687,7 +687,7 @@ button.pub-btn { border: 0; font-family: inherit; line-height: inherit; cursor: 
 .cite-actions a:hover { color: var(--bs-link-color); }
 
 /* Projects page: one entry per funded project, tile in the left margin as on the homepage */
-.proj-intro { color: var(--bs-secondary-color, #4b5563); margin: 0.2rem 0 0.4rem; }
+.proj-intro { margin: 0.2rem 0 0.4rem; }
 .proj-row { margin-top: 2.4rem; }
 .proj-row details { margin-top: 0.55rem; }
 .proj-row details[open] { margin-bottom: 0.5rem; }
@@ -962,7 +962,7 @@ a > em.ital-gap { padding-right: 0.12em; }
 /* Data page: suggested research questions per dataset */
 .data-q { margin: 0.2rem 0 1rem; padding: 0.6rem 0.9rem 0.5rem; background: #f5f7fa; border-radius: 6px; }
 .quarto-dark .data-q { background: #19253a; }
-.data-q-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: #8a5a00; margin: 0 0 0.2rem; }
+.data-q-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #8a5a00; margin: 0 0 0.2rem; }
 .quarto-dark .data-q-label { color: #e3aa45; }
 .data-q-item { margin: 0; line-height: 1.4; }
 .data-q-item + .data-q-item { border-top: 1px solid #e3e7ee; padding-top: 0.3rem; margin-top: 0.3rem; }
@@ -1191,6 +1191,22 @@ span.pub-funding { margin-top: 0.35rem; }
   text-decoration-thickness: 1px; text-underline-offset: 0.18em; }   /* titles on the publications page link to their pages: a faint line marks the link */
 .pub-timeline a.pub-title:is(:hover, :focus-visible) { color: var(--bs-link-color); text-decoration-color: currentColor; }
 .quarto-dark .pub-timeline a.pub-title { text-decoration-color: rgba(143, 182, 236, 0.45); }
+/* The same calm style for the titles in all other lists (engagement, projects, data, reception on article pages) */
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > a:first-of-type:not(.pub-btn),
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > p > a:first-of-type:not(.pub-btn),
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > em > a,
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > p > em > a {
+  color: inherit; text-decoration: underline; text-decoration-color: rgba(34, 80, 143, 0.35); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > a:first-of-type:not(.pub-btn):is(:hover, :focus-visible),
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > p > a:first-of-type:not(.pub-btn):is(:hover, :focus-visible),
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > em > a:is(:hover, :focus-visible),
+:is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > p > em > a:is(:hover, :focus-visible) { color: var(--bs-link-color); text-decoration-color: currentColor; }
+.quarto-dark :is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > a:first-of-type:not(.pub-btn),
+.quarto-dark :is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > p > a:first-of-type:not(.pub-btn),
+.quarto-dark :is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > em > a,
+.quarto-dark :is(#policy-papers, #book, #short-articles-blog-posts, #recent-media, #policy-uptake, #reception, .proj-row details, .data-entry details) li > p > em > a { text-decoration-color: rgba(143, 182, 236, 0.45); }
+/* Third-level headings: one size on all pages (as on the landing page); project and dataset names are larger, they head whole entries */
+#public-events h3, #policy-uptake h3, .pub-page main h3 { font-size: 1.15rem; line-height: 1.35; }
 .pub-page .pp-kind { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bs-secondary-color); margin: 0 0 0.6rem; }
 .pub-page .pp-kind a { color: inherit; }
 .pub-page .pp-ref { font-size: 1.02rem; line-height: 1.5; margin-bottom: 0.6rem; }
