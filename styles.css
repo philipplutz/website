@@ -1223,6 +1223,7 @@ span.pub-funding { margin-top: 0.35rem; }
 .pub-page .pp-figure figcaption { margin: 0 0 1rem; font-size: 1rem; font-weight: 600; line-height: 1.45; text-align: left; }
 .pub-page .pp-figure a.fig-zoom { width: fit-content; max-width: min(100%, var(--fig, 720px)); margin: 0 auto; }
 .pub-page .pp-figure .pub-film { margin-top: 1.2rem; }
+.pub-page .pp-figure .film-tall video { max-width: 580px; margin-inline: auto; }   /* upright film: fits on one computer screen */
 .pub-page .pp-figure video { margin: 0 auto; border: 0; }
 .pub-page .pp-figure img { width: auto; max-width: 100%; max-height: 600px; border: 0; }
 .pub-page .pp-figure .fig-note { margin: 0.8rem 0 0; font-size: 0.78rem; text-align: left; }
