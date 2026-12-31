@@ -456,7 +456,7 @@ Team & collaborators: Marco Bitschnau, Serena Does
 
 Organised eventsLecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024Panel “Perceptions and Misperceptions about Immigration”, ECPR General Conference, Charles University, Prague, September 2023
 
-[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Self-test: public opinion](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en) · [Self-test: immigration facts](https://philipplutz.org/immigration-facts/?lang=en) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Self-test: immigration facts](https://philipplutz.org/immigration-facts/?lang=en) · [Self-test: public opinion](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
 
 ### Migration Governance through Trade Mobilities
 Completed · 2019–2022
@@ -516,7 +516,7 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-Jump to[Policy datasets](https://philipplutz.org/#policy-datasets)[Interactive tools](https://philipplutz.org/#interactive-tools)[Survey data](https://philipplutz.org/#survey-data)[Replication files](https://philipplutz.org/#replication)
+Jump to[Policy datasets](https://philipplutz.org/#policy-datasets)[Dataset explorers](https://philipplutz.org/#dataset-explorers)[Survey data](https://philipplutz.org/#survey-data)[Self-tests](https://philipplutz.org/#self-tests)[Replication files](https://philipplutz.org/#replication)
 
 ### Policy datasets
 
@@ -623,8 +623,6 @@ Publications using the data (3)
 - **Lutz, P.** (2021) [Reassessing the gap-hypothesis: Tough talk and weak action in migration policy?](https://doi.org/10.1177/1354068819840776). *Party Politics*, 27(1): 174–186.
 - **Lutz, P.** (2019) [The Radical-Right in Power: A Comparative Analysis Of Their Migration Policy Influence](https://philipplutz.org/publications/RRPP2019.pdf). In: Biard, Benjamin/Bernhard, Laurent/Betz, Hans-Georg (Hrsg.): Do they make a difference? The policy influence of radical right populist parties in Western Europe. ECPR-Press.
 
-### Interactive tools
-
 #### Dataset explorers
 
 [MITA Explorer](https://philipplutz.org/mita/)
@@ -636,18 +634,6 @@ Based on the [MITA dataset](https://philipplutz.org/#mita)
 Follow Dublin transfers between 31 European states since 2008 and see whether they make the distribution of asylum seekers fairer.
 Based on [Lutz, Trauner & Stutz (2026)](https://philipplutz.org/publications/towards-more-fairness-among-states.html)
 [Open the app](https://philipplutz.org/dublin/)
-
-#### Self-tests
-
-[What do Germans think about immigration?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
-Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.
-Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divides.html)
-[Open the app](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
-
-[What do you know about immigration?](https://philipplutz.org/immigration-facts/?lang=en)
-Estimate eight facts about immigration in Switzerland and find out whether you know, guess or misperceive. In English, German, French and Italian.
-Based on [Lutz & Bitschnau (2026)](https://philipplutz.org/publications/beyond-innumeracy.html)
-[Open the app](https://philipplutz.org/immigration-facts/?lang=en)
 
 ### Survey data
 
@@ -697,6 +683,18 @@ Publications using the data (2)
 
 - Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2025) [Business migration between labour and trade: Evidence from Switzerland](https://doi.org/10.1186/s40878-025-00483-7). *Comparative Migration Studies*, 13(1): 60.
 - Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) [Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland](https://philipplutz.org/publications/ilo_chapter.pdf). In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.
+
+#### Self-tests
+
+[What do you know about immigration?](https://philipplutz.org/immigration-facts/?lang=en)
+Estimate eight facts about immigration in Switzerland and find out whether you know, guess or misperceive. In English, German, French and Italian.
+Based on [Lutz & Bitschnau (2026)](https://philipplutz.org/publications/beyond-innumeracy.html)
+[Open the app](https://philipplutz.org/immigration-facts/?lang=en)
+
+[Do you know what Germans think about immigration?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
+Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.
+Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divides.html)
+[Open the app](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 
 ### Replication files
 
