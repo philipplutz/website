@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 170" preserveAspectRatio="xMidYMax meet" fill="none" stroke="#8c96a3" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" xmlns:c2pa="http://c2pa.org/manifest">
+  <!-- the sailing boat of skyline.svg on its own layer, rocking gently; styles.css lets it sail in -->
+  <style>@media (prefers-reduced-motion: no-preference) { g { transform-origin: 737px 146px; animation: rock 3.2s ease-in-out infinite alternate; } } @keyframes rock { from { transform: rotate(-2.2deg); } to { transform: rotate(2.2deg); } }</style>
+  <g><path d="M720 140h34l-5 7h-24zM737 140V100L756 136H737M737 104L722 136H737"/></g>
+</svg>
