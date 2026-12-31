@@ -24,7 +24,7 @@ Liberale Demokratien stehen zwischen wirtschaftlichem Druck zur Öffnung und pol
 
 Für Medienanfragen, Vorträge oder Beratung schreiben Sie mir gerne eine [E-Mail](mailto:p.lutz@vu.nl). Eine [Kurzbiografie und ein Porträtfoto](../cv.qmd#bio) stehen für Programme und Artikel bereit.
 
-<nav class="pub-sections ps-phone" id="jump" aria-label="Abschnitte dieser Seite"><span class="ps-lead" aria-hidden="true">Direkt zu</span><a href="#migrationspolitik">Migrationspolitik</a><a href="#öffentliche-meinung-und-wahrnehmungen">Öffentliche Meinung</a><a href="#europäische-migrationsgovernance">Europäische Governance</a><a href="#migration-in-handelsabkommen">Handelsabkommen</a><a href="#bücher-und-buchkapitel">Bücher und Kapitel</a><a href="#policy-papiere">Policy-Papiere</a><a href="#artikel-und-blogbeiträge">Artikel und Blogbeiträge</a><a href="#kontakt">Kontakt</a></nav>
+<nav class="pub-sections ps-phone" id="jump" aria-label="Abschnitte dieser Seite"><span class="ps-lead" aria-hidden="true">Direkt zu</span><a href="#migrationspolitik">Migrationspolitik</a><a href="#öffentliche-meinung-und-wahrnehmungen">Öffentliche Meinung</a><a href="#europäische-migrationspolitik">Europäische Migrationspolitik</a><a href="#migration-in-handelsabkommen">Handelsabkommen</a><a href="#selbsttests">Selbsttests</a><a href="#bücher-und-buchkapitel">Bücher und Kapitel</a><a href="#policy-papiere">Policy-Papiere</a><a href="#artikel-und-blogbeiträge">Artikel und Blogbeiträge</a><a href="#kontakt">Kontakt</a></nav>
 
 ## Ausgewählte Forschung {.home-section}
 
@@ -98,7 +98,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 <a class="agenda-tile" href="../publications.html#agenda=sharing" tabindex="-1" aria-hidden="true"><img src="../figures/tile_governance.webp" alt="" loading="lazy" width="120" height="120"></a>
 
 ::: {.agenda-body}
-### Europäische Migrationsgovernance
+### Europäische Migrationspolitik
 
 <p class="agenda-q">Wie arbeiten europäische Staaten in Migrationsfragen zusammen?</p>
 
@@ -146,6 +146,30 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 :::
 :::
+
+## Selbsttests {.home-section}
+
+<div class="app-grid">
+
+<div class="app-card" id="test-fakten">
+<a class="app-shot" href="https://philipplutz.org/immigration-facts/?lang=de" tabindex="-1" aria-hidden="true"><img class="shot-light" src="../figures/app_facts_de_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="../figures/app_facts_de_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
+<div class="app-text">
+<p class="app-title"><a href="https://philipplutz.org/immigration-facts/?lang=de">Was wissen Sie über Einwanderung?</a></p>
+<p class="app-desc">Schätzen Sie acht Fakten zur Einwanderung in der Schweiz und finden Sie heraus, ob Sie wissen, raten oder falsch wahrnehmen.</p>
+<p class="app-src">Basierend auf <a href="../publications/beyond-innumeracy.html">Lutz &amp; Bitschnau (2026)</a></p>
+</div>
+</div>
+
+<div class="app-card" id="test-meinung">
+<a class="app-shot" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de" tabindex="-1" aria-hidden="true"><img class="shot-light" src="../figures/app_bias_de_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="../figures/app_bias_de_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
+<div class="app-text">
+<p class="app-title"><a href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de">Wie gut kennen Sie die öffentliche Meinung zur Einwanderung?</a></p>
+<p class="app-desc">Schätzen Sie, wie die deutsche Bevölkerung und verschiedene Gruppen über Migration denken, und erfahren Sie, wie Ihre eigene Haltung Ihre Wahrnehmung prägt.</p>
+<p class="app-src">Basierend auf <a href="../publications/seeing-divides.html">Lutz &amp; Does (2026)</a></p>
+</div>
+</div>
+
+</div>
 
 ## Texte auf Deutsch {.home-section}
 
