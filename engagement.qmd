@@ -145,11 +145,11 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth, & P. Zwicky (Eds.), [*Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*]{lang="de"}. Zurich: edition 8, pp. 39–50. [In German]  
 <span class="pub-takeaway">Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.</span>
-[PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn}
+[PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Publisher's website](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn}
 
 - []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt. [In German]  
 <span class="pub-takeaway">An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.</span>
-[PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
+[PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Publisher's website](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
 
 ## Public events
 
@@ -221,7 +221,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 - []{.pr-tag data-pr="nwo"}Manser-Egli, S., & **Lutz, P.** (2025) [*Integration dispensation: Why immigrants face stronger social norms*](https://nccr-onthemove.ch/blog/integration-dispensation-why-immigrants-face-stronger-social-norms/). *nccr – on the move blog*, 4 November. Reposted on *DeFacto*.  
 <span class="pub-takeaway">Immigrants in Switzerland are held to stricter social norms than society at large, a migration bias found in German-speaking but not in French-speaking Switzerland.</span>
 [French version](https://www.defacto.expert/2025/11/17/dispense-dintegration-pourquoi-les-migrant-es-sont-soumis-es-a-des-normes-sociales-plus-strictes/?lang=fr){.pub-btn hreflang="fr"} · [German version](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/){.pub-btn hreflang="de"} · [Research article (European Societies)](publications.html#pub-integration-for-whom){.pub-btn}
-- []{.pr-tag data-pr="nwo"}Manser-Egli, S., & **Lutz, P.** (2025) [*Voor immigranten gelden strengere sociale normen*](https://www.socialevraagstukken.nl/migratiesamenleving/voor-immigranten-gelden-strengere-sociale-normen/){lang="nl" hreflang="nl"}. *Sociale Vraagstukken*. [In Dutch]  
+- []{.pr-tag data-pr="nwo"}Manser-Egli, S., & **Lutz, P.** (2025) [*Voor immigranten gelden strengere sociale normen*](https://www.socialevraagstukken.nl/migratiesamenleving/voor-immigranten-gelden-strengere-sociale-normen/){lang="nl" hreflang="nl"}. *Sociale Vraagstukken*, 13 October. [In Dutch]  
 <span class="pub-takeaway">Immigrants in Switzerland face a double standard: they are held to stricter social norms than others, above all on local social involvement and respect for laws and constitutional values.</span>
 [Research article (European Societies)](publications.html#pub-integration-for-whom){.pub-btn}
 - **Lutz, P.** (2025) [*Niederlassung statt Mobilität: Der Fehlanreiz restriktiver Einwanderungspolitik*](https://www.terra-cognita.ch/wp-content/uploads/2026/04/terra_cognita_41_bf.pdf#page=68){lang="de" hreflang="de"}. *Terra cognita*, 41. [In German]  
@@ -235,7 +235,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 [French version](https://www.defacto.expert/2024/12/02/financement-de-lunrwa-quels-sont-les-enjeux-dune-suspension-des-versements-suisses/?lang=fr){.pub-btn hreflang="fr"} · [German version](https://www.defacto.expert/2024/12/02/unrwa-in-der-krise-welche-folgen-haette-ein-ende-der-schweizer-zahlungen/){.pub-btn hreflang="de"}
 - **Lutz, P.**, & Lavenex, S. (2024) [*Switzerland comes to terms with being a country of immigration*](https://www.migrationpolicy.org/journal/country-profile/switzerland-comes-terms-being-country-immigration). *Migration Information Source* (Migration Policy Institute), 18 September.  
 <span class="pub-takeaway">Switzerland has become a country of immigration, with foreign nationals making up over a quarter of permanent residents, yet immigration remains contested and largely absent from its self-image.</span>
-- **Lutz, P.** (2024) [*The politics of free movement: What have we learned?*](https://nccr-onthemove.ch/blog/the-politics-of-free-movement-what-have-we-learned/) *nccr – on the move blog*.  
+- **Lutz, P.** (2024) [*The politics of free movement: What have we learned?*](https://nccr-onthemove.ch/blog/the-politics-of-free-movement-what-have-we-learned/) *nccr – on the move blog*, 21 June.  
 <span class="pub-takeaway">Switzerland accepted free movement reluctantly as the price of EU market access, setting off a lasting backlash and a persistent dilemma between economic openness and immigration control.</span>
 - []{.pr-tag data-pr="ambizione"}Bachelet, M., & **Lutz, P.** (2024) [*A new pact on migration and asylum: What changes for responsibility-sharing in the European Union?*](https://nccr-onthemove.ch/blog/a-new-pact-on-migration-and-asylum-what-changes-for-responsibility-sharing-in-the-european-union/) *nccr – on the move blog*, 28 February.  
 <span class="pub-takeaway">The EU's New Pact replaces fixed relocation quotas with flexible contributions but leaves the Dublin rules largely intact, promising at best incremental efficiency gains.</span>
@@ -243,14 +243,14 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 - []{.pr-tag data-pr="mobilities"}Lavenex, S., Hoffmeyer-Zlotnik, P., **Lutz, P.**, & Alvarado, M. (2023) [*How trade agreements shape Switzerland's immigration policy*](https://nccr-onthemove.ch/blog/how-trade-agreements-shape-immigration-policy/). *nccr – on the move blog*, 23 August.  
 <span class="pub-takeaway">Trade agreements give intra-company transferees and other business migrants a privileged route into Switzerland that bypasses quotas, labour market tests and integration requirements.</span>
 [Research article (RIO)](publications.html#start-trade){.pub-btn}
-- []{.pr-tag data-pr="mobilities"}Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2023) [*What do trade agreements have to do with migration policy?*](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) *Migration Policy Centre blog* (European University Institute).  
+- []{.pr-tag data-pr="mobilities"}Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2023) [*What do trade agreements have to do with migration policy?*](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) *Migration Policy Centre blog* (European University Institute), 7 August.  
 <span class="pub-takeaway">More than 70 per cent of recent trade agreements contain migration provisions, mostly easing temporary mobility for skilled workers, while migration control commitments appear mainly in EU agreements.</span>
 [Research article (RIO)](publications.html#start-trade){.pub-btn}
 
 <details>
 <summary>Earlier pieces (2017–2022)</summary>
 
-- []{.pr-tag data-pr="misperceptions"}Bitschnau, M., & **Lutz, P.** (2022) [*Misperceptions drive immigration politics and undermine democracy*](https://theloop.ecpr.eu/misperceptions-drive-immigration-politics-and-undermine-democracy/). *The Loop* (ECPR).  
+- []{.pr-tag data-pr="misperceptions"}Bitschnau, M., & **Lutz, P.** (2022) [*Misperceptions drive immigration politics and undermine democracy*](https://theloop.ecpr.eu/misperceptions-drive-immigration-politics-and-undermine-democracy/). *The Loop* (ECPR), 29 June.  
 <span class="pub-takeaway">Most people hold negatively skewed misperceptions about immigration, rooted in feelings of threat, which deepen polarisation and are hard to correct.</span>
 [Research article (BJPolS)](publications.html#start-opinion){.pub-btn} · [Repost (nccr – on the move)](https://nccr-onthemove.ch/blog/misperceptions-drive-immigration-politics-and-undermine-democracy/){.pub-btn} · [French version (asile.ch)](https://asile.ch/2022/07/15/nccr-les-fausses-representations-orientent-la-politique-migratoire-et-sapent-la-democratie/){.pub-btn hreflang="fr"}
 - **Lutz, P.**, & Portmann, L. (2021) [*Western countries use resettlement policies strategically*](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/). *The Loop* (ECPR), 9 December.  

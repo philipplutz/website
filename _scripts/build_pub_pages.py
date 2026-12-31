@@ -717,7 +717,7 @@ def policy_buttons(e):
     research article gets its own box."""
     btn = [b for b in re.split(r"\s+·\s+", " · ".join(e["buttons"])) if not b.startswith("[Research article")]
     url = e["link"].group(2)
-    name = "Publisher's version" if url.lower().endswith(".pdf") or "DocIdRedir" in url else "Website publisher"
+    name = "Publisher's version" if url.lower().endswith(".pdf") or "DocIdRedir" in url else "Publisher's website"
     hl = re.search(r'hreflang="[^"]*"', e["link"].group(3) or "")
     btn.insert(1 if btn and re.match(r"\[+PDF", btn[0]) else 0, f"[{name}]({url}){{.pub-btn{' ' + hl.group(0) if hl else ''}}}")
     return btn
