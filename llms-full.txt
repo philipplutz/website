@@ -625,14 +625,14 @@ Publications using the data (3)
 
 #### Dataset explorers
 
-[MITA Explorer](https://philipplutz.org/mita/)
+[Migration provisions in trade agreements](https://philipplutz.org/mita/)
 See which countries have signed trade agreements with which migration provisions, and how these have evolved since 1960.
-Based on the [MITA dataset](https://philipplutz.org/#mita)
+MITA Explorer, based on the [MITA dataset](https://philipplutz.org/#mita)
 [Open the app](https://philipplutz.org/mita/)
 
-[Dublin Explorer](https://philipplutz.org/dublin/)
+[Transfers of asylum seekers in Europe](https://philipplutz.org/dublin/)
 Follow Dublin transfers between 31 European states since 2008 and see whether they make the distribution of asylum seekers fairer.
-Based on [Lutz, Trauner & Stutz (2026)](https://philipplutz.org/publications/towards-more-fairness-among-states.html)
+Dublin Explorer, based on [Lutz, Trauner & Stutz (2026)](https://philipplutz.org/publications/towards-more-fairness-among-states.html)
 [Open the app](https://philipplutz.org/dublin/)
 
 ### Survey data
@@ -691,7 +691,7 @@ Estimate eight facts about immigration in Switzerland and find out whether you k
 Based on [Lutz & Bitschnau (2026)](https://philipplutz.org/publications/beyond-innumeracy.html)
 [Open the app](https://philipplutz.org/immigration-facts/?lang=en)
 
-[Do you know what Germans think about immigration?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
+[How well do you know public opinion on immigration?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
 Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.
 Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divides.html)
 [Open the app](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
