@@ -1,6 +1,6 @@
 ---
 title: "Der Stellschrauben-Trugschluss: Wohin ein Bevölkerungsdeckel die Zuwanderung verlagert"
-pagetitle: "Der Stellschrauben-Trugschluss – Philipp Lutz"
+pagetitle: "Der Stellschrauben-Trugschluss"
 description: "Was die Migrationsforschung über die wahrscheinlichen Folgen einer festen Obergrenze für die Wohnbevölkerung sagt: sechs Wege, auf denen sich Zuwanderung verlagert. Kommentar zur Initiative «Keine 10-Millionen-Schweiz!»."
 lang: de
 body-classes: "pub-page cap-page"
