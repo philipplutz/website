@@ -753,6 +753,14 @@ document.addEventListener("DOMContentLoaded", function () {
 window.addEventListener("load", function () {
   setTimeout(function () { document.documentElement.classList.add("smooth-scroll"); }, 400);
 });
+/* The year in the footer (_quarto.yml) moves on by itself on 1 January, by the clock of the visitor's device */
+document.addEventListener("DOMContentLoaded", function () {
+  var y = new Date().getFullYear();
+  document.querySelectorAll("footer.footer p").forEach(function (n) {
+    var t = n.firstChild, m = t && t.nodeType === 3 && t.nodeValue.match(/\u00a9 (20\d\d)/);
+    if (m && y > +m[1]) t.nodeValue = t.nodeValue.replace(m[1], y);
+  });
+});
 /* Quiet effects (see the end of styles.css): the time-line dot of the entry being read, the boat in the footer, and taps on iPhones */
 window.addEventListener("load", function () {
   document.addEventListener("touchstart", function () {}, { passive: true });      // iPhones show :active only with a touch listener
