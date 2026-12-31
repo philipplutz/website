@@ -468,6 +468,11 @@
   }
 
   /* ---- this test only ---- */
+  /* taller touch area for the thin slider line; an up or down swipe on it scrolls the page */
+  input[type=range] { touch-action: pan-y; height: 32px; margin: -13px 0; background-size: 100% 6px !important; background-position: center !important; background-repeat: no-repeat !important; background-color: transparent !important; }
+  input[type=range].inactive { background-image: linear-gradient(var(--range-off), var(--range-off)); }
+  input[type=range]:focus-visible { outline-offset: -9px; }
+  #cv { scroll-margin-top: 12px; }
   .likert { border: 0; border-top: 1px solid var(--border); margin: 0; padding: 16px 0 10px; } .likert legend { float: left; width: 100%; padding: 0; margin-bottom: 10px; font-weight: 500; line-height: 1.45; } .likert .lk-row { clear: both; display: flex; justify-content: space-between; }
   .likert label { padding: 6px 10px; cursor: pointer; } .likert label:first-child { padding-left: 0; } .likert label:last-child { padding-right: 0; } .likert input { position: absolute; opacity: 0; } .likert span { display: block; } .likert label span { width: 26px; height: 26px; border: 2px solid var(--range-mid); border-radius: 50%; background: var(--card-bg); }
   .likert label:hover span { border-color: var(--accent); } .likert input:checked + span { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 0 0 4px var(--card-bg); } .likert input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 3px; }
@@ -516,6 +521,17 @@ function frame() {      // everything around the current step
   $('hero').hidden = at > 0;
   $('dots').innerHTML = Q.map(function (q, i) { return '<div class="step-dot' + (i === at ? ' active' : i < at ? ' done' : '') + '"></div>'; }).join('');
 }
+// Touch: a sideways drag or a tap moves the slider, an up or down swipe only scrolls the page
+function touchSlide(el, thumb) {
+  var x0, y0, v0, mode = null, own = false;      // mode: null = no touch, '' = undecided, 'drag', 'scroll'
+  function put(x) { var r = el.getBoundingClientRect(), f = (x - r.left - thumb / 2) / (r.width - thumb); own = true; el.value = Math.round(+el.min + Math.max(0, Math.min(1, f)) * (el.max - el.min)); el.dispatchEvent(new Event('input', { bubbles: true })); own = false; }
+  function end() { if (mode !== 'drag') el.value = v0; mode = null; }
+  el.addEventListener('input', function (e) { if (mode !== null && !own) e.stopImmediatePropagation(); });      // the browser's own guess during a touch
+  el.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; v0 = el.value; mode = ''; }, { passive: true });
+  el.addEventListener('touchmove', function (e) { var dx = Math.abs(e.touches[0].clientX - x0), dy = Math.abs(e.touches[0].clientY - y0); if (!mode && Math.max(dx, dy) > 7) mode = dx > dy ? 'drag' : 'scroll'; if (mode === 'drag') put(e.touches[0].clientX); }, { passive: true });
+  el.addEventListener('touchend', function (e) { if (mode === '') { put(e.changedTouches[0].clientX); mode = 'drag'; } end(); });
+  el.addEventListener('touchcancel', end);
+}
 function slider(id, k, max, l0, l1, val, f) {
   var on = val !== null;
   return '<div class="slider-group"><label for="' + id + '">' + t(k) + '</label><div class="slider-value' + (on ? '' : ' inactive') + '" id="' + id + 'V">' + (on ? f(val) : t('sel')) + '</div><div class="slider-wrap"><input type="range" id="' + id + '" min="0" max="' + max + '" value="' + (on ? val : max / 2) + '"' + (on ? ' style="--p:' + 100 * val / max + '%"' : ' class="inactive"') + '></div><div class="slider-labels"><span>' + l0 + '</span><span>' + l1 + '</span></div></div>';
@@ -531,7 +547,7 @@ function ask() {
     slider('e', 'est', 100, pct(0), pct(100), a.e, pct) + slider('s', 'sure', 10, t('s0'), t('s10'), a.s, ten) +
     '<div class="validation-msg" id="val" role="alert"></div><div class="btn-row">' + (at ? '<button class="btn btn-secondary" id="bk">' + t('back') + '</button>' : '') + '<button class="btn btn-primary" id="nx">' + t(at === Q.length - 1 ? 'show' : 'next') + '</button></div>' + (at ? '' : '<p class="answer-note" style="text-align:center">' + t('priv') + '</p>') + '</div>';
   [['e', 100, pct], ['s', 10, ten]].forEach(function (x) { var el = $(x[0]), set = function () { a[x[0]] = +el.value; el.classList.remove('inactive'); el.style.setProperty('--p', 100 * el.value / x[1] + '%'); var o = $(x[0] + 'V'); o.textContent = x[2](+el.value); o.classList.remove('inactive'); $('val').classList.remove('show'); };
-    el.addEventListener('input', set); el.addEventListener('click', set); el.addEventListener('keyup', function (ev) { if (ev.key !== 'Tab') set(); }); });
+    touchSlide(el, 22); el.addEventListener('input', set); el.addEventListener('click', set); el.addEventListener('keyup', function (ev) { if (ev.key !== 'Tab') set(); }); });
   $('nx').onclick = function () { if (a.e === null || a.s === null) { $('val').textContent = t('val'); $('val').classList.add('show'); return; } at++; draw(true); };
   if (at) $('bk').onclick = function () { at--; draw(true); };
 }
@@ -584,7 +600,7 @@ function views(M, G) {      // optional card: attitude index as in the article, 
   box.innerHTML = h + '<p class="answer-note">' + t('priv') + '</p>';
   function show() { if (V.some(function (v) { return v === null; })) return; var k = (4 - V[0]) + V[1] + (4 - V[2]) + V[3] + (4 - V[4]); $('cv').innerHTML = '<p style="margin-top:20px">' + t('at', { x: num(CM[k]), y: num(CG[k]), m: num(M), g: num(G) }) + '</p>' + curve(k, M, G) + '<p class="answer-note">' + t('an') + '</p>'; }
   if (!open) $('op').onclick = function () { open = true; views(M, G); };
-  else { box.querySelectorAll('input').forEach(function (e) { e.addEventListener('change', function () { V[+e.name.slice(1)] = +e.value; show(); }); }); show(); }
+  else { box.querySelectorAll('input').forEach(function (e) { e.addEventListener('change', function () { var first = !$('cv').innerHTML; V[+e.name.slice(1)] = +e.value; show(); if (first && $('cv').innerHTML && $('cv').getBoundingClientRect().bottom > innerHeight) $('cv').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }); }); show(); }
 }
 function result() {
   var d = A.map(function (a, k) { return Math.abs(a.e - Q[k].v); }), M = 0, G = 0;      // article, section 3.2: raw scores

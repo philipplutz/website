@@ -181,6 +181,15 @@ document.addEventListener("DOMContentLoaded", function () {
 window.addEventListener("load", function () {
   setTimeout(function () { document.documentElement.classList.add("smooth-scroll"); }, 400);
 });
+/* A jump over more than three screens goes there at once: gliding past half the page is slow and restless */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[href]"), root = document.documentElement, el;
+  if (!a || !a.hash || a.pathname !== location.pathname || !root.classList.contains("smooth-scroll")) return;
+  try { el = document.getElementById(decodeURIComponent(a.hash.slice(1))); } catch (x) { return; }
+  if (!el || Math.abs(el.getBoundingClientRect().top) < 3 * innerHeight) return;
+  root.classList.remove("smooth-scroll");
+  setTimeout(function () { root.classList.add("smooth-scroll"); }, 400);
+}, true);
 
 /* Links to other sites and to PDFs open in a new tab, on every page and also for links
    that scripts add after loading (the site setting link-external-newwindow misses those). */
