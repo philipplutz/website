@@ -269,6 +269,7 @@ def metadata(e, cit, manual):
 
 
 def plain_abstract(h):
+    h = re.sub(r'`(<figure.*?</figure>)`\{=html\}', '', h, flags=re.S)      # the film is raw HTML; no trace of it in the metadata
     h = re.sub(r"<figure.*?</figure>", " ", h, flags=re.S)
     h = re.sub(r'<p class="pub-funding">.*?</p>', " ", h, flags=re.S)
     return strip_md(h)
