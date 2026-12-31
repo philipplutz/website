@@ -1493,6 +1493,11 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
   header#quarto-header { view-transition-name: menubar; }
   ::view-transition-group(menubar) { animation-duration: .01s; }
 
+  /* From a list to the article: the clicked title glides into place as the heading (names set in pub-icons.html) */
+  .pub-page #title-block-header h1.title { view-transition-name: pubtitle; }
+  ::view-transition-group(pubtitle) { animation-duration: .42s; animation-timing-function: cubic-bezier(.3, .7, .2, 1); z-index: 2; }
+  ::view-transition-old(pubtitle), ::view-transition-new(pubtitle) { animation-duration: .3s; width: 100%; height: 100%; object-fit: contain; object-position: left top; overflow: clip; }
+
   main details::details-content { block-size: 0; overflow-y: clip; opacity: 0; transition: block-size .28s ease, opacity .28s ease, content-visibility .28s allow-discrete; }
   main details[open]::details-content { block-size: auto; opacity: 1; }
   @starting-style { main details[open]::details-content { block-size: 0; opacity: 0; } }
