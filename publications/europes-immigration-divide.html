@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,6 +83,25 @@ ul.task-list li input[type="checkbox"] {
 <link rel="alternate" type="application/rss+xml" title="Philipp Lutz: News" href="../news.xml">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>
+/* The title of a publication glides between a list and its own page: the link that was clicked, or the one the visitor comes back to,
+   gets the same transition name as the heading of the article page (styles.css). Browsers without this feature just change the page. */
+(function () {
+  var last = null, one = function (a) { return a.getClientRects().length; };
+  function mark(a) { a.style.viewTransitionName = "pubtitle"; return a; }
+  document.addEventListener("click", function (e) { last = e.target.closest ? e.target.closest("a[href*='publications/']") : null; }, true);
+  window.addEventListener("pageswap", function (e) {
+    var to = e.viewTransition && e.activation && e.activation.entry && e.activation.entry.url;
+    if (to && last && last.pathname === new URL(to).pathname && /\.html$/.test(last.pathname) && last.textContent.trim().length > 15 && one(last)) { var a = mark(last); e.viewTransition.finished.then(function () { a.style.viewTransitionName = ""; }, function () {}); }
+  });
+  window.addEventListener("pagereveal", function (e) {
+    var from = e.viewTransition && window.navigation && navigation.activation && navigation.activation.from && navigation.activation.from.url, a;
+    if (!from || !document.body || !/\/publications\/[^\/]+\.html/.test(from) || document.body.classList.contains("pub-page")) return;
+    a = [].filter.call(document.querySelectorAll("main a[href*='publications/']"), function (x) { var r = x.getBoundingClientRect(); return x.pathname === new URL(from).pathname && x.textContent.trim().length > 15 && r.top > 60 && r.bottom < innerHeight; })[0];
+    if (a) { mark(a); e.viewTransition.finished.then(function () { a.style.viewTransitionName = ""; }, function () {}); }
+  });
+})();
+</script>
 <!-- Visitor statistics: GoatCounter, without cookies (dashboard: philipplutz.goatcounter.com) -->
 <script data-goatcounter="https://philipplutz.goatcounter.com/count" async="" src="https://gc.zgo.at/count.js"></script>
 <meta name="citation_title" content="Europe's immigration divide: multidimensional responsibility-sharing as a solution?">
@@ -164,7 +183,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=75c2d27a">
+<link rel="stylesheet" href="../styles.css?v=7ec15a18">
 <meta property="og:title" content="Europe’s immigration divide: multidimensional responsibility-sharing as a solution? – Philipp Lutz">
 <meta property="og:description" content="Preferences on contributions to European migration policy follow the same pattern across member states, with relocation least popular, leaving little room for national specialisation.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/europes-immigration-divide.png">
