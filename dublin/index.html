@@ -142,6 +142,8 @@
   .yr input[type=range] { accent-color: var(--accent); width: 250px; max-width: 46vw; height: 24px; }
   .yr output { font-weight: 700; min-width: 2.6em; font-variant-numeric: tabular-nums; }
   .play { font: inherit; font-size: 0.88rem; border: 1px solid var(--accent); background: transparent; color: var(--accent); border-radius: 5px; padding: 3px 10px; cursor: pointer; min-width: 74px; }
+  .yr.avg input, .yr.avg output { display: none; }
+  .scat-play { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; font-size: 0.85rem; color: var(--muted); }
   .play:hover { background: var(--accent); color: var(--on-accent); }
 
   /* Figure controls */
@@ -270,8 +272,8 @@
     <fieldset><legend>Select time period</legend>
       <label><input type="radio" name="mode" value="avg" checked> 2008–2024 average</label>
       <label><input type="radio" name="mode" value="year"> Selected year</label></fieldset>
-    <div class="yr" id="yr" hidden>
-      <button class="play" type="button" id="play" aria-pressed="false">▶ Play</button>
+    <div class="yr" id="yr">
+      <button class="play" type="button" aria-pressed="false">▶ Play the years</button>
       <input type="range" id="year" min="2008" max="2024" step="1" value="2020" aria-label="Year"><output id="year-out" for="year">2020</output>
     </div>
   </div>
@@ -297,6 +299,7 @@
           <div><label for="compare">Compare with</label><select id="compare"></select></div>
           <button class="btn" type="button" id="dl-scat">Download data</button>
         </div>
+        <div class="scat-play"><button class="play" type="button" aria-pressed="false">▶ Play the years</button><span id="path-hint"></span></div>
         <div class="chart" id="c-scat"></div>
         <p class="info" id="scat-info"></p>
       </div>
@@ -316,12 +319,12 @@
     <h2>What this app shows</h2>
     <p>The Dublin Explorer visualises the transfers of asylum seekers between the participating states under the <strong>Dublin Regulation</strong>, the EU rule that determines which state is responsible for processing each asylum claim. When responsibility is misallocated — typically when an asylum seeker reaches a state other than the responsible one — the regulation provides for an administrative transfer to the responsible state.</p>
     <p>Aggregated over time and across country-pairs, these transfers offer a unique window onto how asylum responsibilities are actually redistributed in practice, and how far the resulting pattern departs from what a fair distribution would look like given each country's relative capacity to host applicants.</p>
-    <p>With <strong>Select time period</strong> you switch between the 2008–2024 average and a single year. The map has four variables; the scatter plot sets each country's net transfers against its deviation from the fair share, with the four quadrants defined below.</p>
+    <p>With <strong>Select time period</strong> you switch between the 2008–2024 average and a single year. <strong>Play the years</strong> runs through them one by one. In the scatter plot, all single years share the same axes on a square-root scale, and a line shows the path of the chosen country; the average has linear axes, as in the article. The map has four variables; the scatter plot sets each country's net transfers against its deviation from the fair share, with the four quadrants defined below.</p>
     <p><strong>Reading the map. </strong>The two fairness measures compare transfers that make the distribution fairer with transfers that make it less fair, as a share of all transfers of a country. A country can be below its fair share and still contribute to a fairer distribution, for example when it receives transfers from states above their fair share.</p>
     <h2 id="cite">How to cite</h2>
     <p>If you use this dashboard or the underlying data, please cite the source article:</p>
     <p class="cite">Lutz, P., Trauner, F., &amp; Stutz, P. (2026). <em>Towards more fairness among states: How Dublin transfers redistribute asylum responsibility</em>. <em>European Union Politics</em>, 27(3), 533–556. <a href="https://doi.org/10.1177/14651165261446534" target="_blank" rel="noopener">https://doi.org/10.1177/14651165261446534</a></p>
-    <p>Replication files: <a href="https://philipplutz.org/EUP_replication_files.zip">philipplutz.org</a>. App updated 22 December 2026. Report an error: <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>. More research: <a href="https://philipplutz.org/" target="_top">philipplutz.org</a>.</p>
+    <p>Replication files: <a href="https://philipplutz.org/EUP_replication_files.zip">philipplutz.org</a>. App updated 31 December 2026. Report an error: <a href="mailto:p.lutz@vu.nl">p.lutz@vu.nl</a>. More research: <a href="https://philipplutz.org/" target="_top">philipplutz.org</a>.</p>
     <p>A plain-language summary is available on the <a href="https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/" target="_blank" rel="noopener">LSE EUROPP blog</a>.</p>
     <h2>Data sources</h2>
     <p>Dublin transfer counts are drawn from <strong>Eurostat</strong> (asylum statistics, table <code>migr_dubri</code> and related), covering 2008–2024. Fair-share benchmarks are constructed following the procedure described in the source article. Country-pair flows are aggregated to country-year level for the map view and to country level for the all-years average view. Country outlines: Natural Earth.</p>
@@ -446,7 +449,7 @@ function colourScale(rows) {
 function niceTicks(lo, hi, n) { const raw = (hi - lo) / n, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p, st = (f < 1.5 ? 1 : f < 3 ? 2 : f < 4 ? 2.5 : f < 7.5 ? 5 : 10) * p, t = []; for (let v = Math.ceil(lo / st - 1e-9) * st; v <= hi + 1e-9 * st; v += st) t.push(Math.abs(v) < st * 1e-6 ? 0 : +v.toPrecision(12)); return t; }
 const mapVal = v => S.v === 'Transfers' ? comma(rnd(v)) + ' transfers' : S.v === 'zerosum_ratio' ? rnd(100 * v) + '% of transfers offset' : sign(v) + Math.abs(rnd(100 * v)) + '% net contribution';
 const badge = () => S.mode === 'avg' ? '<span class="tag">2008–2024 avg</span>' : `<span class="tag year">${S.year}</span>`;
-let mapSvg = null, stateEl = [], hlLayer = null;
+let timer = null, mapSvg = null, stateEl = [], hlLayer = null;
 function buildMap() {
   const host = $('c-map'); host.innerHTML = ''; mapSvg = el('svg', { viewBox: '0 0 1000 1000', role: 'img' }, host); mapSvg.style.overflow = 'hidden';
   const rest = el('path', { d: M.rest, fill: 'var(--na)', stroke: 'var(--mline)', 'stroke-width': 1 }, mapSvg);
@@ -474,21 +477,45 @@ function drawMap() {
 }
 
 // ---------- scatter ----------
+const sq = v => Math.sign(v) * Math.sqrt(Math.abs(v)), ext = (k, m) => { const v = SCY.map(r => sq(r[k])), a = Math.min(...v), b = Math.max(...v); return [a - (b - a) * m, b + (b - a) * m]; };
+const YB = { x: ext('x', .05), y: ext('net', .08) };
+let last = null, raf = 0;      // positions in the plot before this one, for the movement from year to year
+// where the chosen country has been: one line per country up to the selected year, older years paler
+function drawPath(svg, X, Y, G, dash) {
+  const p = SCY.filter(r => r.GEO === G && r.YEAR <= S.year && r.x != null).sort((a, b) => a.YEAR - b.YEAR), g = el('g', {}, svg);
+  p.forEach((r, i) => { const o = Math.max(.1, 1 - .13 * (S.year - r.YEAR));
+    if (i) line(g, X(p[i - 1].x), Y(p[i - 1].net), X(r.x), Y(r.net), 'var(--sel)', { 'stroke-width': 2, 'stroke-opacity': .75 * o, 'stroke-linecap': 'round', ...(dash ? { 'stroke-dasharray': '2 5' } : {}) }); });
+  p.forEach(r => { if (r.YEAR === S.year) return; const c = el('circle', { cx: X(r.x), cy: Y(r.net), r: 3.2, fill: 'var(--sel)', 'fill-opacity': Math.max(.22, 1 - .13 * (S.year - r.YEAR)) }, g); onTip(c, `<b>${G} ${r.YEAR}</b><br>Net transfers: ${comma(rnd(r.net))}<br>Deviation from fair share: ${sign(r.x)}${Math.abs(r.x).toFixed(1)} pp<br>${r.quadrant}`); });
+}
+// bubbles and names travel from their place in the previous year; nothing moves for visitors who prefer reduced motion
+function travel(items, from, w) {
+  if (!from || from.w !== w || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const T = 900, t0 = performance.now(), m = items.filter(i => from.p[i.G]);
+  const step = now => { const u = Math.min(1, (now - t0) / T), e = u * u * (3 - 2 * u);
+    m.forEach(i => { const f = from.p[i.G]; if (i.c) { i.c.setAttribute('cx', f.cx + (i.cx - f.cx) * e); i.c.setAttribute('cy', f.cy + (i.cy - f.cy) * e); i.c.setAttribute('r', f.r + (i.r - f.r) * e); } else i.t.setAttribute('transform', `translate(${(f.cx - i.cx) * (1 - e)} ${(f.cy - i.cy) * (1 - e)})`); });
+    if (u < 1) raf = requestAnimationFrame(step); };
+  step(t0);
+}
 function drawScatter() {
   const df = scatRows(), H = 520, [svg, W] = svgIn($('c-scat'), H, `Scatter plot of ${df.length} states, ${period()}: net transfers against the deviation from the fair share. ${['Fair senders', 'Fair receivers', 'Unfair senders', 'Unfair receivers'].map(q => df.filter(r => r.quadrant === q).length + ' ' + q.toLowerCase()).join(', ')}.`);
-  const nar = W < 500, l = nar ? 56 : 68, r = 8, t = 6, b = 50, xs = df.map(d => d.x), ys = df.map(d => d.net), xr = [Math.min(...xs), Math.max(...xs)], yr = [Math.min(...ys), Math.max(...ys)];
+  const yearly = S.mode === 'year', nar = W < 500, l = nar ? 66 : 68, r = 8, t = 6, b = 50, xs = df.map(d => d.x), ys = df.map(d => d.net), xr = [Math.min(...xs), Math.max(...xs)], yr = [Math.min(...ys), Math.max(...ys)];
   const mx = (xr[1] - xr[0]) * (nar ? .12 : .07), my = (yr[1] - yr[0]) * (nar ? .13 : .09), xl = [xr[0] - mx, xr[1] + mx], yl = [yr[0] - my, yr[1] + my], pw = W - l - r, ph = H - t - b;
-  const X = v => l + (v - xl[0]) / (xl[1] - xl[0]) * pw, Y = v => t + ph - (v - yl[0]) / (yl[1] - yl[0]) * ph, zx = Math.min(Math.max(X(0), l), l + pw), zy = Math.min(Math.max(Y(0), t), t + ph);
+  // single years share one frame with square-root axes, so that a country's positions can be compared across years; the average keeps the linear axes of the article
+  const F = yearly ? sq : v => v, xf = yearly ? YB.x : xl, yf = yearly ? YB.y : yl;
+  const X = v => l + (F(v) - xf[0]) / (xf[1] - xf[0]) * pw, Y = v => t + ph - (F(v) - yf[0]) / (yf[1] - yf[0]) * ph, zx = Math.min(Math.max(X(0), l), l + pw), zy = Math.min(Math.max(Y(0), t), t + ph);
   [[l, t, zx, zy, 'var(--unfair)'], [zx, t, l + pw, zy, 'var(--fair)'], [l, zy, zx, t + ph, 'var(--fair)'], [zx, zy, l + pw, t + ph, 'var(--unfair)']].forEach(q => el('rect', { x: q[0], y: q[1], width: Math.max(0, q[2] - q[0]), height: Math.max(0, q[3] - q[1]), fill: q[4], 'fill-opacity': .08 }, svg));
-  niceTicks(xl[0], xl[1], nar ? 4 : 5).forEach(v => { line(svg, X(v), t, X(v), t + ph); txt(svg, X(v), t + ph + 18, (v < 0 ? '−' : '') + Math.abs(v), { 'text-anchor': 'middle', fill: 'var(--muted)' }); });
-  niceTicks(yl[0], yl[1], 5).forEach(v => { line(svg, l, Y(v), l + pw, Y(v)); txt(svg, l - 7, Y(v) + 4, comma(v), { 'text-anchor': 'end', fill: 'var(--muted)' }); });
+  if (yearly) txt(svg, l + pw / 2, t + ph / 2 + (nar ? 32 : 52), S.year, { 'text-anchor': 'middle', 'font-size': nar ? 92 : 150, 'font-weight': 700, fill: 'var(--accent)', 'fill-opacity': .09 }).style.pointerEvents = 'none';
+  (yearly ? (nar ? [-5, 0, 5, 20, 40] : [-10, -5, -1, 0, 1, 5, 10, 20, 40]) : niceTicks(xl[0], xl[1], nar ? 4 : 5)).forEach(v => { line(svg, X(v), t, X(v), t + ph); txt(svg, X(v), t + ph + 18, (v < 0 ? '−' : '') + Math.abs(v), { 'text-anchor': 'middle', fill: 'var(--muted)' }); });
+  (yearly ? [-5000, -2500, -1000, -100, 0, 100, 1000, 2500] : niceTicks(yl[0], yl[1], 5)).forEach(v => { line(svg, l, Y(v), l + pw, Y(v)); txt(svg, l - 7, Y(v) + 4, comma(v), { 'text-anchor': 'end', fill: 'var(--muted)' }); });
   line(svg, X(0), t, X(0), t + ph, 'var(--muted)', { 'stroke-dasharray': '6 5' }); line(svg, l, Y(0), l + pw, Y(0), 'var(--muted)', { 'stroke-dasharray': '6 5' });
   txt(svg, l + pw / 2, H - 8, 'Deviation from fair share (pp)', { 'text-anchor': 'middle', 'font-size': 14, fill: 'var(--text-light)' });
   txt(svg, 14, t + ph / 2, S.mode === 'avg' ? 'Net transfers per year (outgoing − incoming)' : 'Net transfers (outgoing − incoming)', { 'text-anchor': 'middle', 'font-size': 14, fill: 'var(--text-light)', transform: `rotate(-90 14 ${t + ph / 2})` });
   // bubble area grows with the transfers of the country
   const tt = df.map(d => d.total), lo = Math.min(...tt), hi = Math.max(...tt), rg = nar ? [2.8, 15] : [3.8, 22], rad = d => rg[0] + (rg[1] - rg[0]) * Math.sqrt((d.total - lo) / (hi - lo || 1));
   const P = df.map(d => ({ d, cx: X(d.x), cy: Y(d.net), r: rad(d), hl: d.GEO === S.focus || d.GEO === S.compare })).sort((a, c) => a.hl - c.hl || c.r - a.r);
-  P.forEach(p => { const c = el('circle', { cx: p.cx, cy: p.cy, r: p.r, class: 'b', fill: p.d.fair ? 'var(--fair)' : 'var(--unfair)', 'fill-opacity': p.hl ? 1 : .78 }, svg); if (p.hl) { c.style.stroke = 'var(--sel)'; c.setAttribute('stroke-width', 3.5); }
+  cancelAnimationFrame(raf); const move = [];
+  if (yearly) [S.compare, S.focus].forEach(G => { if (G) drawPath(svg, X, Y, G, G === S.compare); });
+  P.forEach(p => { const c = el('circle', { cx: p.cx, cy: p.cy, r: p.r, class: 'b', fill: p.d.fair ? 'var(--fair)' : 'var(--unfair)', 'fill-opacity': p.hl ? 1 : .78 }, svg); move.push({ G: p.d.GEO, c, cx: p.cx, cy: p.cy, r: p.r }); if (p.hl) { c.style.stroke = 'var(--sel)'; c.setAttribute('stroke-width', 3.5); }
     const per = S.mode === 'avg' ? ' per year' : '';
     onTip(c, `<b>${p.d.GEO}</b>${S.mode === 'avg' ? '' : '<br>Year: ' + S.year}<br>Net transfers${per}: ${comma(rnd(p.d.net))}<br>Deviation from fair share: ${sign(p.d.x)}${Math.abs(p.d.x).toFixed(1)} pp<br>Status: ${p.d.status}<br>Quadrant: ${p.d.quadrant}<br>Total transfers${per}: ${comma(rnd(p.d.total))}`);
     c.addEventListener('click', () => { S.focus = S.focus === p.d.GEO ? '' : p.d.GEO; if (S.compare === S.focus) S.compare = ''; hideTip(); update('sel'); }); });
@@ -501,9 +528,16 @@ function drawScatter() {
   want.forEach(p => { const fs = p.hl ? 13.5 : 12, w = tw(p.d.GEO, fs, p.hl), h = fs + 3, g = p.hl ? 4 : 2;
     const C = [[p.cx - w / 2, p.cy - p.r - g - h], [p.cx - w / 2, p.cy + p.r + g], [p.cx + p.r + g + 2, p.cy - h / 2], [p.cx - p.r - g - 2 - w, p.cy - h / 2]].map(([x, y]) => { const q = [x, y, x + w, y + h]; let s = placed.reduce((a, k) => a + ov(q, k), 0) + P.reduce((a, k) => a + (k === p ? 0 : ov(q, [k.cx - k.r, k.cy - k.r, k.cx + k.r, k.cy + k.r])), 0); if (q[0] < l || q[2] > l + pw || q[1] < t || q[3] > t + ph) s += 1e6; return { q, s }; }).reduce((a, c) => c.s < a.s ? c : a);
     if (!p.hl && C.s > (nar ? .12 : .25) * w * h) return; placed.push([C.q[0] - 5, C.q[1], C.q[2] + 5, C.q[3]]);
-    txt(svg, C.q[0], C.q[3] - 4, p.d.GEO, { 'font-size': fs, 'font-weight': p.hl ? 700 : 400, fill: p.hl ? 'var(--sel)' : 'var(--text-light)', stroke: 'var(--card)', 'stroke-width': p.hl ? 3 : 2, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }).style.pointerEvents = 'none'; });
+    const nm = txt(svg, C.q[0], C.q[3] - 4, p.d.GEO, { 'font-size': fs, 'font-weight': p.hl ? 700 : 400, fill: p.hl ? 'var(--sel)' : 'var(--text-light)', stroke: 'var(--card)', 'stroke-width': p.hl ? 3 : 2, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }); nm.style.pointerEvents = 'none'; move.push({ G: p.d.GEO, t: nm, cx: p.cx, cy: p.cy }); });
+  const now = yearly ? { w: W, y: S.year, p: Object.fromEntries(P.map(p => [p.d.GEO, { cx: p.cx, cy: p.cy, r: p.r }])) } : null;
+  if (now && last && last.y !== now.y) travel(move, last, W); last = now;
+  // years beside the path of the focus country, the latest first, where they fit
+  if (yearly && S.focus) SCY.filter(r => r.GEO === S.focus && r.YEAR < S.year).sort((a, b) => b.YEAR - a.YEAR).forEach(r => { const cx = X(r.x), cy = Y(r.net), w = tw('2020', 11.5), h = 12;
+    const q = [[cx + 6, cy - h / 2], [cx - 6 - w, cy - h / 2], [cx - w / 2, cy - 6 - h], [cx - w / 2, cy + 6]].map(([x, y]) => [x, y, x + w, y + h]).find(q => q[0] > l && q[2] < l + pw && q[1] > t && q[3] < t + ph && !placed.some(k => ov(q, k) > 0) && !P.some(k => ov(q, [k.cx - k.r, k.cy - k.r, k.cx + k.r, k.cy + k.r]) > 0));
+    if (!q) return; placed.push([q[0] - 4, q[1], q[2] + 4, q[3]]); txt(svg, q[0], q[3] - 2, r.YEAR, { 'font-size': 11.5, fill: 'var(--text)', stroke: 'var(--card)', 'stroke-width': 2.5, 'paint-order': 'stroke', 'stroke-linejoin': 'round' }).style.pointerEvents = 'none'; });
+  $('path-hint').textContent = !yearly ? '' : S.focus && !df.some(d => d.GEO === S.focus) ? `No data for ${S.focus} in ${S.year}.` : S.focus ? `The line shows where ${S.focus}${S.compare ? ' (solid) and ' + S.compare + ' (dotted)' : ''} stood in earlier years.` : 'Choose a country to see its path.';
   $('scat-title').innerHTML = 'Fairness of Dublin transfers' + badge();
-  $('scat-info').textContent = S.mode === 'avg' ? 'Bubble size shows total transfers per year. Hover over a bubble for its values.' : 'Bubble size shows total transfers in the selected year. Hover over a bubble for its values.';
+  $('scat-info').textContent = S.mode === 'avg' ? 'Bubble size shows total transfers per year. Hover over a bubble for its values.' : 'Bubble size shows total transfers in the selected year. All years share the same axes, on a square-root scale. Hover over a bubble for its values.';
 }
 
 // ---------- comparison ----------
@@ -536,15 +570,22 @@ function readUrl() { const q = new URLSearchParams(location.search), y = parseIn
 function writeUrl() { const q = new URLSearchParams(); if (S.mode === 'year') { q.set('mode', 'year'); q.set('year', S.year); } if (S.v !== 'fair_contribute_ratio') q.set('var', S.v); if (S.focus) q.set('country', S.focus); if (S.compare) q.set('compare', S.compare); const s = q.toString(); try { history.replaceState(null, '', location.pathname + (s ? '?' + s : '') + location.hash); } catch (e) {} }
 $('var').innerHTML = Object.entries(INFO).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join('');
 ['focus', 'compare'].forEach(k => { $(k).innerHTML = '<option value="">(none)</option>' + D.geo.map(g => `<option>${g}</option>`).join(''); $(k).addEventListener('change', e => { S[k] = e.target.value; const o = k === 'focus' ? 'compare' : 'focus'; if (S[k] && S[o] === S[k]) S[o] = ''; update('sel'); }); });
-function sync() { document.querySelectorAll('[name=mode]').forEach(r => { r.checked = r.value === S.mode; }); $('yr').hidden = S.mode !== 'year'; $('year').value = S.year; $('year-out').textContent = S.year; $('var').value = S.v; $('focus').value = S.focus; $('compare').value = S.compare; }
+function sync() { document.querySelectorAll('[name=mode]').forEach(r => { r.checked = r.value === S.mode; }); $('yr').classList.toggle('avg', S.mode !== 'year'); $('year').value = S.year; $('year-out').textContent = S.year; $('var').value = S.v; $('focus').value = S.focus; $('compare').value = S.compare; }
 function drawKpis() { $('kpis').innerHTML = kpiVals().map(k => `<div class="kpi${k[3] ? ' warm' : ''}"><div class="l">${k[0]}</div><div class="n">${k[1]}</div><div class="s">${k[2]}</div></div>`).join(''); }
 function update(what) {
-  if (what !== 'sel' && S.mode === 'year') ['focus', 'compare'].forEach(k => { if (S[k] && !scatRows().some(r => r.GEO === S[k])) S[k] = ''; });   // e.g. the United Kingdom after 2020
+  if (what !== 'sel' && S.mode === 'year' && !timer) ['focus', 'compare'].forEach(k => { if (S[k] && !scatRows().some(r => r.GEO === S[k])) S[k] = ''; });   // e.g. the United Kingdom after 2020
   sync(); if (what !== 'sel' && what !== 'var') drawKpis(); drawMap(); if (what !== 'var') { drawScatter(); drawCompare(); } writeUrl();
 }
 $('var').addEventListener('change', e => { S.v = e.target.value; update('var'); });
-let timer = null; const stop = () => { clearInterval(timer); timer = null; $('play').textContent = '▶ Play'; $('play').setAttribute('aria-pressed', 'false'); $('kpis').setAttribute('aria-live', 'polite'); };
-$('play').addEventListener('click', () => { if (timer) { stop(); return; } $('play').textContent = '❚❚ Pause'; $('play').setAttribute('aria-pressed', 'true'); $('kpis').setAttribute('aria-live', 'off'); const step = () => { S.year = S.year >= Y1 ? Y0 : S.year + 1; hideTip(); update(); }; step(); timer = setInterval(step, 2000); });
+const plays = document.querySelectorAll('.play'), label = (t, on) => plays.forEach(b => { b.textContent = t; b.setAttribute('aria-pressed', on); });
+const stop = () => { if (!timer) return; clearInterval(timer); timer = null; label('▶ Play the years', 'false'); $('kpis').setAttribute('aria-live', 'polite'); };
+// plays once from the selected year to the last one; from the average or the last year it starts in the first year
+plays.forEach(b => b.addEventListener('click', () => {
+  if (timer) { stop(); return; }
+  label('❚❚ Pause', 'true'); $('kpis').setAttribute('aria-live', 'off');
+  const step = () => { hideTip(); S.year += 1; update(); if (S.year >= Y1) stop(); };
+  timer = setInterval(step, 1500); if (S.mode === 'avg' || S.year >= Y1) { S.mode = 'year'; S.year = Y0; last = null; hideTip(); update(); } else step();
+}));
 document.querySelectorAll('[name=mode]').forEach(r => r.addEventListener('change', () => { stop(); S.mode = r.value; update(); }));
 $('year').addEventListener('input', e => { stop(); S.year = +e.target.value; update(); });
 
@@ -553,7 +594,7 @@ function drawAll() { drawFive(); drawYears(); update(); }
 function route() {
   const h = location.hash.slice(1), tab = h === 'about' || h === 'cite' ? 'about' : 'explore'; if (tab !== 'explore') stop();
   document.querySelectorAll('[data-panel]').forEach(s => { s.hidden = s.dataset.panel !== tab; }); document.querySelectorAll('.app-nav a').forEach(a => { if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  const ch = current !== tab; current = tab; hideTip(); if (tab === 'explore') drawAll(); if (h === 'cite') $('cite').scrollIntoView(); else if (ch) scrollTo(0, 0);
+  const ch = current !== tab; current = tab; hideTip(); if (tab === 'explore') drawAll(); if (h === 'cite') $('cite').scrollIntoView(); else if (h === 'path') $('scat-title').closest('.card').scrollIntoView(); else if (ch) scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
 let rt = null, lastW = innerWidth; addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rt); rt = setTimeout(() => { if (current === 'explore') { drawFive(); drawYears(); drawScatter(); } }, 120); });
