@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -818,8 +818,15 @@ document.addEventListener("click", function (e) {
   if (!a || !a.hash || a.pathname !== location.pathname || !root.classList.contains("smooth-scroll")) return;
   try { el = document.getElementById(decodeURIComponent(a.hash.slice(1))); } catch (x) { return; }
   if (!el || Math.abs(el.getBoundingClientRect().top) < 3 * innerHeight) return;
-  root.classList.remove("smooth-scroll");
-  setTimeout(function () { root.classList.add("smooth-scroll"); }, 400);
+  el.scrollIntoView({ block: "start", behavior: "instant" });      // the browser's own jump then finds the page already in place
+}, true);
+/* Quarto moves the page up by the height of the menu after each jump that does not glide. styles.css (scroll-padding-top) already
+   leaves that room, so the jump would end too high up: it is told that the page glides, for the moment of its check. */
+window.addEventListener("hashchange", function () {
+  var root = document.documentElement;
+  if (getComputedStyle(root).scrollBehavior === "smooth") return;
+  root.style.scrollBehavior = "smooth";
+  setTimeout(function () { root.style.scrollBehavior = ""; }, 0);
 }, true);
 
 /* Links to other sites and to PDFs open in a new tab, on every page and also for links
