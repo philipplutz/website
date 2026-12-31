@@ -53,7 +53,7 @@ DATA = ROOT / "data.qmd"
 PROJECTS = ROOT / "projects.qmd"
 PROJECT_PICS = {"mobilities": "figures/tile_mobilities.webp"}   # instead of the tile, which the MITA dataset uses too
 # Pages that show an app: the card (picture, text, button) is taken over from "Interactive tools" on data.qmd
-APPS = {"seeing-divides": "bias-explorer", "towards-more-fairness-among-states": "dublin-explorer",
+APPS = {"seeing-divides": "bias-explorer", "beyond-innumeracy": "immigration-facts", "towards-more-fairness-among-states": "dublin-explorer",
         "migration-governance-through-trade-agreements": "mita-explorer", "trading-migration": "mita-explorer"}
 TILES = {"policy": "tile_policy.svg", "opinion": "tile_opinion.webp", "sharing": "tile_governance.webp",
          "trade": "tile_trade.svg"}     # the pictures of the four research lines on the landing page

@@ -1448,3 +1448,24 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
   .rel-fig { grid-row: 1 / span 4; height: 6rem; margin: 0; }
 }
 @media print { .rel-grid, section:has(> .rel-grid) { display: none; } }
+
+/* "Interactive tools" on the Data page: the app cards as boxes, in the style of "Related"; two per line, three from the third app of a group on.
+   The same cards stand alone, with a button, on the pages of their articles. */
+.app-card:not(.video-card) .app-title a { font-weight: 600; }
+.pub-page .app-src { display: none; }
+.app-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.1rem 0 0; }
+.app-grid:has(> .app-card:nth-of-type(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.app-grid > .app-card { position: relative; display: flex; flex-direction: column; align-items: stretch; margin: 0; padding: 0.9rem; border: 0; border-radius: 6px; background: rgba(31, 58, 95, 0.045); line-height: 1.35; }
+.app-grid .app-shot { flex: none; margin-bottom: 0.7rem; border-radius: 5px; }
+.app-grid .app-text { display: flex; flex-direction: column; flex: 1; }
+.app-grid .app-text p { margin: 0; }
+.app-grid .app-desc { font-size: 0.92rem; line-height: 1.45; margin-top: 0.3rem !important; }
+.app-grid .app-src { margin-top: auto !important; padding-top: 0.6rem; font-size: 0.84rem; color: var(--bs-secondary-color); }
+.app-grid .app-src a { position: relative; z-index: 1; color: inherit; }
+.app-grid .app-actions { display: none; }
+.app-grid .app-title a::after { content: ""; position: absolute; inset: 0; }   /* the whole box opens the app */
+.app-grid > .app-card:hover .app-shot { border-color: #22508f; }
+.app-grid > .app-card:has(.app-title a:focus-visible) { outline: 2px solid #22508f; outline-offset: 2px; } .app-grid .app-title a:focus-visible { outline: none; }
+.quarto-dark .app-grid > .app-card { background: rgba(255, 255, 255, 0.05); }
+@media (max-width: 575.98px) { .app-grid, .app-grid:has(> .app-card:nth-of-type(3)) { grid-template-columns: 1fr; } }
+.app-group { margin-top: 1.6rem; } #interactive-tools > .app-group:first-of-type, #interactive-tools > section:first-of-type > .app-group { margin-top: 0.9rem; }

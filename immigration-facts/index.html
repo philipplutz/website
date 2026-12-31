@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- What do you know about immigration?: a self-test in one file (fonts from ../dublin/fonts), in the design of its sister test
+     "What do Germans think about immigration?" (philipplutz/migration-perception). Companion to Lutz & Bitschnau (2026), https://doi.org/10.1017/psrm.2025.10055
+     Survey averages: measured in Figure 1 of the article (check: 32.6 and 30.4 for the two averages that its text gives). -->
+<title>What do you know about immigration?</title>
+<meta name="description" content="Estimate eight facts about immigration in Switzerland and see whether you know, guess or misperceive. In English, German, French and Italian.">
+<meta name="author" content="Philipp Lutz">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://philipplutz.org/immigration-facts/">
+<link rel="icon" href="https://philipplutz.org/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="What do you know about immigration?"><meta property="og:description" content="Estimate eight facts about immigration in Switzerland and see whether you know, guess or misperceive. In English, German, French and Italian."><meta property="og:url" content="https://philipplutz.org/immigration-facts/">
+<meta property="og:image" content="https://philipplutz.org/immigration-facts/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<!-- Visitor statistics: GoatCounter, without cookies (same dashboard as philipplutz.org) -->
+<script data-goatcounter="https://philipplutz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+  // Colour mode before the first paint: the choice made here, then the one made on philipplutz.org, then the system setting
+  (function () { var m = null, q = null; try { m = localStorage.getItem('pl-theme'); q = localStorage.getItem('quarto-color-scheme'); } catch (e) {}
+    if (m !== 'light' && m !== 'dark') m = q === 'alternate' ? 'dark' : q === 'default' ? 'light' : null;
+    if (!m) m = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', m); })();
+</script>
+<style>
+  @font-face { font-family: 'Source Serif 4'; src: url('../dublin/fonts/SourceSerif4.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+  @font-face { font-family: 'Source Sans 3'; src: url('../dublin/fonts/SourceSans3.woff2') format('woff2'); font-weight: 300 700; font-display: swap; }
+  /* Site palette (navy UI, gold for the finding); data colours as in the paper's figures:
+     teal = own attitudes and in-groups, purple = perceived attitudes and out-groups, red = your estimate */
+  :root {
+    --accent: #22508f; --accent-hover: #163a6b; --on-accent: #ffffff;
+    --accent-bg: rgba(34,80,143,0.08); --accent-ring: rgba(34,80,143,0.30);
+    --green: #69b3a2; --green-dark: #2e7566; --green-bg: rgba(105,179,162,0.15); --on-green: #ffffff;
+    --purple: #404080; --purple-dark: #2d2d5e; --purple-bg: rgba(64,64,128,0.10);
+    --red: #c0392b; --red-bg: rgba(231,76,60,0.08);
+    --fp-purple: #7b4f9e;
+    --gray-bg: #f4f6f9; --text: #212529; --text-light: #4a5058; --text-muted: #5f6670;
+    --border: #dde2ea; --card-bg: #ffffff; --toolbar-bg: rgba(255,255,255,0.94);
+    --range-mid: #c9ced6; --range-off: #d3d7de; --disabled: #9aa1ab;
+    --gold-bg: rgba(212,149,31,0.09); --gold-line: #d4951f; --gold-label: #8a5a10;
+    --radius: 12px; --shadow: 0 2px 12px rgba(0,0,0,0.06); --max-w: 740px;
+    --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    --sans: 'Source Sans 3', -apple-system, system-ui, 'Segoe UI', Roboto, sans-serif;
+    /* chart colours, read by the drawing code */
+    --c-ink: #222222; --c-ink2: #4a5058; --c-axis: #636a73; --c-grid: #e6e9ee; --c-guide: #c4c9d1;
+    --c-user: #e74c3c; --c-user-text: #c0392b; --c-purple: #404080; --c-teal: #69b3a2;
+    --c-teal-line: #3d8b7a; --c-teal-text: #2e7566; --c-halo: #ffffff; --c-dots: 100,100,120;
+  }
+  [data-theme="dark"] {
+    --accent: #8fb6ec; --accent-hover: #b5cff3; --on-accent: #0f1b2d;
+    --accent-bg: rgba(143,182,236,0.12); --accent-ring: rgba(143,182,236,0.35);
+    --green: #69b3a2; --green-dark: #7fcbb9; --green-bg: rgba(105,179,162,0.16); --on-green: #0f1b2d;
+    --purple: #aeb0ee; --purple-dark: #8c8fd9; --purple-bg: rgba(174,176,238,0.14);
+    --red: #ff8a7a; --red-bg: rgba(255,138,122,0.12);
+    --fp-purple: #c39be0;
+    --gray-bg: #111a28; --text: #dce3ec; --text-light: #c3ccd8; --text-muted: #a3afc0;
+    --border: #2b3a52; --card-bg: #19253a; --toolbar-bg: rgba(25,37,58,0.94);
+    --range-mid: #3a4d6b; --range-off: #2f3f58; --disabled: #3a4a63;
+    --gold-bg: #46381a; --gold-line: #e3aa45; --gold-label: #e3aa45;
+    --shadow: 0 0 0 1px #22314a;
+    --c-ink: #e6ebf2; --c-ink2: #c3ccd8; --c-axis: #a3afc0; --c-grid: #26344a; --c-guide: #3a4d6b;
+    --c-user: #ff7a68; --c-user-text: #ff8a7a; --c-purple: #a3a5ea; --c-teal: #69b3a2;
+    --c-teal-line: #7fcbb9; --c-teal-text: #7fcbb9; --c-halo: #19253a; --c-dots: 170,180,200;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family: var(--sans);
+    background: var(--gray-bg); color: var(--text);
+    line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: var(--serif); }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent-hover); }
+
+  .container { max-width: var(--max-w); margin: 0 auto; padding: 24px 20px 80px; }
+  .card {
+    background: var(--card-bg); border-radius: var(--radius);
+    box-shadow: var(--shadow); padding: 32px 28px; margin-bottom: 20px;
+  }
+
+  /* Hero — editorial, restrained */
+  .hero {
+    text-align: center; padding: 52px 28px 40px;
+    background: var(--card-bg);
+    color: var(--text); border-radius: var(--radius); margin-bottom: 24px;
+    box-shadow: var(--shadow);
+    border-top: 4px solid var(--accent);
+  }
+  .hero h1 { font-size: 2em; font-weight: 600; margin-bottom: 8px; line-height: 1.22; color: var(--text); }
+  .hero .lead-number {
+    font-size: 1.3em; font-weight: 400; color: var(--purple);
+    margin: 4px 0 20px; line-height: 1.3; font-style: italic;
+  }
+  .hero p {
+    font-size: 0.95em; color: var(--text-light); max-width: 600px;
+    margin: 0 auto; font-weight: 400; line-height: 1.7;
+  }
+  .hero .subtitle {
+    font-size: 0.78em; color: var(--text-muted); margin-top: 20px;
+    padding-top: 16px; border-top: 1px solid var(--border);
+  }
+
+  /* Progress */
+  .progress-bar { display: flex; gap: 6px; margin-bottom: 24px; }
+  .progress-bar .step-dot {
+    flex: 1; height: 5px; border-radius: 3px;
+    background: var(--border); transition: background 0.4s;
+  }
+  .progress-bar .step-dot.active { background: var(--accent); }
+  .progress-bar .step-dot.done { background: var(--accent); opacity: 0.45; }
+
+  /* Steps */
+  .step { display: none; animation: fadeIn 0.35s ease; }
+  .step.visible { display: block; }
+  @keyframes fadeIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:none; } }
+
+  .step-label {
+    font-size: 0.78em; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--accent); margin-bottom: 6px;
+  }
+  h2 { font-size: 1.35em; font-weight: 600; margin-bottom: 16px; color: var(--text); }
+  h3 { font-size: 1.1em; font-weight: 600; margin-bottom: 14px; }
+  .step-desc { color: var(--text-light); margin-bottom: 24px; font-size: 0.95em; }
+
+  /* Survey question reference */
+  .survey-q {
+    background: var(--gray-bg); border-left: 3px solid var(--border);
+    padding: 12px 16px; margin-bottom: 20px; border-radius: 0 8px 8px 0;
+    font-size: 0.85em; color: var(--text-light); line-height: 1.55;
+  }
+  .survey-q strong { color: var(--text); font-weight: 600; font-size: 0.82em;
+    text-transform: uppercase; letter-spacing: 0.04em; }
+
+  /* Click-to-activate slider */
+  .slider-group { margin-bottom: 28px; }
+  .slider-group label { display: block; font-weight: 500; margin-bottom: 8px; font-size: 0.95em; }
+  .slider-wrap { position: relative; padding: 0 2px; }
+  .slider-value {
+    text-align: center; font-size: 2em; font-weight: 700;
+    color: var(--accent); margin: 8px 0 4px;
+    transition: color 0.2s;
+  }
+  .slider-value.inactive { color: var(--text-muted); font-size: 1.4em; }
+  .slider-labels {
+    display: flex; justify-content: space-between;
+    font-size: 0.78em; color: var(--text-muted); margin-top: 4px;
+  }
+
+  input[type=range] {
+    -webkit-appearance: none; appearance: none;
+    width: 100%; height: 6px; border-radius: 3px;
+    background: linear-gradient(90deg, var(--purple) 0%, var(--range-mid) 50%, var(--green) 100%);
+    outline: none; cursor: pointer; transition: opacity 0.2s;
+  }
+  input[type=range].inactive {
+    background: var(--range-off); cursor: pointer;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%;
+    background: var(--card-bg); border: 3px solid var(--accent);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15); cursor: grab;
+    transition: opacity 0.15s, transform 0.15s;
+  }
+  input[type=range].inactive::-webkit-slider-thumb {
+    opacity: 0; transform: scale(0);
+  }
+  input[type=range].inactive.hovering::-webkit-slider-thumb {
+    opacity: 0.6; transform: scale(1);
+    border-color: var(--text-muted); background: var(--gray-bg);
+  }
+  input[type=range]::-moz-range-thumb {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--card-bg); border: 3px solid var(--accent);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.15); cursor: grab;
+    transition: opacity 0.15s, transform 0.15s;
+  }
+  input[type=range].inactive::-moz-range-thumb {
+    opacity: 0; transform: scale(0);
+  }
+  input[type=range].inactive.hovering::-moz-range-thumb {
+    opacity: 0.6; transform: scale(1);
+    border-color: var(--text-muted); background: var(--gray-bg);
+  }
+  input[type=range]:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 4px;
+  }
+
+  .slider-hint {
+    text-align: center; font-size: 0.8em; color: var(--text-muted);
+    font-style: italic; margin-top: 2px; transition: opacity 0.3s;
+  }
+
+  /* Group selectors */
+  .group-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+  .group-option {
+    border: 2px solid var(--border); border-radius: 10px;
+    padding: 12px 14px; cursor: pointer; transition: all 0.2s;
+    display: flex; align-items: center; gap: 10px;
+    outline: none;
+  }
+  .group-option:hover { border-color: var(--accent); }
+  .group-option:focus-visible { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-ring); }
+  .group-option.selected { border-color: var(--accent); background: var(--accent-bg); }
+  .group-option .dot {
+    width: 18px; height: 18px; border-radius: 50%;
+    border: 2px solid var(--border); flex-shrink: 0; transition: all 0.2s;
+  }
+  .group-option.selected .dot { border-color: var(--accent); background: var(--accent); }
+  .group-option span { font-size: 0.9em; font-weight: 500; }
+  .cleavage-label {
+    font-size: 0.82em; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.06em; color: var(--text-muted); margin: 18px 0 8px;
+  }
+  .cleavage-label:first-child { margin-top: 0; }
+
+  /* Estimate groups */
+  .estimate-group {
+    background: var(--gray-bg); border-radius: 10px;
+    padding: 14px 18px; margin-bottom: 12px;
+  }
+  .estimate-group label { font-weight: 500; font-size: 0.9em; display: block; margin-bottom: 4px; }
+  .estimate-group .slider-value { font-size: 1.4em; margin: 4px 0 2px; }
+
+  /* Buttons */
+  .btn-row { display: flex; gap: 12px; margin-top: 28px; }
+  .btn {
+    padding: 12px 28px; border-radius: 8px; font-size: 0.95em;
+    font-weight: 600; cursor: pointer; border: none; transition: all 0.2s;
+    font-family: inherit;
+  }
+  .btn-primary { background: var(--accent); color: var(--on-accent); flex: 1; }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-primary:disabled { background: var(--disabled); cursor: not-allowed; }
+  .btn-secondary { background: transparent; color: var(--text-light); border: 2px solid var(--border); }
+  .btn-secondary:hover { border-color: var(--text-muted); }
+  .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .validation-msg {
+    color: var(--red); font-size: 0.85em; margin-top: 8px;
+    display: none; font-weight: 500;
+  }
+  .validation-msg.show { display: block; }
+
+  /* Results */
+  .result-section { margin-bottom: 32px; }
+  .result-section:last-child { margin-bottom: 0; }
+  .result-section h3 {
+    padding-bottom: 8px; border-bottom: 2px solid var(--border);
+  }
+
+  .score-row { display: flex; gap: 14px; margin-bottom: 16px; flex-wrap: wrap; }
+  .score-card {
+    flex: 1; min-width: 140px; border-radius: 10px; padding: 16px 14px; text-align: center;
+  }
+  .score-card .sc-label {
+    font-size: 0.72em; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.05em; margin-bottom: 4px;
+  }
+  .score-card .sc-value { font-size: 1.8em; font-weight: 700; }
+  .score-card .sc-note { font-size: 0.72em; color: var(--text-muted); margin-top: 4px; }
+
+  /* Comparison table */
+  .compare-table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
+  .compare-table th {
+    text-align: left; padding: 8px 8px; font-weight: 600;
+    border-bottom: 2px solid var(--border); font-size: 0.8em;
+    text-transform: uppercase; letter-spacing: 0.03em; color: var(--text-muted);
+  }
+  .compare-table td { padding: 9px 8px; border-bottom: 1px solid var(--border); }
+  .compare-table tr.ingroup { background: var(--green-bg); }
+  .compare-table .group-name { font-weight: 500; }
+  .compare-table .ingroup-badge {
+    display: inline-block; font-size: 0.65em; font-weight: 700;
+    background: var(--green-dark); color: var(--on-green); padding: 1px 5px;
+    border-radius: 3px; margin-left: 4px; vertical-align: middle;
+  }
+  .err-hit { color: var(--green-dark); font-weight: 700; white-space: nowrap; }
+  .err-small { color: var(--text-muted); font-weight: 600; }
+  .err-mid { color: var(--text); font-weight: 700; }
+  .err-large { color: var(--red); font-weight: 700; }
+
+  /* Decomposition visual */
+  .decomp-canvas-wrap { margin: 16px 0; }
+  .decomp-canvas-wrap canvas { width: 100%; height: auto; display: block; }
+
+  /* Bias explainer */
+  .bias-explainer {
+    background: var(--gray-bg); border-radius: 10px;
+    padding: 20px; margin-top: 16px; font-size: 0.88em;
+    color: var(--text-light); line-height: 1.65;
+  }
+  .bias-explainer strong { color: var(--text); }
+  .bias-explainer p + p { margin-top: 12px; }
+
+  /* Progressive reveal */
+  .reveal-section { display: none; }
+  .reveal-section.revealed {
+    display: block;
+    animation: revealSlide 0.5s ease;
+  }
+  @keyframes revealSlide {
+    from { opacity: 0; transform: translateY(28px); }
+    to { opacity: 1; transform: none; }
+  }
+  .reveal-btn {
+    display: block; width: 100%; padding: 16px 28px; border-radius: var(--radius);
+    font-size: 1em; font-weight: 600; cursor: pointer; border: 2px solid var(--accent);
+    background: var(--card-bg); color: var(--accent); font-family: inherit;
+    transition: all 0.2s; margin-top: 12px; text-align: center;
+  }
+  .reveal-btn[hidden] { display: none; }
+  .reveal-btn:hover { background: var(--accent); color: var(--on-accent); }
+  .reveal-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .reveal-btn .btn-arrow { margin-left: 8px; transition: transform 0.2s; display: inline-block; }
+  .reveal-btn:hover .btn-arrow { transform: translateY(3px); }
+
+  /* Share */
+  .share-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; align-items: center; }
+  .btn-share {
+    padding: 10px 20px; border-radius: 8px; font-size: 0.88em;
+    font-weight: 600; cursor: pointer; border: 2px solid var(--border);
+    background: var(--card-bg); color: var(--text); font-family: inherit; transition: all 0.2s;
+  }
+  .btn-share:hover { border-color: var(--accent); color: var(--accent); }
+  .btn-share.copied { border-color: var(--accent); background: var(--accent-bg); color: var(--accent); }
+
+  /* Methodology toggle */
+  .method-toggle {
+    cursor: pointer; font-size: 0.82em; font-weight: 600; color: var(--text-muted);
+    border: none; background: none; padding: 8px 0; font-family: inherit;
+    text-transform: uppercase; letter-spacing: 0.04em;
+  }
+  .method-toggle:hover { color: var(--text); }
+  .method-content {
+    display: none; font-size: 0.85em; color: var(--text-light);
+    line-height: 1.7; padding: 12px 0 0;
+  }
+  .method-content.open { display: block; animation: fadeIn 0.3s ease; }
+
+  .answer-note { font-size: 0.85em; color: var(--text-muted); margin-top: 8px; line-height: 1.5; }
+  .chart-key { font-size: 0.86em; color: var(--text-light); margin: 0 0 -8px; }
+  .chart-key .key { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; opacity: 0.75; }
+  .chart-key .key-item { white-space: nowrap; margin-right: 14px; }
+
+  /* Gaps between groups */
+  .fp-block { margin-bottom: 18px; }
+  .fp-row { display: grid; grid-template-columns: 110px 1fr 34px; align-items: center; gap: 10px; margin: 5px 0; font-size: 0.86em; }
+  .fp-lab { color: var(--text-light); text-align: right; }
+  .fp-track { display: block; height: 16px; }
+  .fp-bar { display: block; height: 100%; min-width: 3px; border-radius: 0 3px 3px 0; }
+  .fp-user { background: var(--c-user); } .fp-survey { background: var(--c-purple); } .fp-actual { background: var(--c-teal-line); }
+  .fp-val { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+  /* Chart containers */
+  .chart-container { margin-bottom: 20px; }
+  .chart-title { font-size: 0.88em; font-weight: 600; margin-bottom: 6px; }
+  .chart-subtitle { font-size: 0.78em; color: var(--text-muted); margin-bottom: 8px; }
+
+  /* Footer */
+  .footer {
+    text-align: center; font-size: 0.78em; color: var(--text-muted);
+    margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+    line-height: 1.7;
+  }
+  .footer a { color: var(--accent); }
+
+  .btn-restart { background: var(--accent); color: var(--on-accent); margin-top: 16px; }
+  .btn-restart:hover { background: var(--accent-hover); }
+
+  /* ---- Shared app frame (MITA and Dublin Explorer, self-tests): top bar and footer as on philipplutz.org ---- */
+  :root { --nav-bg: #f8f9fa; --nav-fg: #545555; --nav-active: #22508f; --nav-line: #dde2e8; }
+  [data-theme="dark"] { --nav-bg: #0c1320; --nav-fg: #c3ccd8; --nav-active: #e3aa45; --nav-line: #26344a; }
+  .app-bar { background: var(--nav-bg); border-bottom: 1px solid var(--nav-line); display: flex; align-items: center;
+    justify-content: space-between; gap: 12px; padding: 10px 22px; min-height: 56px; }
+  .app-brand { font-family: var(--serif); font-weight: 600; font-size: 1.3rem; color: var(--text); text-decoration: none; letter-spacing: -0.01em; }
+  .app-brand:hover { color: var(--text); }
+  .app-bar-right { display: flex; align-items: center; gap: 10px; }
+  .home-link { color: var(--nav-fg); font-size: 0.92rem; text-decoration: none; }
+  .home-link:hover, .home-link:focus-visible { color: var(--nav-active); text-decoration: underline; }
+  .app-footer { margin-top: 12px; padding: 22px 16px 26px; border-top: 1px solid var(--nav-line); background: var(--nav-bg);
+    text-align: center; font-size: 0.9rem; color: var(--nav-fg); }
+  .app-footer .footer-logos img { height: 40px; width: auto; margin: 6px 16px; opacity: 0.65; filter: grayscale(100%);
+    vertical-align: middle; transition: opacity 0.2s, filter 0.2s; mix-blend-mode: multiply; }
+  .app-footer .footer-logos img:hover { opacity: 1; filter: none; }
+  [data-theme="dark"] .app-footer .footer-logos img { background: #ffffff; padding: 4px 6px; border-radius: 4px; opacity: 0.85; mix-blend-mode: normal; }
+  .app-footer .footer-links { margin-top: 12px; }
+  .app-footer a { color: var(--nav-fg); text-underline-offset: 2px; }
+  .app-footer a:hover, .app-footer a:focus-visible { color: var(--nav-active); }
+  @media (max-width: 420px) { .app-bar { padding: 10px 14px; } .home-link { display: none; } }
+  @media (max-width: 600px) { .app-footer .footer-logos img { height: 28px; margin: 5px 9px; } }
+  /* ---- end of shared app frame ---- */
+
+  /* Toolbar: language and colour mode (in the top bar) */
+  .toolbar { display: flex; gap: 6px; }
+  .lang-toggle, .theme-toggle {
+    background: var(--toolbar-bg); border: 1px solid var(--border);
+    border-radius: 6px; padding: 4px 10px; font-size: 0.82em; font-family: inherit;
+    cursor: pointer; font-weight: 600; color: var(--text-light);
+    backdrop-filter: blur(4px); line-height: 1.4;
+  }
+  .theme-toggle { display: inline-flex; align-items: center; padding: 4px 8px; }
+  .theme-toggle svg { width: 16px; height: 16px; }
+  .theme-toggle .moon { display: none; }
+  [data-theme="dark"] .theme-toggle .sun { display: none; }
+  [data-theme="dark"] .theme-toggle .moon { display: inline; }
+  .lang-toggle:hover, .theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+  .lang-toggle:focus-visible, .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Takeaway: the finding, in the website's gold */
+  .takeaway {
+    border-left: 4px solid var(--gold-line);
+    padding: 18px 22px; margin: 20px 0;
+    background: var(--gold-bg);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    font-size: 0.97em; line-height: 1.7; color: var(--text);
+  }
+  .takeaway-label { display: block; font-size: 0.72em; font-weight: 700; letter-spacing: 0.07em;
+    text-transform: uppercase; color: var(--gold-label); margin-bottom: 4px; }
+
+  /* Cite box and credits (all steps) */
+  .cite-box { background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow);
+    padding: 20px 24px; margin-top: 28px; font-size: 0.9em; color: var(--text-light); }
+  .cite-label { font-size: 0.78em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+    color: var(--accent); margin-bottom: 6px; }
+  .cite-text { line-height: 1.6; color: var(--text); overflow-wrap: anywhere; }
+  .cite-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; align-items: center; }
+  .cite-links .btn-share { padding: 6px 14px; font-size: 0.92em; }
+  .credits { text-align: center; font-size: 0.82em; color: var(--text-muted); margin-top: 18px; line-height: 1.7; }
+  .credits a { color: var(--accent); }
+
+  .app-brand { line-height: 1.25; }
+  @media (max-width: 600px) { .app-brand { font-size: 1.08rem; } }
+
+  /* ── Mobile ── */
+  @media (max-width: 600px) {
+    .container { padding: 16px 12px 60px; }
+    .card { padding: 20px 16px; }
+    .hero { padding: 36px 20px 28px; }
+    .hero h1 { font-size: 1.55em; }
+    .toolbar { top: 8px; right: 8px; }
+    .container { padding-top: 52px; }
+    .cite-box { padding: 16px; }
+    .hero .lead-number { font-size: 1.12em; }
+    .hero p { font-size: 0.88em; }
+    h2 { font-size: 1.15em; }
+    .score-row { flex-direction: column; }
+    .score-card { min-width: unset; }
+    .group-grid { grid-template-columns: 1fr; }
+    .compare-table { font-size: 0.75em; }
+    .compare-table th, .compare-table td { padding: 6px 4px; }
+    .bias-explainer { padding: 14px; font-size: 0.82em; }
+    .btn { padding: 10px 18px; font-size: 0.88em; }
+    .reveal-btn { padding: 14px 20px; font-size: 0.92em; }
+    .share-row { flex-direction: column; }
+    .btn-share { width: 100%; text-align: center; }
+    .dist-pair { flex-direction: column !important; }
+    .score-row { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin-bottom: 8px; }
+    .score-card { min-width: 0; padding: 10px 6px; }
+    .score-card .sc-label { font-size: 0.66em; letter-spacing: 0.02em; hyphens: auto; }
+    .score-card .sc-value { font-size: 1.5em; }
+    .score-card .sc-note { line-height: 1.3; }
+    .compare-table th, .compare-table td { padding-left: 4px; padding-right: 4px; }
+    .compare-table th { letter-spacing: 0; font-size: 0.74em; }
+    .compare-table .ingroup-badge { margin-left: 0; }
+    .fp-row { grid-template-columns: 96px 1fr 30px; gap: 8px; }
+    .share-row .btn-share { width: auto; flex: 1 1 28%; }
+  }
+
+  /* ---- this test only ---- */
+  :root { --mis: #0b5351; --mis-bg: rgba(11,83,81,0.08); --gue: #a85108; --gue-bg: rgba(200,96,10,0.09); }
+  [data-theme="dark"] { --mis: #5fc0ba; --mis-bg: rgba(95,192,186,0.13); --gue: #eb9d57; --gue-bg: rgba(235,157,87,0.13); }
+  [hidden] { display: none !important; }
+  input[type=range] { background: linear-gradient(90deg, var(--accent) var(--p, 0%), var(--range-off) var(--p, 0%)); }
+  svg { font-family: var(--sans); } main svg { display: block; width: 100%; height: auto; } #plot { margin-top: 18px; }
+  .q-row { padding: 14px 0; border-top: 1px solid var(--border); } .q-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 4px; font-size: 0.95em; }
+  .q-num { white-space: nowrap; font-variant-numeric: tabular-nums; } .q-num b { display: inline-block; min-width: 2.6em; text-align: right; } .q-row .answer-note { margin-top: 2px; }
+  select.lang-toggle { padding: 4px 6px; } .slider-group label { font-weight: 600; } .app-brand { line-height: 1.25; }
+  @media (max-width: 600px) { .container { padding-top: 16px; } .app-brand { font-size: 1.08rem; } .home-link { display: none; } }
+</style>
+</head>
+<body>
+<header class="app-bar">
+  <a class="app-brand" href="./" data-t="title">What do you know about immigration?</a>
+  <div class="app-bar-right"><a class="home-link" href="https://philipplutz.org/" target="_top">philipplutz.org</a>
+  <div class="toolbar"><select class="lang-toggle" id="lang"><option value="de">DE</option><option value="fr">FR</option><option value="it">IT</option><option value="en">EN</option></select><button class="theme-toggle" id="themeBtn" aria-label="Dark mode" aria-pressed="false"><svg class="sun" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.66-5.66a.5.5 0 0 1 0 .71l-1.41 1.41a.5.5 0 1 1-.71-.7l1.41-1.42a.5.5 0 0 1 .71 0zM4.46 11.54a.5.5 0 0 1 0 .7l-1.41 1.42a.5.5 0 0 1-.71-.71l1.41-1.41a.5.5 0 0 1 .71 0zm9.2 2.12a.5.5 0 0 1-.71 0l-1.41-1.41a.5.5 0 0 1 .7-.71l1.42 1.41a.5.5 0 0 1 0 .71zM4.46 4.46a.5.5 0 0 1-.71 0L2.34 3.05a.5.5 0 1 1 .71-.71l1.41 1.41a.5.5 0 0 1 0 .71z"/></svg><svg class="moon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278z"/></svg></button></div></div>
+</header>
+<main class="container">
+  <div class="hero" id="hero"><h1 data-t="title"></h1><div class="lead-number" data-t="lead"></div><p data-t="intro"></p><div class="subtitle" data-t="sub"></div></div>
+  <div class="progress-bar" id="dots" aria-hidden="true"></div>
+  <div id="app" aria-live="polite"></div>
+  <div class="cite-box"><div class="cite-label" data-t="cite"></div><p class="cite-text">Lutz, P., &amp; Bitschnau, M. (2026). Beyond innumeracy: Measuring public misperceptions about immigration. <em>Political Science Research and Methods</em>, 14(4), 1326–1343. <a href="https://doi.org/10.1017/psrm.2025.10055" target="_blank" rel="noopener">https://doi.org/10.1017/psrm.2025.10055</a></p>
+  <div class="cite-links"><a href="https://doi.org/10.1017/psrm.2025.10055" target="_blank" rel="noopener" data-t="art"></a><a href="https://philipplutz.org/publications/lutz_bitschnau2025_supplementary.pdf" data-t="src"></a><a href="https://philipplutz.org/" data-t="more"></a></div></div>
+  <p class="credits" data-t="cr"></p>
+</main>
+<footer class="app-footer"><div class="footer-links" style="margin:0"><a href="https://doi.org/10.1017/psrm.2025.10055" target="_blank" rel="noopener" data-t="art"></a> · <a href="https://philipplutz.org/" target="_top">philipplutz.org</a> · <a href="mailto:p.lutz@vu.nl?subject=Immigration%20self-test%3A%20error%20report" data-t="rep"></a></div></footer>
+<script>
+(function () {
+'use strict';
+// q: question, h: definition shown with it, v: official value (article, Appendix I), avg: average estimate in the survey (Figure 1), n: note in the results
+var LANGS = ['en', 'de', 'fr', 'it'], Q = [{"v": 31, "avg": 33, "k": ["Born abroad", "Im Ausland geboren", "Nées à l’étranger", "Nati all’estero"], "q": ["What percentage of people living in Switzerland were born abroad?", "Wie viel Prozent der in der Schweiz lebenden Personen sind ausserhalb der Schweiz geboren?", "Parmi les personnes vivant en Suisse, quel est le pourcentage de personnes nées hors de Suisse ?", "Sul totale delle persone che vivono in Svizzera, qual è la percentuale di persone nate all’estero?"], "n": ["On this question, the Swiss public is right on average.", "Bei dieser Frage liegt die Schweizer Bevölkerung im Durchschnitt richtig.", "Sur cette question, la population suisse a raison en moyenne.", "Su questa domanda la popolazione svizzera ha in media ragione."]}, {"v": 5, "avg": 30, "k": ["Refugees among new arrivals", "Flüchtlinge unter Zugewanderten", "Réfugié·e·s parmi les arrivées", "Rifugiati tra i nuovi arrivi"], "q": ["What percentage of the people who immigrated to Switzerland in 2022 were refugees?", "Wie viel Prozent der Personen, die im Jahr 2022 in die Schweiz zugewandert sind, sind Flüchtlinge?", "Parmi les personnes ayant immigré en Suisse en 2022, quel est le pourcentage de réfugié·e·s ?", "Sul totale delle persone immigrate in Svizzera nel 2022, qual è la percentuale di rifugiati?"], "h": ["Refugees are people who applied for asylum in Switzerland and then received a residence permit on humanitarian grounds.", "Unter Flüchtlingen verstehen wir Personen, die in der Schweiz ein Asylgesuch gestellt haben und in der Folge eine Aufenthaltsbewilligung aus humanitären Gründen erhalten haben.", "Par réfugié·e·s, nous entendons les personnes qui, à la suite d’une demande d’asile en Suisse, ont obtenu un permis de séjour pour des raisons humanitaires.", "Per «rifugiati» intendiamo le persone che hanno fatto domanda di asilo in Svizzera e che in seguito hanno ricevuto un permesso di soggiorno per motivi umanitari."]}, {"v": 14, "avg": 22, "k": ["Muslims", "Muslimischer Glaube", "Confession musulmane", "Fede musulmana"], "q": ["What percentage of foreigners living in Switzerland are Muslims?", "Wie viel Prozent der in der Schweiz lebenden Ausländerinnen und Ausländer sind muslimischen Glaubens?", "Parmi les personnes étrangères vivant en Suisse, quel est le pourcentage de personnes de confession musulmane ?", "Sul totale della popolazione straniera che vive in Svizzera, qual è la percentuale di persone di fede musulmana?"]}, {"v": 66, "avg": 47, "k": ["From the European Union", "Aus der Europäischen Union", "De l’Union européenne", "Dall’Unione europea"], "q": ["What percentage of foreigners living in Switzerland come from the European Union?", "Wie viel Prozent der in der Schweiz lebenden Ausländerinnen und Ausländer stammen aus der Europäischen Union?", "Parmi les personnes étrangères vivant en Suisse, quel est le pourcentage de personnes originaires de l’Union européenne ?", "Sul totale della popolazione straniera che vive in Svizzera, qual è la percentuale di cittadini dell’Unione europea?"], "n": ["Many people underestimate how European immigration to Switzerland is.", "Viele unterschätzen, wie europäisch die Einwanderung in die Schweiz ist.", "Beaucoup sous-estiment à quel point l’immigration en Suisse est européenne.", "Molti sottovalutano quanto sia europea l’immigrazione in Svizzera."]}, {"v": 4, "avg": 18, "k": ["Unemployed", "Arbeitslos", "Au chômage", "Disoccupati"], "q": ["What percentage of foreigners living in Switzerland are registered as unemployed?", "Wie viel Prozent der in der Schweiz lebenden Ausländerinnen und Ausländer sind als arbeitslos registriert?", "Parmi les personnes étrangères vivant en Suisse, quel est le pourcentage de personnes inscrites au chômage ?", "Sul totale della popolazione straniera che vive in Svizzera, qual è la percentuale di iscritti alla disoccupazione?"], "n": ["Official Swiss unemployment rate, based on registered unemployment.", "Offizielle Schweizer Arbeitslosenquote, basierend auf den registrierten Arbeitslosen.", "Taux de chômage officiel suisse, fondé sur les personnes inscrites.", "Tasso di disoccupazione ufficiale svizzero, basato sulle persone iscritte."]}, {"v": 35, "avg": 25, "k": ["University degree", "Hochschulabschluss", "Diplôme universitaire", "Diploma universitario"], "q": ["What percentage of foreigners living in Switzerland have a university degree?", "Wie viel Prozent der in der Schweiz lebenden Ausländerinnen und Ausländer besitzen einen Hochschulabschluss?", "Parmi les personnes étrangères vivant en Suisse, quel est le pourcentage de personnes possédant un diplôme universitaire ?", "Sul totale della popolazione straniera che vive in Svizzera, qual è la percentuale di titolari di un diploma universitario?"], "n": ["People aged 25 to 64.", "Personen im Alter von 25 bis 64 Jahren.", "Personnes âgées de 25 à 64 ans.", "Persone tra i 25 e i 64 anni."]}, {"v": 54, "avg": 37, "k": ["Among convicted persons", "Unter Verurteilten", "Parmi les personnes condamnées", "Tra le persone condannate"], "q": ["What percentage of the people convicted of a crime in Switzerland in 2022 were foreigners?", "Wie viel Prozent der Personen, die im Jahr 2022 in der Schweiz wegen einer Straftat verurteilt wurden, sind Ausländerinnen oder Ausländer?", "Parmi les personnes qui ont été condamnées en 2022 en Suisse pour un délit, quel est le pourcentage de personnes étrangères ?", "Sul totale delle persone che nel 2022 sono state condannate in Svizzera per un reato, qual è la percentuale di stranieri?"], "n": ["The one question on which people see things more positively than the statistics. The figure includes people who do not live in Switzerland, such as tourists, and is not adjusted for age.", "Die einzige Frage, bei der die Menschen ein positiveres Bild haben als die Statistik. Die Zahl umfasst auch Personen, die nicht in der Schweiz leben, etwa Touristinnen und Touristen, und ist nicht um das Alter bereinigt.", "La seule question où la population a une image plus positive que les statistiques. Le chiffre inclut des personnes qui ne vivent pas en Suisse, par exemple des touristes, et n’est pas corrigé selon l’âge.", "L’unica domanda su cui le persone hanno un’immagine più positiva delle statistiche. La cifra comprende anche persone che non vivono in Svizzera, come i turisti, e non è corretta per l’età."]}, {"v": 4, "avg": 10, "k": ["Without a residence permit", "Ohne Aufenthaltsbewilligung", "Sans permis de séjour", "Senza permesso di soggiorno"], "q": ["What percentage of foreigners living in Switzerland have no residence permit (undocumented immigrants)?", "Wie viel Prozent der in der Schweiz lebenden Ausländerinnen und Ausländer besitzen keine Aufenthaltsbewilligung (sogenannte Sans-Papiers)?", "Parmi les personnes étrangères vivant en Suisse, quel est le pourcentage de personnes ne possédant pas de permis de séjour (sans-papiers) ?", "Sul totale della popolazione straniera che vive in Svizzera, qual è la percentuale di persone senza permesso di soggiorno valido (i cosiddetti sans papiers)?"], "n": ["Reliable data on this group are hard to obtain. The value is an estimate for 2015.", "Verlässliche Daten zu dieser Gruppe sind schwer zu erheben. Der Wert ist eine Schätzung für 2015.", "Il est difficile d’obtenir des données fiables sur ce groupe. La valeur est une estimation pour 2015.", "È difficile ottenere dati affidabili su questo gruppo. Il valore è una stima per il 2015."]}], T = {"title": ["What do you know about immigration?", "Was wissen Sie über Einwanderung?", "Que savez-vous de l’immigration ?", "Che cosa sa dell’immigrazione?"], "lead": ["and how sure are you?", "und wie sicher sind Sie sich?", "et à quel point en êtes-vous sûr·e ?", "e quanto ne è sicuro/a?"], "intro": ["Immigration is much discussed in Switzerland. But how well do we know the facts? Answer eight questions from a national survey, say how sure you are, and compare yourself with the Swiss public.", "Über Einwanderung wird in der Schweiz viel diskutiert. Aber wie gut kennen wir die Fakten? Beantworten Sie acht Fragen aus einer nationalen Befragung, geben Sie an, wie sicher Sie sich sind, und vergleichen Sie sich mit der Schweizer Bevölkerung.", "L’immigration fait beaucoup débat en Suisse. Mais connaissons-nous bien les faits ? Répondez à huit questions tirées d’une enquête nationale, indiquez à quel point vous êtes sûr·e de vous et comparez-vous à la population suisse.", "In Svizzera si discute molto di immigrazione. Ma quanto conosciamo i fatti? Risponda a otto domande tratte da un’indagine nazionale, indichi quanto è sicuro/a e si confronti con la popolazione svizzera."], "sub": ["Based on a survey of 3,204 people in Switzerland · Lutz &amp; Bitschnau (2026), <em>Political Science Research and Methods</em>", "Basierend auf einer Befragung von 3204 Personen in der Schweiz · Lutz &amp; Bitschnau (2026), <em>Political Science Research and Methods</em>", "D’après une enquête auprès de 3204 personnes en Suisse · Lutz &amp; Bitschnau (2026), <em>Political Science Research and Methods</em>", "Basato su un’indagine su 3204 persone in Svizzera · Lutz &amp; Bitschnau (2026), <em>Political Science Research and Methods</em>"], "step": ["Question {n} of 8", "Frage {n} von 8", "Question {n} sur 8", "Domanda {n} di 8"], "est": ["Your estimate", "Ihre Schätzung", "Votre estimation", "La sua stima"], "sure": ["How sure are you of your answer?", "Wie sicher sind Sie sich Ihrer Antwort?", "Dans quelle mesure êtes-vous sûr·e de votre réponse ?", "Quanto è sicuro/a della sua risposta?"], "s0": ["0 — not at all sure", "0 — überhaupt nicht sicher", "0 — pas du tout sûr·e", "0 — per niente sicuro/a"], "s10": ["10 — completely sure", "10 — ganz sicher", "10 — tout à fait sûr·e", "10 — totalmente sicuro/a"], "sel": ["Please select", "Bitte wählen", "Veuillez choisir", "Scelga un valore"], "val": ["Please set both sliders to continue.", "Bitte setzen Sie beide Regler, um fortzufahren.", "Veuillez régler les deux curseurs pour continuer.", "Imposti entrambi i cursori per continuare."], "next": ["Next", "Weiter", "Suivant", "Avanti"], "back": ["Back", "Zurück", "Retour", "Indietro"], "show": ["Show results", "Ergebnisse anzeigen", "Afficher les résultats", "Mostra i risultati"], "priv": ["Your answers stay on your device.", "Ihre Antworten bleiben auf Ihrem Gerät.", "Vos réponses restent sur votre appareil.", "Le sue risposte restano sul suo dispositivo."], "rl": ["Your result", "Ihr Ergebnis", "Votre résultat", "Il suo risultato"], "rh": ["Knowledge, guess or misperception?", "Wissen, Raten oder Fehlwahrnehmung?", "Savoir, supposition ou croyance erronée ?", "Conoscenza, supposizione o percezione errata?"], "ex": ["All your estimates were exactly right.", "Alle Ihre Schätzungen waren genau richtig.", "Toutes vos estimations étaient exactes.", "Tutte le sue stime erano esatte."], "off": ["On average, your estimates were {x} percentage points away from the official values.", "Ihre Schätzungen lagen im Durchschnitt {x} Prozentpunkte neben den offiziellen Werten.", "En moyenne, vos estimations s’écartaient de {x} points de pourcentage des valeurs officielles.", "In media le sue stime si discostavano di {x} punti percentuali dai valori ufficiali."], "mm": ["The larger part comes from answers you were rather sure of. That is closer to misperception than to guessing.", "Der grössere Teil geht auf Antworten zurück, bei denen Sie sich eher sicher waren. Das liegt näher bei Fehlwahrnehmungen als beim Raten.", "La plus grande partie vient de réponses dont vous étiez plutôt sûr·e. Cela relève davantage de la croyance erronée que de la supposition.", "La parte maggiore deriva da risposte di cui era piuttosto sicuro/a. È più vicino alla percezione errata che alla supposizione."], "gg": ["The larger part comes from answers you were rather unsure of. That is closer to guessing than to misperception.", "Der grössere Teil geht auf Antworten zurück, bei denen Sie sich eher unsicher waren. Das liegt näher beim Raten als bei Fehlwahrnehmungen.", "La plus grande partie vient de réponses dont vous étiez peu sûr·e. Cela relève davantage de la supposition que de la croyance erronée.", "La parte maggiore deriva da risposte di cui era poco sicuro/a. È più vicino alla supposizione che alla percezione errata."], "mix": ["Sure and unsure answers contribute about equally: a mix of misperception and guessing.", "Sichere und unsichere Antworten tragen etwa gleich viel dazu bei: eine Mischung aus Fehlwahrnehmungen und Raten.", "Réponses sûres et peu sûres y contribuent à parts à peu près égales : un mélange de croyances erronées et de suppositions.", "Risposte sicure e insicure contribuiscono in misura simile: un misto di percezioni errate e supposizioni."], "mis": ["Misperception", "Fehlwahrnehmung", "Croyance erronée", "Percezione errata"], "gue": ["Guessing", "Raten", "Supposition", "Supposizione"], "pm": ["Swiss public: about 5", "Schweizer Bevölkerung: rund 5", "Population suisse : environ 5", "Popolazione svizzera: circa 5"], "pg": ["Swiss public: about 10", "Schweizer Bevölkerung: rund 10", "Population suisse : environ 10", "Popolazione svizzera: circa 10"], "sc": ["Each score is the average distance from the official values in percentage points, weighted by how sure (misperception) or unsure (guessing) you were.", "Beide Werte geben den durchschnittlichen Abstand zu den offiziellen Werten in Prozentpunkten an, gewichtet danach, wie sicher (Fehlwahrnehmung) oder unsicher (Raten) Sie sich waren.", "Chaque score indique l’écart moyen aux valeurs officielles en points de pourcentage, pondéré par votre degré de certitude (croyance erronée) ou d’incertitude (supposition).", "Ogni punteggio indica la distanza media dai valori ufficiali in punti percentuali, ponderata in base a quanto era sicuro/a (percezione errata) o insicuro/a (supposizione)."], "bad": ["Bad guess", "Schlecht geraten", "Mal deviné", "Indovinato male"], "good": ["Good guess", "Gut geraten", "Bien deviné", "Indovinato bene"], "kno": ["Knowledge", "Wissen", "Savoir", "Conoscenza"], "far": ["Far off →", "Weit weg →", "Loin →", "Lontano →"], "clo": ["Close", "Nah", "Proche", "Vicino"], "un": ["Unsure", "Unsicher", "Peu sûr·e", "Insicuro/a"], "su": ["Sure →", "Sicher →", "Sûr·e →", "Sicuro/a →"], "cor": ["Each number is one question. The corners are ideal types; most answers fall somewhere between them.", "Jede Zahl steht für eine Frage. Die Ecken sind Idealtypen; die meisten Antworten liegen irgendwo dazwischen.", "Chaque chiffre correspond à une question. Les coins sont des idéaux-types ; la plupart des réponses se situent quelque part entre ces types.", "Ogni numero corrisponde a una domanda. Gli angoli sono tipi ideali; la maggior parte delle risposte si colloca nel mezzo."], "qq": ["Question by question", "Frage für Frage", "Question par question", "Domanda per domanda"], "ky": ["You", "Sie", "Vous", "Lei"], "ko": ["Official value", "Offizieller Wert", "Valeur officielle", "Valore ufficiale"], "ks": ["Survey average", "Durchschnitt der Befragung", "Moyenne de l’enquête", "Media dell’indagine"], "fl": ["The finding", "Der Befund", "Le résultat", "Il risultato"], "fi": ["Much of what looks like public misperception about immigration is uninformed guessing. Genuine misperceptions concentrate among opponents of immigration.", "Vieles, was nach Fehlwahrnehmungen der Bevölkerung über Einwanderung aussieht, ist blosses Raten. Echte Fehlwahrnehmungen finden sich vor allem unter Gegnerinnen und Gegnern der Einwanderung.", "Une grande partie de ce qui ressemble à des croyances erronées sur l’immigration relève de la simple supposition. Les véritables croyances erronées se concentrent chez les opposant·e·s à l’immigration.", "Molto di ciò che sembra una percezione errata dell’immigrazione è semplice supposizione. Le vere percezioni errate si concentrano tra chi è contrario all’immigrazione."], "again": ["Start again", "Neu starten", "Recommencer", "Ricomincia"], "cite": ["Cite", "Zitieren", "Citer", "Citare"], "art": ["Article", "Artikel", "Article", "Articolo"], "src": ["Sources of the official values", "Quellen der offiziellen Werte", "Sources des valeurs officielles", "Fonti dei valori ufficiali"], "more": ["More research at philipplutz.org", "Mehr Forschung auf philipplutz.org", "Plus de recherches sur philipplutz.org", "Altre ricerche su philipplutz.org"], "rep": ["Report an error", "Fehler melden", "Signaler une erreur", "Segnala un errore"], "cr": ["Data: MOSAiCH 2023 (FORS), N = 3,204 · Questions worded as in the survey, with “last year” replaced by 2022 · Official values for 2022 (undocumented immigrants: estimate for 2015) · Survey averages rounded", "Daten: MOSAiCH 2023 (FORS), N = 3204 · Fragen im Wortlaut der Befragung, «im vergangenen Jahr» ersetzt durch 2022 · Offizielle Werte für 2022 (Sans-Papiers: Schätzung für 2015) · Durchschnitte gerundet", "Données : MOSAiCH 2023 (FORS), N = 3204 · Questions formulées comme dans l’enquête, « l’année dernière » remplacée par 2022 · Valeurs officielles pour 2022 (sans-papiers : estimation pour 2015) · Moyennes arrondies", "Dati: MOSAiCH 2023 (FORS), N = 3204 · Domande formulate come nell’indagine, con «lo scorso anno» sostituito da 2022 · Valori ufficiali per il 2022 (sans papiers: stima per il 2015) · Medie arrotondate"], "dark": ["Dark mode", "Dunkler Modus", "Mode sombre", "Modalità scura"], "lng": ["Language", "Sprache", "Langue", "Lingua"]};
+var A = Q.map(function () { return { e: null, s: null }; }), at = 0, lang = 0, $ = function (id) { return document.getElementById(id); };
+function t(k, r) { var s = T[k][lang]; for (var i in r || {}) s = s.replace('{' + i + '}', r[i]); return s; }
+function num(v) { var s = v.toFixed(1); return lang ? s.replace('.', ',') : s; }
+function pct(v) { return v + (lang === 2 ? '\u00a0%' : '%'); }
+function frame() {      // everything around the current step
+  document.documentElement.lang = LANGS[lang]; document.title = t('title'); $('lang').value = LANGS[lang]; $('lang').setAttribute('aria-label', t('lng')); $('themeBtn').setAttribute('aria-label', t('dark'));
+  document.querySelectorAll('[data-t]').forEach(function (e) { e.innerHTML = t(e.dataset.t); });
+  $('hero').hidden = at > 0;
+  $('dots').innerHTML = Q.map(function (q, i) { return '<div class="step-dot' + (i === at ? ' active' : i < at ? ' done' : '') + '"></div>'; }).join('');
+}
+function slider(id, k, max, l0, l1, val, f) {
+  var on = val !== null;
+  return '<div class="slider-group"><label for="' + id + '">' + t(k) + '</label><div class="slider-value' + (on ? '' : ' inactive') + '" id="' + id + 'V">' + (on ? f(val) : t('sel')) + '</div><div class="slider-wrap"><input type="range" id="' + id + '" min="0" max="' + max + '" value="' + (on ? val : max / 2) + '"' + (on ? ' style="--p:' + 100 * val / max + '%"' : ' class="inactive"') + '></div><div class="slider-labels"><span>' + l0 + '</span><span>' + l1 + '</span></div></div>';
+}
+var ten = function (v) { return v + ' / 10'; };
+function draw(top) {
+  frame(); at < Q.length ? ask() : result();
+  if (top) scrollTo(0, 0);
+}
+function ask() {
+  var q = Q[at], a = A[at];
+  $('app').innerHTML = '<div class="card"><div class="step-label">' + t('step', { n: at + 1 }) + '</div><h2>' + q.q[lang] + '</h2>' + (q.h ? '<div class="survey-q">' + q.h[lang] + '</div>' : '') +
+    slider('e', 'est', 100, pct(0), pct(100), a.e, pct) + slider('s', 'sure', 10, t('s0'), t('s10'), a.s, ten) +
+    '<div class="validation-msg" id="val" role="alert"></div><div class="btn-row">' + (at ? '<button class="btn btn-secondary" id="bk">' + t('back') + '</button>' : '') + '<button class="btn btn-primary" id="nx">' + t(at === Q.length - 1 ? 'show' : 'next') + '</button></div>' + (at ? '' : '<p class="answer-note" style="text-align:center">' + t('priv') + '</p>') + '</div>';
+  [['e', 100, pct], ['s', 10, ten]].forEach(function (x) { var el = $(x[0]), set = function () { a[x[0]] = +el.value; el.classList.remove('inactive'); el.style.setProperty('--p', 100 * el.value / x[1] + '%'); var o = $(x[0] + 'V'); o.textContent = x[2](+el.value); o.classList.remove('inactive'); $('val').classList.remove('show'); };
+    el.addEventListener('input', set); el.addEventListener('click', set); el.addEventListener('keyup', function (ev) { if (ev.key !== 'Tab') set(); }); });
+  $('nx').onclick = function () { if (a.e === null || a.s === null) { $('val').textContent = t('val'); $('val').classList.add('show'); return; } at++; draw(true); };
+  if (at) $('bk').onclick = function () { at--; draw(true); };
+}
+function strip(q, a) {
+  var W = 640, x = function (v) { return 16 + v * (W - 32) / 100; };
+  return '<svg viewBox="0 0 ' + W + ' 40" role="img" aria-label="' + t('ky') + ': ' + pct(a.e) + '. ' + t('ko') + ': ' + pct(q.v) + '. ' + t('ks') + ': ' + pct(q.avg) + '"><line x1="16" x2="' + (W - 16) + '" y1="20" y2="20" stroke="var(--border)" stroke-width="8" stroke-linecap="round"/><line x1="' + x(q.v) + '" x2="' + x(a.e) + '" y1="20" y2="20" stroke="var(--c-user)" stroke-opacity=".35" stroke-width="8"/><rect x="' + (x(q.v) - 4) + '" y="2" width="8" height="36" rx="2" fill="var(--gold-line)"/><circle cx="' + x(q.avg) + '" cy="20" r="9" fill="var(--card-bg)" stroke="var(--c-purple)" stroke-width="4"/><circle cx="' + x(a.e) + '" cy="20" r="11" fill="var(--c-user)"/></svg>';
+}
+function plot(d) {
+  var W = 640, H = 500, l = 54, r = 16, tp = 16, b = 56, mx = Math.max(40, Math.ceil(Math.max.apply(null, d) / 10) * 10);
+  var X = function (v) { return l + 14 + v * (W - l - r - 28) / 10; }, Y = function (v) { return H - b - 54 - v * (H - tp - b - 112) / mx; };
+  var s = '<svg id="plot" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + t('cor') + '"><rect x="' + l + '" y="' + tp + '" width="' + (W - l - r) + '" height="' + (H - tp - b) + '" fill="var(--gray-bg)" stroke="var(--border)"/>';
+  [['bad', l + 12, tp + 30, 'start', 'var(--gue)'], ['mis', W - r - 12, tp + 30, 'end', 'var(--mis)'], ['good', l + 12, H - b - 12, 'start', 'var(--text-muted)'], ['kno', W - r - 12, H - b - 12, 'end', 'var(--text-muted)']].forEach(function (c) { s += '<text x="' + c[1] + '" y="' + c[2] + '" text-anchor="' + c[3] + '" font-size="25" font-weight="700" fill="' + c[4] + '">' + t(c[0]) + '</text>'; });
+  var P = [];
+  A.forEach(function (a, k) { var cx = X(a.s), cy = Y(d[k]), step = cx > W / 2 ? -28 : 28; while (P.some(function (p) { return Math.hypot(p[0] - cx, p[1] - cy) < 27; })) cx += step; P.push([cx, cy]); s += '<circle cx="' + cx + '" cy="' + cy + '" r="14" fill="var(--c-user)"/><text x="' + cx + '" y="' + (cy + 6) + '" text-anchor="middle" font-size="18" font-weight="700" fill="var(--card-bg)">' + (k + 1) + '</text>'; });
+  var tx = function (x, y, k, e) { return '<text ' + e + ' x="' + x + '" y="' + y + '" font-size="23" fill="var(--text-light)">' + t(k) + '</text>'; };
+  return s + tx(l, H - 16, 'un', '') + tx(W - r, H - 16, 'su', 'text-anchor="end"') + tx(0, 0, 'clo', 'transform="translate(30 ' + (H - b) + ') rotate(-90)"') + tx(0, 0, 'far', 'text-anchor="end" transform="translate(30 ' + tp + ') rotate(-90)"') + '</svg>';
+}
+function result() {
+  var d = A.map(function (a, k) { return Math.abs(a.e - Q[k].v); }), M = 0, G = 0;      // article, section 3.2: raw scores
+  A.forEach(function (a, k) { M += d[k] * a.s / 10 / Q.length; G += d[k] * (1 - a.s / 10) / Q.length; });
+  var say = M + G === 0 ? t('ex') : t('off', { x: num(M + G) }) + ' ' + t(Math.abs(M - G) < .1 * (M + G) ? 'mix' : M > G ? 'mm' : 'gg');
+  var dot = function (c, k) { return '<span class="key-item"><span class="key" style="background:' + c + ';opacity:1;border-radius:50%"></span>' + t(k) + '</span>'; };
+  $('app').innerHTML = '<div class="card"><div class="result-section"><div class="step-label">' + t('rl') + '</div><h2>' + t('rh') + '</h2><p>' + say + '</p><div class="score-row" style="margin-top:18px"><div class="score-card" style="background:var(--mis-bg)"><div class="sc-label" style="color:var(--mis)">' + t('mis') + '</div><div class="sc-value" style="color:var(--mis)">' + num(M) + '</div><div class="sc-note">' + t('pm') + '</div></div><div class="score-card" style="background:var(--gue-bg)"><div class="sc-label" style="color:var(--gue)">' + t('gue') + '</div><div class="sc-value" style="color:var(--gue)">' + num(G) + '</div><div class="sc-note">' + t('pg') + '</div></div></div><p class="answer-note">' + t('sc') + '</p>' + plot(d) + '<p class="answer-note">' + t('cor') + '</p></div></div>' +
+    '<div class="card"><h2>' + t('qq') + '</h2><p class="chart-key" style="margin-bottom:14px">' + dot('var(--c-user)', 'ky') + dot('var(--gold-line)', 'ko') + dot('var(--c-purple)', 'ks') + '</p>' +
+    Q.map(function (q, k) { return '<div class="q-row"><div class="q-head"><span class="group-name">' + (k + 1) + '. ' + q.k[lang] + '</span><span class="q-num"><b style="color:var(--c-user-text)">' + pct(A[k].e) + '</b> <b style="color:var(--gold-label)">' + pct(q.v) + '</b> <b style="color:var(--c-purple)">' + pct(q.avg) + '</b></span></div>' + strip(q, A[k]) + (q.n ? '<p class="answer-note">' + q.n[lang] + '</p>' : '') + '</div>'; }).join('') + '</div>' +
+    '<div class="takeaway"><span class="takeaway-label">' + t('fl') + '</span>' + t('fi') + '</div><div class="btn-row"><button class="btn btn-restart btn-primary" id="ag">' + t('again') + '</button></div>';
+  $('ag').onclick = function () { A.forEach(function (a) { a.e = a.s = null; }); at = 0; draw(true); };
+}
+function setLang(l) { lang = LANGS.indexOf(l); try { var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch (e) {} draw(false); }
+$('lang').addEventListener('change', function (e) { setLang(e.target.value); });
+var root = document.documentElement;
+function theme(m, save) { root.setAttribute('data-theme', m); $('themeBtn').setAttribute('aria-pressed', String(m === 'dark')); if (save) try { localStorage.setItem('pl-theme', m); } catch (e) {} }
+$('themeBtn').addEventListener('click', function () { theme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true); });
+theme(root.getAttribute('data-theme') || 'light');
+// language: from the link (?lang=fr), else the browser's, else English
+var w = new URLSearchParams(location.search).get('lang'), br = (navigator.languages || [navigator.language || 'en']).map(function (x) { return x.slice(0, 2); }).filter(function (x) { return LANGS.indexOf(x) >= 0; })[0];
+lang = LANGS.indexOf(LANGS.indexOf(w) >= 0 ? w : br || 'en'); draw(false);
+})();
+</script>
+</body></html>
