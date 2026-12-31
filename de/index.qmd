@@ -78,7 +78,7 @@ Die Fachartikel erscheinen auf Englisch; hier fasse ich ihre wichtigsten Ergebni
 
 - **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, online first.
 <span class="pub-takeaway">Bürgerinnen und Bürger schätzen die öffentliche Meinung zur Einwanderung falsch ein: Sie projizieren ihre eigenen Ansichten auf andere, überschätzen, wie verbreitet die Ablehnung von Einwanderung ist, und halten die Gesellschaft für gespaltener, als sie ist.</span>
-[PDF](../publications/lutz_does2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1007/s11109-026-10181-4){.pub-btn} · [Selbsttest: Was denken die Deutschen über Einwanderung?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de){.pub-btn hreflang="de"}
+[PDF](../publications/lutz_does2026.pdf){.pub-btn} · [Artikel](https://doi.org/10.1007/s11109-026-10181-4){.pub-btn} · [Selbsttest: Wissen Sie, was die Deutschen über Einwanderung denken?](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de){.pub-btn hreflang="de"}
 
 - Manser-Egli, S. & **Lutz, P.** (2026) Integration for whom? The migration bias in social norms. *European Societies*, 28(3): 569–588.
 <span class="pub-takeaway">Die Bevölkerung stellt an Eingewanderte höhere soziale Erwartungen als an die Gesellschaft insgesamt, vor allem bei der gesellschaftlichen Teilhabe und der Achtung von Gesetzen und Verfassungswerten.</span>

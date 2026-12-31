@@ -8,7 +8,7 @@ include-in-header: data-ld.html
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-datasets">Policy datasets</a><a href="#interactive-tools">Interactive tools</a><a href="#survey-data">Survey data</a><a href="#replication">Replication files</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-datasets">Policy datasets</a><a href="#dataset-explorers">Dataset explorers</a><a href="#survey-data">Survey data</a><a href="#self-tests">Self-tests</a><a href="#replication">Replication files</a></nav>
 
 ## Policy datasets
 
@@ -218,7 +218,7 @@ The DEMIG Policy Government Extension assigns each migration policy change recor
 :::
 :::
 
-## Interactive tools {#interactive-tools}
+[]{#interactive-tools}
 
 ### Dataset explorers {.app-group}
 
@@ -241,32 +241,6 @@ The DEMIG Policy Government Extension assigns each migration policy change recor
 <p class="app-desc">Follow Dublin transfers between 31 European states since 2008 and see whether they make the distribution of asylum seekers fairer.</p>
 <p class="app-src">Based on <a href="publications/towards-more-fairness-among-states.html">Lutz, Trauner &amp; Stutz (2026)</a></p>
 <p class="app-actions"><a class="app-open" href="https://philipplutz.org/dublin/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
-</div>
-</div>
-
-</div>
-
-### Self-tests {.app-group}
-
-<div class="app-grid">
-
-<div class="app-card" id="bias-explorer">
-<a class="app-shot" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_bias_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_bias_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
-<div class="app-text">
-<p class="app-title"><a href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener">What do Germans think about immigration?</a></p>
-<p class="app-desc">Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.</p>
-<p class="app-src">Based on <a href="publications/seeing-divides.html">Lutz &amp; Does (2026)</a></p>
-<p class="app-actions"><a class="app-open" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
-</div>
-</div>
-
-<div class="app-card" id="immigration-facts">
-<a class="app-shot" href="https://philipplutz.org/immigration-facts/?lang=en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_facts_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_facts_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
-<div class="app-text">
-<p class="app-title"><a href="https://philipplutz.org/immigration-facts/?lang=en" target="_blank" rel="noopener">What do you know about immigration?</a></p>
-<p class="app-desc">Estimate eight facts about immigration in Switzerland and find out whether you know, guess or misperceive. In English, German, French and Italian.</p>
-<p class="app-src">Based on <a href="publications/beyond-innumeracy.html">Lutz &amp; Bitschnau (2026)</a></p>
-<p class="app-actions"><a class="app-open" href="https://philipplutz.org/immigration-facts/?lang=en" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
 </div>
 </div>
 
@@ -359,6 +333,32 @@ Our items on business migration are part of the Migration-Mobility Survey, the â
 </details>
 :::
 :::
+
+### Self-tests {.app-group}
+
+<div class="app-grid">
+
+<div class="app-card" id="immigration-facts">
+<a class="app-shot" href="https://philipplutz.org/immigration-facts/?lang=en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_facts_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_facts_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
+<div class="app-text">
+<p class="app-title"><a href="https://philipplutz.org/immigration-facts/?lang=en" target="_blank" rel="noopener">What do you know about immigration?</a></p>
+<p class="app-desc">Estimate eight facts about immigration in Switzerland and find out whether you know, guess or misperceive. In English, German, French and Italian.</p>
+<p class="app-src">Based on <a href="publications/beyond-innumeracy.html">Lutz &amp; Bitschnau (2026)</a></p>
+<p class="app-actions"><a class="app-open" href="https://philipplutz.org/immigration-facts/?lang=en" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
+</div>
+</div>
+
+<div class="app-card" id="bias-explorer">
+<a class="app-shot" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img class="shot-light" src="figures/app_bias_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_bias_dark.webp" alt="" width="800" height="450" loading="lazy"></a>
+<div class="app-text">
+<p class="app-title"><a href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener">Do you know what Germans think about immigration?</a></p>
+<p class="app-desc">Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.</p>
+<p class="app-src">Based on <a href="publications/seeing-divides.html">Lutz &amp; Does (2026)</a></p>
+<p class="app-actions"><a class="app-open" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Open the app</a></p>
+</div>
+</div>
+
+</div>
 
 ## Replication files {#replication}
 
