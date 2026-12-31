@@ -811,11 +811,14 @@ def load_datasets():
     return out
 
 
+COVER_CARD = {"muddling-between-responsiveness-and-responsibility"}      # cards with the journal cover, where the figure says little at this size
+
+
 def next_picture(e, slug):
     """Picture of the "Read next" card: the figure of that publication, else the cover of its journal or book, else the
     picture of its research line."""
     fig = re.search(r'<figure class="pub-fig[^>]*>.*?<img src="([^"]+)"', e["abstract"], re.S)
-    if fig:
+    if fig and slug not in COVER_CARD:
         f = Path(fig.group(1))
         small = [f.with_name(f.stem + x) for x in ("_sm.webp", ".webp")]
         return str(next((x for x in small if (ROOT / x).exists()), f))
@@ -842,11 +845,12 @@ def pub_card(e, slug, label):
 def short_article(e):
     """The short article of a policy paper ("Short article" button), with title and year from its entry on engagement.qmd."""
     b = re.search(r"\[Short article[^\]]*\]\(([^)\s]+)\)", " ".join(e["buttons"])) if e["kind"] == "policy" else None
-    t = re.search(r"\((\d{4})\)\s+\[\*([^\n]+?)\*\]\(" + re.escape(b.group(1)) + r"\)", ENG.read_text(encoding="utf-8")) if b else None
+    t = re.search(r"\((\d{4})\)\s+\[\*([^\n]+?)\*\]\(" + re.escape(b.group(1)) + r"\)(?:\{[^}]*\})?\.?\s+(?:\*([^*]+)\*, (\d+))?", ENG.read_text(encoding="utf-8")) if b else None
     if not t:
         return []
     main, _, sub = t.group(2).partition(": ")
-    return [("Short article", main, f"{sub} ({t.group(1)})".strip(), b.group(1), "figures/" + TILES["policy"])]
+    pic = f"covers/{re.sub(r'[^a-z0-9]+', '-', t.group(3).lower())}-{t.group(4)}.webp" if t.group(3) else ""      # the cover of the issue
+    return [("Short article", main, f"{sub} ({t.group(1)})".strip(), b.group(1), pic if pic and (ROOT / pic).exists() else "figures/" + TILES["policy"])]
 
 
 def related(e, to, to_slug, projects, datasets):
