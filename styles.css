@@ -1433,6 +1433,7 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 .rel-card { position: relative; display: flex; flex-direction: column; padding: 0.9rem; border-radius: 6px; background: rgba(31, 58, 95, 0.045); line-height: 1.35; }
 .rel-fig { display: block; height: 8.6rem; margin-bottom: 0.7rem; padding: 0.35rem; overflow: hidden; background: #fff; border: 1px solid var(--bs-border-color, #e5e7eb); border-radius: 5px; }
 .rel-fig img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.rel-fig img[src*="covers/policy"] { width: auto; margin: 0 auto; outline: 1px solid #d5dbe3; outline-offset: -1px; }   /* white covers need an edge */
 .rel-fig.rel-fill { padding: 0; } .rel-fig.rel-fill img { object-fit: cover; }
 .rel-label { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--bs-secondary-color); margin-bottom: 0.1rem; }
 .rel-card a { font-weight: 600; }
