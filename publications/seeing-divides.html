@@ -1933,14 +1933,15 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
-/* Publications page and publication pages: the buttons of an entry in up to three lines, each with a small grey header:
+/* Publications page, publication pages and the policy papers on the engagement page: the buttons of an entry in up to three lines, each with a small grey header:
    "Article", "Data & materials" and "Dissemination" (apps first); the first line of the thesis and of chapters has none. Sorted by the button's label, so a new
    button finds its line by itself. Runs after the scripts that add the icons, Abstract and Share; the Cite button arrives
    later and goes behind the DOI. The headers are written by styles.css from data-h: as text of the page, the search for
    "data" or "article" would find every entry. */
 document.addEventListener("DOMContentLoaded", function () {
   var PAGE = document.body.classList.contains("pub-page"), content = document.getElementById("quarto-document-content");
-  if (!content || (!PAGE && !document.getElementById("articles"))) return;
+  var POL = !PAGE && document.getElementById("policy-papers");   // engagement page: only policy papers mix their own buttons with related items
+  if (!content || (!PAGE && !POL && !document.getElementById("articles"))) return;
   var APP = /explorer|self-?test|dashboard/i,
       OUT = /explorer|self-?test|dashboard|blog|short article|policy brief|discussion paper|press release|op-?ed\b|interview|video|podcast/i,
       DATA = /supplement|appendix|pre-?registration|replication|dataset|\bdata\b|codebook|questionnaire/i;
@@ -1951,12 +1952,15 @@ document.addEventListener("DOMContentLoaded", function () {
   function group(root, name) {
     var btns = own(root);
     if (!btns.length || !btns.some(function (b) { return b.tagName === "A" || b.classList.contains("pub-multi"); })) return;
-    var lines = [[name, []], ["Data & materials", []], ["Dissemination", []]], apps = [];
+    var paper = name === "Paper", REL = /short article|summary|interview|op-?ed\b|blog|podcast|video/i, up = [];   // a policy paper: its documents, then "Dissemination"; uptake and media in small grey text
+    var lines = paper ? [[name, []], ["Dissemination", []]] : [[name, []], ["Data & materials", []], ["Dissemination", []]], apps = [];
     btns.forEach(function (b) {
       var t = b.tagName === "BUTTON" ? "" : b.textContent.trim();
-      if (APP.test(t)) apps.push(b); else lines[OUT.test(t) ? 2 : DATA.test(t) ? 1 : 0][1].push(b);
+      if (paper && b.dataset.rc) up.push(b);        // data-rc="Swiss Parliament 2025": the name shown in the grey line
+      else if (paper) lines[REL.test(t) ? 1 : 0][1].push(b);
+      else if (APP.test(t)) apps.push(b); else lines[OUT.test(t) ? 2 : DATA.test(t) ? 1 : 0][1].push(b);
     });
-    lines[2][1] = apps.concat(lines[2][1]);
+    if (!paper) lines[2][1] = apps.concat(lines[2][1]);
     var box = document.createElement("span"); box.className = "btn-lines";
     btns[0].parentNode.insertBefore(box, btns[0]);
     btns.forEach(function (b) { var n = b.nextSibling; if (n && n.nodeType === 3 && /^[\s\u00b7]*$/.test(n.nodeValue)) n.remove(); });
@@ -1967,6 +1971,21 @@ document.addEventListener("DOMContentLoaded", function () {
       row.setAttribute("role", "group"); row.setAttribute("aria-label", l[0]);
       l[1].forEach(function (b) { row.appendChild(b); }); box.appendChild(row);
     });
+    if (!up.length) return;
+    var div = document.createElement("div"); div.className = "reception";   // same look as on the publications page
+    [["Policy uptake", false], ["Media", true]].forEach(function (k) {
+      var hits = up.filter(function (b) { return /media/i.test(b.textContent) === k[1]; });
+      if (!hits.length) return;
+      var rc = document.createElement("span"), lab = document.createElement("span");
+      rc.className = "rc " + (k[1] ? "rc-media" : "rc-policy"); lab.className = "rc-label"; lab.textContent = k[0] + ":"; rc.appendChild(lab);
+      hits.forEach(function (b, i) {
+        var a = document.createElement("a"); a.href = b.getAttribute("href"); a.title = b.textContent.trim(); a.textContent = b.dataset.rc;
+        if (b.hreflang) a.hreflang = b.hreflang;
+        rc.appendChild(document.createTextNode(i ? ", " : " ")); rc.appendChild(a); b.remove();
+      });
+      div.appendChild(rc);
+    });
+    box.after(div);
   }
   if (PAGE) {
     var row = [].filter.call(content.querySelectorAll("p"), function (p) { return p.querySelector("a.pub-btn") && !p.closest("section"); })[0];
@@ -1974,7 +1993,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (row) group(row, /chapter/i.test(kind.slice(0, 20)) ? "Chapter" : /thesis/i.test(kind.slice(0, 20)) ? "Thesis" : /policy paper/i.test(kind.slice(0, 20)) ? "Paper" : "Article");
     return;
   }
-  [["articles", "Article"], ["thesis", "Thesis"], ["chapters", "Chapter"]].forEach(function (s) {
+  [["articles", "Article"], ["thesis", "Thesis"], ["chapters", "Chapter"], ["policy-papers", "Paper"]].forEach(function (s) {
     var sec = document.getElementById(s[0]);
     if (sec) sec.querySelectorAll("li").forEach(function (li) { if (!li.closest("details")) group(li, s[1]); });
   });
