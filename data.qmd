@@ -1,8 +1,8 @@
 ---
 description: "Datasets, survey data and replication files by Philipp Lutz on migration policy, public opinion and migration governance."
 title: "Data"
-image: prof_pic.jpg
-image-alt: "Portrait of Philipp Lutz"
+image: figures/og_data.png
+image-alt: "Small charts and a map from eight datasets on migration policy and public opinion"
 include-in-header: data-ld.html
 ---
 
