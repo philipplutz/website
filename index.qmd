@@ -3,8 +3,8 @@ description: "Philipp Lutz, political scientist at the University of Geneva and 
 title: ""
 pagetitle: "Philipp Lutz – Political scientist"
 body-classes: home
-image: prof_pic.jpg
-image-alt: "Portrait of Philipp Lutz"
+image: figures/og_portrait.jpg
+image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"
 include-in-header: person-ld.html
 canonical-url: "https://philipplutz.org/"
 anchor-sections: false   # no link icon after headings on the landing page

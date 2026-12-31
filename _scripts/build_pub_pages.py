@@ -40,6 +40,7 @@ a new entry on publications.qmd gets its page at the next build.
 Usage: python3 _scripts/build_pub_pages.py           (run before quarto render)
        python3 _scripts/build_pub_pages.py --dry-run (list the pages, change nothing)
 """
+import shutil
 import html, json, re, sys, unicodedata
 from pathlib import Path
 
@@ -557,6 +558,13 @@ def og_card(e, slug):
     src = ROOT / fig.group(1)
     try:
         from PIL import Image
+        ready = ROOT / "figures" / "preview" / (src.stem + ".png")   # drawn by a browser: PyMuPDF ignores
+        if ready.exists():                                           # transparency; redraw it if the figure changes
+            (OUTDIR / "og").mkdir(exist_ok=True)
+            shutil.copyfile(ready, OUTDIR / "og" / f"{slug}.png")
+            return f"og/{slug}.png", html.unescape(fig.group(2))
+        if src.suffix.lower() == ".svg" and re.search(r"opacity[:=]\s*\"?0?\.\d", src.read_text(encoding="utf-8")):
+            print(f"Link preview of {slug}: {src.name} uses transparency, needs figures/preview/{src.stem}.png")
         if src.suffix.lower() == ".svg":
             import pymupdf
             pg = pymupdf.open(str(src))[0]
@@ -597,8 +605,8 @@ def page(e, m, slug, card=None, extra=None):
     out = ["---",
            f"title: {yaml_str(e['title_md'].replace('*', ''))}",
            f"description: {yaml_str(desc)}",
-           f"image: {card[0]}" if card else "image: ../prof_pic.jpg",
-           f"image-alt: {yaml_str(card[1])}" if card else 'image-alt: "Portrait of Philipp Lutz"',
+           f"image: {card[0]}" if card else "image: ../figures/og_portrait.jpg",
+           f"image-alt: {yaml_str(card[1])}" if card else 'image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"',
            "body-classes: pub-page",
            "include-in-header:",
            "  - text: |",

@@ -1,8 +1,8 @@
 ---
 description: "Funded research projects of Philipp Lutz on migration policy, public opinion and European migration governance."
 title: "Projects"
-image: prof_pic.jpg
-image-alt: "Portrait of Philipp Lutz"
+image: figures/og_portrait.jpg
+image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"
 anchor-sections: false   # no link icon after project headings; #ambizione etc. still work
 ---
 

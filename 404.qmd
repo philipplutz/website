@@ -3,6 +3,8 @@ title: "Page not found"
 description: "This page does not exist on philipplutz.org."
 search: false
 body-classes: "lost-page"
+image: figures/og_portrait.jpg
+image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"
 ---
 
 ```{=html}

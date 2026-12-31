@@ -2,8 +2,8 @@
 description: "Peer-reviewed articles, books and chapters by Philipp Lutz, with abstracts, PDFs, replication files and citations."
 title: "Publications"
 body-classes: pub-timeline
-image: prof_pic.jpg
-image-alt: "Portrait of Philipp Lutz"
+image: figures/og_portrait.jpg
+image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"
 include-in-header: pub-ld.html
 ---
 

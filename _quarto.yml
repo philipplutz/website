@@ -35,11 +35,12 @@ project:
     - apple-touch-icon.png
     - news.xml
     - prof_pic_web.webp
+    - prof_pic.jpg
 
 website:
   title: "Philipp Lutz"
   description: "Political scientist studying migration and European integration."
-  image: prof_pic.jpg
+  image: figures/og_portrait.jpg
   open-graph: true
   favicon: favicon-96x96.png
   site-url: https://philipplutz.org

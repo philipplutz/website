@@ -1,6 +1,8 @@
 ---
 description: "Curriculum vitae of Philipp Lutz, political scientist at the University of Geneva and the Vrije Universiteit Amsterdam."
 title: "CV"
+image: figures/og_portrait.jpg
+image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"
 ---
 
 [Download CV (PDF)](cv.pdf){.pub-btn}

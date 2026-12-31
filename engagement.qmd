@@ -1,6 +1,8 @@
 ---
 description: "Policy papers, public events, short articles, media coverage and policy uptake of Philipp Lutz on migration and European integration."
 title: "Public engagement"
+image: figures/og_engagement.jpg
+image-alt: "Philipp Lutz speaking at a public panel at the University of Neuchâtel"
 ---
 
 ![](nccr4.jpg){.column-margin .engagement-photo fig-alt="Public panel at University of Neuchatel"}

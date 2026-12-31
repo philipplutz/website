@@ -1,8 +1,8 @@
 ---
 description: "Courses, thesis supervision and mentoring by Philipp Lutz at the Vrije Universiteit Amsterdam and the Universities of Geneva and Bern."
 title: "Teaching"
-image: prof_pic.jpg
-image-alt: "Portrait of Philipp Lutz"
+image: figures/og_portrait.jpg
+image-alt: "Philipp Lutz, political scientist, University of Geneva and Vrije Universiteit Amsterdam"
 ---
 
 <p class="proj-intro">I teach comparative and European politics, research design and migration policy at BA, MA and PhD level, in English, French and German.</p>

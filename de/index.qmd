@@ -5,6 +5,8 @@ description: "Philipp Lutz, Politikwissenschaftler an der Universität Genf und 
 lang: de
 body-classes: "home de-page"
 anchor-sections: false
+image: ../figures/og_portrait_de.jpg
+image-alt: "Philipp Lutz, Politikwissenschaftler, Universität Genf und Vrije Universiteit Amsterdam"
 ---
 
 
