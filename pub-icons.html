@@ -181,6 +181,19 @@ document.addEventListener("DOMContentLoaded", function () {
 window.addEventListener("load", function () {
   setTimeout(function () { document.documentElement.classList.add("smooth-scroll"); }, 400);
 });
+/* Quiet effects (see the end of styles.css): the time-line dot of the entry being read, the boat in the footer, and taps on iPhones */
+window.addEventListener("load", function () {
+  document.addEventListener("touchstart", function () {}, { passive: true });      // iPhones show :active only with a touch listener
+  if (!("IntersectionObserver" in window)) return;
+  var foot = document.querySelector("footer.footer");
+  if (foot) {      // sets sail when the footer comes into view, goes back to its place once the drawing above it is out of sight
+    new IntersectionObserver(function (es) { if (es[es.length - 1].isIntersecting) foot.classList.add("sailing"); }).observe(foot);
+    new IntersectionObserver(function (es) { if (!es[es.length - 1].isIntersecting) foot.classList.remove("sailing"); }, { rootMargin: "0px 0px 150px 0px" }).observe(foot);
+  }
+  if (!document.body.classList.contains("pub-timeline")) return;
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle("reading", e.isIntersecting); }); }, { rootMargin: "-32% 0px -67% 0px" });
+  document.querySelectorAll("section.level3 > ul > li").forEach(function (li) { io.observe(li); });
+});
 /* A jump over more than three screens goes there at once: gliding past half the page is slow and restless */
 document.addEventListener("click", function (e) {
   var a = e.target.closest && e.target.closest("a[href]"), root = document.documentElement, el;

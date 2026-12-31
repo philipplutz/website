@@ -559,7 +559,10 @@ footer.footer { position: relative; margin-top: calc(clamp(70px, 9vw, 135px) + 1
 @media (min-width: 576px) { .nav-footer .nav-footer-left { flex: 2 1 0px; } }
 footer.footer::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%;
   height: clamp(70px, 9vw, 135px); pointer-events: none; opacity: 0.6;
-  background: url("skyline.svg") center bottom / auto 100% no-repeat; }
+  background: url("skyline-land.svg") center bottom / auto 100% no-repeat; }
+footer.footer::after { content: ""; position: absolute; left: 0; right: 0; bottom: 100%;
+  height: clamp(70px, 9vw, 135px); pointer-events: none; opacity: 0.6;
+  background: url("skyline-boat.svg") center bottom / auto 100% no-repeat; }
 
 /* Citation count, option "top": in the right margin next to the first line of the reference
    (wide screens); on narrower screens the first line of the grey block below the buttons */
@@ -1469,3 +1472,46 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 .quarto-dark .app-grid > .app-card { background: rgba(255, 255, 255, 0.05); }
 @media (max-width: 575.98px) { .app-grid, .app-grid:has(> .app-card:nth-of-type(3)) { grid-template-columns: 1fr; } }
 .app-group { margin-top: 1.6rem; } #interactive-tools > .app-group:first-of-type, #interactive-tools > section:first-of-type > .app-group { margin-top: 0.9rem; }
+
+/* Between tablet and full width the menu leaves no room for the name, which was cut off ("Philipp …"): the logo stands in for it */
+@media (min-width: 992px) and (max-width: 1139.98px) {
+  .navbar .navbar-brand-container { flex: none; max-width: none; margin-right: 0.8rem; }
+  .navbar .navbar-brand { position: relative; display: block; width: 30px; height: 30px; margin: 0; padding: 0; overflow: visible; }
+  .navbar .navbar-brand .navbar-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .navbar .navbar-brand::before { content: ""; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; background: url(favicon.svg) center / contain no-repeat; }
+  .navbar .navbar-nav.me-auto { margin-left: 0.7rem; }
+  .navbar .navbar-nav .nav-link { padding-left: 0.42rem; padding-right: 0.42rem; }
+}
+
+/* ---------- quiet effects (all of them off for visitors who ask their device for less motion) ---------- */
+/* Fold-outs: where the browser can (Chrome, Edge), they glide open and shut; elsewhere (Safari) the text fades in */
+:root { interpolate-size: allow-keywords; }
+@media (prefers-reduced-motion: no-preference) {
+  /* From page to page: a short cross-fade, with the menu bar standing still */
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .22s; }
+  header#quarto-header { view-transition-name: menubar; }
+  ::view-transition-group(menubar) { animation-duration: .01s; }
+
+  main details::details-content { block-size: 0; overflow-y: clip; opacity: 0; transition: block-size .28s ease, opacity .28s ease, content-visibility .28s allow-discrete; }
+  main details[open]::details-content { block-size: auto; opacity: 1; }
+  @starting-style { main details[open]::details-content { block-size: 0; opacity: 0; } }
+
+  /* Pressing: buttons and boxes give way a little, which on a phone is the only answer to a tap */
+  .pub-btn, .cite-chip, .home-quick a, .app-grid > .app-card, .rel-card, .agenda-tile, .pub-multi a { transition: transform .14s ease, background-color .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease; }
+  a.pub-btn:active, button.pub-btn:active, .home-quick a:active, .pub-multi a:active { transform: scale(.95); }
+  .app-grid > .app-card:active, .rel-card:active, .agenda-tile:active { transform: scale(.985); }
+
+  /* Boxes with a picture: the picture comes a touch closer */
+  .app-shot img, .rel-fig img, .agenda-tile img { transition: transform .45s cubic-bezier(.2, .7, .2, 1); }
+  @media (hover: hover) { .app-grid > .app-card:hover .app-shot img, .rel-card:hover .rel-fig img, .agenda-tile:hover img { transform: scale(1.04); } }
+
+  /* Publications: the dot on the time line fills in for the entry being read (class set in pub-icons.html) */
+  body.pub-timeline section.level3 > ul > li::before { transition: background-color .3s ease, box-shadow .3s ease; }
+  body.pub-timeline section.level3 > ul > li.reading::before { background: var(--bs-primary); box-shadow: 0 0 0 4px rgba(34, 80, 143, .14); }
+  .quarto-dark.pub-timeline section.level3 > ul > li.reading::before { background: #8fb6ec; box-shadow: 0 0 0 4px rgba(143, 182, 236, .2); }
+
+  /* Foot of the page: the boat sails from the Dutch side towards the Alps each time one reaches the bottom */
+  footer.footer::after { transform: translateX(calc(clamp(70px, 9vw, 135px) * -.35)); }      /* no transition here: out of sight it is back at once */
+  footer.footer.sailing::after { transform: none; transition: transform 6s cubic-bezier(.25, .6, .3, 1); }
+}

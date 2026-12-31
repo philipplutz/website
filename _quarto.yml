@@ -14,6 +14,8 @@ project:
     - scholar.json
     - zenodo.json
     - skyline.svg
+    - skyline-land.svg
+    - skyline-boat.svg
     - figures/
     - covers/                # journal covers for the article pages
     - surveys/
