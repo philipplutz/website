@@ -564,6 +564,25 @@ footer.footer::after { content: ""; position: absolute; left: 0; right: 0; botto
   height: clamp(70px, 9vw, 135px); pointer-events: none; opacity: 0.6;
   background: url("skyline-boat.svg") center bottom / auto 100% no-repeat; }
 
+/* Dark mode: gold light in some windows of the canal houses, with a faint reflection on the canal (drawn by pub-icons.html) */
+.house-lights { display: none; }
+.quarto-dark .house-lights { display: block; position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%);
+  height: clamp(70px, 9vw, 135px); width: auto; aspect-ratio: 1600 / 170; max-width: none; pointer-events: none; }
+.quarto-dark footer.footer:has(.house-lights), .quarto-dark .nav-footer { overflow-x: clip; overflow-y: visible; }
+.house-lights path { fill: #e3aa45; } .house-lights path:first-child { filter: drop-shadow(0 0 2.5px rgba(227, 170, 69, .75)); }
+.house-lights .refl { opacity: .22; }
+.house-lights .l2 { opacity: .8; } .house-lights .l3 { opacity: .62; }
+@media (prefers-reduced-motion: no-preference) {      /* they go on one after the other while the boat sails */
+  .house-lights .lit { transition: opacity .5s ease; } footer.footer:not(.sailing) .lit { opacity: 0; }
+  footer.footer.sailing .l1 { transition-delay: .5s; } footer.footer.sailing .l2 { transition-delay: 1.6s; } footer.footer.sailing .l3 { transition-delay: 2.8s; }
+}
+@media print { .house-lights { display: none !important; } }
+
+/* Policy uptake on Engagement: the article a document draws on, in the quiet style of the uptake lines on Publications */
+.draws-on { display: block; font-size: .8rem; line-height: 1.5; color: var(--bs-secondary-color, #6b7280); }
+.draws-on a { color: inherit !important; font-style: normal; text-decoration: none; border-bottom: 1px solid var(--bs-border-color, #cfd4da); }
+.draws-on a:hover { color: var(--bs-link-color, #2761e3) !important; border-bottom-color: currentColor; }
+
 /* Citation count, option "top": in the right margin next to the first line of the reference
    (wide screens); on narrower screens the first line of the grey block below the buttons */
 .cite-chip.cite-top { display: block; width: fit-content; margin: 0 0 0.15rem; padding: 0; border: none;

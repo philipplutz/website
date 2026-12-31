@@ -191,7 +191,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=8d59f985">
+<link rel="stylesheet" href="../styles.css?v=7428f756">
 <meta property="og:title" content="Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex – Philipp Lutz">
 <meta property="og:description" content="EU trade agreements mostly substitute multilateral migration norms, pursuing objectives that depart from those of existing international institutions.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/expanding-complementing-or-substituting-multilateralism.png">
@@ -776,6 +776,7 @@ window.addEventListener("load", function () {
   document.addEventListener("touchstart", function () {}, { passive: true });      // iPhones show :active only with a touch listener
   if (!("IntersectionObserver" in window)) return;
   var foot = document.querySelector("footer.footer");
+  if (foot) foot.insertAdjacentHTML("beforeend", '<svg class="house-lights" viewBox="0 0 1600 170" aria-hidden="true"><g class="lit l1"><path d="M362.7 68.7h6.6v10.6h-6.6zM542.7 100.7h6.6v10.6h-6.6zM132.7 62.7h6.6v10.6h-6.6zM110.7 110.7h6.6v10.6h-6.6zM132.7 86.7h6.6v10.6h-6.6zM340.7 116.7h6.6v10.6h-6.6zM50.7 96.7h6.6v10.6h-6.6zM179.7 72.7h6.6v10.6h-6.6zM82.7 96.7h6.6v10.6h-6.6z"/><path class="refl" d="M544 145h4v6h-4zM112 145h4v7h-4zM134 145h4v10h-4zM342 145h4v13h-4zM52 145h4v11h-4zM84 145h4v11h-4z"/></g><g class="lit l2"><path d="M481.7 96.7h6.6v10.6h-6.6zM526.7 76.7h6.6v10.6h-6.6zM426.7 92.7h6.6v10.6h-6.6zM276.7 62.7h6.6v10.6h-6.6zM276.7 86.7h6.6v10.6h-6.6zM226.7 118.7h6.6v10.6h-6.6zM392.7 68.7h6.6v10.6h-6.6zM456.7 120.7h6.6v10.6h-6.6zM340.7 68.7h6.6v10.6h-6.6z"/><path class="refl" d="M483 145h4v11h-4zM428 145h4v7h-4zM278 145h4v10h-4zM228 145h4v6h-4zM458 145h4v8h-4z"/></g><g class="lit l3"><path d="M481.7 120.7h6.6v10.6h-6.6zM246.7 70.7h6.6v10.6h-6.6zM392.7 92.7h6.6v10.6h-6.6zM162.7 96.7h6.6v10.6h-6.6zM246.7 118.7h6.6v10.6h-6.6zM310.7 62.7h6.6v10.6h-6.6zM179.7 96.7h6.6v10.6h-6.6zM66.7 96.7h6.6v10.6h-6.6zM510.7 76.7h6.6v10.6h-6.6z"/><path class="refl" d="M483 145h4v8h-4zM394 145h4v7h-4zM164 145h4v11h-4zM248 145h4v6h-4zM181 145h4v11h-4zM68 145h4v11h-4z"/></g></svg>');   // dark mode: lights in the canal houses, on when the footer comes into view (styles.css)
   if (foot) {      // sets sail when the footer comes into view, goes back to its place once the drawing above it is out of sight
     new IntersectionObserver(function (es) { if (es[es.length - 1].isIntersecting) foot.classList.add("sailing"); }).observe(foot);
     new IntersectionObserver(function (es) { if (!es[es.length - 1].isIntersecting) foot.classList.remove("sailing"); }, { rootMargin: "0px 0px 150px 0px" }).observe(foot);
@@ -1228,7 +1229,13 @@ document.addEventListener("DOMContentLoaded", function () {
     return md(r.source) + " (" + when(r) + ") " + link(r) + stop(r) +
            (r.description ? " " + md(r.description) : "") + lang(r);
   }
-  function plain(r) { return md(r.source) + " (" + when(r) + ") " + link(r) + stop(r) + lang(r); }
+  var USED = {};                   // DOI, or the "work" field of an entry without DOI -> [title, year, page] (pub-short.json)
+  function drawsOn(r) {            // the publications a policy document draws on, as a quiet line below it
+    var us = (r.doi ? r.doi.toLowerCase().split(/\s*;\s*/) : [r.work]).map(function (k) { return USED[k]; }).filter(Boolean);
+    return us.length ? '<span class="draws-on">' + (r.kind === "commissioned" ? "Commissioned report: " : "Draws on: ") + us.map(function (u) {
+      return '<a href="' + plRoot("publications/" + u[2] + ".html") + '">' + esc(u[0]) + "</a> (" + esc(u[1]) + ")"; }).join("; ") + "</span>" : "";
+  }
+  function plain(r) { return md(r.source) + " (" + when(r) + ") " + link(r) + stop(r) + lang(r) + drawsOn(r); }
   function short(r) { return md(r.source) + " (" + when(r) + "): " + link(r) + lang(r); }
   function byDate(a, b) { return (b.date || "").localeCompare(a.date || ""); }
   function list(rows, fmt) {
@@ -1359,8 +1366,9 @@ document.addEventListener("DOMContentLoaded", function () {
     var med = document.getElementById("mentions-media");
     var pubs = document.getElementById("agenda-filter");   // only on the publications page
     if (!pol && !med && !pubs) return;
-    Promise.all([get(plRoot("mentions.yml")), pubs ? get(plRoot("scholar.json")) : ""]).then(function (res) {
+    Promise.all([get(plRoot("mentions.yml")), pubs ? get(plRoot("scholar.json")) : "", pol ? get(plRoot("pub-short.json")) : ""]).then(function (res) {
       var rows = parse(res[0]), cites = [];
+      try { USED = JSON.parse(res[2]) || {}; } catch (e) { USED = {}; }
       var sch = {};
       try { sch = JSON.parse(res[1]) || {}; } catch (e) { sch = {}; }
       cites = sch.items || [];
