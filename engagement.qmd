@@ -184,7 +184,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 :::
 
 ::: {.eng-event}
-### Abstimmungsdebatte (27.08.2020): Zahlen und Analysen über aktuelle Migrationsbewegungen in und aus der Schweiz {lang="de"}
+### Abstimmungsdebatte (27. August 2020): Zahlen und Analysen über aktuelle Migrationsbewegungen in und aus der Schweiz {lang="de"}
 
 [Podiumsdiskussion mit Jonathan Zufferey, Sarah Progin-Theuerkauf, Ensar Can, **Philipp Lutz**, moderiert von Simone Prodolliet.]{lang="de"}
 
