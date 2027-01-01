@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -535,7 +535,7 @@ Principal investigator, University of Geneva
 Team &amp; collaborators
 </dt>
 <dd>
-Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz
+Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz, Natascha Zaun, Tanja Schweinberger
 </dd>
 <dt>
 Organised events
@@ -1185,6 +1185,19 @@ document.addEventListener("DOMContentLoaded", function () {
     wrap.remove();
     if (!row.querySelector("a")) row.remove();
   }
+  /* Work in progress of a project: span.wip-pr[data-pr] in the list on the publications page; a fold-out after "Publications" */
+  function wipOf(root, pr) {
+    return [].map.call(root.querySelectorAll('.wip-pr[data-pr~="' + pr + '"]'), function (t) { return t.closest("li"); }).filter(Boolean);
+  }
+  function wipBox(sec, lis) {
+    if (!sec || !lis.length) return;
+    var box = document.createElement("details"), ul = document.createElement("ul");
+    box.className = "proj-pubs proj-wip"; box.innerHTML = "<summary>Work in progress (" + lis.length + ")</summary>";
+    lis.forEach(function (li) { var c = li.cloneNode(true); c.querySelectorAll(".wip-pr").forEach(function (x) { x.remove(); }); ul.appendChild(c); });
+    box.appendChild(ul);
+    var pubs = sec.querySelector("details.proj-pubs:not(.proj-outreach)"), out = sec.querySelector("details.proj-outreach");
+    if (pubs) pubs.parentNode.insertBefore(box, pubs.nextSibling); else if (out) out.parentNode.insertBefore(box, out); else sec.appendChild(box);
+  }
   function emptyNote(text) {
     var p = document.createElement("p");
     p.className = "proj-filter-note filter-empty"; p.hidden = true; p.textContent = text;
@@ -1255,6 +1268,13 @@ document.addEventListener("DOMContentLoaded", function () {
                         [].some.call(sec.querySelectorAll("li"), function (li) { return !li.closest("details") && li.style.display !== "none" && taggedEls.indexOf(li) < 0 && narrowed; });
           sec.style.display = (all || visible) ? "" : "none";
         });
+        var wipSec = document.getElementById("work-in-progress"), wipD = wipSec && wipSec.querySelector("details.wip"), wipN = 0;
+        if (wipD) {                                            // project view: the papers in progress of this project, unfolded
+          var wipMine = proj ? wipOf(wipSec, proj).filter(hit) : []; wipN = wipMine.length;
+          wipD.querySelectorAll("li").forEach(function (li) { li.style.display = !proj || wipMine.indexOf(li) >= 0 ? "" : "none"; });
+          if (wipN) { wipSec.style.display = ""; wipD.open = wipD.plOpened = true; }
+          else if (wipD.plOpened) { wipD.open = wipD.plOpened = false; }
+        }
         empty.hidden = [].some.call(content.querySelectorAll("section.level2"), function (sec) { return sec.style.display !== "none"; });
         document.querySelectorAll(".pub-sections a").forEach(function (a) {
           var sec = document.getElementById(a.hash.slice(1));   // Quarto turns these hrefs into full addresses
@@ -1263,6 +1283,7 @@ document.addEventListener("DOMContentLoaded", function () {
         heads.forEach(function (o) {
           var n = [].filter.call(o.h.parentNode.querySelectorAll("li"), function (li) {   // tagged and untagged entries alike
             return !li.closest("details") && li.style.display !== "none"; }).length;
+          if (wipN && wipSec.contains(o.h)) n = wipN;
           var anchor = o.h.querySelector(".anchorjs-link");
           var base = o.text.replace(/\s*\(\d+\)\s*$/, "");
           var hadCount = /\(\d+\)\s*$/.test(o.text);
@@ -1379,7 +1400,9 @@ document.addEventListener("DOMContentLoaded", function () {
           var k = a.dataset.ag, pr = a.dataset.pr;
           var mine = items.filter(function (i) { return (pr ? i.prs.indexOf(pr) >= 0 : i.tags.indexOf(k) >= 0) && !i.tr; });
           if (mine.length) a.textContent = "Publications (" + mine.length + ")";
+          var sec = pr && a.closest(".proj-links") && a.closest("section");
           if (pr && mine.length && a.closest(".proj-links")) projectBox(a, pr, mine);
+          if (sec) wipBox(sec, wipOf(doc, pr));
         });
       }).catch(function () {});
     });
