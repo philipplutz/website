@@ -203,9 +203,9 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 ## Research in short films {#short-films}
 
 <div class="eng-event rel-grid film-cards">
-<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_perceptions.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/seeing-divides.html#film">Why do people misjudge public opinion on immigration?</a></div>
-<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_dublin.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/towards-more-fairness-among-states.html#film">Do asylum transfers make the distribution across Europe fairer?</a></div>
-<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_trade.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/trading-migration.html#film">Why do more and more trade agreements ease business mobility?</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_perceptions.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/seeing-divides.html#film" data-film="figures/lutz_does2026_film.mp4" data-size="1280 720" data-note="Citizens misjudge public opinion on immigration: they project their own views onto others and overestimate opposition to immigration.">Why do people misjudge public opinion on immigration?</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_dublin.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/towards-more-fairness-among-states.html#film" data-film="figures/lutz_et_al2026_film.mp4" data-size="1080 1240" data-note="Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.">Do asylum transfers make the distribution across Europe fairer?</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_trade.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/trading-migration.html#film" data-film="figures/lutz_et_al2026_rio_film.mp4" data-size="1080 1240" data-note="Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.">Why do more and more trade agreements ease business mobility?</a></div>
 </div>
 
 ## Short articles & blog posts
