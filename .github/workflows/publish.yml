@@ -106,6 +106,12 @@ jobs:
       - name: Render
         run: quarto render
 
+      # Icon font: only the icons the site uses (about 6 KB in place of 128 KB). If it fails, the full font stays.
+      - name: Cut the icon font
+        run: |
+          python3 -m pip install --quiet fonttools brotli || python3 -m pip install --quiet --break-system-packages fonttools brotli || echo "fonttools not installed: the full icon font stays"
+          python3 _scripts/build_icons.py
+
       - name: Deploy to gh-pages branch
         uses: JamesIves/github-pages-deploy-action@v4
         with:

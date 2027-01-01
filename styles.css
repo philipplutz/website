@@ -1542,7 +1542,7 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 }
 
 /* ---------- Commentary "Der Stellschrauben-Trugschluss" (de/stellschrauben-trugschluss.qmd) ---------- */
-.cap-page { --c-recht: #22508f; --c-raum: #2b7a5d; --c-zeit: #a86a00; --c-inst: #6d6a86; }
+.cap-page { --c-recht: #22508f; --c-raum: #2b7a5d; --c-zeit: #9f6400; --c-inst: #6d6a86; }
 .cap-page.quarto-dark { --c-recht: #8fb4ea; --c-raum: #7cc4a5; --c-zeit: #e3aa45; --c-inst: #b3b0cc; }
 .cap-note { font-size: .92rem; color: var(--bs-secondary-color); border-left: 3px solid rgba(34, 80, 143, .3); padding: .1rem 0 .1rem .9rem; margin: 0 0 1.4rem; }
 .cap-note p { margin: 0; }
@@ -1588,3 +1588,19 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
   @keyframes ls-rock { 0%, 100% { transform: translateY(0) rotate(-2.2deg); } 50% { transform: translateY(-3px) rotate(2.2deg); } }
   @keyframes ls-drift { to { transform: translateX(80px); } }
 }
+
+/* Even alignment and spacing (January 2027) */
+/* Small screens: one-line headings stand level with the middle of their picture, longer ones start at its top; the same space above "Research" as above the other sections; the name on the homepage starts as high as the other page titles */
+@media (max-width: 1179.98px) {
+  .agenda-row .agenda-body > h3:first-child,
+  .agenda-row .agenda-body > h2:first-child { align-self: start; display: flex; flex-wrap: wrap; align-items: center; min-height: 44px; margin: 0 !important; }
+  .agenda-tile { align-self: start; }
+  .agenda-row .agenda-body > details.proj-pubs { margin-top: 0; margin-bottom: 0.6rem; }
+}
+@media (max-width: 991.98px) {
+  .home-grid { margin-top: 0.3rem; }
+  .home-grid section.level2 > h2.home-section { margin-top: 2.2rem !important; }
+}
+/* Wide screens: title and text start at the same place on every page, also next to the photo on Engagement and the search field on Publications */
+@media (min-width: 1330px) { body:has(.engagement-photo) main.content { margin-left: 116px; } }
+@media (min-width: 768px) { .pub-timeline #title-block-header { margin-top: -8px; } }
