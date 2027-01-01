@@ -1618,11 +1618,13 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 .btn-part > details.in-row[open], .btn-part > .cite-box { margin: 0.45rem 0 0.5rem; }
 @media (prefers-reduced-motion: no-preference) { .btn-part > details.in-row { transition: margin .28s ease; } }
 
-/* Dark mode: the small pictures stand on a dark ground. Black and white swap, colours keep their hue, and the picture takes on the navy of its box. The same for the small pictures of the Related cards, apart from two maps whose shading would turn around. The full figures on the article pages stay as published */
-.quarto-dark .agenda-tile { background: #1b2740; isolation: isolate; }
-.quarto-dark .agenda-tile img { filter: invert(1) hue-rotate(185deg) brightness(1.13) saturate(1.2); mix-blend-mode: screen; }
-.quarto-dark .rel-fig:has(img[src*="figures/"]:not([src*="lavenex_lutz2023"], [src*="bartl_lutz2025"])) { background: #1b2740; filter: none; isolation: isolate; }
-.quarto-dark .rel-fig img[src*="figures/"]:not([src*="lavenex_lutz2023"], [src*="bartl_lutz2025"]) { filter: invert(1) hue-rotate(185deg) brightness(1.13) saturate(1.2); mix-blend-mode: screen; }
+/* Dark mode: the small pictures stand on a dark ground. Black and white swap, colours keep their hue, and the picture takes on the navy of its box. The same for the small pictures of the Related cards. The full figures on the article pages stay as published */
+body.quarto-dark { --pic: #263554; }   /* one ground for all small pictures; the dark app pictures are drawn on the same one */
+.quarto-dark :is(.agenda-tile, .rel-fig, .app-card .app-shot), body.quarto-dark.pub-page .pp-next-fig { background: var(--pic); border-color: #3a4c72; filter: none; isolation: isolate; }
+.quarto-dark :is(.agenda-tile, .rel-fig, .pp-next-fig) img { filter: brightness(.95); }   /* journal and book covers keep their colours */
+.quarto-dark .agenda-tile img, .quarto-dark :is(.rel-fig, .pp-next-fig) img[src*="figures/"] { filter: invert(1) hue-rotate(185deg) brightness(1.13) saturate(1.2); mix-blend-mode: screen; }
+.quarto-dark .rel-fig img:is([src*="lutz_does2026"], [src*="lutz_et_al2026_rio"]) { filter: invert(1) hue-rotate(185deg) brightness(2.1); }   /* many pale dots: too faint otherwise */
+.quarto-dark .rel-fig img[src*="covers/policy"] { outline-color: transparent; }
 /* "In brief" and "Key findings": a quieter gold ground than before, so that the page is not striped in brown */
 .quarto-dark .pub-takeaway, .quarto-dark .proj-findings { background-color: #3a301c; }
 
