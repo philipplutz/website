@@ -511,10 +511,12 @@ body.pub-timeline section.level3 > ul > li::before {
    start", in line with the counts of the entries. Elsewhere: one small grey line below "Where to start", without the chart */
 .start-row { position: relative; margin: 1rem 0 1.5rem; }
 .start-row > .read-path { margin: 0; }
+body.pub-searching .read-path { display: none; }
 .scholar-stats { font-size: 0.88rem; line-height: 1.45; color: var(--bs-secondary-color, #6b7280); }
 .scholar-stats .ss strong { font-size: 1.15rem; font-weight: 600; color: var(--bs-body-color, #1f2937); margin: 0 0.1rem 0 0; }
 @media (min-width: 1200px) {
   .scholar-stats { display: flex; flex-direction: column; align-items: flex-start; gap: 0.15rem; position: absolute; left: 100%; top: 0.2rem; width: 9.6rem; margin: 0 0 0 1.25rem; }
+  body.pub-searching .scholar-stats { display: none; }   /* without the box beside it, the totals would overlap the citation counts of the first entries */
   .scholar-stats .ss-chart { margin: 0.6rem 0 0.5rem; }
   .scholar-stats .ss:nth-child(2) strong { font-size: 1em; }
   .scholar-stats .ss-short { display: none; }
