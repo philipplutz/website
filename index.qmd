@@ -111,6 +111,7 @@ I contribute to policy and public debates on migration, asylum and European inte
 <span class="side-date">1–2 Feb 2027</span>
 <a href="https://www.svpw-assp.ch/spsa-annual-congress">Annual Congress of the Swiss Political Science Association</a><br>
 <span class="side-meta">University of Lucerne (CH)</span>
+<span class="side-meta side-talk">Talks on the Dublin system and on immigration misperceptions</span>
 </div>
 
 <div class="side-item">
