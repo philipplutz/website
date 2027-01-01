@@ -1173,7 +1173,8 @@ document.addEventListener("DOMContentLoaded", function () {
       search.placeholder = "Search publications";
       search.title = "Searches titles, authors, journals and abstracts";
       search.setAttribute("aria-label", "Search publications");
-      var cur = { k: "all", proj: null };
+      var cur = { k: "all", proj: null }, files = false;   // files: #files=replication (link on the data page) shows only entries with replication files
+      function hasFiles(el) { return [].some.call(el.querySelectorAll("a.pub-btn"), function (a) { return /replication/i.test(a.textContent); }); }
       /* Phones: the article list opens with its three most recent years; a button shows the earlier ones.
          Searching, filtering or following a link to an earlier article shows them as well (styles.css: .yr-old, .yr-more). */
       var yrOld = [].slice.call(content.querySelectorAll("#articles > section.level3")).slice(3), yrOpen = false, yrMore = null;
@@ -1199,13 +1200,14 @@ document.addEventListener("DOMContentLoaded", function () {
         if (proj && !PROJECTS[proj]) proj = null;
         if (proj) k = null; else if (k !== "all" && !NAMES[k]) k = "all";
         cur = { k: k, proj: proj };
-        bar.querySelectorAll("button[data-ag]").forEach(function (b) { b.classList.toggle("active", b.dataset.ag === k); });
+        bar.querySelectorAll("button[data-ag]").forEach(function (b) { b.classList.toggle("active", !files && b.dataset.ag === k); });
         var q = search.value.trim().toLowerCase();
-        var hit = function (el) { return !q || el.textContent.toLowerCase().indexOf(q) >= 0; };
-        var narrowed = q;
+        var hit = function (el) { return (!q || el.textContent.toLowerCase().indexOf(q) >= 0) && (!files || hasFiles(el)); };
+        var narrowed = q || files;
         var all = k === "all" && !narrowed;
         document.body.classList.toggle("yrs-short", !!yrMore && all && !yrOpen);
-        note.hidden = !proj;
+        note.hidden = !proj && !files;
+        if (files) note.textContent = "Publications with replication files";
         if (proj) note.innerHTML = 'Outputs of the project <a href="' + plRoot("projects.html") + '#' + (proj === "mobilities" ? "trade-mobilities" : proj) +
                                    '">' + PROJECTS[proj] + '</a>';
         items.forEach(function (i) {
@@ -1247,7 +1249,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (k !== "all") b.title = NAMES[k];
         b.addEventListener("click", function () {
           if (k === "all" && readPath) readPath.hidden = false;
-          apply(k, null); writeHash();
+          files = false; apply(k, null); writeHash();
         });
         bar.appendChild(b);
       });
@@ -1263,8 +1265,9 @@ document.addEventListener("DOMContentLoaded", function () {
       function fromHash() {
         var p = location.hash.match(/project=(\w+)/);
         var m = location.hash.match(/agenda=(\w+)/);
-        if (readPath) readPath.hidden = !!(p || m);
-        var target = !p && !m && location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        files = /files=replication/.test(location.hash);
+        if (readPath) readPath.hidden = !!(p || m || files);
+        var target = !p && !m && !files && location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
         if (target && target.closest(".yr-old") && !yrOpen) {
           yrOpen = true;
           setTimeout(function () { (target.closest("li") || target).scrollIntoView({ block: "start" }); }, 0);

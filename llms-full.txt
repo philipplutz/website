@@ -699,7 +699,7 @@ Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divide
 
 ### Replication files
 
-Replication packages for 15 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+[Replication packages for 15 publications](https://philipplutz.org/publications.html#files=replication) are linked from their entries on the publications page. Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
 
 ## Teaching
 
