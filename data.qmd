@@ -362,4 +362,4 @@ Our items on business migration are part of the Migration-Mobility Survey, the â
 
 ## Replication files {#replication}
 
-Replication packages for 15 publications are linked from their entries on the [publications page](publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+[Replication packages for 15 publications](publications.html#files=replication) are linked from their entries on the publications page. Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
