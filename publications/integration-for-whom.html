@@ -187,7 +187,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=25c026ac">
+<link rel="stylesheet" href="../styles.css?v=6f97deab">
 <meta property="og:title" content="Integration for whom? The migration bias in social norms – Philipp Lutz">
 <meta property="og:description" content="In Switzerland, immigrants face stronger integration norms than society at large, above all on social participation and respect for traditions and laws, but only in the German-speaking part.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/integration-for-whom.png">
@@ -1562,6 +1562,42 @@ document.addEventListener("click", function (e) {
   document.addEventListener("keydown", onKey);
   document.body.appendChild(box);
   box.querySelector(".fig-close").focus();
+});
+</script>
+
+<script>
+/* Short films (Engagement): a card plays its film in a window on the same page, with the finding and a link to the article.
+   Without scripts, or opened in a new tab, the card leads to the film on the article page. The back button closes the window. */
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a[data-film]");
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || !window.HTMLDialogElement) return;
+  e.preventDefault();
+  var wh = a.dataset.size.split(" "), d = document.createElement("dialog");
+  d.className = "film-box" + (+wh[1] > +wh[0] ? " film-box-tall" : "");
+  d.setAttribute("aria-labelledby", "film-box-title");
+  d.innerHTML = '<div class="film-box-in"><video controls muted playsinline></video><div class="film-box-text"><h2 id="film-box-title"></h2><p></p>' +
+    '<a class="pub-btn">Read the article</a></div><button type="button" class="film-close" aria-label="Close">&times;</button></div>';
+  var v = d.querySelector("video");
+  v.width = wh[0]; v.height = wh[1]; v.src = a.dataset.film;
+  d.querySelector("h2").textContent = a.textContent;
+  d.querySelector("p").textContent = a.dataset.note;
+  d.querySelector(".pub-btn").href = a.getAttribute("href").split("#")[0];
+  document.body.appendChild(d);
+  d.showModal();
+  history.pushState({ film: 1 }, "");
+  function back() { if (d.open) d.close(); }
+  window.addEventListener("popstate", back);
+  d.addEventListener("close", function () {
+    window.removeEventListener("popstate", back);
+    v.pause(); d.remove(); a.focus({ preventScroll: true });
+    if (history.state && history.state.film) history.back();
+  });
+  d.addEventListener("click", function (ev) { if (ev.target === d || ev.target.closest(".film-close")) d.close(); });
+  d.querySelector(".pub-btn").addEventListener("click", function (ev) {   // leaving: the article takes the place of the open window in the history
+    if (ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    ev.preventDefault(); location.replace(this.href);
+  });
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) { var p = v.play(); if (p) p.catch(function () {}); }
 });
 </script>
 

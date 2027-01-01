@@ -1651,6 +1651,21 @@ body.quarto-dark { --pic: #263554; }   /* one ground for all small pictures; the
 .film-cards .rel-fig::after { content: ""; position: absolute; left: 0.5rem; bottom: 0.5rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: #1f3a5f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.2 7v10l8-5z' fill='%23fff'/%3E%3C/svg%3E") center / 100%; }
 .quarto-dark .film-cards .rel-fig img { filter: brightness(.93); mix-blend-mode: normal; }
 #film { scroll-margin-top: 5rem; }
+/* The window in which a film plays: an upright film has its text beside it on a computer */
+.film-box { max-width: none; max-height: none; width: fit-content; margin: auto; padding: 0; border: 0; border-radius: 10px; background: var(--bs-body-bg, #fff); color: inherit; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4); }
+.film-box::backdrop { background: rgba(17, 24, 39, 0.82); }
+.film-box-in { position: relative; display: grid; gap: 1rem; width: min(60rem, 94vw); max-height: 94dvh; overflow: auto; padding: 3rem 1.3rem 1.3rem; }
+.film-box video { display: block; width: 100%; height: auto; max-height: calc(94dvh - 13rem); background: #fff; border-radius: 4px; }
+.film-box h2 { margin: 0 0 0.5rem; padding: 0; border: 0; font-size: 1.25rem; line-height: 1.35; }
+.film-box p { margin: 0 0 0.8rem; font-size: 0.95rem; line-height: 1.5; max-width: 42rem; }
+.film-close { position: absolute; top: 0.35rem; right: 0.5rem; width: 2.5rem; height: 2.5rem; padding: 0; font-size: 1.8rem; line-height: 1; color: inherit; background: none; border: 0; cursor: pointer; }
+.quarto-dark .film-box video { filter: brightness(.93); }
+@media (min-width: 900px) {
+  .film-box-tall .film-box-in { grid-template-columns: auto 17rem; align-items: center; gap: 1.6rem; width: auto; padding: 1.3rem; }
+  .film-box-tall video { width: auto; height: min(calc(94dvh - 2.6rem), 52rem); max-height: none; aspect-ratio: 1080 / 1240; }
+}
+@media (max-height: 500px) { .film-box video { max-height: 78dvh; } }   /* phone held sideways: the text comes below */
+@media (max-width: 575.98px) { .film-box-in { padding: 2.9rem 0.8rem 1rem; } .film-box h2 { font-size: 1.1rem; } .film-box video { max-height: none; } }
 @media (max-width: 575.98px) { .rel-grid.film-cards { grid-template-columns: 1fr; } .film-cards .rel-card { display: grid; grid-template-columns: 8.4rem minmax(0, 1fr); align-items: center; } .film-cards .rel-fig { grid-row: auto; margin: 0; } }
 
 /* Teaching: tools for the classroom, four small cards in one line (two by two on phones) */
