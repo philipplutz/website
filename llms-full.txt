@@ -986,7 +986,7 @@ Dutch Research Council. Principal investigator. “The Normative Integration Reg
 Diferential Expectations Shape Immigrant Societies” (2026–2027). EUR 50’000.
 nccr – on the move collaborative project grant (SNSF)   2024
 “Migration, Trade and Technology: Responsibility Attribution in a Global Economy”, with
-Juliana Chueri, Anna‑Lena Nadler and Mia Gandelberger. EUR 17’000.
+Juliana Chueri, Anna‑Lena Nadler and Mia Gandenberger. EUR 17’000.
 MOSAiCH survey module (in‑kind)   2023
 FORS Swiss Centre of Expertise in the Social Sciences. Survey space and services, awarded in a
 competitive call, with Marco Bitschnau.
@@ -1288,6 +1288,6 @@ Languages and skills
 
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 30 December 2026
+Last updated: 1 January 2027
    10/10
 ```
