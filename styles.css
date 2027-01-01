@@ -1635,3 +1635,6 @@ body.quarto-dark { --pic: #263554; }   /* one ground for all small pictures; the
   .navbar .quarto-navbar-tools { margin-left: auto; }
   .navbar #quarto-search { margin-left: 0.6rem !important; }
 }
+
+/* Dark mode: the white of the large figures and films is a touch softer; the enlarged figure stays as published */
+.quarto-dark .pub-fig :is(img, video) { filter: brightness(.93); }
