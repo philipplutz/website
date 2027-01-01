@@ -49,7 +49,7 @@
     --bg: #111a28; --card: #19253a; --text: #dce3ec; --muted: #a3afc0; --line: #2b3a52; --soft: #22314a;
     --card-bg: #19253a; --border: #2b3a52; --text-light: #c3ccd8;
     --accent: #8fb6ec; --accent-hover: #b5cff3; --on-accent: #0f1b2d; --accent-bg: rgba(143,182,236,0.12);
-    --gold-bg: #46381a; --gold-line: #e3aa45; --gold-label: #e3aa45;
+    --gold-bg: #3a301c; --gold-line: #e3aa45; --gold-label: #e3aa45;
     --grid: #26344a; --bar: #8fb6ec; --absent: #2b3a52; --tablebar: #2a4469; --stripe: rgba(255,255,255,0.03);
     --f-low: #80622a; --t-mobility: #E69F00; --t-rights: #2fbf95; --t-control: #f08a3c;
   }
@@ -220,11 +220,17 @@
     .pager button { min-width: 28px; padding: 4px 7px; } .pager { gap: 3px; }
     .strip-top > div { text-align: left !important; }
   }
+
+  /* Phones: the PL mark of philipplutz.org stands before the title and leads back to the website (wider screens have the link on the right) */
+  .home-mark { display: none; }
+  .home-mark span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @media (max-width: 600px) { .home-link { display: none; } .home-mark { display: block; flex: none; width: 30px; height: 30px; margin-right: -8px; } .home-mark svg { display: block; width: 100%; height: 100%; border-radius: 6px; } [data-theme="dark"] .home-mark svg { outline: 1px solid #2b3a52; } }
 </style>
 </head>
 <body>
 
 <header class="app-bar">
+  <a class="home-mark" href="https://philipplutz.org/" target="_top" title="philipplutz.org"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="100" fill="#142E49"/><path fill="#FFFFFF" transform="translate(65.36 361.84) scale(0.32042 -0.32042)" d="M35.7 0V50.3L177.1 65.3H216.7L358.1 50.3V0ZM114.2 0Q116.2 51 116.7 102Q117.2 153 117.2 205.5Q117.2 258 117.2 310V350.2Q117.2 402.1 117.2 454Q117.2 505.9 116.7 557.8Q116.2 609.7 114.2 660.7H268.7Q267.7 610.7 266.7 558.8Q265.7 506.9 265.7 455Q265.7 403.2 265.7 350.2V289.2Q265.7 245.4 265.7 198.5Q265.7 151.6 266.7 101.8Q267.7 52 268.7 0ZM191.2 254.7V308.4H304.7Q353.8 308.4 385.1 327.6Q416.4 346.8 431.5 381.9Q446.7 417 446.7 462.7Q446.7 533.1 409.9 569.7Q373.1 606.4 300.7 606.4H191.2V660.7H306.8Q406.3 660.7 468 635.9Q529.7 611.2 559 566.5Q588.3 521.7 588.3 462.3Q588.3 405.9 560.8 358.5Q533.3 311.2 470.3 282.9Q407.2 254.7 300.1 254.7ZM35.7 610.3V660.7H191.2V595.3H177.1Z M631.7 0V50.3L773.1 65.3H787.2V0ZM710.2 0Q712.2 51.3 712.7 102.1Q713.2 152.9 713.2 201.6Q713.2 250.2 713.2 294.5V350.2Q713.2 402.8 713.2 454.5Q713.2 506.1 712.7 558.1Q712.2 610.1 710.2 660.7H864.7Q863.7 610 862.7 558.3Q861.7 506.7 861.7 454.7Q861.7 402.7 861.7 350.2V293.1Q861.7 249.6 861.7 201.3Q861.7 153 862.7 102.1Q863.7 51.3 864.7 0ZM787.2 0V55.2H1081.3L1045.3 26.2L1079.2 193.7H1154.2L1144.2 0ZM631.7 610.3V660.7H948.9V610.3L805.5 595.3H773.1Z"/></svg><span>Philipp Lutz, philipplutz.org</span></a>
   <a class="app-brand" href="#overview">MITA Explorer</a>
   <nav class="app-nav" aria-label="Sections">
     <a href="#overview" data-tab="overview">Overview</a>
