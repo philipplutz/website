@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1299,7 +1299,7 @@ ul.task-list li input[type="checkbox"] {
 <script data-goatcounter="https://philipplutz.goatcounter.com/count" async="" src="https://gc.zgo.at/count.js"></script>
 
 
-<link rel="stylesheet" href="styles.css?v=e99275a8">
+<link rel="stylesheet" href="styles.css?v=df3d48cf">
 <meta property="og:title" content="Publications – Philipp Lutz">
 <meta property="og:description" content="Peer-reviewed articles, books and chapters by Philipp Lutz, with abstracts, PDFs, replication files and citations.">
 <meta property="og:image" content="https://philipplutz.org/figures/og_portrait.jpg">
@@ -2805,14 +2805,25 @@ document.addEventListener("DOMContentLoaded", function () {
         if (cur.proj) parts.push("project=" + cur.proj); else if (cur.k && cur.k !== "all") parts.push("agenda=" + cur.k);
         history.replaceState(null, "", parts.length ? "#" + parts.join("&") : location.pathname);
       }
+      function plain(t) {                                       // for comparing: no capitals, accents, hyphens or quotation marks
+        return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[-\u2010-\u2015\u2018-\u201f'",.;:()&]+/g, " ").replace(/\s+/g, " ");
+      }
       function apply(k, proj) {
         if (proj && !PROJECTS[proj]) proj = null;
         if (proj) k = null; else if (k !== "all" && !NAMES[k]) k = "all";
         cur = { k: k, proj: proj };
         bar.querySelectorAll("button[data-ag]").forEach(function (b) { b.classList.toggle("active", !files && b.dataset.ag === k); });
-        var q = search.value.trim().toLowerCase();
-        var hit = function (el) { return (!q || el.textContent.toLowerCase().indexOf(q) >= 0) && (!files || hasFiles(el)); };
+        var q = plain(search.value).trim(), words = [q];
+        if (q.indexOf(" ") > 0 && ![].some.call(content.querySelectorAll("section li"), function (li) { return plain(li.textContent).indexOf(q) >= 0; }))
+          words = q.split(" ");                                  // no entry has the exact phrase: entries with all its words, in any order
+        var hit = function (el) {
+          if (files && !hasFiles(el)) return false;
+          if (!q) return true;
+          var t = plain(el.textContent);
+          return words.every(function (w) { return t.indexOf(w) >= 0; });
+        };
         var narrowed = q || files;
+        document.body.classList.toggle("pub-searching", !!q);   // while searching, the results come first: no "Where to start" box (styles.css)
         var all = k === "all" && !narrowed;
         document.body.classList.toggle("yrs-short", !!yrMore && all && !yrOpen);
         note.hidden = !proj && !files;
@@ -2833,9 +2844,10 @@ document.addEventListener("DOMContentLoaded", function () {
           sec.style.display = (all || visible) ? "" : "none";
         });
         var wipSec = document.getElementById("work-in-progress"), wipD = wipSec && wipSec.querySelector("details.wip"), wipN = 0;
-        if (wipD) {                                            // project view: the papers in progress of this project, unfolded
-          var wipMine = proj ? wipOf(wipSec, proj).filter(hit) : []; wipN = wipMine.length;
-          wipD.querySelectorAll("li").forEach(function (li) { li.style.display = !proj || wipMine.indexOf(li) >= 0 ? "" : "none"; });
+        if (wipD) {                                            // project view and search: the matching papers in progress, unfolded
+          var wipAll = [].slice.call(wipD.querySelectorAll("li")), wipOn = proj || (k === "all" && q);
+          var wipMine = !wipOn ? [] : (proj ? wipOf(wipSec, proj) : wipAll).filter(hit); wipN = wipMine.length;
+          wipAll.forEach(function (li) { li.style.display = !wipOn || wipMine.indexOf(li) >= 0 ? "" : "none"; });
           if (wipN) { wipSec.style.display = ""; wipD.open = wipD.plOpened = true; }
           else if (wipD.plOpened) { wipD.open = wipD.plOpened = false; }
         }
