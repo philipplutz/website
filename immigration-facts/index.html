@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- What do you know about immigration?: a self-test in one file (fonts from /dublin/fonts), in the design of its sister test
-     "How well do you know public opinion on immigration?" (philipplutz/migration-perception). Companion to Lutz & Bitschnau (2026), https://doi.org/10.1017/psrm.2025.10055
+     "How well do you know public opinion on immigration?" (../public-opinion/). Companion to Lutz & Bitschnau (2026), https://doi.org/10.1017/psrm.2025.10055
      Survey averages: measured in Figure 1 of the article (check: 32.6 and 30.4 for the two averages that its text gives). -->
 <title>What do you know about immigration?</title>
 <meta name="description" content="Estimate eight facts about immigration in Switzerland and see whether you know, guess or misperceive. In English, German, French and Italian.">
@@ -619,7 +619,7 @@ function result() {
     '<div class="card"><h2>' + t('dh') + '</h2><p>' + t('dt', { n: A.filter(function (a, k) { return (a.e - Q[k].v) * SG[k] > 0; }).length }) + '</p>' + lean() + '<p class="answer-note">' + t('dn') + '</p></div>' +
     '<div class="card"><h2>' + t('qq') + '</h2><p class="chart-key" style="margin-bottom:14px">' + dot('var(--c-user)', 'ky') + dot('var(--c-teal-line)', 'ko') + dot('var(--c-purple)', 'ks') + '</p>' +
     Q.map(function (q, k) { return '<div class="q-row"><div class="q-head"><span class="group-name">' + (k + 1) + '. ' + q.k[lang] + '</span><span class="q-num"><b style="color:var(--c-user-text)">' + pct(A[k].e) + '</b> <b style="color:var(--c-teal-text)">' + pct(q.v) + '</b> <b style="color:var(--c-purple)">' + pct(q.avg) + '</b></span></div>' + strip(q, A[k]) + (q.n ? '<p class="answer-note">' + q.n[lang] + '</p>' : '') + '</div>'; }).join('') + '</div>' +
-    '<div class="card" id="att"></div><div class="takeaway"><span class="takeaway-label">' + t('fl') + '</span>' + t('fi') + '</div><div class="btn-row end-row"><button class="btn btn-primary share-test" id="sh">' + t('sh') + '</button><button class="btn btn-secondary" id="ag">' + t('again') + '</button></div><a class="next-test" href="https://philipplutz.github.io/migration-perception/' + (lang === 1 ? 'de' : 'en') + '/"><span>' + t('nt') + '</span>' + t('nn') + '</a>';
+    '<div class="card" id="att"></div><div class="takeaway"><span class="takeaway-label">' + t('fl') + '</span>' + t('fi') + '</div><div class="btn-row end-row"><button class="btn btn-primary share-test" id="sh">' + t('sh') + '</button><button class="btn btn-secondary" id="ag">' + t('again') + '</button></div><a class="next-test" href="https://philipplutz.org/public-opinion/' + (lang === 1 ? 'de' : 'en') + '/"><span>' + t('nt') + '</span>' + t('nn') + '</a>';
   views(M, G);
   $('sh').onclick = function () { share(this); };
   $('ag').onclick = function () { V = [null, null, null, null, null]; open = false; A.forEach(function (a) { a.e = a.s = null; }); at = 0; draw(true); };
