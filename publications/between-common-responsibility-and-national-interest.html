@@ -584,6 +584,64 @@ Based on the replication data. Figure 1 in the article.
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
+/* General search (magnifying glass): Quarto compares the whole query as one phrase. For several words, look for
+   the sections where all of them stand together, in any order; hyphens and accents do not matter. */
+(function () {
+  if (!window.Fuse || !Fuse.prototype || !Fuse.prototype.search) return;
+  var exact = Fuse.prototype.search;
+  function plain(t) {                                           // same length as the original text, so that positions agree
+    return String(t || "").replace(/[\s\S]/g, function (c) {
+      var d = c.normalize("NFD").charAt(0).toLowerCase();
+      return d.length === 1 ? (/[-\s\u2010-\u2015\u2018-\u201f'",.;:()&]/.test(d) ? " " : d) : c;
+    });
+  }
+  function passage(p, words) {                                  // where most of the words stand together
+    var best = { at: -1, n: 0 };
+    words.forEach(function (w) {
+      for (var i = p.indexOf(w); i >= 0; i = p.indexOf(w, i + 1)) {
+        var near = p.slice(i, i + 160), n = words.filter(function (v) { return near.indexOf(v) >= 0; }).length;
+        if (n > best.n || (n === best.n && i < best.at)) best = { at: i, n: n };
+      }
+    });
+    return best;
+  }
+  function excerpt(text, words, at) {                           // that passage, with the words marked
+    if (at < 0) return text;
+    var from = Math.max(0, at - 30);
+    if (from) from = text.indexOf(" ", from) + 1;
+    var cut = text.slice(from, from + 260), q = plain(cut), marks = [];
+    words.forEach(function (w) { var i = q.indexOf(w); if (i >= 0) marks.push([i, i + w.length]); });
+    marks.sort(function (a, b) { return b[0] - a[0]; }).forEach(function (m, k) {
+      if (k && m[1] > marks[k - 1][0]) return;
+      cut = cut.slice(0, m[0]) + "<mark class='search-match'>" + cut.slice(m[0], m[1]) + "</mark>" + cut.slice(m[1]);
+    });
+    return (from ? "\u2026 " : "") + cut + (from + 260 < text.length ? "\u2026" : "");
+  }
+  var whole = [];                                               // the full index (Quarto also searches in parts of it)
+  Fuse.prototype.search = function (query, options) {
+    var found = exact.call(this, query, options), docs = this._docs;
+    if (Array.isArray(docs) && docs.length > whole.length) whole = docs;
+    if (typeof query !== "string") return found;
+    var words = plain(query).split(" ").filter(function (w) { return w.length > 1; });
+    if (!words.length || (words.length === 1 && found.length)) return found;
+    var phrase = words.join(" ");
+    var hits = [];
+    whole.forEach(function (d, i) {
+      var title = plain(d.title), text = d.fullText || d.text || "", body = plain(text);
+      var all = title + " " + plain(d.section) + " " + body;
+      if (!words.every(function (w) { return all.indexOf(w) >= 0; })) return;
+      var inTitle = words.filter(function (w) { return title.indexOf(w) >= 0; }).length, best = passage(body, words);
+      if (best.n < words.length && inTitle + best.n < words.length) return;   // words scattered over a long page
+      hits.push({ item: Object.assign({}, d, { fullText: text, text: excerpt(text, words, best.at) }), refIndex: i,
+                  rank: inTitle * 10 + best.n * 3 + (title.indexOf(phrase) >= 0 ? 20 : body.indexOf(phrase) >= 0 ? 8 : 0) + (/publications\//.test(d.href) ? 5 : 0) });
+    });
+    hits.sort(function (a, b) { return b.rank - a.rank || a.refIndex - b.refIndex; });
+    return hits.length ? hits.slice(0, (options && options.limit) || 20) : found;
+  };
+})();
+</script>
+
+<script>
 /* Run non-urgent work after the page has loaded, so it does not compete with the first paint */
 /* Path to a site file from the current page (Quarto's offset meta), so data loads also from subfolders such as /de/ */
 window.plRoot = function (p) { var m = document.querySelector('meta[name="quarto:offset"]'); return (m ? m.getAttribute("content") : "./") + p; };
