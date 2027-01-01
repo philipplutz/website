@@ -1493,7 +1493,7 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 .app-group { margin-top: 1.6rem; } #interactive-tools > .app-group:first-of-type, #interactive-tools > section:first-of-type > .app-group { margin-top: 0.9rem; }
 
 /* Between tablet and full width the menu leaves no room for the name, which was cut off ("Philipp …"): the logo stands in for it */
-@media (min-width: 992px) and (max-width: 1139.98px) {
+@media (min-width: 992px) and (max-width: 1149.98px) {
   .navbar .navbar-brand-container { flex: none; max-width: none; margin-right: 0.8rem; }
   .navbar .navbar-brand { position: relative; display: block; width: 30px; height: 30px; margin: 0; padding: 0; overflow: visible; }
   .navbar .navbar-brand .navbar-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -1617,3 +1617,19 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 .btn-part { display: block; }
 .btn-part > details.in-row[open], .btn-part > .cite-box { margin: 0.45rem 0 0.5rem; }
 @media (prefers-reduced-motion: no-preference) { .btn-part > details.in-row { transition: margin .28s ease; } }
+
+/* Dark mode: the small pictures stand on a dark ground. Black and white swap, colours keep their hue, and the picture takes on the navy of its box. The same for the small pictures of the Related cards, apart from two maps whose shading would turn around. The full figures on the article pages stay as published */
+.quarto-dark .agenda-tile { background: #1b2740; isolation: isolate; }
+.quarto-dark .agenda-tile img { filter: invert(1) hue-rotate(185deg) brightness(1.13) saturate(1.2); mix-blend-mode: screen; }
+.quarto-dark .rel-fig:has(img[src*="figures/"]:not([src*="lavenex_lutz2023"], [src*="bartl_lutz2025"])) { background: #1b2740; filter: none; isolation: isolate; }
+.quarto-dark .rel-fig img[src*="figures/"]:not([src*="lavenex_lutz2023"], [src*="bartl_lutz2025"]) { filter: invert(1) hue-rotate(185deg) brightness(1.13) saturate(1.2); mix-blend-mode: screen; }
+/* "In brief" and "Key findings": a quieter gold ground than before, so that the page is not striped in brown */
+.quarto-dark .pub-takeaway, .quarto-dark .proj-findings { background-color: #3a301c; }
+
+/* Tablets: room between a project's title line and its dates, and between "All publications" and the title; "Deutsch" and the dark-mode switch stand on the right, beside the search */
+.proj-row .agenda-body > .proj-status { margin-top: 0.55rem; }
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .pub-page #title-block-header { padding-top: 2.8rem; }
+  .navbar .quarto-navbar-tools { margin-left: auto; }
+  .navbar #quarto-search { margin-left: 0.6rem !important; }
+}
