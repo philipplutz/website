@@ -1638,3 +1638,6 @@ body.quarto-dark { --pic: #263554; }   /* one ground for all small pictures; the
 
 /* Dark mode: the white of the large figures and films is a touch softer; the enlarged figure stays as published */
 .quarto-dark .pub-fig :is(img, video) { filter: brightness(.93); }
+
+/* Upcoming: what I present there, in even lines */
+.side-talk { display: block; text-wrap: balance; }
