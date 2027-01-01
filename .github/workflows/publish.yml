@@ -112,6 +112,10 @@ jobs:
           python3 -m pip install --quiet fonttools brotli || python3 -m pip install --quiet --break-system-packages fonttools brotli || echo "fonttools not installed: the full icon font stays"
           python3 _scripts/build_icons.py
 
+      # Site search: apps and datasets as results of their own, no repeated sections. If it fails, the search stays as built.
+      - name: Tidy the site search
+        run: python3 _scripts/build_search.py
+
       - name: Deploy to gh-pages branch
         uses: JamesIves/github-pages-deploy-action@v4
         with:
