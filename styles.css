@@ -1641,3 +1641,11 @@ body.quarto-dark { --pic: #263554; }   /* one ground for all small pictures; the
 
 /* Upcoming: what I present there, in even lines */
 .side-talk { display: block; text-wrap: balance; }
+
+/* Teaching: tools for the classroom, four small cards in one line (two by two on phones) */
+.rel-grid.teach-tools { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; margin: 0.7rem 0 0; }
+.teach-tools .rel-card { display: flex; padding: 0.6rem; font-size: 0.86rem; line-height: 1.35; }
+.teach-tools .rel-fig { height: auto; aspect-ratio: 16 / 9; margin: 0 0 0.5rem; }
+.teach-tools .rel-fig img.shot-dark, .quarto-dark .teach-tools .rel-fig img.shot-light { display: none; }
+.quarto-dark .teach-tools .rel-fig img.shot-dark { display: block; filter: none; mix-blend-mode: normal; opacity: 1; }
+@media (max-width: 575.98px) { .rel-grid.teach-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; } }

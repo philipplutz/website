@@ -38,36 +38,7 @@ European integration has deepened the interdependence of national migration poli
 
 States guard their sovereignty over borders and admission, yet they increasingly include migration provisions in trade agreements to facilitate mobility, control migration or protect migrant rights. I map these provisions, explain why states adopt them and study their role in broader migration governance.
 
-### Upcoming
-
-**
-
-1–2 Feb 2027
-[Annual Congress of the Swiss Political Science Association](https://www.svpw-assp.ch/spsa-annual-congress)
-University of Lucerne (CH)
-Talks on the Dublin system and on immigration misperceptions
-
-16–18 Jun 2027
-[International Conference of Europeanists (CES)](https://councilforeuropeanstudies.org/2027-ces-conference/)
-Leiden University (NL)
-
-### News [ Subscribe](https://philipplutz.org/news.xml)
-
-[All news →](https://philipplutz.org/news.html)
-
-### Contact
-
-Vrije Universiteit Amsterdam
-Department of Political Science and Public AdministrationDe Boelelaan 11051081 HV Amsterdam, Netherlands
-[p.lutz@vu.nl](mailto:p.lutz@vu.nl)
-
-University of Geneva
-Department of Political Science and International RelationsBoulevard du Pont d'Arve 401205 Geneva, Switzerland
-[philipp.lutz@unige.ch](mailto:philipp.lutz@unige.ch)
-
 ## Publications
-
-Jump to[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
 
 ### Peer-reviewed journal articles (31)
 
@@ -347,8 +318,6 @@ For outreach publications, including the book [*Neuland*]{lang="de"} and two boo
 
 ### Work in progress (8)
 
-Show titles
-
 - **Lutz, P.** Ignorant or biased? Immigration misperceptions as motivated social comparison.
 - **Lutz, P.** Refugees welcome, but not here? NIMBYism and responsibility-sharing in Europe.
 - **Lutz, P.** (Mis-)perceptions of responsibility-sharing in international cooperation: Evidence from European asylum governance.
@@ -361,15 +330,6 @@ Show titles
 ## Projects
 
 The projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
-
-Jump to[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
-  var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
-  function set(open) { n.classList.toggle("ps-open", open); b.setAttribute("aria-expanded", open); }
-  n.classList.add("ps-js");
-  b.addEventListener("click", function () { set(!n.classList.contains("ps-open")); });
-  n.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
-  n.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); b.focus(); } });
-})();
 
 ### The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies
 Ongoing · 2026–2027
@@ -516,8 +476,6 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 ## Data
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
-
-Jump to[Policy datasets](https://philipplutz.org/#policy-datasets)[Dataset explorers](https://philipplutz.org/#dataset-explorers)[Survey data](https://philipplutz.org/#survey-data)[Self-tests](https://philipplutz.org/#self-tests)[Replication files](https://philipplutz.org/#replication)
 
 ### Policy datasets
 
@@ -741,6 +699,13 @@ University of Bern
 
 - Vergleichende Migrationspolitik in Europa (2016–2018). BA seminar on comparative migration policy in Europe (in German)
 - Europäische Demokratie in der Krise? (2017). BA seminar on European democracy in crisis (in German), with David Weisstanner
+
+#### Interactive tools for the classroom
+
+- [Self-test: facts about immigration](https://philipplutz.org/immigration-facts/?lang=en)
+- [Self-test: public opinion on immigration](https://philipplutz.org/public-opinion/?lang=en)
+- [Explore asylum seeker transfers in Europe](https://philipplutz.org/dublin/)
+- [Explore migration in trade agreements](https://philipplutz.org/mita/)
 
 ### Workshops and guest lectures
 
