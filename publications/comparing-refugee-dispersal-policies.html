@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -191,7 +191,7 @@ ul.task-list li input[type="checkbox"] {
 </script>
 
 
-<link rel="stylesheet" href="../styles.css?v=7bee12c7">
+<link rel="stylesheet" href="../styles.css?v=f2063f21">
 <meta property="og:title" content="Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe – Philipp Lutz">
 <meta property="og:description" content="Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; those with high past arrivals and strong local autonomy are more restrictive.">
 <meta property="og:image" content="https://philipplutz.org/publications/og/comparing-refugee-dispersal-policies.png">
@@ -1501,6 +1501,18 @@ document.addEventListener("DOMContentLoaded", function () {
   var CL = document.body.classList.contains("de-page")
     ? { cite: "Zitieren", ref: "Literaturangabe kopieren", bib: "BibTeX kopieren", copied: "Kopiert", all: "Alle Publikationen (.bib)" }
     : { cite: "Cite", ref: "Copy reference", bib: "Copy BibTeX", copied: "Copied", all: "All publications (.bib)" };
+  /* Abstract, Key points, Cite and Share open right under the line of their button; one at a time within an entry */
+  window.plUnder = function (btn, box) {
+    var part = btn.closest(".btn-part");
+    if (!part) return false;
+    part.querySelector(".btn-line").after(box);
+    return true;
+  };
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".btn-part > .btn-line > button.pub-btn");
+    if (!b || b.getAttribute("aria-expanded") !== "true") return;
+    b.parentNode.querySelectorAll('button.pub-btn[aria-expanded="true"]').forEach(function (o) { if (o !== b) o.click(); });
+  });
   function addCite(li, c, after) {
     if (!c || !li || li.querySelector(".cite-btn")) return;
     var btn = document.createElement("button");
@@ -1534,7 +1546,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
       });
       var det = li.querySelector(":scope > details");
-      if (det) li.insertBefore(box, det); else li.appendChild(box);
+      if (window.plUnder(btn, box)) { /* placed */ } else if (det) li.insertBefore(box, det); else li.appendChild(box);
       btn.setAttribute("aria-expanded", "true");
     });
   }
@@ -1942,7 +1954,8 @@ document.addEventListener("DOMContentLoaded", function () {
         });
       });
       var det = li.querySelector(":scope > details"), cite = li.querySelector(":scope > .cite-box:not(.share-box)");
-      if (PAGE) li.after(box); else if (cite) cite.after(box); else if (det) li.insertBefore(box, det); else li.appendChild(box);
+      var part = btn.closest(".btn-part");
+      if (part) part.querySelector(".btn-line").after(box); else if (PAGE) li.after(box); else if (cite) cite.after(box); else if (det) li.insertBefore(box, det); else li.appendChild(box);
       btn.setAttribute("aria-expanded", "true");
     });
   });
@@ -1987,7 +2000,7 @@ document.addEventListener("DOMContentLoaded", function () {
     btn.setAttribute("aria-controls", det.id);
     var sync = function () { btn.setAttribute("aria-expanded", det.open ? "true" : "false"); };
     sync(); det.addEventListener("toggle", sync);
-    btn.addEventListener("click", function () { det.open = !det.open; });
+    btn.addEventListener("click", function () { det.open = !det.open; sync(); });
     if (first) { first.parentNode.insertBefore(btn, first); first.parentNode.insertBefore(document.createTextNode(" "), first); }
     else { row.appendChild(document.createTextNode(" ")); row.appendChild(btn); }
     det.classList.add("in-row"); det.plButton = btn;
@@ -2039,7 +2052,11 @@ document.addEventListener("DOMContentLoaded", function () {
       var row = document.createElement("span"); row.className = "btn-line";
       if (!/^(Thesis|Chapter|Paper)$/.test(l[0])) row.dataset.h = l[0];   /* the heading above already says what these are */
       row.setAttribute("role", "group"); row.setAttribute("aria-label", l[0]);
-      l[1].forEach(function (b) { row.appendChild(b); }); box.appendChild(row);
+      l[1].forEach(function (b) { row.appendChild(b); });
+      var part = document.createElement("span"); part.className = "btn-part"; part.appendChild(row); box.appendChild(part);   // the line and what opens under it
+    });
+    if (!PAGE) root.querySelectorAll(":scope > details.in-row").forEach(function (d) {
+      if (d.plButton && box.contains(d.plButton)) d.plButton.closest(".btn-part").appendChild(d);   // opens under its own line, not below all of them
     });
     if (!up.length) return;
     var div = document.createElement("div"); div.className = "reception";   // same look as on the publications page
