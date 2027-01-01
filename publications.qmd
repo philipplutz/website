@@ -359,7 +359,7 @@ that welfare state arrangements condition how countries respond to the demograph
 of an ageing population. <figure class="pub-fig fig-narrow" style="max-width:480px"><figcaption>Figure 2. Marginal effects plot of moderating effect by welfare state regimes.</figcaption><a class="fig-zoom" href="figures/welfare2020.webp"><img src="figures/welfare2020.webp" alt="Marginal effects plot of moderating effect by welfare state regimes." loading="lazy" width="503" height="418"></a><p class="fig-note">Shows the first panel of the published figure.</p></figure>
   </details>
 
-- []{.cite data-key="Lutz2019radical"}[]{.ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) The radical right in power: A comparative analysis of their migration policy influence. In B. Biard, L. Bernhard, & H.-G. Betz (Eds.), *Do they make a difference? The policy influence of radical right populist parties in Western Europe*. ECPR Press.  
+- []{.cite data-key="Lutz2019radical"}[]{.ag data-ag="policy" data-pr="phd"} **Lutz, P.** (2019) The radical right in power: A comparative analysis of their migration policy influence. In B. Biard, L. Bernhard, & H.-G. Betz (Eds.), *Do they make a difference? The policy influence of radical right populist parties in Western Europe*. ECPR Press, pp. 251–271.  
 <span class="pub-takeaway">Governments with radical right support pass more migration reforms than mainstream-right governments and restrict integration policies, with no systematic difference in admission and control.</span>
 [PDF](publications/RRPP2019.pdf){.pub-btn} · [Publisher's website](https://ecpr.eu/Shop/ShopProductInfo?productID=142){.pub-btn}
 

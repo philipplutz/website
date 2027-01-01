@@ -149,7 +149,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 <span class="pub-takeaway">Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.</span>
 [PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Publisher's website](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn}
 
-- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt. [In German]  
+- []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt, pp. 149–162. [In German]  
 <span class="pub-takeaway">An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.</span>
 [PDF](publications/Migrationsland2016.pdf){.pub-btn} · [Publisher's website](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/){.pub-btn}
 
