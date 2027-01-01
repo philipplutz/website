@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- What do you know about immigration?: a self-test in one file (fonts from ../dublin/fonts), in the design of its sister test
+<!-- What do you know about immigration?: a self-test in one file (fonts from /dublin/fonts), in the design of its sister test
      "How well do you know public opinion on immigration?" (philipplutz/migration-perception). Companion to Lutz & Bitschnau (2026), https://doi.org/10.1017/psrm.2025.10055
      Survey averages: measured in Figure 1 of the article (check: 32.6 and 30.4 for the two averages that its text gives). -->
 <title>What do you know about immigration?</title>
@@ -15,6 +15,7 @@
 <meta property="og:type" content="website"><meta property="og:title" content="What do you know about immigration?"><meta property="og:description" content="Estimate eight facts about immigration in Switzerland and see whether you know, guess or misperceive. In English, German, French and Italian."><meta property="og:url" content="https://philipplutz.org/immigration-facts/">
 <meta property="og:image" content="https://philipplutz.org/immigration-facts/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <!-- Visitor statistics: GoatCounter, without cookies (same dashboard as philipplutz.org) -->
+<script>window.goatcounter = { path: '/immigration-facts/' };   // one line in the statistics, whatever the language address</script>
 <script data-goatcounter="https://philipplutz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script>
   // Colour mode before the first paint: the choice made here, then the one made on philipplutz.org, then the system setting
@@ -24,8 +25,8 @@
     document.documentElement.setAttribute('data-theme', m); })();
 </script>
 <style>
-  @font-face { font-family: 'Source Serif 4'; src: url('../dublin/fonts/SourceSerif4.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
-  @font-face { font-family: 'Source Sans 3'; src: url('../dublin/fonts/SourceSans3.woff2') format('woff2'); font-weight: 300 700; font-display: swap; }
+  @font-face { font-family: 'Source Serif 4'; src: url('/dublin/fonts/SourceSerif4.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+  @font-face { font-family: 'Source Sans 3'; src: url('/dublin/fonts/SourceSans3.woff2') format('woff2'); font-weight: 300 700; font-display: swap; }
   /* Site palette (navy UI, gold for the finding); data colours as in the paper's figures:
      teal = own attitudes and in-groups, purple = perceived attitudes and out-groups, red = your estimate */
   :root {
@@ -500,7 +501,7 @@
 <body>
 <header class="app-bar">
   <a class="home-mark" href="https://philipplutz.org/" target="_top" title="philipplutz.org"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="100" fill="#142E49"/><path fill="#FFFFFF" transform="translate(65.36 361.84) scale(0.32042 -0.32042)" d="M35.7 0V50.3L177.1 65.3H216.7L358.1 50.3V0ZM114.2 0Q116.2 51 116.7 102Q117.2 153 117.2 205.5Q117.2 258 117.2 310V350.2Q117.2 402.1 117.2 454Q117.2 505.9 116.7 557.8Q116.2 609.7 114.2 660.7H268.7Q267.7 610.7 266.7 558.8Q265.7 506.9 265.7 455Q265.7 403.2 265.7 350.2V289.2Q265.7 245.4 265.7 198.5Q265.7 151.6 266.7 101.8Q267.7 52 268.7 0ZM191.2 254.7V308.4H304.7Q353.8 308.4 385.1 327.6Q416.4 346.8 431.5 381.9Q446.7 417 446.7 462.7Q446.7 533.1 409.9 569.7Q373.1 606.4 300.7 606.4H191.2V660.7H306.8Q406.3 660.7 468 635.9Q529.7 611.2 559 566.5Q588.3 521.7 588.3 462.3Q588.3 405.9 560.8 358.5Q533.3 311.2 470.3 282.9Q407.2 254.7 300.1 254.7ZM35.7 610.3V660.7H191.2V595.3H177.1Z M631.7 0V50.3L773.1 65.3H787.2V0ZM710.2 0Q712.2 51.3 712.7 102.1Q713.2 152.9 713.2 201.6Q713.2 250.2 713.2 294.5V350.2Q713.2 402.8 713.2 454.5Q713.2 506.1 712.7 558.1Q712.2 610.1 710.2 660.7H864.7Q863.7 610 862.7 558.3Q861.7 506.7 861.7 454.7Q861.7 402.7 861.7 350.2V293.1Q861.7 249.6 861.7 201.3Q861.7 153 862.7 102.1Q863.7 51.3 864.7 0ZM787.2 0V55.2H1081.3L1045.3 26.2L1079.2 193.7H1154.2L1144.2 0ZM631.7 610.3V660.7H948.9V610.3L805.5 595.3H773.1Z"/></svg><span>Philipp Lutz, philipplutz.org</span></a>
-  <a class="app-brand" href="./" data-t="title">What do you know about immigration?</a>
+  <a class="app-brand" href="/immigration-facts/" data-t="title">What do you know about immigration?</a>
   <div class="app-bar-right"><a class="home-link" href="https://philipplutz.org/" target="_top">philipplutz.org</a>
   <div class="toolbar"><select class="lang-toggle" id="lang"><option value="de">DE</option><option value="fr">FR</option><option value="it">IT</option><option value="en">EN</option></select><button class="theme-toggle" id="themeBtn" aria-label="Dark mode" aria-pressed="false"><svg class="sun" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.66-5.66a.5.5 0 0 1 0 .71l-1.41 1.41a.5.5 0 1 1-.71-.7l1.41-1.42a.5.5 0 0 1 .71 0zM4.46 11.54a.5.5 0 0 1 0 .7l-1.41 1.42a.5.5 0 0 1-.71-.71l1.41-1.41a.5.5 0 0 1 .71 0zm9.2 2.12a.5.5 0 0 1-.71 0l-1.41-1.41a.5.5 0 0 1 .7-.71l1.42 1.41a.5.5 0 0 1 0 .71zM4.46 4.46a.5.5 0 0 1-.71 0L2.34 3.05a.5.5 0 1 1 .71-.71l1.41 1.41a.5.5 0 0 1 0 .71z"/></svg><svg class="moon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278z"/></svg></button></div></div>
 </header>
@@ -618,18 +619,22 @@ function result() {
     '<div class="card"><h2>' + t('dh') + '</h2><p>' + t('dt', { n: A.filter(function (a, k) { return (a.e - Q[k].v) * SG[k] > 0; }).length }) + '</p>' + lean() + '<p class="answer-note">' + t('dn') + '</p></div>' +
     '<div class="card"><h2>' + t('qq') + '</h2><p class="chart-key" style="margin-bottom:14px">' + dot('var(--c-user)', 'ky') + dot('var(--c-teal-line)', 'ko') + dot('var(--c-purple)', 'ks') + '</p>' +
     Q.map(function (q, k) { return '<div class="q-row"><div class="q-head"><span class="group-name">' + (k + 1) + '. ' + q.k[lang] + '</span><span class="q-num"><b style="color:var(--c-user-text)">' + pct(A[k].e) + '</b> <b style="color:var(--c-teal-text)">' + pct(q.v) + '</b> <b style="color:var(--c-purple)">' + pct(q.avg) + '</b></span></div>' + strip(q, A[k]) + (q.n ? '<p class="answer-note">' + q.n[lang] + '</p>' : '') + '</div>'; }).join('') + '</div>' +
-    '<div class="card" id="att"></div><div class="takeaway"><span class="takeaway-label">' + t('fl') + '</span>' + t('fi') + '</div><div class="btn-row end-row"><button class="btn btn-primary share-test" id="sh">' + t('sh') + '</button><button class="btn btn-secondary" id="ag">' + t('again') + '</button></div><a class="next-test" href="https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=' + (lang === 1 ? 'de' : 'en') + '"><span>' + t('nt') + '</span>' + t('nn') + '</a>';
+    '<div class="card" id="att"></div><div class="takeaway"><span class="takeaway-label">' + t('fl') + '</span>' + t('fi') + '</div><div class="btn-row end-row"><button class="btn btn-primary share-test" id="sh">' + t('sh') + '</button><button class="btn btn-secondary" id="ag">' + t('again') + '</button></div><a class="next-test" href="https://philipplutz.github.io/migration-perception/' + (lang === 1 ? 'de' : 'en') + '/"><span>' + t('nt') + '</span>' + t('nn') + '</a>';
   views(M, G);
   $('sh').onclick = function () { share(this); };
   $('ag').onclick = function () { V = [null, null, null, null, null]; open = false; A.forEach(function (a) { a.e = a.s = null; }); at = 0; draw(true); };
 }
 // Share: the phone's own share menu, elsewhere the link is copied. Only the link to the test is passed on, never the answers
 function share(b) {
-  var d = { title: t('title'), url: 'https://philipplutz.org/immigration-facts/?lang=' + LANGS[lang] };
+  var d = { title: t('title'), url: 'https://philipplutz.org/immigration-facts/' + LANGS[lang] + '/' };
   if (navigator.share && matchMedia('(hover: none)').matches) { navigator.share(d).catch(function () {}); return; }
   navigator.clipboard.writeText(d.url).then(function () { b.textContent = t('shd'); setTimeout(function () { b.textContent = t('sh'); }, 2000); });
 }
-function setLang(l) { lang = LANGS.indexOf(l); try { var u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u); } catch (e) {} draw(false); }
+// Each language has its own address (immigration-facts/de/ and so on: a small page with the title, text and picture of the
+// link preview that opens this test). The address bar shows it, so that a copied or shared address has the right preview.
+function address() { var c = document.querySelector('link[rel=canonical]'); if (c) c.href = 'https://philipplutz.org/immigration-facts/' + LANGS[lang] + '/';
+  try { history.replaceState(null, '', BASE + LANGS[lang] + '/' + location.hash); } catch (e) {} }
+function setLang(l) { lang = LANGS.indexOf(l); address(); draw(false); }
 $('lang').addEventListener('change', function (e) { setLang(e.target.value); });
 var root = document.documentElement;
 function theme(m, save) { root.setAttribute('data-theme', m); $('themeBtn').setAttribute('aria-pressed', String(m === 'dark')); if (save) try { localStorage.setItem('pl-theme', m); } catch (e) {} }
@@ -637,7 +642,8 @@ $('themeBtn').addEventListener('click', function () { theme(root.getAttribute('d
 theme(root.getAttribute('data-theme') || 'light');
 // language: from the link (?lang=fr), else the browser's, else English
 var w = new URLSearchParams(location.search).get('lang'), br = (navigator.languages || [navigator.language || 'en']).map(function (x) { return x.slice(0, 2); }).filter(function (x) { return LANGS.indexOf(x) >= 0; })[0];
-lang = LANGS.indexOf(LANGS.indexOf(w) >= 0 ? w : br || 'en'); draw(false);
+var BASE = new URL('.', location.href).pathname;
+setLang(LANGS.indexOf(w) >= 0 ? w : br || 'en');
 })();
 </script>
 </body></html>
