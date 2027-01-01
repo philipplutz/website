@@ -1604,3 +1604,11 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 /* Wide screens: title and text start at the same place on every page, also next to the photo on Engagement and the search field on Publications */
 @media (min-width: 1330px) { body:has(.engagement-photo) main.content { margin-left: 116px; } }
 @media (min-width: 768px) { .pub-timeline #title-block-header { margin-top: -8px; } }
+
+/* Search results: a long title stays beside its icon on phones; text keeps clear of the right edge */
+.aa-Panel .search-result-title-container { flex-wrap: nowrap !important; align-items: flex-start; }
+.aa-Panel .search-result-title-container .search-result-title { flex: 1 1 auto; min-width: 0; line-height: 1.35; padding-right: 0.8rem; }
+.aa-Panel .search-result-text, .aa-Panel .search-result-section { padding-right: 0.8rem; }
+
+/* Print: a figure stays on one page with its title; films leave no empty frame */
+@media print { .pub-fig { break-inside: avoid; } .pub-film { display: none !important; } }
