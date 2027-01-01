@@ -1376,7 +1376,7 @@ body:not(.pub-timeline) main li:has(.pub-takeaway) { margin-bottom: 1.1rem; }
   .print-only { display: block; }
   .scholar-stats .ss-date::after { content: none; }
   #quarto-header, footer.footer, #quarto-back-to-top, .pub-nav, .pub-sections, .agenda-filter, .pub-search, .ss-alert, .yr-more,
-  .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .btn-lines, main .app-actions { display: none !important; }
+  .home-quick, .cv-frame, .cv-mobile, main button, main .pub-btn, main .btn-line, main .app-actions { display: none !important; }
   main details:not([open]):not(.print-open) { display: none !important; }   /* closed extras stay out; lists of earlier items are opened (pub-icons.html) */
   body.yrs-short .yr-old { display: block !important; }                     /* all years, also those folded in on narrow screens */
   li, .agenda-tile, .app-card, .proj-findings, .pub-takeaway { break-inside: avoid; }
@@ -1612,3 +1612,8 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
 
 /* Print: a figure stays on one page with its title; films leave no empty frame */
 @media print { .pub-fig { break-inside: avoid; } .pub-film { display: none !important; } }
+
+/* Abstract, Key points, Cite and Share open under the line of their button (pub-icons.html) */
+.btn-part { display: block; }
+.btn-part > details.in-row[open], .btn-part > .cite-box { margin: 0.45rem 0 0.5rem; }
+@media (prefers-reduced-motion: no-preference) { .btn-part > details.in-row { transition: margin .28s ease; } }
