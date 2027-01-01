@@ -4,13 +4,13 @@ Source: https://philipplutz.org (generated from the site's pages at each build)
 
 ## Short bio
 
-Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens form attitudes and perceptions on immigration, and how European states cooperate on migration. He holds a PhD in political science from the University of Bern.
+Philipp Lutz is a political scientist at the University of Geneva (Switzerland), where he is an SNSF Ambizione Fellow, and at the Vrije Universiteit Amsterdam (Netherlands), where he is a Senior Assistant Professor. He studies the politics of immigration in Europe&rsquo;s liberal democracies: how governments make migration policy, how citizens perceive and evaluate immigration, and how European states cooperate on migration. He holds a PhD in political science from the University of Bern.
 
 Philipp Lutz is a political scientist working in Switzerland and the Netherlands, at the [University of Geneva](https://www.unige.ch/sciences-societe/speri/membres/enseignants-chercheurs/philipp-lutz) (SNSF Ambizione Fellow) and the [Vrije Universiteit Amsterdam](https://research.vu.nl/en/persons/philipp-lutz/) (Senior Assistant Professor).
 
 [Email](mailto:p.lutz@vu.nl)[CV](https://philipplutz.org/cv.html)[Google Scholar](https://scholar.google.com/citations?user=Ml32muAAAAAJ)
 
-Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens form perceptions and attitudes on immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original datasets, comparative analysis and survey experiments.
+Liberal democracies are caught between economic pressures for openness and political demands for closure. I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy-making, how citizens perceive and evaluate immigration and European integration, and how states cooperate to govern migration at the European and international levels. My work combines original measures and datasets with comparative analysis, surveys and experiments.
 
 ## Research agendas
 
@@ -22,9 +22,9 @@ Through migration policies, states decide who may enter, under which conditions 
 
 ### Public opinion and perceptions
 
-*What shapes public preferences and perceptions on immigration?*
+*What do citizens think about immigration, and why?*
 
-Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form preferences and perceptions on immigration and European integration.
+Public opinion on immigration rests on preferences shaped by conflicting pressures and on perceptions that often diverge from reality. I study how citizens form these preferences and perceptions, on immigration as well as on European integration.
 
 ### European migration governance
 
@@ -46,6 +46,10 @@ States guard their sovereignty over borders and admission, yet they increasingly
 [Annual Congress of the Swiss Political Science Association](https://www.svpw-assp.ch/spsa-annual-congress)
 University of Lucerne (CH)
 
+16–18 Jun 2027
+[International Conference of Europeanists (CES)](https://councilforeuropeanstudies.org/2027-ces-conference/)
+Leiden University (NL)
+
 ### News [ Subscribe](https://philipplutz.org/news.xml)
 
 [All news →](https://philipplutz.org/news.html)
@@ -62,15 +66,15 @@ Department of Political Science and International RelationsBoulevard du Pont d'A
 
 ## Publications
 
-Jump to:[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Books](https://philipplutz.org/#books)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
+Jump to[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
 
 ### Peer-reviewed journal articles (31)
 
 #### 2026
 
-- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, FirstView.
-The proliferation of provisions facilitating labour mobility in preferential trade agreements follows a trade logic of economic interdependence, not a migration control logic.
-[PDF](https://rdcu.be/TfLEyduaBCPa) · [DOI](https://doi.org/10.1007/s11558-026-09654-2) · [Supplementary material](https://media.springernature.com/original/springer-static/esm/art%3A10.1007%2Fs11558-026-09654-2/MediaObjects/11558_2026_9654_MOESM1_ESM.pdf) · [Replication files](https://zenodo.org/records/22900298)
+- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) Trading migration? Explaining mobility provisions in preferential trade agreements. *The Review of International Organizations*, online first.
+Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
+[PDF](https://philipplutz.org/publications/lutz_et_al2026_RIO.pdf) · [DOI](https://doi.org/10.1007/s11558-026-09654-2) · [Supplementary material](https://philipplutz.org/publications/lutz_et_al2026_RIO_supplementary.pdf) · [Replication files](https://zenodo.org/records/22900298) · [Data explorer](https://philipplutz.org/mita/)
 
   Abstract: Notwithstanding a generally unfavorable political climate regarding international migration, preferential trade agreements (PTAs) increasingly include provisions facilitating the temporary movement of specific categories of workers. Today, approximately seven in ten newly concluded PTAs contain clauses that enable the mobility of workers and businesspeople—particularly business visitors and intra-corporate transferees, who constitute a substantial share of skilled temporary migration in advanced industrial economies. This trend is striking given states’ longstanding emphasis on preserving sovereign control over migration policy. This article investigates the drivers of mobility provisions in PTAs and the implications for broader economic and migration policy. We develop and test three theoretical logics: (1) a trade logic grounded in interests resulting from economic interdependence; (2) a politics logic centered on migration control objectives; and (3) an institutional logic emphasizing path dependence and diffusion. Drawing on the MITA dataset, which codes mobility provisions in PTAs globally from 1960 to 2020, we find that economic interdependence and institutional path dependence are the primary forces behind mobility provisions, while migration control prerogatives have little explanatory power for either the presence, scope, or depth of these provisions. Our findings underscore the economic rationale behind mobility provisions in trade agreements, highlighting a pattern of selective liberalization for highly skilled workers and an increasingly fragmented landscape of migration governance. Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 - **Lutz, P.**, & Crum, B. (2026) Fair enough? Citizens’ preferences on refugee distribution in the EU. *European Journal of Political Research*, FirstView.
@@ -78,39 +82,39 @@ European citizens want a fairer distribution of refugees across the EU, yet lean
 [PDF](https://philipplutz.org/publications/lutz_crum2026.pdf) · [DOI](https://doi.org/10.1017/S1475676526101595) · [Supplementary material](https://philipplutz.org/publications/lutz_crum2026supp.pdf) · [Pre-registration](https://osf.io/5bwzc) · [Replication files](https://philipplutz.org/publications/Lutz_Crum_EJPR_replication_files.zip)
 
   Abstract: How should asylum seekers be distributed across EU member states? And can EU citizens agree on the principles underlying such distribution? While scholars have proposed various fairness principles – such as allocation based on population size, wealth, or past intake – we know little about which principles citizens support. Using an original population survey in six EU member states, this study examines public preferences for distributive fairness in asylum governance. We find widespread dissatisfaction with the status quo of large asymmetries in refugee numbers and broad support for European responsibility sharing based on fair distribution. However, there are significant differences between member states in the principles that citizens support, and these preferences are also affected by the principles that would keep the number of refugees in their own country at a minimum. These findings suggest that while there is a transnational consensus on the need to move to a fairer distribution of refugees in the EU, its practical operationalisation reveals the deeper political divides on the matter. Funding: Swiss National Science Foundation (grant 208858).
-- **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, OnlineFirst.
+- **Lutz, P.**, & Does, S. (2026) Seeing divides: Citizens’ biased perceptions of political cleavages. *Political Behavior*, online first.
 Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is.
-[PDF](https://philipplutz.org/publications/lutz_does2026.pdf) · [DOI](https://doi.org/10.1007/s11109-026-10181-4) · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11109-026-10181-4/MediaObjects/11109_2026_10181_MOESM1_ESM.docx) · [Replication files](https://doi.org/10.7910/DVN/WIMUVL) · [Self-test [EN[ (English)]{.visually-hidden}](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en) [DE[ (German)]{.visually-hidden}](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=de)]{.pub-btn .pub-multi}
+[PDF](https://philipplutz.org/publications/lutz_does2026.pdf) · [DOI](https://doi.org/10.1007/s11109-026-10181-4) · [Supplementary material](https://philipplutz.org/publications/lutz_does2026_supplementary.pdf) · [Replication files](https://doi.org/10.7910/DVN/WIMUVL) · [Self-test [EN[ (English)]{.visually-hidden}](https://philipplutz.org/public-opinion/?lang=en) [DE[ (German)]{.visually-hidden}](https://philipplutz.org/public-opinion/?lang=de)]{.pub-btn .pub-multi}
 
   Abstract: Citizens’ perceptions of political divides shape democratic processes, yet we know little about how these divides are mentally represented. This article develops a conceptual framework that integrates cleavage theory with the study of meta-perceptions—individuals’ beliefs about the attitudes of social groups—to examine how people cognitively map political cleavages. We argue that these perceptions are systematically distorted by cognitive biases, which operate in three distinct ways: egocentrism (projecting one’s own views onto others), conservatism (assuming others hold more conservative attitudes than they actually do), and false polarization (overestimating attitudinal differences between groups). Using original survey data from Germany and focusing on immigration as a prominent contemporary cleavage issue, we measure cleavage perceptions and introduce a novel method to decompose perceptual errors into three distinct biases. The results provide robust evidence for the presence of all three biases and show that they interact asymmetrically across the cleavage spectrum, producing structured misperceptions that mirror underlying political divides. These findings illuminate the cognitive foundations of political cleavages and suggest that psychological mechanisms embedded in social structures can systematically distort citizens’ understanding of societal divisions, with implications for democratic deliberation and political behavior.
     Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 - **Lutz, P.**, Trauner, F., & Stutz, P. (2026) Towards more fairness among states: How Dublin transfers redistribute asylum responsibility. *European Union Politics*, 27(3): 533–556.
 Transfers of asylum seekers under the Dublin system change the overall distribution across member states only marginally, but contrary to common perceptions, they make it modestly fairer.
-[PDF](https://philipplutz.org/publications/lutz_et_al2026_EUP.pdf) · [DOI](https://doi.org/10.1177/14651165261446534) · [Supplementary material](https://philipplutz.org/publications/lutz_et_al2026_supplementary.pdf) · [Replication files](https://philipplutz.org/EUP_replication_files.zip) · [Data explorer](https://philipplutz.shinyapps.io/dublin_app/) · [Blog post (LSE EUROPP)](https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/) · [Discussion paper (EPC)](https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/) · [Press release](https://vu.nl/en/news/2026/dublin-asylum-system-fairer-than-assumed-but-not-by-design) · [Op-ed (EUobserver)](https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/)
+[PDF](https://philipplutz.org/publications/lutz_et_al2026_EUP.pdf) · [DOI](https://doi.org/10.1177/14651165261446534) · [Supplementary material](https://philipplutz.org/publications/lutz_et_al2026_supplementary.pdf) · [Replication files](https://philipplutz.org/EUP_replication_files.zip) · [Data explorer](https://philipplutz.org/dublin/) · [Blog post (LSE)](https://blogs.lse.ac.uk/europpblog/2026/05/15/eu-dublin-system-asylum-fairness-statistics/) · [Discussion paper (EPC)](https://www.epc.eu/publication/towards-a-fairer-eu-asylum-policy-lessons-from-the-dublin-system-for-the-eus-solidarity-mechanism/) · [Press release](https://vu.nl/en/news/2026/dublin-asylum-system-fairer-than-assumed-but-not-by-design) · [Op-ed (EUobserver)](https://euobserver.com/219709/new-data-shows-eus-dublin-asylum-relocation-was-better-than-its-unfair-reputation/)
 
   Abstract:     Solidarity and fairness in allocating refugee protection responsibilities is a central challenge in European asylum governance. The Dublin Regulation, assigning responsibility primarily to first countries of entry, has been criticised for exacerbating unequal burdens to member states. Yet systematic evidence on how Dublin transfers affect the distribution of responsibilities remains scarce. This article analyses Dublin statistics from 2008 to 2024 using a distribution key based on member states’ size and wealth as normative benchmark. We assess whether Dublin transfers reduce or exacerbate asymmetries between member states. Contrary to common perceptions, Dublin transfers modestly reduce inequitable distribution of asylum responsibilities, resulting from geographic arrival patterns paired with partial implementation. These findings challenge prevailing critiques and offer insights for evaluating the EU's solidarity mechanism.
     Funding: Swiss National Science Foundation (grant 208858) and Research Foundation – Flanders (FWO).
-- **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, FirstView.
+- **Lutz, P.** & Bachelet, M. (2026) Europe's immigration divide: multidimensional responsibility-sharing as a solution? *Journal of European Public Policy*, online first.
 Preferences on contributions to European migration policy follow the same pattern across member states, with relocation least popular, leaving little room for national specialisation.
 [PDF](https://philipplutz.org/publications/lutz_bachelet2026.pdf) · [DOI](https://doi.org/10.1080/13501763.2026.2636284) · [Supplementary material](https://philipplutz.org/publications/lutz_bachelet2026_supplementary.pdf) · [Pre-registration](https://osf.io/7x9nm/overview?view_only=50230b81235849889502c9799d6a66fc) · [Replication files](https://philipplutz.org/lutz_bachelet2026_replication.zip) · [Policy brief (nccr – on the move)](https://philipplutz.org/publications/lutz_bachelet_policybrief.pdf)
 
   Abstract: Immigration poses a fundamental challenge for the European Union, with deep political divisions complicating efforts to achieve effective collective governance. One proposed response is multidimensional responsibility-sharing, in which member states engage in European migration governance through different types of contributions aligned with their capacities and preferences. To what extent can such an approach overcome Europe’s divide on immigration and mobilise public support? Drawing on original survey data from six EU member states, we assess the potential for multidimensional responsibility-sharing by first mapping citizens’ evaluations of different contribution types and, second, analysing whether these preferences reflect countries’ positions in the migration regime or individual ideological orientations. Our findings show broad support for responsibility-sharing and clear differentiation between contribution types: refugee relocation is least preferred, whereas financial contributions and joint border control are more widely accepted. Preference patterns, however, are remarkably consistent across member states and driven primarily by ideology rather than structural characteristics of national contexts. Consequently, the scope for complementary national specialisation in European migration governance is limited. While multidimensional responsibility-sharing may facilitate political adoption of a common policy, it provides limited practical leverage for overcoming Europe's divide on actual contributions to European migration governance.
   Funding: Swiss National Science Foundation (grant 208858).
 - Manser-Egli, S. & **Lutz, P.** (2026) Integration for whom? The migration bias in social norms. *European Societies*, 28(3): 569–588.
-The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+In Switzerland, immigrants face stronger integration norms than society at large, above all on social participation and respect for traditions and laws, but only in the German-speaking part.
 [PDF](https://direct.mit.edu/euso/article-pdf/28/3/569/2531440/euso.a.30.pdf) · [DOI](https://doi.org/10.1162/euso.a.30) · [Supplementary material](https://philipplutz.org/publications/lutz_manseregli_supplementary.pdf) · [Replication files](https://philipplutz.org/lutz_manseregli_replication.zip) · [Blog post [EN[ (English)]{.visually-hidden}](https://www.defacto.expert/2025/11/17/integration-dispensation-why-immigrants-face-stronger-social-norms/?lang=en) [DE[ (German)]{.visually-hidden}](https://www.defacto.expert/2025/11/17/integrationsdispensation-warum-fuer-migrantinnen-strengere-soziale-normen-gelten/) [FR[ (French)]{.visually-hidden}](https://www.defacto.expert/2025/11/17/dispense-dintegration-pourquoi-les-migrant-es-sont-soumis-es-a-des-normes-sociales-plus-strictes/?lang=fr) [NL[ (Dutch)]{.visually-hidden}](https://www.socialevraagstukken.nl/migratiesamenleving/voor-immigranten-gelden-strengere-sociale-normen/)]{.pub-btn .pub-multi}
 
   Abstract: Integration has become a dominant framework in the governance of immigration, indicating what states and ‘host societies’ expect immigrants to do and how to behave to become accepted members of the receiving country. Critical scholarship has argued that this creates an unequal normative burden: ‘immigrants’ are subject to integration demands, while ‘native citizens’ are exempt. Despite this widely acknowledged ‘integration dispensation’, the asymmetry of expectations has not been empirically tested. In this article, we conceptualize immigrant integration in terms of social norms—expectations regarding the social, economic, cultural, and political participation—and develop a theory of a migration bias: the idea that these norms are stronger for immigrants than for society at large. We test this hypothesis using a population-based survey experiment in Switzerland. Our results provide evidence for a migration bias, particularly in the social dimension of integration and expectations concerning respect for laws and constitutional values. However, this bias is context dependent, appearing in the German-speaking part of Switzerland but not in the French-speaking counterpart. These findings provide novel insights into the popular understanding of immigrant integration and the nature of social norms and citizenship in diverse societies.
   Funding: nccr – on the move (collaborative project grant).
 - **Lutz, P.** & Caballero-Vélez, D. (2026) Refugee protection as a public good: What benefits do states derive? *Perspectives on Politics*, 24(2): 555–570.
-The benefits states derive from refugee protection (legitimacy, security, reputation and development) depend on how they define their interests and which norms they follow.
+The benefits states derive from refugee protection (legitimacy, security, reputation and development) are politically constructed through contested interests and norms.
 [PDF](https://philipplutz.org/publications/lutz_caballero2024.pdf) · [DOI](https://doi.org/10.1017/S1537592724001014)
 
   Abstract: While a growing number of refugees is in need of humanitarian protection, most states are reluctant to admit them. For more than two decades, scholars have thought to understand this intricate challenge of international governance through the prism of collective action theory and the concept of refugee protection as an international public good. However, the specific benefits that states gain from refugee protection and that are assumed to constitute the public good remain surprisingly vague and under-specified. In this Reflection, we make three contributions to address this issue. First, we take stock of the literature and assess the evolution of the collective action theory in asylum governance. Second, we identify and conceptualize legitimacy, security, reputation, and development as four types of benefits that states derive from refugee protection. Third, we discuss the limitations of the dominant rational-choice approach and contend that the nature of refugee protection in the international realm is the product of international and domestic politics based on the contestation of interests and norms. These insights result in a series of recommendations for future research of refugee protection as a collective action problem.
   Funding: Swiss National Science Foundation (grant 208858).
 - **Lutz, P.** & Bitschnau, M. (2026) Beyond innumeracy: Measuring public misperceptions about immigration. *Political Science Research and Methods*, 14(4): 1326–1343.
 Much of what looks like public misperception about immigration is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.
-[PDF](https://philipplutz.org/publications/lutz_bitschnau2025.pdf) · [DOI](https://doi.org/10.1017/psrm.2025.10055) · [Supplementary material](https://philipplutz.org/publications/lutz_bitschnau2025_supplementary.pdf) · [Replication files](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/EPX9VY) · [Blog post [EN[ (English)]{.visually-hidden}](https://theloop.ecpr.eu/why-we-need-to-rethink-what-we-know-about-public-views-on-immigration/) [DE[ (German)]{.visually-hidden}](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/) [FR[ (French)]{.visually-hidden}](https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/)]{.pub-btn .pub-multi}
+[PDF](https://philipplutz.org/publications/lutz_bitschnau2025.pdf) · [DOI](https://doi.org/10.1017/psrm.2025.10055) · [Supplementary material](https://philipplutz.org/publications/lutz_bitschnau2025_supplementary.pdf) · [Replication files](https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/EPX9VY) · [Self-test [EN[ (English)]{.visually-hidden}](https://philipplutz.org/immigration-facts/?lang=en) [DE[ (German)]{.visually-hidden}](https://philipplutz.org/immigration-facts/?lang=de) [FR[ (French)]{.visually-hidden}](https://philipplutz.org/immigration-facts/?lang=fr) [IT[ (Italian)]{.visually-hidden}](https://philipplutz.org/immigration-facts/?lang=it)]{.pub-btn .pub-multi} · [Blog post [EN[ (English)]{.visually-hidden}](https://theloop.ecpr.eu/why-we-need-to-rethink-what-we-know-about-public-views-on-immigration/) [DE[ (German)]{.visually-hidden}](https://nccr-onthemove.ch/blog/fehlannahmen-oder-blosses-raten-einblicke-in-die-offentliche-sicht-auf-migration/) [FR[ (French)]{.visually-hidden}](https://nccr-onthemove.ch/blog/croyances-erronees-ou-simples-approximations-comprendre-les-perceptions-du-public-sur-limmigration/)]{.pub-btn .pub-multi}
 
   Abstract: Public perceptions of immigration are often inaccurate, yet research lacks conceptual clarity and valid measurement of these misperceptions. Prior work focuses mainly on population innumeracy (misestimating immigrant shares) and cannot distinguish genuine misperceptions from mere guessing. We introduce a survey module that captures multiple dimensions of immigration-related perceptions alongside respondents’ confidence in their estimates. Using population survey data from Switzerland, we develop confidence-weighted indicators that separate misperception from guessing. Although inaccurate perceptions are widespread across several immigration domains, they are less prevalent than often assumed; guessing accounts for a substantial share of observed inaccuracy. This measurement strategy enables more precise empirical tests of theories linking perceptions to political attitudes and behavior.
 
@@ -118,13 +122,13 @@ Much of what looks like public misperception about immigration is uninformed gue
 
 - Bartl, W. & **Lutz, P.** (2025) Comparing refugee dispersal policies: Varieties of responsibility-sharing in Europe. *Governance*, 38(4): e70072.
 Most European countries disperse asylum seekers through binding allocation with incentives and local discretion; those with high past arrivals and strong local autonomy are more restrictive.
-[PDF](https://philipplutz.org/publications/bartl_lutz2025.pdf) · [DOI](https://doi.org/10.1111/gove.70072) · [Supplementary material](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fgove.70072&file=gove70072-sup-0001-suppl-data.docx) · [Dataset & Replication](http://dx.doi.org/10.25673/1914118-10.2)
+[PDF](https://philipplutz.org/publications/bartl_lutz2025.pdf) · [DOI](https://doi.org/10.1111/gove.70072) · [Supplementary material](https://philipplutz.org/publications/bartl_lutz2025_supplementary.pdf) · [Dataset & replication files](http://dx.doi.org/10.25673/1914118-10.2)
 
   Abstract: Many European countries are concerned about the asymmetric distribution of refugees within their territory. In response, they have developed policies to spatially disperse asylum seekers. Yet, we lack a comprehensive understanding of such refugee dispersal policies (RDPs). This article fills that gap with two contributions. First, we conceptualize RDPs as systems of subnational responsibility-sharing in asylum governance, defined along five policy attributes and three ideal types. Second, we introduce a novel dataset covering the dispersal policies of 32 European countries and develop an index of policy restrictiveness. We show that dispersal is widespread but varies in formality and design. Most countries adopt a negotiated model combining binding spatial allocation, material incentives, and discretionary dispersal criteria. Restrictiveness is higher in states with high past arrivals and strong local autonomy. Our findings offer new insights into the spatial governance of asylum and the institutional design of responsibility-sharing mechanisms.
   Funding: Swiss National Science Foundation (grant 208858).
 - Lavenex, S., Hoffmeyer-Zlotnik, P., Alvarado, M. & **Lutz, P.** (2025) Attracting migrants through the backdoor: Business migration in Switzerland. *Migration Studies*, 13(3): mnaf028.
 Business migration lets governments meet labour demand without political backlash, through temporary admission, restricted rights and little public attention.
-[PDF](https://philipplutz.org/publications/lavenex_et_al2025.pdf) · [DOI](https://doi.org/10.1093/migration/mnaf028) · [Supplementary material](https://academic.oup.com/migration/article/13/3/mnaf028/8232804#supplementary-data)
+[PDF](https://philipplutz.org/publications/lavenex_et_al2025.pdf) · [DOI](https://doi.org/10.1093/migration/mnaf028) · [Supplementary material](https://philipplutz.org/publications/lavenex_et_al2025_supplementary.pdf)
 
   Abstract: In regulating immigration, governments in Western democracies face a ‘liberal paradox’: they must balance economic and judicial pressures to admit and protect migrants with domestic political demands for restriction. A key strategy to navigate this tension is the ‘market model’ of migration policy, which emphasizes temporariness and limited rights. While commonly associated with low-skilled migration, we argue that this model also applies to highly skilled business migration. Business migrants—such as intra-corporate transferees, business visitors, and contractual service suppliers—form a substantial share of labour mobility but do not formally enter host labour markets, circumventing both associated rights and politicization. In this article, we study the policy frameworks and political dynamics surrounding business migration, demonstrating how it serves as an escape route from the liberal paradox. Key characteristics of business migration—temporary admission, restricted rights, ‘quiet politics’, and all-party consensus—enable governments to meet economic demands while limiting political backlash. Analysing Switzerland, a most likely case, we show how business migration operates as a high-skilled variant of the market model, reconciling economic openness with political closure. This study sheds light on the broader implications of business migration for immigration policy and politics in Western democracies.
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897) and Horizon Europe project GS4S.
@@ -136,7 +140,7 @@ Business migration makes up nearly half of regulated labour immigration into Swi
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897) and Horizon Europe project GS4S.
 - **Lutz, P.** (2025) Do immigrants at bay keep the xenophobes away? Post-entry rights and public opposition to immigrant admission. *European Political Science Review*, 17(1): 128–142.
 Restricting immigrants' welfare rights reduces public opposition to their admission; restricting residence rights does not.
-[PDF](https://philipplutz.org/publications/lutz2024.pdf) · [DOI](https://doi.org/10.1017/S1755773924000183) · [Supplementary material](https://philipplutz.org/EPSR2024_supplementary.zip) · [Replication files](https://philipplutz.org/replication_files_EPSR_LUTZ2025.zip)
+[PDF](https://philipplutz.org/publications/lutz2024.pdf) · [DOI](https://doi.org/10.1017/S1755773924000183) · [Supplementary material](https://philipplutz.org/EPSR2024_supplementary.zip) · [Replication files](https://doi.org/10.5281/zenodo.18394988)
 
   Abstract: Many citizens in liberal democracies are concerned about immigration and its impact on their countries. Governments often seek to address these concerns by restricting the post-entry rights of immigrants such as the right to permanent settlement or access to welfare benefits. Thereby, it is expected that immigrants with an inferior legal status are (perceived as) less threatening to natives and, as a result, make the latter more willing to accept new immigrants. Does this policy rationale indeed attenuate public opposition to immigrant admission and thus allow for the reconciliation of the economic need for immigrants with the political concerns of domestic constituents? This study advances the theoretical argument of a rights-conditionality in citizens’ immigration preferences and provides empirical evidence on the phenomenon. A factorial survey experiment among citizens in the United States and Switzerland tests the effect of residence and welfare rights on the public opposition to immigrant admission. The results show that restricting immigrants’ welfare rights does significantly decrease public opposition towards immigration across the two countries. In contrast, restricting immigrants’ residence rights does not, and in the context of Switzerland, even increases opposition to immigrant admission. Citizens critical of immigration are thus not per se more welcoming to immigrants if they receive an inferior legal status but seem to care about immigrants’ contributions and commitment to the receiving society. The findings highlight the importance of immigrants‘ post-entry rights in the view of citizens and show how the design of immigration policies may help to understand public immigration preferences.
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
@@ -145,19 +149,19 @@ Restricting immigrants' welfare rights reduces public opposition to their admiss
 
 - **Lutz, P.** (2024) Between common responsibility and national interest: When do Europeans support a common European migration policy? *European Union Politics*, 25(2): 313–332.
 Refugee arrivals shape support for a common EU migration policy through an identitarian backlash and through instrumental solidarity in line with national interests.
-[PDF](https://philipplutz.org/publications/lutz2024_EUP.pdf) · [DOI](https://doi.org/10.1177/14651165241226721) · [Supplementary material](https://philipplutz.org/publications/lutz2024_EUP_appendix.pdf) · [Replication files](https://philipplutz.org/Lutz2024_replication.zip)
+[PDF](https://philipplutz.org/publications/lutz2024_EUP.pdf) · [DOI](https://doi.org/10.1177/14651165241226721) · [Supplementary material](https://philipplutz.org/publications/lutz2024_EUP_supplementary.pdf) · [Replication files](https://philipplutz.org/Lutz2024_replication.zip)
 
   Abstract: The European Union has progressively communitarised its migration policy. The formation of public support for this integration of a core state power presents an intricate puzzle. On the one hand, immigration is part and parcel of the conflict around the opening and closing of nation states, and thereby mobilises nativist views and Euroscepticism. On the other hand, the European Union may serve as a shield against external threats such as uncontrolled immigration. This article sheds light on this conundrum by examining how refugee arrivals affect public support for a common European migration policy across 28 European Union member states between 1992 and 2021. The results lend support to a post-functionalist logic of an identitarian backlash against integration and a collective action logic of instrumental solidarity in line with national interests.
   Funding: Swiss National Science Foundation (grant 208858).
 - **Lutz, P.** (2024) Allowing mobility and preventing migration? The combination of entry and stay in immigration policies. *West European Politics*, 47(4): 840–866.
 Most liberal democracies allow labour mobility while preventing permanent settlement, a preference that fades as countries become used to large-scale immigration.
-[PDF](https://philipplutz.org/publications/lutz2023.pdf) · [DOI](https://doi.org/10.1080/01402382.2023.2185852) · [Supplementary material](https://ndownloader.figstatic.com/files/39704393)
+[PDF](https://philipplutz.org/publications/lutz2023.pdf) · [DOI](https://doi.org/10.1080/01402382.2023.2185852) · [Supplementary material](https://philipplutz.org/publications/lutz2023_supplementary.pdf) · [Replication files](https://philipplutz.org/publications/lutz2023_replication.zip)
 
   Abstract: Western democracies have an economic interest in admitting immigrants but at the same time they fear the political costs of doing so. A recurring idea to help reconcile this tension is to allow for temporary mobility of immigrants while restricting their permanent settlement. Trying to shed light on this matter, this article studies whether and when liberal democracies design immigration policies that prioritise (temporary) mobility over (permanent) migration. First, the underlying rationale of states for such a mobility preference is identified, before conceptualising the temporal design of immigration policies based on the combination of entry and stay regulations. Second, three theoretical explanations for the variation of countries’ mobility preference are developed: liberal constraints, institutional path-dependence and domestic politics. Third, a comparative analysis tests the arguments by studying the combination of entry and stay regulations in the immigration policies of 33 OECD countries between 1980 and 2010. The results confirm that most liberal democracies have a mobility preference in their immigration policies, but largely confined to labour migration and to a declining degree over the past decades. The temporal design of immigration policies is path-dependent on historical immigration regimes with a tendency towards a lower mobility preference the more countries become familiar with large-scale immigration.
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 - Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) Migration governance through trade agreements: Insights from the MITA dataset. *The Review of International Organizations*, 19(1): 147–173.
 Migration governance through trade agreements perpetuates global divides, with high-skilled mobility between developed economies and migration control in North–South agreements.
-[PDF](https://philipplutz.org/publications/lavenex_et_al2023.pdf) · [DOI](https://doi.org/10.1007/s11558-023-09493-5) · [Dataset](https://zenodo.org/records/7837954) · [Data explorer](https://philipplutz.shinyapps.io/MITA/) · [Supplementary material](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM1_ESM.docx) · [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip) · [Blog post (Migration Policy Centre)](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) · [Blog post (nccr – on the move)](https://nccr-onthemove.ch/blog/how-trade-agreements-shape-immigration-policy/)
+[PDF](https://philipplutz.org/publications/lavenex_et_al2023.pdf) · [DOI](https://doi.org/10.1007/s11558-023-09493-5) · [Dataset](https://zenodo.org/records/7837954) · [Data explorer](https://philipplutz.org/mita/) · [Supplementary material](https://philipplutz.org/publications/lavenex_et_al2023_supplementary.pdf) · [Replication files](https://static-content.springer.com/esm/art%3A10.1007%2Fs11558-023-09493-5/MediaObjects/11558_2023_9493_MOESM2_ESM.zip) · [Blog post (Migration Policy Centre)](https://migrationpolicycentre.eu/what-do-trade-agreements-have-to-do-with-migration-policy/) · [Blog post (nccr – on the move)](https://nccr-onthemove.ch/blog/how-trade-agreements-shape-immigration-policy/)
 
   Abstract: States struggle to establish multilateral cooperation on migration – yet they include more and more migration provisions in preferential trade agreements (PTAs). This article sheds light on this phenomenon by introducing the Migration Provisions in Preferential Trade Agreements (MITA) dataset. Covering 797 agreements signed between 1960 and 2020, this dataset offers a fine-grained coding of three types of migration provisions: those that facilitate the international mobility of service providers and labor migrants, protect migrant rights, and control unauthorized migration. Against the backdrop of limping multilateralism, we examine PTAs’ migration policy content with regard to two key cooperation dilemmas: conflicts of interest within developed countries and between them and developing countries. Facilitating business and labor mobility might be a possible way around the first dilemma, commonly referred to as the ‘liberal paradox': the tension between economic demands for openness and political calls for closure. Nevertheless, this facilitation is largely limited to highly skilled migrants and agreements between developed economies. Provisions for migration control tend to be included in agreements between developed and developing countries, which signals that states use issue-linkages to address the second dilemma, i.e. interest asymmetries. Finally, provisions for migrant rights stand out because they do not deepen over time. Our findings suggest that while PTAs have become an increasingly common venue for migration governance, the issue-linkage between trade and migration cooperation perpetuates entrenched divisions in the international system. The MITA dataset will allow researchers and policymakers to track the evolution of the trade-migration nexus and systematically investigate the motives for and effects of various migration provisions in PTAs.
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
@@ -171,19 +175,19 @@ The EU adds migration control clauses to its broader political agreements across
 
 - Lavenex, S. & **Lutz, P.** (2023) Third country access to EU agencies: Exploring spaces for influence. *Journal of Common Market Studies*, 61(6): 1563–1586.
 EU agencies increasingly open up to third countries, creating overlooked opportunities to influence EU policy, mostly for democratic, capable and wealthy states.
-[PDF](https://philipplutz.org/publications/lavenex_lutz2023.pdf) · [DOI](https://doi.org/10.1111/jcms.13455) · [Supplementary material](https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fjcms.13455&file=jcms13455-sup-0001-Online+Appendix_submission.docx)
+[PDF](https://philipplutz.org/publications/lavenex_lutz2023.pdf) · [DOI](https://doi.org/10.1111/jcms.13455) · [Supplementary material](https://philipplutz.org/publications/lavenex_lutz2023_supplementary.pdf)
 
   Abstract: EU decentralised agencies dispose of a wide network of external relations giving third countries various degrees of access to their management boards, secondary bodies and/or operational cooperation. These venues constitute hitherto under-explored opportunities for third country influence on EU laws and policies. Based on an original dataset, this article maps the widening scope and depth of third country de jure access to 26 EU agencies over time and provides first explanations for the variation across agencies and countries. We find that agency autonomy and international mandate as well as third country democracy, regulatory capacity, and wealth are positively correlated with access. Whilst the de jure provisions examined in this article capture the formal institutional scope for third country influence, they underline the potential for more detailed case studies on de facto third country influence and its determinants.
   Funding: Horizon 2020 project EU-IDEA and Swiss National Science Foundation (grant 204548).
-- Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2023) Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex. *Politics and Governance*, 11(2): 49–61.
+- Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2023) Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex. *Politics and Governance*, 11(2): 49–61.
 EU trade agreements mostly substitute multilateral migration norms, pursuing objectives that depart from those of existing international institutions.
-[PDF](https://philipplutz.org/publications/hoffmeyerzlotnik_et_al2023.pdf) · [DOI](https://doi.org/10.17645/pag.v11i2.6341) · [Supplementary material](https://www.cogitatiopress.com/politicsandgovernance/article/downloadSuppFile/6341/3069)
+[PDF](https://philipplutz.org/publications/hoffmeyerzlotnik_et_al2023.pdf) · [DOI](https://doi.org/10.17645/pag.v11i2.6341) · [Supplementary material](https://philipplutz.org/publications/hoffmeyerzlotnik_et_al2023_supplementary.pdf)
 
   Abstract: Intense pressure for international solutions and weak support for multilateral cooperation have led the EU to increasingly rely on its strongest foreign policy tool in the pursuit of migration policy goals: preferential trade agreements (PTAs). Starting from the fragmentary architecture of the migration regime complex we examine how the relevant content of the EU PTAs relates to multilateral institutions. Depending on the constellation of policy objectives, EU competence, and international interdependence, we propose a set of hypotheses regarding the conditions under which EU bilateral outreach via PTAs expands, complements, or substitutes international norms. Based on an original dataset of migration provisions in all EU PTAs signed between 1960 and 2020, we find that the migration policy content in EU PTAs expands or complements the objectives of multilateral institutions only to a very limited extent. Instead, the predominant constellation is one of substitution in which the EU uses its PTAs to promote migration policy objectives that depart from those of existing multilateral institutions.
   Funding: nccr – on the move (Swiss National Science Foundation).
 - **Lutz, P.** & Bitschnau, M. (2023) Misperceptions about immigration: Reviewing their nature, motivations and determinants. *British Journal of Political Science*, 53(2): 674–689.
 Misperceptions about immigration are ubiquitous and directional: driven by motivated reasoning, they paint immigration in darker colours than reality warrants.
-[PDF](https://philipplutz.org/publications/lutz_bitschnau2023.pdf) · [DOI](https://doi.org/10.1017/S0007123422000084) · [Supplementary material](https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S0007123422000084/resource/name/S0007123422000084sup001.docx) · [Blog post (The Loop)](https://theloop.ecpr.eu/misperceptions-drive-immigration-politics-and-undermine-democracy/)
+[PDF](https://philipplutz.org/publications/lutz_bitschnau2023.pdf) · [DOI](https://doi.org/10.1017/S0007123422000084) · [Supplementary material](https://philipplutz.org/publications/lutz_bitschnau2023_supplementary.pdf) · [Blog post (ECPR)](https://theloop.ecpr.eu/misperceptions-drive-immigration-politics-and-undermine-democracy/)
 
   Abstract: Across Western democracies, immigration has become one of the most polarizing and salient issues, with public discourses and individual attitudes often characterized by misperceptions. This condition undermines people's ability to develop informed opinions on the matter and runs counter to the ideal of deliberative democracy. Yet, our understanding of what makes immigration so prone to misperceptions is still limited – a conundrum that this review seeks to answer in three steps. First, we take stock of the existing evidence on the nature of misperceptions about immigration. Secondly, we borrow from diverse bodies of literature to identify their motivational underpinnings and elaborate on how the protection of group identity, the defence of self-interest and security concerns can lead to distorted perceptions of immigration. Thirdly, we highlight relevant determinants of misperceptions at the level of both contextual influences and individual predispositions. We conclude that misperceptions about immigration are ubiquitous and likely to remain a key element of immigration politics.
   Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
@@ -197,7 +201,7 @@ Citizens responded to the failed implementation of the Swiss popular initiative 
 
 - **Lutz, P.** & Portmann, L. (2022) Why do states admit refugees? A comparative analysis of resettlement policies in OECD countries. *Journal of Ethnic and Migration Studies*, 48(11): 2515–2539.
 States expand refugee resettlement and tighten asylum and border control, a combination that preserves humanitarian credentials while curtailing refugees' overall access to asylum.
-[PDF](https://access.archive-ouverte.unige.ch/access/metadata/621a7669-0163-4431-824b-523c6d67b127/download) · [DOI](https://doi.org/10.1080/1369183X.2021.1999222) · [Dataset](https://zenodo.org/records/5762158) · [Replication files](https://doi.org/10.7910/DVN/F8OKBF) · [Blog post (The Loop)](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/)
+[PDF](https://access.archive-ouverte.unige.ch/access/metadata/621a7669-0163-4431-824b-523c6d67b127/download) · [DOI](https://doi.org/10.1080/1369183X.2021.1999222) · [Dataset](https://zenodo.org/records/5762158) · [Replication files](https://doi.org/10.7910/DVN/F8OKBF) · [Blog post (ECPR)](https://theloop.ecpr.eu/western-countries-use-resettlement-policies-strategically/)
 
   Abstract: Many refugee-receiving countries have restricted their asylum policies and stepped up their border control policies to prevent asylum seekers from reaching their territories. At the same time, the resettlement of refugees has gained popularity. Many states have introduced resettlement schemes or have increased the number of refugees they resettle. Why do states voluntarily admit refugees by expanding resettlement? This article develops a comprehensive theoretical account of countries’ resettlement choices and identifies the determinants of their openness to refugee resettlement through an empirical analysis of 33 OECD countries between 1980 and 2019. We find that the supply-side factor of wealth best predicts whether a country engages in refugee resettlement. The number of effective resettlement admissions tends to fluctuate with the demand-side factor of humanitarian need. Nevertheless, the expansion of resettlement policies has not resulted in a subsequent expansion of humanitarian protection. Instead, states combine resettlement policies with restrictive border control policies which allows them to preserve their humanitarian credentials while curtailing refugees’ overall access to asylum. These findings provide important insights into the policy-making of refugee resettlement and the strategic considerations in the asylum governance of liberal democracies.
   Funding: nccr – on the move (Swiss National Science Foundation).
@@ -206,24 +210,24 @@ States expand refugee resettlement and tighten asylum and border control, a comb
 
 - Schultz, C., **Lutz, P.**, & Simon, S. (2021) Explaining the immigration policy mix: Countries’ relative openness to asylum and labour migration. *European Journal of Political Research*, 60(4): 763–784.
 OECD countries' immigration policy mixes converged on more liberal policies and mainly reflect governments' limited room to manoeuvre between competing political pressures.
-[PDF](https://philipplutz.org/publications/schultz_et_al2021.pdf) · [DOI](https://doi.org/10.1111/1475-6765.12422) · [Supplementary material](https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0304413000016751/resource/name/S0304413000016751sup001.pdf) · [Replication files](https://philipplutz.org/Schultz2021_replication.zip)
+[PDF](https://philipplutz.org/publications/schultz_et_al2021.pdf) · [DOI](https://doi.org/10.1111/1475-6765.12422) · [Supplementary material](https://philipplutz.org/publications/schultz_et_al2021_supplementary.pdf) · [Replication files](https://philipplutz.org/Schultz2021_replication.zip)
 
   Abstract: Western democracies have developed complex policies to manage migration flows. Much of the scholarly literature and political discourse assume that countries have become increasingly selective and that they prioritise economic intakes. Despite clear efforts by policymakers to distinguish between refugees and migrant workers, we know surprisingly little about how countries combine different policy dimensions and which factors shape their relative openness to different target groups. In this article, we shed light on how countries combine two of the main admission channels, asylum and labour migration, by introducing the concept of the ‘immigration policy mix’. A comparative analysis of 33 OECD countries between 1980 and 2010 examines the pattern and drivers behind their immigration policy mix: Does the policy mix follow a pattern of convergence, is it subject to political dynamics or is it path dependent? The results reveal that despite a shift in political sympathies from asylum to labour migration, countries' immigration policy mixes have strongly converged into more liberal policies overall. The immigration policy mix primarily reflects governments’ limited room to manoeuvre due to competing political pressures. These insights demonstrate that the immigration policy mix serves to enhance our understanding of countries’ complex regulation of immigration.
 - **Lutz, P.**, Stünzi, A., & Manser-Egli, S. (2021) Responsibility-sharing in refugee protection: Lessons from climate governance. *International Studies Quarterly*, 65(2): 476–487.
 The principle of common but differentiated responsibilities from climate governance can guide responsibility-sharing for refugees, though allocation mechanisms involve trade-offs.
-[PDF](https://access.archive-ouverte.unige.ch/access/metadata/e33e9018-2c17-4da0-93f0-5a1e870c941b/download) · [DOI](https://doi.org/10.1093/isq/sqab016) · [Blog post (Rethinking Refuge)](https://www.rsc.ox.ac.uk/rethinking-refuge-blog/making-responsibility-sharing-operational-comparing-asylum-and-climate-governance)
+[PDF](https://access.archive-ouverte.unige.ch/access/metadata/e33e9018-2c17-4da0-93f0-5a1e870c941b/download) · [DOI](https://doi.org/10.1093/isq/sqab016) · [Blog post (Refugee Studies Centre)](https://www.rsc.ox.ac.uk/rethinking-refuge-blog/making-responsibility-sharing-operational-comparing-asylum-and-climate-governance)
 
   Abstract: The international governance of asylum requires states to cooperate to provide the public good of humanitarian protection. The need to establish responsibility-sharing resembles the collective action problem in climate change mitigation. While there is a general consensus on the differentiation of state responsibilities in most environmental agreements, states continuously fail to progress on responsibility-sharing in asylum governance. In this article, we compare the collective action challenges in asylum to those in climate governance and identify the similarities and differences in their characteristics as public goods. We then discuss the principle of “common but differentiated responsibilities” that guides global climate change mitigation and demonstrate how equity principles can be applied to differentiate state responsibilities in the context of humanitarian protection. The subsequent analysis of recent efforts to establish effective responsibility-sharing reveals the trade-offs involved in the design of a responsibility allocation mechanism for refugee protection. Our findings provide important lessons for the prospects and limits of responsibility-sharing in asylum governance.
 - **Lutz, P.** & Karstens, F. (2021) External borders and internal freedoms: How the refugee crisis shaped the bordering preferences of European citizens. *Journal of European Public Policy*, 28(3): 370–388.
 The 2015 refugee crisis increased support for EU external border control without undermining support for internal free movement.
-[PDF](https://philipplutz.org/publications/lutz_karstens2021.pdf) · [DOI](https://doi.org/10.1080/13501763.2021.1882541) · [Supplementary material](https://ndownloader.figstatic.com/files/26436923) · [Blog post (LSE EUROPP)](https://blogs.lse.ac.uk/europpblog/2021/02/25/how-the-2015-migration-crisis-shaped-the-bordering-preferences-of-eu-citizens/)
+[PDF](https://philipplutz.org/publications/lutz_karstens2021.pdf) · [DOI](https://doi.org/10.1080/13501763.2021.1882541) · [Supplementary material](https://philipplutz.org/publications/lutz_karstens2021_supplementary.pdf) · [Blog post (LSE)](https://blogs.lse.ac.uk/europpblog/2021/02/25/how-the-2015-migration-crisis-shaped-the-bordering-preferences-of-eu-citizens/)
 
   Abstract: The idea that internal inclusion requires external exclusion features prominently in many theoretical accounts of modern statehood and citizenship. In a similar vein, it has been argued that internal freedom of movement in the European Union requires strict immigration control at its external borders. This article sheds light on the relationship between internal de-bordering and external re-bordering, making two main contributions. First, we theorise the idea of an integration-demarcation conditionality based on the European Union's symbolic legitimacy and functional needs. Second, we test the common belief that public support for free movement within Europe depends on a restrictive border regime for non-European immigration. For this purpose, we assess how the external shock of the 2015 refugee crisis shaped the bordering preferences of European citizens. We find that the crisis primarily increased citizens’ support for external re-bordering, and did not substantially undermine their support for internal free movement. Thus, the large-scale arrival of refugees has not led to a general backlash against open borders and immigration but has, rather, increased public support for the European model of combining internal freedoms with external controls.
   Funding: nccr – on the move (Swiss National Science Foundation).
 - **Lutz, P.** (2021) Loved and feared: Citizens' ambivalence towards free movement in the European Union. *Journal of European Public Policy*, 28(2): 268–288.
 ECSA Suisse Best Article Prize 2021
 Many EU citizens are ambivalent about free movement: they value their own mobility rights and fear that those of others bring immigration.
-[PDF](https://philipplutz.org/publications/Lutz2021_prepring.pdf) · [DOI](https://doi.org/10.1080/13501763.2020.1720782) · [Supplementary material](https://ndownloader.figstatic.com/files/21711534) · [Blog post [EN[ (English)]{.visually-hidden}](https://ukandeu.ac.uk/brexit-and-public-support-for-free-movement/) [DE[ (German)]{.visually-hidden}](https://nccr-onthemove.ch/blog/personenfreizugigkeit-in-der-krise/)]{.pub-btn .pub-multi}
+[PDF](https://philipplutz.org/publications/Lutz2021_prepring.pdf) · [DOI](https://doi.org/10.1080/13501763.2020.1720782) · [Supplementary material](https://philipplutz.org/publications/lutz2021_supplementary.pdf) · [Replication files](https://philipplutz.org/publications/lutz2021_replication.zip) · [Blog post [EN[ (English)]{.visually-hidden}](https://ukandeu.ac.uk/brexit-and-public-support-for-free-movement/) [DE[ (German)]{.visually-hidden}](https://nccr-onthemove.ch/blog/personenfreizugigkeit-in-der-krise/)]{.pub-btn .pub-multi}
 
   Abstract: The right of citizens to live and work in any member state is a foundational pillar of the European Union. The views of EU citizens on free movement are characterized by a puzzle: the border-free Europe is seen as the most important achievement of European integration but also appears as a main driver of Euroscepticism. In this article, I argue that this is because of a tension between citizens’ own mobility rights and the mobility rights of citizens from other EU countries. This idea of ambivalence towards free movement is tested with observational data and a survey experiment across 28 EU countries. The results suggest that many citizens hold ambivalent views towards free movement due to a tension between the value of one’s own mobility and the fear of immigration. Their effective support depends on the relative salience of inward and outward mobility. This finding has important implications for the public support of international integration more generally.
 - **Lutz, P.** (2021) Reassessing the gap-hypothesis: Tough talk and weak action in migration policy? *Party Politics*, 27(1): 174–186.
@@ -236,7 +240,7 @@ Governing parties enact more liberal migration policies than their election mani
 
 - **Lutz, P.**, Kaufmann, D., & Stünzi, A. (2020) Humanitarian protection as a European public good: The strategic role of states and refugees. *Journal of Common Market Studies*, 58(3): 757–775.
 Refugees act strategically in European asylum as states do: states seek to minimise their intake and refugees to reach their preferred destination, so protection works only if both contribute.
-[PDF](https://access.archive-ouverte.unige.ch/access/metadata/b700e179-1ce7-47ed-884b-f527f83aa2ba/download) · [DOI](https://doi.org/10.1111/jcms.12974) · [Supplementary material](https://philipplutz.org/publications/lutz_et_al2020_supplementary.pdf) · [Blog post (JCMS Blog)](https://jcms.ideasoneurope.eu/2020/02/27/why-european-asylum-policies-should-account-for-refugees-preferences/)
+[PDF](https://access.archive-ouverte.unige.ch/access/metadata/b700e179-1ce7-47ed-884b-f527f83aa2ba/download) · [DOI](https://doi.org/10.1111/jcms.12974) · [Supplementary material](https://philipplutz.org/publications/lutz_et_al2020_supplementary.pdf) · [Blog post (JCMS)](https://jcms.ideasoneurope.eu/2020/02/27/why-european-asylum-policies-should-account-for-refugees-preferences/)
 
   Abstract: The surge of refugees arriving in Europe has accentuated the malfunctioning of the common European asylum system: the lack of coordination between nation states and failure in the common protection of refugees were the main outcomes of the so-called refugee crisis. This article builds on the literature on public goods and policy compliance in order to explain the failure of European countries to provide humanitarian protection to refugees. A sequential game-theoretical model serves to demonstrate the strategic interaction between states and refugees in European asylum policy. The analysis demonstrates that although both groups of actors benefit from a functioning European asylum system, they also have few incentives to contribute to the public good. States aim to reduce their individual refugee burden and refugees seek protection in their preferred destination country. The findings suggest that an effective provision of refugee protection requires both member states and refugees to contribute mutually to the public good.
 - Armingeon, K. & **Lutz, P.** (2020) Muddling between responsiveness and responsibility: The Swiss case of a non-implementation of a constitutional rule. *Comparative European Politics*, 18(2): 256–280.
@@ -248,8 +252,8 @@ Caught between popular demand and international obligations, politicians eventua
 #### 2019
 
 - **Lutz, P.** (2019) Variation in policy success: Radical right populism and migration policy. *West European Politics*, 42(3): 517–544.
-Radical right parties shape migration policy only from within government, where they curb immigrants' rights but not their numbers.
-[PDF](https://philipplutz.org/publications/lutz2018.pdf) · [DOI](https://doi.org/10.1080/01402382.2018.1504509) · [Supplementary material](https://ndownloader.figstatic.com/files/13638401)
+Radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).
+[PDF](https://philipplutz.org/publications/lutz2018.pdf) · [DOI](https://doi.org/10.1080/01402382.2018.1504509) · [Supplementary material](https://philipplutz.org/publications/lutz2018_supplementary.pdf)
 
   Abstract: How do radical right populist parties influence government policies in their core issue of immigration? This article provides a systematic analysis of the direct and indirect effects of radical right anti-immigration parties on migration policy reforms in 17 West European countries from 1990 to 2014. Insights from migration policy theory serve to explain variations in the migration policy success of the radical right. While previous studies mostly treat migration policy as uniform, it is argued that this approach neglects the distinct political logics of immigration and integration policy. This article reveals significant variations in policy success by policy area. While immigration policies have become more liberal despite the electoral success of the radical right, when the radical right is in government office it enacts more restrictions in integration policies. Accordingly, anti-immigrant mobilisation is more likely to influence immigrants’ rights than their actual numbers.
 
@@ -277,39 +281,38 @@ Studying immigration policy-making from the perspective of democratic legitimacy
 Advisors: Prof. Klaus Armingeon (Bern) and Prof. Marc Helbling (Bamberg).
 [Full text](https://boris-portal.unibe.ch/entities/thesis/6b8c739d-ce3a-423d-9a3d-7bef42cf272e) · [DOI](https://doi.org/10.48549/4882)
 
-### Books
+Publications from the thesis (5)
 
-### Book chapters (10)
+[Citizens’ response to a non-responsive government](https://philipplutz.org/publications/citizens-response-to-a-non-responsive.html) (*Comparative European Politics*, 2023)
+[Reassessing the gap-hypothesis](https://philipplutz.org/publications/reassessing-the-gap-hypothesis.html) (*Party Politics*, 2021)
+[Muddling between responsiveness and responsibility](https://philipplutz.org/publications/muddling-between-responsiveness-and-responsibility.html) (*Comparative European Politics*, 2020)
+[Variation in policy success](https://philipplutz.org/publications/variation-in-policy-success.html) (*West European Politics*, 2019)
+[The radical right in power](https://philipplutz.org/publications/the-radical-right-in-power.html) (book chapter, 2019)
+
+### Book chapters (8)
 
 - **Lutz, P.** & Chueri, J. (forthcoming) When is immigration politicised as a labour market issue? An analysis of party manifestos. In P. Odmalm (Ed.), *Immigration in Western Europe: Challenges, Contradictions and Opportunities*. Edinburgh: Edinburgh University Press.
 Labour market concerns dominated parties' immigration discourse until the 1970s before cultural ones took over; on jobs, mainstream parties have grown more positive while the radical right stays negative.
 
-- **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In: [Migrationsland Schweiz – Mythen, Realitäten und Perspektiven]{lang="de"}, herausgegeben durch Sanija Ameti, Lisa Mazzone, Nadja Mosimann, Cédric Wermuth, und Pascal Zwicky, Zürich, Verlag: edition 8, pp. 39-50. [In German]
-Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.
-[PDF](https://philipplutz.org/publications/narrative.pdf) · [Entire book](https://www.denknetz.ch/migration/) · [Website publisher](https://www.denknetz.ch/migrationsland_schweiz/)
-
-- Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.
+- Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In C. Kuptsch & F. Mieres (Eds.), *Temporary labour migration: Towards social justice?* Geneva: International Labour Organization, pp. 107–128.
 Temporary migration with limited rights extends to the highly skilled: business migrants make up to 45 per cent of third-country labour migrants in Switzerland.
 [PDF](https://philipplutz.org/publications/ilo_chapter.pdf) · [Entire book](https://www.ilo.org/sites/default/files/2025-02/Temporary%20labour%20migration%20-%20towards%20social%20justice.pdf)
-Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) Migration governance through trade agreements: A two-level analysis. In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.
 Trade agreements facilitate mobility mainly for highly skilled business migrants between rich countries; in two developed economies, implementation amplifies skill selectivity and privileges multinationals.
 [PDF](https://philipplutz.org/publications/mita_twolevel.pdf) · [Entire book](https://doi.org/10.1553/978OEAW95559)
-Funding: nccr – on the move (Swiss National Science Foundation, grant 51NF40-182897).
 
 - **Lutz, P.** & Knotz, C. (2022) The legitimacy of the welfare state in the age of migration. In B. Greve (Ed.), *De Gruyter Handbook of Contemporary Welfare States*. Berlin/Boston: De Gruyter, pp. 271–284.
 Welfare states often need migration to remain fiscally sustainable, yet migration may erode the political support for inclusive welfare states; research on prejudice points to remedies.
-[PDF](https://philipplutz.org/publications/lutz_knotz2022.pdf) · [Website publisher](https://www.degruyterbrill.com/document/doi/10.1515/9783110721768/html)
+[PDF](https://philipplutz.org/publications/lutz_knotz2022.pdf) · [Publisher's website](https://www.degruyterbrill.com/document/doi/10.1515/9783110721768/html)
 
 - Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2022) Migration: Conflicts between foreign and domestic policy. In T. Bernauer, K. Gentinetta, & J. Kuntz (Eds.), *A Swiss foreign policy for the 21st century*. Zurich: NZZ Libro, pp. 205–219.
 Swiss foreign policy on migration pursues humanitarian goals multilaterally, economic and border interests with the EU and returns bilaterally, while domestic opposition narrows its room for action.
-[PDF](https://philipplutz.org/publications/ch_foreign2021.pdf) · [Website publisher](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074) · [French version](https://www.slatkine.com/fr/editions-slatkine/75232-book-07211088-9782832110881.html) · [German version](https://philipplutz.org/publications/ch_migration2021.pdf)
-Funding: nccr – on the move (Swiss National Science Foundation).
+[PDF](https://philipplutz.org/publications/ch_foreign2021.pdf) · [Publisher's website](https://www.nzz-libro.ch/produkt/a-swiss-foreign-policy-for-the-21st-century-9783907291849-t-14074) · [French version](https://www.slatkine.com/fr/editions-slatkine/75232-book-07211088-9782832110881.html) · [German version](https://philipplutz.org/publications/ch_migration2021.pdf)
 
 - **Lutz, P.** (2020) Welfare states, demographic transition and immigration policies. In R. Careja, P. Emmenegger, & N. Giger (Eds.), *The European social model under pressure*. Springer, pp. 331–347.
 Ageing societies liberalise labour immigration in liberal and conservative welfare states, while social-democratic welfare states expand female employment instead.
-[PDF](https://philipplutz.org/publications/welfare2020.pdf) · [Entire book](https://link.springer.com/content/pdf/10.1007/978-3-658-27043-8.pdf) · [Website publisher](https://link.springer.com/book/10.1007/978-3-658-27043-8)
+[PDF](https://philipplutz.org/publications/welfare2020.pdf) · [Entire book](https://link.springer.com/content/pdf/10.1007/978-3-658-27043-8.pdf) · [Publisher's website](https://link.springer.com/book/10.1007/978-3-658-27043-8)
 
   Abstract: How does demographic change influence immigration policies in Western welfare
 states? In this chapter, I discuss two perspectives on the relationship between demographic
@@ -329,29 +332,25 @@ there evidence for a demography-induced liberalisation of immigration. The findi
 that welfare state arrangements condition how countries respond to the demographic challenge
 of an ageing population.
 
-- **Lutz, P.** (2019) The Radical-Right in Power: A Comparative Analysis Of Their Migration Policy Influence. In: Biard, Benjamin/Bernhard, Laurent/Betz, Hans-Georg (Hrsg.): Do they make a difference? The policy influence of radical right populist parties in Western Europe. ECPR-Press.
+- **Lutz, P.** (2019) The radical right in power: A comparative analysis of their migration policy influence. In B. Biard, L. Bernhard, & H.-G. Betz (Eds.), *Do they make a difference? The policy influence of radical right populist parties in Western Europe*. ECPR Press.
 Governments with radical right support pass more migration reforms than mainstream-right governments and restrict integration policies, with no systematic difference in admission and control.
-[PDF](https://philipplutz.org/publications/RRPP2019.pdf) · [Website publisher](https://ecpr.eu/Shop/ShopProductInfo?productID=142)
+[PDF](https://philipplutz.org/publications/RRPP2019.pdf) · [Publisher's website](https://ecpr.eu/Shop/ShopProductInfo?productID=142)
 
-- Sager, F, Künzler, J. & **Lutz, P.** (2017) [Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation]{lang="de"}. In: Fritz, Sager, Thomas Widmer, Andreas Balthasar, [Evaluation im politischen System der Schweiz Entwicklung, Bedeutung und Wechselwirkungen]{lang="de"}. Zürich: NZZ Libro. [In German]
+- Sager, F., Künzler, J., & **Lutz, P.** (2017) [Das politische System der Schweiz und seine Kontaktpunkte zur Evaluation]{lang="de"}. In F. Sager, T. Widmer, & A. Balthasar (Eds.), [*Evaluation im politischen System der Schweiz: Entwicklung, Bedeutung und Wechselwirkungen*]{lang="de"}. Zurich: NZZ Libro. [In German]
 Swiss direct democracy, federalism and consensus put weight on input legitimacy, which can sideline evidence; evaluations across the policy process help secure output legitimacy.
-[PDF](https://philipplutz.org/publications/sager_et_al2017.pdf) · [Website publisher](https://www.nzz-libro.ch/produkt/evaluation-im-politischen-system-der-schweiz-9783038103059-t-13624)
-
-- Schlegel, S, **Lutz, P.** & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In: [Migrationsland Schweiz]{lang="de"}. Zürich: Hier und Jetzt Verlag. [In German]
-An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.
-[PDF](https://philipplutz.org/publications/Migrationsland2016.pdf) · [Website publisher](https://www.hierundjetzt.ch/de/catalogue/migrationsland-schweiz_16000004/)
+[PDF](https://philipplutz.org/publications/sager_et_al2017.pdf) · [Publisher's website](https://www.nzz-libro.ch/produkt/evaluation-im-politischen-system-der-schweiz-9783038103059-t-13624)
 
 ---
 
-For outreach publications see [Engagement](https://philipplutz.org/engagement.html).
+For outreach publications, including the book [*Neuland*]{lang="de"} and two book chapters, see [Engagement](https://philipplutz.org/engagement.html).
 
-### Work in progress
+### Work in progress (8)
 
-Papers under review (8)
+Show titles
 
 - **Lutz, P.** Ignorant or biased? Immigration misperceptions as motivated social comparison.
-- **Lutz, P.** Refugees welcome, but not here? NIMBYism and asylum attitudes.
-- **Lutz, P.** (Mis-)perceptions of responsibility-sharing in European migration governance.
+- **Lutz, P.** Refugees welcome, but not here? NIMBYism and responsibility-sharing in Europe.
+- **Lutz, P.** (Mis-)perceptions of responsibility-sharing in international cooperation: Evidence from European asylum governance.
 - **Lutz, P.**, & Schweinberger, T. How alliances shape refugee solidarity: Survey experiments in six European countries.
 - **Lutz, P.**, Rausis, F., & Zaun, N. Strategic humanitarianism: Why states resettle refugees but deter asylum seekers.
 - **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. The architecture of skilled migration governance in preferential trade agreements: Regionalism and beyond.
@@ -360,15 +359,25 @@ Papers under review (8)
 
 ## Projects
 
-The funded projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
+The projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
+
+Jump to[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
+  var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
+  function set(open) { n.classList.toggle("ps-open", open); b.setAttribute("aria-expanded", open); }
+  n.classList.add("ps-js");
+  b.addEventListener("click", function () { set(!n.classList.contains("ps-open")); });
+  n.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+  n.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); b.focus(); } });
+})();
 
 ### The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies
+Ongoing · 2026–2027
 
 Beyond formal immigration policies, societies hold unwritten expectations about how immigrants should behave. The project examines whether people expect more from immigrants than from others and how these informal expectations shape integration debates and policy preferences.
 
 Key findings
 
-Migration bias. The public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for laws and constitutional values.
+Migration bias. In German-speaking Switzerland, the public holds immigrants to stronger integration norms than society at large, above all on social participation and respect for traditions, laws and constitutional values. French-speaking Switzerland shows no such bias.
 
 Project description
 
@@ -385,22 +394,19 @@ Team & collaborators: Guido Priem, Stefan Manser-Egli
 [Publications](https://philipplutz.org/publications.html#project=nwo)
 
 ### Connecting Countries and Dividing People: The Politics of Burden-Sharing in European Migration Governance
+Ongoing · 2023–2027
 
 European states depend on each other to govern migration, yet responsibility-sharing in refugee protection and migration control is contested at home. The project explains when and how European countries contribute, combining a new responsibility-sharing index with original surveys and parliamentary debates.
 
 Key findings
 
-Collective action. Refugee protection is a collective action problem in which states and refugees both act strategically, states minimising their intake and refugees seeking their preferred destination; the benefits states derive from protection depend on how they define their interests and which norms they follow.
+Collective action. Refugee protection is a collective action problem in which states and refugees both act strategically: states minimise their intake, and refugees seek their preferred destination. What states see as the benefits of protection is politically constructed, as interests and norms are interpreted and contested in domestic and international politics.
 Dublin system. Dublin transfers change the overall distribution of asylum seekers across member states only marginally, but contrary to their reputation, they make it modestly fairer.
 Public preferences. Europeans support responsibility-sharing and a fairer distribution of refugees, yet lean towards fairness principles that keep refugee numbers in their own country low and prefer money and border control to relocation.
 
-The Dublin Explorer
-Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
-[Open the app](https://philipplutz.shinyapps.io/dublin_app/)
-
 Project description
 
-Growing immigration has led to a mounting political crisis in Europe, as adequate governance responses are missing. Open borders within Europe and exposure to external immigration require collective efforts, while contributions to them are contested in domestic politics. The project asks how these two pressures, functional interdependence and domestic contestation, shape when and how European countries contribute to responsibility-sharing in refugee protection and migration control, and which interests and ideas drive their choices.
+Open borders within Europe and exposure to external immigration require collective efforts, while contributions to them are contested in domestic politics. The project asks how these two pressures, functional interdependence and domestic contestation, shape when and how European countries contribute to responsibility-sharing in refugee protection and migration control, and which interests and ideas drive their choices.
 
 The project traces contributions at three levels: domestic legislation, participation in the common European migration policy and cooperation with third countries. Explanations combine an interest-based perspective on exposure to migration with an idea-based perspective on the values and identities mobilised in response to it. The project builds a responsibility-sharing index covering 31 European countries from 1990 to 2020. Survey experiments in six European countries and analyses of national parliamentary debates examine how citizens and parties form preferences on responsibility-sharing.
 
@@ -412,21 +418,23 @@ Team & collaborators: Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Dieg
 
 Organised eventsSymposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025
 
-[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/projects.html#dublin-explorer) · [URAF dataset](https://philipplutz.org/data.html#uraf) · [RDP dataset](https://philipplutz.org/data.html#rdp) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
+[Publications](https://philipplutz.org/publications.html#project=ambizione) · [Dublin Explorer](https://philipplutz.org/dublin/) · [URAF dataset](https://philipplutz.org/data.html#uraf) · [RDP dataset](https://philipplutz.org/data.html#rdp) · [SNSF grant page](https://data.snf.ch/grants/grant/208858)
 
 ### Migration, Trade and Technology: Responsibility Attribution in a Global Economy
+Ongoing · since 2026
 
 How do citizens make sense of the economic transformations of our time? With a survey experiment in Germany, Portugal and the United States, the project studies how citizens attribute responsibility for economic change to migration, trade and technology, and how these attributions shape their policy preferences.
 
-Funding: nccr – on the move, collaborative project grant (since 2024); Organisation for Economic Co-operation and Development (OECD)
+Funding: nccr – on the move, collaborative project grant; Organisation for Economic Co-operation and Development (OECD)
 
 Role: Co-principal investigator
 
 Team & collaborators: Juliana Chueri, Anna-Lena Nadler, Mia K. Gandenberger
 
 ### Perceptions and Misperceptions about Immigration
+Ongoing · since 2021
 
-Public views on immigration often rest on misperceptions, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
+Public perceptions of immigration are often inaccurate, with consequences for political preferences, polarisation and democratic deliberation. This research agenda asks how accurate perceptions are, what drives them and whether misperceptions can be corrected.
 
 Key findings
 
@@ -434,13 +442,9 @@ Motivated reasoning. Misperceptions about immigration lean negative: driven by g
 Guessing. Much of what looks like misperception is uninformed guessing; genuine misperceptions concentrate among opponents of immigration.
 Perceived divides. Citizens misjudge public opinion on immigration: they project their own views onto others, overestimate opposition to immigration, and overstate how divided society is on the issue.
 
-The Bias Explorer
-Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
-[Open the self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
-
 Project description
 
-Immigration is a central political challenge for European democracies, and public views on it often rest on perceptions more than on facts. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
+Immigration is a central political challenge for European democracies, and public perceptions of it are often inaccurate. Misperceptions range from innumeracy, the overestimation of the immigrant share in one's country, to conspiracy theories, and they can foster polarisation and undermine deliberation. The research agenda asks how accurate public perceptions about immigration are, how to measure them, whether those who hold misperceptions are misinformed or merely uninformed, what drives them, and whether they can be corrected.
 
 The research agenda reviews the state of the art and systematises evidence scattered across disciplines, develops novel measurement instruments, collects survey data in different European countries and investigates the sources of misperceptions.
 
@@ -452,15 +456,16 @@ Team & collaborators: Marco Bitschnau, Serena Does
 
 Organised eventsLecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam, April 2024Panel “Perceptions and Misperceptions about Immigration”, ECPR General Conference, Charles University, Prague, September 2023
 
-[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Bias Explorer](https://philipplutz.org/projects.html#bias-explorer) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
+[Publications](https://philipplutz.org/publications.html#project=misperceptions) · [Self-test: immigration facts](https://philipplutz.org/immigration-facts/?lang=en) · [Self-test: public opinion](https://philipplutz.org/public-opinion/?lang=en) · [MOSAiCH 2023 module](https://philipplutz.org/data.html#mosaich-2023)
 
 ### Migration Governance through Trade Mobilities
+Completed · 2019–2022
 
 States increasingly use trade agreements to facilitate mobility, control migration or protect migrant rights. The project built the MITA dataset of migration provisions in trade agreements since 1960 to explain their drivers and design.
 
 Key findings
 
-Selective liberalisation. With multilateral cooperation limping, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
+Selective liberalisation. With multilateral cooperation stalling, states turn to trade agreements, which liberalise mobility mainly for the highly skilled between developed economies, link trade to migration control in North–South agreements and leave rights provisions shallow.
 Trade logic. Mobility provisions in trade agreements follow trade ties and the partners’ earlier agreements, while migration pressure explains little.
 Business migration. Temporary stays of workers who remain employed abroad are a distinct type of high-skilled labour migration, with restricted rights and little political attention, and make up a substantial and growing share of labour immigration in advanced economies.
 
@@ -476,23 +481,24 @@ Role: Postdoctoral researcher, University of Geneva
 
 Team & collaborators: Sandra Lavenex, Paula Hoffmeyer-Zlotnik, Mariana Alvarado, Julia Gubler, Laura Mauricio
 
-Organised eventsResearch workshop “Migration Governance through Trade Agreements: Studying Drivers and Effects”, European University Institute, Florence, September 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
+Organised eventsResearch workshop “Trade and Other International Agreements in Migration Governance”, European University Institute, Florence, November 2021Research workshop “Mobility Provisions in Trade Agreements: New Evidence for Research and Policy-Making”, University of Geneva, January 2020
 
-[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.shinyapps.io/MITA/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
+[Publications](https://philipplutz.org/publications.html#project=mobilities) · [MITA dataset](https://philipplutz.org/data.html#mita) · [Business migration survey items](https://philipplutz.org/data.html#mms) · [MITA Explorer](https://philipplutz.org/mita/) · [Project poster](https://philipplutz.org/publications/IP24.pdf) · [Project website](https://nccr-onthemove.ch/projects/migration-governance-through-trade-mobilities/)
 
 ### Inside the Migration State: The Quest for Democratic Legitimacy
+Completed · 2015–2019
 
-Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off, combining theories of democratic representation, political economy and party politics.
+Liberal democracies face a tension between economic needs to remain open to migration and political demands for closure. My doctoral research examined how governments striving for democratic legitimacy manage this trade-off.
 
 Key findings
 
-Liberal paradox. Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission became more liberal regardless of who governed, integration more restrictive and partisan.
-Party influence. Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they curb immigrants’ rights but not their numbers.
+Liberal paradox. Governments follow economic needs in admission policy, where their room for manoeuvre is narrow, and political demands in integration policy, where they have more discretion: admission policy became more liberal regardless of who governed, while integration policy became more partisan.
+Party influence. Governing parties enact more liberal migration policies than their manifestos promise and deliver on integration more than on immigration; radical right parties shape migration policy only from within government, where they restrict integration policy (rights) but not admission policy (numbers).
 Responsiveness. When Swiss voters backed a popular initiative to curb EU immigration that clashed with the free movement agreement, politicians eventually put the agreement first and shifted the blame to external scapegoats, while citizens rationalised the non-implementation along partisan lines.
 
 Project description
 
-Migration is an evident consequence of globalisation and at the same time the main concern of European constituencies against a more globalised world. Liberal democracies in Western Europe face a fundamental tension between economic needs to remain open to migration and political demands for closure. The dissertation asks how governments striving for democratic legitimacy manage this trade-off between openness and closure.
+Migration is an evident consequence of globalisation and at the same time a central concern of European voters about a more globalised world. This confronts governments in Western Europe with a dilemma: their economies depend on openness to migration, while many of their citizens demand closure. The dissertation asks how governments can respond to both and maintain their democratic legitimacy.
 
 Combining theories of democratic representation, political economy and party politics, the dissertation studies migration policy-making across Western Europe, with Switzerland as a case study: whether radical right parties in government change migration policy, whether governments' tough talk on migration translates into action, how countries balance openness to asylum and to labour migration, and how the Swiss government and citizens dealt with the non-implementation of the initiative on mass immigration.
 
@@ -508,7 +514,9 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 ## Data
 
-Much of my research relies on original data on government policies and public opinion. This page provides access to these datasets, with codebooks and documentation, for scholars, policymakers and the wider public. If you use these data or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
+Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
+
+Jump to[Policy datasets](https://philipplutz.org/#policy-datasets)[Dataset explorers](https://philipplutz.org/#dataset-explorers)[Survey data](https://philipplutz.org/#survey-data)[Self-tests](https://philipplutz.org/#self-tests)[Replication files](https://philipplutz.org/#replication)
 
 ### Policy datasets
 
@@ -521,21 +529,15 @@ Questions to study with the dataWhich states carry the funding of international 
 
 Coverage: 193 UN member states and the European Union, 1990–2025
 
-Files: CSV, Excel, codebook (PDF)
-
-Version: 1.0
-
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-DOI: [10.5281/zenodo.17983862](https://doi.org/10.5281/zenodo.17983862)
+Files: CSV, Excel, codebook (PDF) · version 1.0 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Downloads: 256 on Zenodo, all versions (November 2026)
 
-[Data (csv)](https://zenodo.org/records/17983862/files/URAF_1.0_data.csv?download=1) · [Codebook](https://zenodo.org/records/17983862/files/URAF_1.0_codebook.pdf?download=1) · [Report an error](mailto:p.lutz@vu.nl?subject=UN%20Refugee%20Agencies%20Funding%20%28URAF%29%20Dataset%3A%20possible%20error)
+[Data (csv)](https://zenodo.org/records/17983862/files/URAF_1.0_data.csv?download=1) · [Codebook](https://zenodo.org/records/17983862/files/URAF_1.0_codebook.pdf?download=1) · [DOI](https://doi.org/10.5281/zenodo.17983862) · [Report an error](mailto:p.lutz@vu.nl?subject=UN%20Refugee%20Agencies%20Funding%20%28URAF%29%20Dataset%3A%20possible%20error)
 
 Publications using the data (1)
 
-- Rausis, F., Bachelet, M., & **Lutz, P.** (2024) [UN refugee agencies: Vulnerable funding structures and a looming legitimacy crisis](https://www.fmreview.org/financing-displacement-response/rausis-bachelet-lutz/). *Forced Migration Review*, 74.
+- Rausis, F., Bachelet, M., & **Lutz, P.** (2024) [UN refugee agencies: Vulnerable funding structures and a looming legitimacy crisis](https://www.fmreview.org/financing-displacement-response/rausis-bachelet-lutz/). *Forced Migration Review*, 74: 98–101.
 
 #### Migration Provisions in Preferential Trade Agreements (MITA) Dataset
 Lavenex, S., Lutz, P., & Hoffmeyer-Zlotnik, P. (2026)
@@ -546,27 +548,21 @@ Questions to study with the dataWhich countries grant labour mobility in their t
 
 Coverage: Preferential trade agreements signed worldwide, 1960–2024
 
-Files: Stata (.dta), codebook (PDF)
-
-Version: 2
-
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-DOI: [10.5281/zenodo.20692494](https://doi.org/10.5281/zenodo.20692494)
+Files: Stata (.dta), codebook (PDF) · version 2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Downloads: 1,552 on Zenodo, all versions (November 2026)
 
-[Data (dta)](https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1) · [Codebook](https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1) · [Dataset article](https://doi.org/10.1007/s11558-023-09493-5) · [MITA Explorer](https://philipplutz.org/#mita-explorer) · [Report an error](mailto:p.lutz@vu.nl?subject=Migration%20Provisions%20in%20Preferential%20Trade%20Agreements%20%28MITA%29%20Dataset%3A%20possible%20error)
+[Data (dta)](https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1) · [Codebook](https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1) · [Dataset article](https://doi.org/10.1007/s11558-023-09493-5) · [MITA Explorer](https://philipplutz.org/#mita-explorer) · [DOI](https://doi.org/10.5281/zenodo.20692494) · [Report an error](mailto:p.lutz@vu.nl?subject=Migration%20Provisions%20in%20Preferential%20Trade%20Agreements%20%28MITA%29%20Dataset%3A%20possible%20error)
 
 Publications using the data (7)
 
-- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) [Trading migration? Explaining mobility provisions in preferential trade agreements](https://doi.org/10.1007/s11558-026-09654-2). *The Review of International Organizations*, FirstView.
+- **Lutz, P.**, Lavenex, S., & Hoffmeyer-Zlotnik, P. (2026) [Trading migration? Explaining mobility provisions in preferential trade agreements](https://doi.org/10.1007/s11558-026-09654-2). *The Review of International Organizations*, online first.
 - Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2025) [Business migration between labour and trade: Evidence from Switzerland](https://doi.org/10.1186/s40878-025-00483-7). *Comparative Migration Studies*, 13(1): 60.
 - Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) [Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland](https://philipplutz.org/publications/ilo_chapter.pdf). In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.
 - Lavenex, S., **Lutz, P.**, & Hoffmeyer-Zlotnik, P. (2024) [Migration governance through trade agreements: Insights from the MITA dataset](https://doi.org/10.1007/s11558-023-09493-5). *The Review of International Organizations*, 19(1): 147–173.
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [The limits of EU market power in migration externalization: Explaining migration control provisions in EU preferential trade agreements](https://doi.org/10.1111/jcms.13563). *Journal of Common Market Studies*, 62(5): 1351–1378.
 - Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2024) [Migration governance through trade agreements: A two-level analysis](https://philipplutz.org/publications/mita_twolevel.pdf). In W. Sievers, R. Bauböck, M. Czaika, & A. Kraler (Eds.), *Drawing boundaries and crossing borders: Migration in Theorie und Praxis. Jahrbuch Migrationsforschung 7*. Vienna: Verlag der Österreichischen Akademie der Wissenschaften, pp. 169–184.
-- Lavenex, S., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2023) [Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex](https://doi.org/10.17645/pag.v11i2.6341). *Politics and Governance*, 11(2): 49–61.
+- Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2023) [Expanding, complementing, or substituting multilateralism? EU preferential trade agreements in the migration regime complex](https://doi.org/10.17645/pag.v11i2.6341). *Politics and Governance*, 11(2): 49–61.
 
 #### Refugee Dispersal Policy (RDP) Dataset
 Bartl, W., & Lutz, P. (2025)
@@ -577,15 +573,11 @@ Questions to study with the dataWhy do European countries differ in how they sha
 
 Coverage: 32 European countries, 2020
 
-Files: CSV, technical report (PDF), replication code
-
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-DOI: [10.25673/1914118-10](https://doi.org/10.25673/1914118-10)
+Files: CSV, technical report (PDF), replication code · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Downloads: 560 file downloads on SADAR, all files combined (November 2026)
 
-[Data (csv)](https://sadar.uni-halle.de/bitstream/1914118/19/1/RDP_dataset.csv) · [Technical report](https://sadar.uni-halle.de/bitstream/1914118/19/2/technical_report.pdf) · [Dataset article](https://doi.org/10.1111/gove.70072) · [Report an error](mailto:p.lutz@vu.nl?subject=Refugee%20Dispersal%20Policy%20%28RDP%29%20Dataset%3A%20possible%20error)
+[Data (csv)](https://sadar.uni-halle.de/bitstream/1914118/19/1/RDP_dataset.csv) · [Technical report](https://sadar.uni-halle.de/bitstream/1914118/19/2/technical_report.pdf) · [Dataset article](https://doi.org/10.1111/gove.70072) · [DOI](https://doi.org/10.25673/1914118-10) · [Report an error](mailto:p.lutz@vu.nl?subject=Refugee%20Dispersal%20Policy%20%28RDP%29%20Dataset%3A%20possible%20error)
 
 Publications using the data (1)
 
@@ -600,17 +592,11 @@ Questions to study with the dataWhy do some OECD countries resettle refugees whi
 
 Coverage: OECD countries, 1980–2019
 
-Files: Stata (.dta), codebook (PDF)
-
-Version: 1
-
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-
-DOI: [10.5281/zenodo.5762158](https://doi.org/10.5281/zenodo.5762158)
+Files: Stata (.dta), codebook (PDF) · version 1 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 Downloads: 384 on Zenodo, all versions (November 2026)
 
-[Data (dta)](https://zenodo.org/records/5762158/files/RESET_OECD.dta?download=1) · [Codebook](https://zenodo.org/records/5762158/files/codebook_RESET_OECD.pdf?download=1) · [Dataset article](https://doi.org/10.1080/1369183X.2021.1999222) · [Report an error](mailto:p.lutz@vu.nl?subject=RESET-OECD%20Dataset%3A%20possible%20error)
+[Data (dta)](https://zenodo.org/records/5762158/files/RESET_OECD.dta?download=1) · [Codebook](https://zenodo.org/records/5762158/files/codebook_RESET_OECD.pdf?download=1) · [Dataset article](https://doi.org/10.1080/1369183X.2021.1999222) · [DOI](https://doi.org/10.5281/zenodo.5762158) · [Report an error](mailto:p.lutz@vu.nl?subject=RESET-OECD%20Dataset%3A%20possible%20error)
 
 Publications using the data (1)
 
@@ -637,26 +623,24 @@ Publications using the data (3)
 - **Lutz, P.** (2021) [Reassessing the gap-hypothesis: Tough talk and weak action in migration policy?](https://doi.org/10.1177/1354068819840776). *Party Politics*, 27(1): 174–186.
 - **Lutz, P.** (2019) [The Radical-Right in Power: A Comparative Analysis Of Their Migration Policy Influence](https://philipplutz.org/publications/RRPP2019.pdf). In: Biard, Benjamin/Bernhard, Laurent/Betz, Hans-Georg (Hrsg.): Do they make a difference? The policy influence of radical right populist parties in Western Europe. ECPR-Press.
 
-### Interactive tools
+#### Dataset explorers
 
-The MITA Explorer
-Interactive dashboard to explore which countries and regions have signed trade agreements with which migration provisions, how mobility, rights and control provisions have evolved since 1960, and how individual agreements compare.
-[Open the app](https://philipplutz.shinyapps.io/MITA/)
+[Migration provisions in trade agreements](https://philipplutz.org/mita/)
+See which countries have signed trade agreements with which migration provisions, and how these have evolved since 1960.
+MITA Explorer, based on the [MITA dataset](https://philipplutz.org/#mita)
+[Open the app](https://philipplutz.org/mita/)
 
-The Dublin Explorer
-Interactive dashboard on Dublin transfers across EU member states, accompanying my work on the fairness of asylum responsibility-sharing.
-[Open the app](https://philipplutz.shinyapps.io/dublin_app/)
-
-The Bias Explorer
-Interactive self-test: estimate what Germans and different social groups think about immigration and compare your perceptions with a representative survey of 2,500 people. Accompanies my article with Serena Does in *Political Behavior*; in English and German.
-[Open the self-test](https://philipplutz.github.io/migration-perception/bias_explorer.html?lang=en)
+[Transfers of asylum seekers in Europe](https://philipplutz.org/dublin/)
+Follow Dublin transfers between 31 European states since 2008 and see whether they make the distribution of asylum seekers fairer.
+Dublin Explorer, based on [Lutz, Trauner & Stutz (2026)](https://philipplutz.org/publications/towards-more-fairness-among-states.html)
+[Open the app](https://philipplutz.org/dublin/)
 
 ### Survey data
 
 #### Immigration misperceptions module, MOSAiCH 2023
 Lutz, P., & Bitschnau, M. (2023)
 
-Our module in MOSAiCH 2023, the biennial population survey of social attitudes in Switzerland run by FORS, measures misperceptions about immigration. The items measure misperceptions beyond innumeracy and distinguish them from guessing.
+Our module in MOSAiCH 2023, the annual population survey of social attitudes in Switzerland run by FORS, measures perceptions of immigration in four areas: demographics, culture, economy and security. Respondents also state how confident they are, which separates misperceptions from guessing.
 
 Survey: MOSAiCH 2023, population of Switzerland, push-to-web mixed mode in German, French and Italian
 
@@ -700,9 +684,21 @@ Publications using the data (2)
 - Alvarado, M., Hoffmeyer-Zlotnik, P., Lavenex, S., & **Lutz, P.** (2025) [Business migration between labour and trade: Evidence from Switzerland](https://doi.org/10.1186/s40878-025-00483-7). *Comparative Migration Studies*, 13(1): 60.
 - Lavenex, S., Alvarado, M., Hoffmeyer-Zlotnik, P., & **Lutz, P.** (2025) [Business mobility as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland](https://philipplutz.org/publications/ilo_chapter.pdf). In: Temporary labour migration: Towards social justice?, edited by Christiane Kuptsch and Fabiola Mieres. Geneva: International Labour Organisation, pp.107-128.
 
+#### Self-tests
+
+[What do you know about immigration?](https://philipplutz.org/immigration-facts/?lang=en)
+Estimate eight facts about immigration in Switzerland and find out whether you know, guess or misperceive. In English, German, French and Italian.
+Based on [Lutz & Bitschnau (2026)](https://philipplutz.org/publications/beyond-innumeracy.html)
+[Open the app](https://philipplutz.org/immigration-facts/?lang=en)
+
+[How well do you know public opinion on immigration?](https://philipplutz.org/public-opinion/?lang=en)
+Estimate how the German public and different social groups see immigration, and find out how your own view colours your perception. In English and German.
+Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divides.html)
+[Open the app](https://philipplutz.org/public-opinion/?lang=en)
+
 ### Replication files
 
-Replication packages for 12 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Ten of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+Replication packages for 15 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
 
 ## Teaching
 
@@ -714,7 +710,9 @@ University Teaching Qualification (UTQ), Vrije Universiteit Amsterdam, 2023
 
 ### Thesis supervision
 
-I have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise theses in comparative and European politics, including on migration and public opinion, and I particularly welcome theses with a quantitative-comparative design. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+I have supervised BA and MA theses at the Vrije Universiteit Amsterdam, the University of Geneva, the University of Bern and the Zurich University of Applied Sciences. I am happy to supervise in comparative and European politics and particularly welcome quantitative-comparative designs. Please send me a short [email](mailto:p.lutz@vu.nl) with your research question and the data you plan to use.
+
+For students: [Thesis writing advice (PDF)](https://philipplutz.org/files/thesis_writing_advice.pdf)
 
 ### Courses
 
@@ -743,7 +741,13 @@ University of Bern
 - Vergleichende Migrationspolitik in Europa (2016–2018). BA seminar on comparative migration policy in Europe (in German)
 - Europäische Demokratie in der Krise? (2017). BA seminar on European democracy in crisis (in German), with David Weisstanner
 
-### Research team and mentoring
+### Workshops and guest lectures
+
+- Guest lecture “Migration” (2025, 2026). Course “The Governance and Politics of Social Problems”, Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam
+- Guest lecture “Connecting Countries and Dividing People: What Solution to Refugee Protection in the European Union?” (2025). John Stuart Mill College, Vrije Universiteit Amsterdam
+- Conceptualising and measuring migration policies (2019–2023). PhD workshops at the University of Neuchâtel (2019 with Carlo Knotz, 2023) and guest lectures at the University of Geneva (2019, 2021)[One-page overview (PDF)](https://philipplutz.org/files/measuring_migration_policies.pdf)
+
+### Mentoring early-career researchers
 
 - Guido Priem (since 2026). Postdoctoral researcher in the NWO project “The Normative Integration Regime”, Vrije Universiteit Amsterdam
 - Maud Bachelet (since 2023). Doctoral researcher in the SNSF Ambizione project, University of Geneva
@@ -751,10 +755,539 @@ University of Bern
 
 I also host visiting researchers in Amsterdam and Geneva and work closely with junior colleagues as research and teaching assistants and co-authors.
 
-### Workshops and guest lectures
+## CV
 
-- Guest lecture “Migration” (2025, 2026). Course “The Governance and Politics of Social Problems”, Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam
-- Guest lecture “Connecting Countries and Dividing People: What Solution to Refugee Protection in the European Union?” (2025). John Stuart Mill College, Vrije Universiteit Amsterdam
-- PhD workshop “How to Conceptualise and Measure Migration Policies?” (2023). nccr – on the move, University of Neuchâtel
-- Guest lecture “Migration and Asylum Policies: Measurement and Indices” (2019, 2021). MA seminar “Global Migration Governance” (2019, 2021) and Geneva Summer School “Global and Regional Migration Governance” (2019), University of Geneva
-- PhD workshop “Migration Policy Data across Time and Space: Measurement, Analysis, and the Migration-Mobility Nexus” (2019). University of Neuchâtel, with Carlo Knotz
+Text of the CV (https://philipplutz.org/cv.pdf), taken from the PDF at each build.
+
+```text
+Philipp Lutz
+SNSF Ambizione Fellow, University of Geneva · Senior Assistant Professor, Vrije Universiteit Amsterdam
+
+University of Geneva   Vrije Universiteit Amsterdam   philipplutz.org
+Department of Political Science and   Department of Political Science and Public
+International Relations   Administration
+Boulevard du Pont d’Arve 40, 1205 Genève   De Boelelaan 1105, 1081 HV Amsterdam
+✉philipp.lutz@unige.ch   ✉p.lutz@vu.nl
+
+Research profle
+
+Liberal democracies are caught between economic pressures for openness and political demands for closure.
+I study how they navigate this liberal paradox in the politics of immigration: what drives migration policy‑
+making, how citizens perceive and evaluate immigration and European integration, and how states cooperate
+to govern migration at the European and international levels. I develop concepts and measures, build original
+datasets, and test explanations with comparative analysis, surveys and experiments.
+
+Current positions
+Senior Researcher and Principal Investigator (SNSF Ambizione Fellow), 80%   04/2023 – present
+University of Geneva (CH), Department of Political Science and International Relations
+Leads the SNSF Ambizione project team of a doctoral researcher and student research assistants.
+Senior Assistant Professor (Universitair Docent), tenured, 20%   06/2022 – present
+Vrije Universiteit Amsterdam (NL), Department of Political Science and Public Administration
+Assistant Professor from 06/2022; tenured in 07/2023; promoted to Senior Assistant Professor in 05/2024.
+Leads the NWO project “The Normative Integration Regime”, supervising a postdoctoral researcher.
+Faculty afiliate, research programme Multi‑layered governance in EUrope and beyond (MLG).
+
+Previous positions
+Research Fellow and Associated Researcher   02/2019 – 06/2026
+University of Neuchâtel (CH), nccr – on the move
+Research Fellow until 05/2022, then Associated Researcher.
+Postdoctoral Researcher   05/2019 – 05/2022
+University of Geneva (CH), Prof. Sandra Lavenex
+Teaching and Research Assistant in European and Comparative Politics   10/2015 – 04/2019
+University of Bern (CH), Institute of Political Science, Prof. Klaus Armingeon
+
+Visiting positions
+Visiting Fellow   09/2021 – 08/2024
+European Institute, London School of Economics and Political Science (UK)
+Guest Researcher   09/2018 – 12/2018
+Department of Political and Social Sciences, European University Institute (IT)
+
+Education
+PhD in Political Science (Dr. rer. soc.)   10/2015 – 04/2019
+Institute of Political Science, University of Bern (CH)
+Thesis: Inside the Migration State: The Quest for Democratic Legitimacy.
+Advisors: Prof. Klaus Armingeon and Prof. Marc Helbling.
+MA in Swiss and Comparative Politics   09/2013 – 09/2015
+Institute of Political Science, University of Bern (CH)
+
+   1/10
+
+BA in Social Science (major) and Eastern European Studies (minor)   09/2009 – 08/2013
+University of Bern (CH)
+Erasmus exchange year at the University of Ljubljana (SI), 2010–2011.
+Eastern European Studies courses at the University of Fribourg.
+
+Publications
+
+Peer‑reviewed journal articles
+31 articles: 19 as first author, 7 of these single‑authored.
+
+31. Lutz, Philipp, Sandra Lavenex, and Paula Hofmeyer‑Zlotnik (2026) Trading migration? Explaining
+   mobility provisions in preferential trade agreements. The Review of International Organizations, online
+   first.
+30. Lutz, Philipp, and Ben Crum (2026) Fair enough? Citizens’ preferences on refugee distribution in the EU.
+   European Journal of Political Research, online first.
+29. Lutz, Philipp, and Serena Does (2026) Seeing divides: Citizens’ biased perceptions of political cleavages.
+   Political Behavior, online first.
+
+28. Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) Towards more fairness among states: How Dublin
+   transfers redistribute asylum responsibility. European Union Politics, 27(3): 533–556.
+27. Lutz, Philipp, and Maud Bachelet (2026) Europe’s immigration divide: Multidimensional
+   responsibility‑sharing as a solution? Journal of European Public Policy, online first.
+26. Lutz, Philipp, and Diego Caballero‑Vélez (2026) Refugee protection as a public good: What benefits do
+   states derive? Perspectives on Politics, 24(2): 555–570.
+
+25. Lutz, Philipp, and Marco Bitschnau (2026) Beyond innumeracy: Measuring public misperceptions about
+   immigration. Political Science Research and Methods, 14(4): 1326–1343.
+24. Manser‑Egli, Stefan, and Philipp Lutz (2026) Integration for whom? The migration bias in social norms.
+   European Societies, 28(3): 569–588.
+23. Bartl, Walter, and Philipp Lutz (2025) Comparing refugee dispersal policies: Varieties of
+   responsibility‑sharing in Europe. Governance, 38(4): e70072.
+
+22. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, Mariana Alvarado, and Philipp Lutz (2025) Attracting
+   migrants through the backdoor: Business migration in Switzerland. Migration Studies, 13(3): mnaf028.
+21. Alvarado, Mariana, Paula Hofmeyer‑Zlotnik, Sandra Lavenex, and Philipp Lutz (2025) Business
+   migration between labour and trade: Evidence from Switzerland. Comparative Migration Studies, 13(1):
+   60.
+20. Lutz, Philipp (2025) Do immigrants at bay keep the xenophobes away? Post‑entry rights and public
+   opposition to immigrant admission. European Political Science Review, 17(1): 128–142.
+
+19. Lutz, Philipp (2024) Between common responsibility and national interest: When do Europeans support
+   a common European migration policy? European Union Politics, 25(2): 313–332.
+18. Lutz, Philipp (2024) Allowing mobility and preventing migration? The combination of entry and stay in
+   immigration policies. West European Politics, 47(4): 840–866.
+17. Lavenex, Sandra, Philipp Lutz, and Paula Hofmeyer‑Zlotnik (2024) Migration governance through trade
+   agreements: Insights from the MITA dataset. The Review of International Organizations, 19(1): 147–173.
+
+16. Hofmeyer‑Zlotnik, Paula, Sandra Lavenex, and Philipp Lutz (2024) The limits of EU market power in
+   migration externalization: Explaining migration control provisions in EU preferential trade agreements.
+   Journal of Common Market Studies, 62(5): 1351–1378.
+
+15. Lavenex, Sandra, and Philipp Lutz (2023) Third country access to EU agencies: Exploring spaces for
+   influence. Journal of Common Market Studies, 61(6): 1563–1586.
+
+   2/10
+
+14. Hofmeyer‑Zlotnik, Paula, Sandra Lavenex, and Philipp Lutz (2023) Expanding, complementing, or
+   substituting multilateralism? EU preferential trade agreements in the migration regime complex. Politics
+   and Governance, 11(2): 49–61.
+
+13. Lutz, Philipp, and Marco Bitschnau (2023) Misperceptions about immigration: Reviewing their nature,
+   motivations and determinants. British Journal of Political Science, 53(2): 674–689.
+12. Armingeon, Klaus, and Philipp Lutz (2023) Citizens’ response to a non‑responsive government: The case
+   of the Swiss initiative on mass immigration. Comparative European Politics, 21(2): 133–151.
+
+11. Lutz, Philipp, and Lea Portmann (2022) Why do states admit refugees? A comparative analysis of
+   resettlement policies in OECD countries. Journal of Ethnic and Migration Studies, 48(11): 2515–2539.
+
+10. Schultz, Caroline, Philipp Lutz, and Stephan Simon (2021) Explaining the immigration policy mix:
+   Countries’ relative openness to asylum and labour migration. European Journal of Political Research,
+   60(4): 763–784.
+9. Lutz, Philipp, Anna Stünzi, and Stefan Manser‑Egli (2021) Responsibility‑sharing in refugee protection:
+   Lessons from climate governance. International Studies Quarterly, 65(2): 476–487.
+
+8. Lutz, Philipp, and Felix Karstens (2021) External borders and internal freedoms: How the refugee crisis
+   shaped the bordering preferences of European citizens. Journal of European Public Policy, 28(3):
+   370–388.
+7. Lutz, Philipp (2021) Loved and feared: Citizens’ ambivalence towards free movement in the European
+   Union. Journal of European Public Policy, 28(2): 268–288.
+6. Lutz, Philipp (2021) Reassessing the gap‑hypothesis: Tough talk and weak action in migration policy?
+   Party Politics, 27(1): 174–186.
+
+5. Lutz, Philipp, David Kaufmann, and Anna Stünzi (2020) Humanitarian protection as a European public
+   good: The strategic role of states and refugees. Journal of Common Market Studies, 58(3): 757–775.
+4. Armingeon, Klaus, and Philipp Lutz (2020) Muddling between responsiveness and responsibility: The
+   Swiss case of a non‑implementation of a constitutional rule. Comparative European Politics, 18(2):
+   256–280.
+
+3. Lutz, Philipp (2019) Variation in policy success: Radical right populism and migration policy. West
+   European Politics, 42(3): 517–544.
+
+2. Pleger, Lyn, Philipp Lutz, and Fritz Sager (2018) Public acceptance of incentive‑based spatial planning
+   policies: A framing experiment. Land Use Policy, 73: 225–238.
+1. Lutz, Philipp (2017) Two logics of policy intervention in immigrant integration: An institutionalist
+   framework based on capabilities and aspirations. Comparative Migration Studies, 5(1): 19.
+
+Book chapters
+10. Lutz, Philipp, and Juliana Chueri (forthcoming) When is immigration politicised as a labour market
+   issue? An analysis of party manifestos. In: Immigration in Western Europe: Challenges, Contradictions and
+   Opportunities, edited by Pontus Odmalm. Edinburgh: Edinburgh University Press.
+
+9. Lavenex, Sandra, Mariana Alvarado, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2025) Business mobility
+   as a privileged form of temporary labour migration: Insights from the MITA database and Switzerland. In:
+   Temporary Labour Migration: Towards Social Justice?, edited by Christiane Kuptsch and Fabiola Mieres.
+   Geneva: International Labour Organization, pp. 107–128.
+8. Hofmeyer‑Zlotnik, Paula, Sandra Lavenex, and Philipp Lutz (2024) Migration governance through trade
+   agreements: A two‑level analysis. In: Drawing Boundaries and Crossing Borders: Migration in Theorie und
+   Praxis. Jahrbuch Migrationsforschung 7, edited by Wiebke Sievers, Rainer Bauböck, Mathias Czaika and
+   Albert Kraler. Vienna: Verlag der Österreichischen Akademie der Wissenschafen, pp. 169–184.
+
+   3/10
+
+7. Lutz, Philipp, and Carlo Knotz (2022) The legitimacy of the welfare state in the age of migration. In: De
+   Gruyter Handbook of Contemporary Welfare States, edited by Bent Greve. Berlin/Boston: De Gruyter,
+   pp. 271–284.
+
+6. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2022) Migration: Conflicts between foreign
+   and domestic policy. In: A Swiss Foreign Policy for the 21st Century, edited by Thomas Bernauer, Katja
+   Gentinetta and Joëlle Kuntz. Zurich: NZZ Libro, pp. 205–219.
+5. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2021) Migration: Une source de conflits
+   entre les politiques extérieure et intérieure. In: La politique extérieure suisse au défi du XXIe siècle, edited
+   by Thomas Bernauer, Katja Gentinetta and Joëlle Kuntz. Geneva: Slatkine, pp. 185–198. [in French]
+4. Lavenex, Sandra, Paula Hofmeyer‑Zlotnik, and Philipp Lutz (2021) Migration: Im Konflikt zwischen
+   Aussen‑ und Innenpolitik. In: Eine Aussenpolitik für die Schweiz im 21. Jahrhundert, edited by Thomas
+   Bernauer, Katja Gentinetta and Joëlle Kuntz. Zurich: NZZ Libro. [in German]
+3. Lutz, Philipp (2020) Welfare states, demographic transition and immigration policies. In: The European
+   Social Model under Pressure, edited by Romana Careja, Patrick Emmenegger and Nathalie Giger.
+   Springer, pp. 331–347.
+
+2. Lutz, Philipp (2019) The radical right in power: A comparative analysis of their migration policy
+   influence. In: Do They Make a Diference? The Policy Influence of Radical Right Populist Parties in Western
+   Europe, edited by Benjamin Biard, Laurent Bernhard and Hans‑Georg Betz. Colchester: ECPR Press.
+
+1. Sager, Fritz, Johanna Künzler, and Philipp Lutz (2017) Das politische System der Schweiz und seine
+   Kontaktpunkte zur Evaluation. In: Evaluation im politischen System der Schweiz, edited by Fritz Sager,
+   Thomas Widmer and Andreas Balthasar. Zurich: NZZ Libro, pp. 23–48. [in German]
+
+Datasets
+6. Lavenex, Sandra, Philipp Lutz, and Paula Hofmeyer‑Zlotnik (2026) Migration Provisions in Preferential
+   Trade Agreements (MITA) Dataset, version 2. Migration‑related content of preferential trade agreements
+   worldwide, 1960–2024. Available on Zenodo.
+
+5. Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2026) UN Refugee Agencies Funding (URAF) Dataset.
+   Financial contributions of all 193 UN member states and the European Union to UNHCR and UNRWA,
+   1990–2025. Available on Zenodo.
+4. Bartl, Walter, and Philipp Lutz (2025) Refugee Dispersal Policy (RDP) Dataset. Refugee dispersal
+   policies in 32 European countries in 2020. Available on SADAR.
+3. Armingeon, Klaus, and Philipp Lutz (2024) Analysis of Media Content on the Initiative against Mass
+   Immigration. Claims on the mass immigration initiative in four Swiss newspapers (Neue Zürcher
+   Zeitung, Blick, Le Temps, Le Matin). Available on SWISSUbase.
+2. Lutz, Philipp, and Lea Portmann (2021) RESET‑OECD Dataset. Resettlement policies of OECD countries,
+   1980–2019. Available on Zenodo.
+
+1. Lutz, Philipp (2019) DEMIG Policy Government Extension. Migration policy choices of governments in
+   18 West European countries, 1980–2014. Available on request.
+
+Interactive tools
+3. Lutz, Philipp (2026) MITA Explorer. Interactive dashboard on migration provisions in preferential trade
+   agreements, based on the MITA Dataset.
+
+2. Lutz, Philipp (2026) Dublin Explorer. Interactive dashboard on the distribution of asylum seekers in and
+   through the Dublin system.
+1. Lutz, Philipp (2026) Bias Explorer. Interactive bilingual tool accompanying “Seeing divides” (Political
+   Behavior, 2026).
+
+   4/10
+
+Grants
+
+NWO Open Competition XS   2026
+Dutch Research Council. Principal investigator. “The Normative Integration Regime: How
+Diferential Expectations Shape Immigrant Societies” (2026–2027). EUR 50’000.
+nccr – on the move collaborative project grant (SNSF)   2024
+“Migration, Trade and Technology: Responsibility Attribution in a Global Economy”, with
+Juliana Chueri, Anna‑Lena Nadler and Mia Gandelberger. EUR 17’000.
+MOSAiCH survey module (in‑kind)   2023
+FORS Swiss Centre of Expertise in the Social Sciences. Survey space and services, awarded in a
+competitive call, with Marco Bitschnau.
+SNSF Ambizione   2022
+Swiss National Science Foundation. Principal investigator. “Connecting Countries and Dividing
+People: The Politics of Burden‑Sharing in European Migration Governance” (2023–2027).
+CHF 830’186.
+nccr – on the move fellowship (SNSF)   2021
+Outgoing mobility grant for a research stay at the London School of Economics (UK). CHF 7’500.
+nccr – on the move collaborative project grant (SNSF)   2021
+“Putting the Genie Back in the Bottle? How Control Perceptions Shape Immigration
+Preferences”, with Marco Bitschnau. CHF 12’000.
+nccr – on the move collaborative project grant (SNSF)   2020
+“Contested Liberalism in Diverse Societies: Migration, Diversity and Support for Liberal Values”,
+with Stefan Manser‑Egli. CHF 10’000.
+MOSAiCH survey module (in‑kind)   2017
+FORS Swiss Centre of Expertise in the Social Sciences. Survey space and services for survey
+questions, awarded in a competitive call, with Klaus Armingeon.
+
+Prizes and awards
+
+ECSA Suisse Best Article Prize   2021
+Young scholar award of the European Community Studies Association Switzerland, for “Loved
+and feared” (Journal of European Public Policy, 2021).
+Rudolf Wildenmann Prize   2018
+European Consortium for Political Research. Best paper, ECPR Joint Sessions in Nicosia.
+
+Conference presentations and invited talks
+
+Keynotes and invited talks
+Keynote lecture “Inter‑State Trust over Asylum Policies”, University of Geneva (CH)   22 Apr. 2026
+Workshop “Immigration and Democracy”, Leiden University (NL)   4 Nov. 2025
+Workshop “Lef and Right Political Radicalisms”, MIDEM/HAIT, TU Dresden (DE)   3–4 Jun. 2025
+MPC GLOBALCIT Conference “Contested Boundaries”, European University   8–9 May 2025
+Institute (IT)
+Workshop “European Migration Control”, University of Bern (CH)   21 Oct. 2024
+ERCOMER Seminar, Utrecht University (NL)   5 Feb. 2024
+Pre‑EPSA Political Economy Workshop, University of Glasgow (UK)   21 Jun. 2023
+Discussion on the benefits of free movement and refugee protection, Migration Policy   23 Feb. 2023
+Centre, European University Institute (IT)
+
+   5/10
+
+Workshop “Return and Readmission: A Normative Approach”, Norwegian Institute for   1–2 Dec. 2022
+Social Research, Oslo (NO)
+Europe@LSE series, London School of Economics and Political Science (UK)   8 Feb. 2022
+Migration Reading Group, London School of Economics and Political Science (UK)   7 Feb. 2022
+Workshop “The European Union and International Regime Complexes”,   26–27 Jan. 2022
+UCLouvain (BE)
+CONREP Workshop “Responsibility‑Sharing or Responsibility Shedding? Reflections   18–19 Feb. 2020
+from Europe and Australia”, Deakin University, Melbourne (AU)
+Workshop “New Dynamics in Migration Policies”, University of Mainz (DE)   28–29 Nov. 2019
+Workshop “Current Issues in Asylum and Migration”, University of Bamberg (DE)   4–5 Jun. 2019
+Workshop “Bordering Europe”, European University Institute (IT)   30–31 May 2019
+Migration Working Group “Parties, Attitudes and Migration”, Migration Policy Centre,   29 Jan. 2019
+European University Institute (IT)
+Nationalism Working Group, European University Institute (IT)   5 Dec. 2018
+Political Behaviour Colloquium, European University Institute (IT)   20 Nov. 2018
+
+Conference and workshop presentations
+Swiss Political Science Association, Annual Conference: 2016–2023, 2025, 2026, 2027 (upcoming)
+ECPR Standing Group on the European Union, Biennial Conference: 2018, 2022, 2024, 2026
+ECPR General Conference: 2020, 2021, 2024
+ECPR Joint Sessions of Workshops: 2018, 2019
+International Conference of Europeanists (Council for European Studies): 2022, 2023, 2027 (upcoming)
+European Political Science Association, Annual Conference: 2019, 2020, 2023
+International Political Science Association, World Congress: 2016, 2021
+ECSA Suisse, Annual Conference: 2016, 2018, 2019, 2022, 2026
+IMISCOE Annual Conference: 2018, 2021, 2025
+Neuchâtel Graduate and Swiss Conferences of Migration and Mobility Studies: 2019, 2021–2023, 2026
+Further conferences and workshops: Politicologenetmaal (2024), HuMM Lab Groningen (2024), Migration and
+Integration Research Krems (2022), Young Scholars’ Workshop ETH Zurich (2021), UACES (2020), Oxford
+Migration Studies Society (2020), RESPOND Cambridge (2019), CEASEVAL Chemnitz (2019).
+
+Organisation of conferences, workshops and lectures
+
+Symposium “Governing Migration: Between National Sovereignty and Global   11–12 Jun. 2026
+Interdependence”, Danube University Krems (AT), with Federica Zardo and Maud
+Bachelet
+Research workshop and keynote lecture “The Politics of Responsibility‑Sharing”,   27–28 Mar. 2025
+University of Geneva (CH), with Maud Bachelet
+Research workshop and keynote lecture “Politics of Redistribution in the Era of   Sep. 2024
+Artificial Intelligence in Europe and Beyond”, Vrije Universiteit Amsterdam (NL), with
+Juliana Chueri and Ben Crum
+Lecture “Do Facts Matter for Migration Politics?”, Vrije Universiteit Amsterdam (NL)   18 Apr. 2024
+Research workshop and keynote lecture “Representative Democracy in Times of   Jan. 2023
+Globalization”, Vrije Universiteit Amsterdam (NL), with Wynand Kastart
+Research workshop “The Frontiers of EU External Migration Governance”, London   Mar. 2022
+School of Economics and Political Science (UK), with Natascha Zaun
+
+   6/10
+
+Research workshop “Trade and Other International Agreements in Migration   26 Nov. 2021
+Governance”, European University Institute (IT), with Martin Ruhs, Bernard Hoekman,
+Sandra Lavenex and Paula Hofmeyer‑Zlotnik
+Research Days nccr – on the move, University of Neuchâtel (CH)   Dec. 2019, Apr. 2021
+Research workshop “Mobility Provisions in Trade Agreements: New Evidence for   Jan. 2020
+Research and Policy‑Making”, University of Geneva (CH)
+Public lecture series “Sanctuary Cities in Switzerland”, ETH Zurich, University of Bern   Oct.–Nov. 2019
+and University of Geneva (CH)
+
+Teaching
+
+Teaching in English, German and French.
+
+University Teaching Qualification (UTQ)   2023
+Vrije Universiteit Amsterdam.
+
+Courses
+Comparative Politics: Democracies and Other Regimes   2025–2026
+Lecture for BA and pre‑master students, Vrije Universiteit Amsterdam, Fall 2025 (with Juliana
+Chueri) and Fall 2026 (with Loes Aaldering).
+State, Power, Conflict   2022–2024
+Lecture introducing concepts of comparative and European politics, Vrije Universiteit
+Amsterdam, fall semesters (with Hortense Jongen).
+Political Analysis   2023
+Lecture and tutorials on research design, Vrije Universiteit Amsterdam (with Boris Slijper).
+Research Colloquium in Political Science   2023, 2026
+Applied research course for BA students, Vrije Universiteit Amsterdam (2023 with Walter Bartl).
+Academic Writing   2023
+Tutorials for pre‑master students, Vrije Universiteit Amsterdam.
+Academic Skills   2022
+Tutorials for pre‑master students, Vrije Universiteit Amsterdam.
+Séminaire d’encadrement du projet de recherche en science politique   2021–2022
+Two‑semester research seminar, University of Geneva.
+Europäische Demokratie in der Krise?   2017
+BA seminar, University of Bern (with David Weisstanner).
+Vergleichende Migrationspolitik in Europa   2016–2018
+BA seminar, University of Bern.
+
+Guest lectures and PhD workshops
+Guest lecture: “Migration”, course “The Governance and Politics of Social Problems”,   2025, 2026
+Faculty of Social Sciences and Humanities, Vrije Universiteit Amsterdam.
+Guest lecture: “Connecting Countries and Dividing People: What Solution to Refugee   9 Apr. 2025
+Protection in the European Union?”, John Stuart Mill College, Vrije Universiteit
+Amsterdam.
+PhD workshop: “How to Conceptualise and Measure Migration Policies?”, nccr – on   28 Sep. 2023
+the move, University of Neuchâtel.
+Guest lecture: “Migration and Asylum Policies: Measurement and Indices”, MA   2019, 2021
+seminar “Global Migration Governance”, University of Geneva (2019, 2021), and
+Geneva Summer School “Global and Regional Migration Governance” (2019).
+PhD workshop: “Migration Policy Data across Time and Space: Measurement, Analysis,   20 Nov. 2019
+and the Migration‑Mobility Nexus”, University of Neuchâtel (with Carlo Knotz).
+
+   7/10
+
+Supervision and mentoring
+Postdoctoral researcher: Guido Priem   11/2026 – present
+Vrije Universiteit Amsterdam, NWO project “The Normative Integration Regime”
+PhD supervision: Maud Bachelet   10/2023 – present
+University of Geneva, SNSF Ambizione project
+PhD mentoring: Stefan Manser‑Egli   01/2020 – 05/2022
+nccr – on the move, University of Neuchâtel
+PhD jury member   Spring 2027
+University of Geneva (CH) (upcoming).
+Hosted visitors
+Visiting researchers Philipp Stutz and Jacob Alabab‑Moser, and visiting lecturer Judith Sijstermans (Vrije Universiteit
+Amsterdam); visiting researcher Walter Bartl (University of Geneva).
+MA and BA theses   2018–2026
+13 supervised: 10 MA theses (Vrije Universiteit Amsterdam; University of Geneva; Zurich
+University of Applied Sciences) and 3 BA theses (Vrije Universiteit Amsterdam; University of
+Bern).
+
+Academic service
+Member, Master Admission Committee   2026 – present
+Vrije Universiteit Amsterdam
+Co‑organiser, Young Scholars Research Seminar   01/2023 – 09/2025
+Vrije Universiteit Amsterdam
+Member, Master Programme Committee   08/2022 – 06/2023
+Vrije Universiteit Amsterdam
+Data management delegate   10/2020 – 05/2022
+nccr – on the move, University of Neuchâtel
+Co‑organiser, Doc/Post‑Doc Colloquium   09/2019 – 05/2022
+University of Geneva
+Expert consultant, Chapel Hill Expert Survey (CHES)   2025, 2026
+Reviewer for 60 journals
+Acta Politica, Acta Sociologica, American Political Science Review, British Journal of Political Science, Comparative Euro‑
+peanPolitics,ComparativeMigrationStudies,ElectoralStudies,EuropeanJournalofPoliticalEconomy,EuropeanJournal
+of Political Research, European Policy Analysis, European Political Science Review, European Politics and Society, Euro‑
+pean Societies, European Sociological Review, European Union Politics, Governance, Government and Opposition, Inter‑
+national Interactions, International Migration, International Migration Review, International Organization, International
+Studies Quarterly, Journal of Common Market Studies, Journal of Ethnic and Migration Studies, Journal of European Inte‑
+gration, Journal of European Public Policy, Journal of European Social Policy, Journal of Immigrant and Refugee Studies,
+Journal of International Migration and Integration, Journal of Politics, Journal of Public Policy, Journal of Race, Ethnicity,
+and Politics, Journal of Refugee Studies, Migration Studies, Nations and Nationalism, Nature Communications, Nature
+Sustainability, New Perspectives, Organization, Party Politics, Policy and Politics, Political Behavior, Political Psychology,
+Political Studies Review, Populism, Public Choice, Public Opinion Quarterly, Refugee Survey Quarterly, Regional Studies,
+Regulation and Governance, Review of International Studies, Scandinavian Political Studies, Social Forces, Socius, Sus‑
+tainability, Swiss Political Science Review, The International Spectator, Theory and Society, Third World Quarterly, World
+Trade Review.
+
+Reviewer for publishers, funders and conferences
+Palgrave Macmillan; European Science Foundation (College of Expert Reviewers); Research Foundation Flanders (FWO);
+Dutch Research Council (NWO), Open Competition SSH XS; IMISCOE Annual Conference (2023, 2024, 2025, 2026).
+
+   8/10
+
+Public engagement and policy advice
+Evaluation mandate on refugee dispersal policy   08/2023 – 06/2024
+Swiss Parliamentary Control of the Administration, with PrivatePublicConsulting
+Member of the Review Board   09/2019 – present
+foraus – Swiss Think Tank on Foreign Policy
+Programme Director Migration   01/2015 – 05/2019
+foraus – Swiss Think Tank on Foreign Policy
+Responsible for publications, events and project management.
+Senior Policy Fellow Migration   07/2015 – 02/2017
+foraus – Swiss Think Tank on Foreign Policy
+
+Policy uptake
+Research used or cited in reports by the European Parliament, the European Commission, the World Bank,
+the Swiss Parliament, the Dutch House of Representatives, the Government of Liechtenstein, the Dutch
+Advisory Council on Migration, the Netherlands Institute for Social Research and the Swedish International
+Development Cooperation Agency, and by think tanks and research institutes including Brookings, the
+Carnegie Endowment, the Egmont Institute, ESRI, the ifo Institute, the Martens Centre and MIDEM.
+
+Policy papers
+7. Trauner, Florian, Philipp Lutz, and Philipp Stutz (2025) Towards a fairer EU asylum policy: Lessons from
+   the Dublin system for the EU’s Solidarity Mechanism. Discussion Paper. Brussels: European Policy Centre.
+
+6. Bachelet, Maud, and Philipp Lutz (2025) Europe’s divide on immigration: Making responsibility‑sharing
+   work. Policy Brief in a Nutshell #26. Neuchâtel: nccr – on the move. [also in French and German]
+5. Herrmann, Michael, Philipp Zogg, and Philipp Lutz (2025) Analyse des Algorithmus und seiner Nutzung
+   zur Verteilung der Asylsuchenden auf die Kantone. Report for the Parliamentary Control of the
+   Administration. Ostermundigen: PrivatePublicConsulting. [in German]
+
+4. Lutz, Philipp, Nicolas Solenthaler, and Noah Sutter (2020) Die Zirkulär‑Bewilligung: Das brachliegende
+   Potenzial der Drittstaatenmigration. foraus Policy Brief. Zurich: foraus. [in German]
+3. Brantschen, Stefan, Nathalie Faoro, Philipp Lutz, Lea Portmann, and Flurina Wäspi (2019) Swiss Refugee
+   Partnership: Eine neue Zulassungspolitik im Schweizer Asylwesen. foraus Discussion Paper.
+   Zurich/Geneva: foraus. [in German]
+2. Lutz, Philipp, David Kaufmann, Anna Stünzi, and Stefan Egli (2017) Prisoners of the Dublin dilemma:
+   How to reform the Common European Asylum System? foraus Discussion Paper No. 32. Zurich/Geneva:
+   foraus. (German version: Gefangen im Dublin‑Dilemma: Wie kann die europäische Asylpolitik reformiert
+   werden?, 2016)
+
+1. Kaufmann, David, and Philipp Lutz (2015) Gefangen im Nullsummenspiel: Eine Bewertung der
+   MEI‑Umsetzungsvorschläge. foraus Discussion Paper No. 23. Zurich/Geneva: foraus. [in German]
+
+Book and book chapters
+3. Lutz, Philipp (2026) Warum das Migrationsland Schweiz eine (neue) Erzählung braucht. In:
+   Migrationsland Schweiz. Mythen, Realitäten und Perspektiven, edited by Sanija Ameti, Lisa Mazzone,
+   Nadja Mosimann, Cédric Wermuth and Pascal Zwicky. Zurich: edition 8, pp. 39–50. [in German]
+2. Lutz, Philipp (ed.) (2017) Neuland: Schweizer Migrationspolitik im 21. Jahrhundert. Zurich: NZZ Libro.
+   (Editor and co‑author of three chapters) [in German]
+
+1. Schlegel, Stefan, Philipp Lutz, and David Kaufmann (2016) Migration mit einer Gebühr schrittweise
+   liberalisieren. In: Migrationsland Schweiz: 15 Vorschläge für die Zukunf, edited by Christine Abbt and
+   Johan Rochel. Baden: Hier und Jetzt. [in German]
+
+   9/10
+
+Selected short articles and blog posts
+Stutz, Philipp, Philipp Lutz, and Florian Trauner (2026) New data shows EU’s ‘Dublin’ asylum relocation was
+   better than its unfair reputation. EUobserver, 3 June 2026.
+Lutz, Philipp, and Maud Bachelet (2026) Soll sich die Schweiz am EU‑Solidaritätsmechanismus in der
+   Asylpolitik beteiligen? DeFacto, 18 May 2026. [in German; also in French]
+
+Lutz, Philipp, Florian Trauner, and Philipp Stutz (2026) The EU’s Dublin system is widely seen as unfair – but
+   oficial statistics tell a diferent story. LSE European Politics and Policy (EUROPP) blog, 15 May 2026.
+Lutz, Philipp, and Maud Bachelet (2026) The New Pact on Migration and Asylum: Political developments and
+   implications for European responsibility‑sharing. ASYL, 01/2026: 8–14.
+Lutz, Philipp, and Marco Bitschnau (2026) Why we need to rethink what we know about public views on
+   immigration. The Loop (ECPR), 20 January 2026. [also in German and French: nccr – on the move blog]
+
+Manser‑Egli, Stefan, and Philipp Lutz (2025) Integration dispensation: Why immigrants face stronger social
+   norms. nccr – on the move blog, 4 November 2025. [also in French and German; reposts on DeFacto and
+   Sociale Vraagstukken]
+Rausis, Frowin, Maud Bachelet, and Philipp Lutz (2024) UN refugee agencies: Vulnerable funding structures
+   and a looming legitimacy crisis. Forced Migration Review, 74: 98–101.
+Lutz, Philipp, and Sandra Lavenex (2024) Switzerland comes to terms with being a country of immigration.
+   Migration Information Source, Migration Policy Institute, 18 September 2024.
+
+Bachelet, Maud, and Philipp Lutz (2024) A New Pact on Migration and Asylum: What changes for
+   responsibility‑sharing in the European Union? nccr – on the move blog, 28 February 2024. [reposts on
+   DeFacto in German, French and English]
+Lutz, Philipp (2021) How the 2015 migration crisis shaped the bordering preferences of EU citizens. LSE
+   European Politics and Policy (EUROPP) blog, 25 February 2021.
+
+Media coverage
+Research featured or quoted in SRF, Tages‑Anzeiger, Le Temps, NZZ, Die Zeit, Swissinfo, Nau.ch, Euractiv,
+EUobserver, The Telegraph, Kukmin Ilbo (South Korea) and Horizons (SNSF research magazine).
+
+Selected talks, panels and briefings
+“Wie kann Migrationspolitik gelingen?”, Die grosse Menschenschau – Das Festival,   19 Nov. 2025
+Neubad Luzern (CH). [in German]
+Medien‑Dialog Migration “Der EU‑Migrations‑ und Asylpakt: Was die Reform bezweckt,   20 Aug. 2025
+wie sie umgesetzt wird und was sich konkret verändert”, with Adriana Romer and
+Maud Bachelet. [in German]
+Point de Presse Migration “Pacte sur la migration et l’asile de l’UE”, media briefing on   23 May 2024
+EU responsibility‑sharing, asile.ch and nccr – on the move, with Maud Bachelet and
+Simon Noori. [in French]
+Film screening and discussion on the Ukraine refugee crisis “The Earth Is Blue as an   19 May 2022
+Orange”, Kulturhaus Helferei, Zurich (CH).
+Internal research lunch “Verantwortungsteilung und Verhandlungen zum   7 Sep. 2021
+europäischen Asylsystem”, State Secretariat for Migration, Bern (CH). [in German]
+Full lists of articles, events, media coverage and policy uptake, with links: philipplutz.org/engagement
+
+Languages and skills
+
+Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
+Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
+Last updated: 30 December 2026
+   10/10
+```
