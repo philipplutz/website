@@ -55,6 +55,15 @@ My courses go beyond the textbook: I bring current research, including my own, a
 
 </details>
 
+### Interactive tools for the classroom {#classroom .teach-inst}
+
+<div class="rel-grid rel-4 teach-tools">
+<div class="rel-card"><span class="rel-fig rel-fill"><img class="shot-light" src="figures/app_facts_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_facts_dark.webp" alt="" width="800" height="450" loading="lazy"></span><a href="https://philipplutz.org/immigration-facts/?lang=en">Self-test: facts about immigration</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img class="shot-light" src="figures/app_bias_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_bias_dark.webp" alt="" width="800" height="450" loading="lazy"></span><a href="https://philipplutz.org/public-opinion/?lang=en">Self-test: public opinion on immigration</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img class="shot-light" src="figures/app_dublin_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_dublin_dark.webp" alt="" width="800" height="450" loading="lazy"></span><a href="https://philipplutz.org/dublin/">Explore asylum seeker transfers in Europe</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img class="shot-light" src="figures/app_mita_light.webp" alt="" width="800" height="450" loading="lazy"><img class="shot-dark" src="figures/app_mita_dark.webp" alt="" width="800" height="450" loading="lazy"></span><a href="https://philipplutz.org/mita/">Explore migration in trade agreements</a></div>
+</div>
+
 ## Workshops and guest lectures
 
 ::: {.teach-list}

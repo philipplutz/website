@@ -22,6 +22,8 @@ def absolute(url):
 def clean(md):
     """Quarto Markdown/HTML to plain Markdown: drop divs, tags, attributes; keep text, links and emphasis."""
     md = re.sub(r"<!--.*?-->", "", md, flags=re.S)
+    md = re.sub(r"(?:`)?<(script|style|nav)\b.*?</\1>(?:`\{=html\})?", "", md, flags=re.S)   # code and "Jump to" menus
+    md = re.sub(r"<summary>Show titles</summary>", "", md)
     md = re.sub(r"`<figure.*?</figure>`\{=html\}", "", md, flags=re.S)       # films are raw HTML
     md = re.sub(r"<figure.*?</figure>", "", md, flags=re.S)
     md = re.sub(r"<iframe.*?</iframe>", "", md, flags=re.S)
@@ -30,6 +32,7 @@ def clean(md):
     md = re.sub(r"<button.*?</button>", "", md, flags=re.S)
     md = re.sub(r'<span class="teach-years">(.*?)</span>', r" (\1)", md)
     md = re.sub(r'<span class="teach-meta">', ". ", md)
+    md = re.sub(r'<div class="rel-card">.*?(<a .*?</a>)</div>', r"- \1", md)   # small cards
     md = re.sub(r'<pre class="bibtex".*?</pre>', "", md, flags=re.S)
     md = re.sub(r"<dt>(.*?)</dt><dd>(.*?)</dd>", lambda m: "%s: %s\n" % (m.group(1), m.group(2).replace("<br>", "; ")), md, flags=re.S)
     md = re.sub(r"<img[^>]*>", "", md)
@@ -60,6 +63,8 @@ def home():
         body = m.group(2)
         q = re.search(r'<p class="agenda-q">(.*?)</p>', body, re.S)
         text = re.sub(r"<p class=\"agenda-(q|links)\">.*?</p>", "", body, flags=re.S)
+        if not q:   # side column ("Upcoming"), not a research agenda
+            continue
         agendas.append((clean(m.group(1)), clean(q.group(1)) if q else "", clean(text)))
     bio = "\n\n".join(p for p in clean(bio).split("\n\n") if not p.startswith(("Feel free", "You'll find")))   # summary and vision; contact line left out
     return clean(lead), bio, agendas

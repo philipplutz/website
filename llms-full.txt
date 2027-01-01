@@ -38,35 +38,7 @@ European integration has deepened the interdependence of national migration poli
 
 States guard their sovereignty over borders and admission, yet they increasingly include migration provisions in trade agreements to facilitate mobility, control migration or protect migrant rights. I map these provisions, explain why states adopt them and study their role in broader migration governance.
 
-### Upcoming
-
-**
-
-1–2 Feb 2027
-[Annual Congress of the Swiss Political Science Association](https://www.svpw-assp.ch/spsa-annual-congress)
-University of Lucerne (CH)
-
-16–18 Jun 2027
-[International Conference of Europeanists (CES)](https://councilforeuropeanstudies.org/2027-ces-conference/)
-Leiden University (NL)
-
-### News [ Subscribe](https://philipplutz.org/news.xml)
-
-[All news →](https://philipplutz.org/news.html)
-
-### Contact
-
-Vrije Universiteit Amsterdam
-Department of Political Science and Public AdministrationDe Boelelaan 11051081 HV Amsterdam, Netherlands
-[p.lutz@vu.nl](mailto:p.lutz@vu.nl)
-
-University of Geneva
-Department of Political Science and International RelationsBoulevard du Pont d'Arve 401205 Geneva, Switzerland
-[philipp.lutz@unige.ch](mailto:philipp.lutz@unige.ch)
-
 ## Publications
-
-Jump to[Journal articles](https://philipplutz.org/#articles)[PhD thesis](https://philipplutz.org/#thesis)[Book chapters](https://philipplutz.org/#chapters)[Work in progress](https://philipplutz.org/#work-in-progress)
 
 ### Peer-reviewed journal articles (31)
 
@@ -346,8 +318,6 @@ For outreach publications, including the book [*Neuland*]{lang="de"} and two boo
 
 ### Work in progress (8)
 
-Show titles
-
 - **Lutz, P.** Ignorant or biased? Immigration misperceptions as motivated social comparison.
 - **Lutz, P.** Refugees welcome, but not here? NIMBYism and responsibility-sharing in Europe.
 - **Lutz, P.** (Mis-)perceptions of responsibility-sharing in international cooperation: Evidence from European asylum governance.
@@ -360,15 +330,6 @@ Show titles
 ## Projects
 
 The projects behind my [research agendas](https://philipplutz.org/index.html#research), with their funding, people and outputs.
-
-Jump to[Normative integration regime](https://philipplutz.org/#nwo)[Burden-sharing in Europe](https://philipplutz.org/#ambizione)[Migration, trade and technology](https://philipplutz.org/#trade-technology)[Misperceptions about immigration](https://philipplutz.org/#misperceptions)[Migration in trade agreements](https://philipplutz.org/#trade-mobilities)[Migration policy and democracy](https://philipplutz.org/#phd)(function () {   /* phones: the project links fold into a one-line menu; without JavaScript they stay visible */
-  var n = document.getElementById("jump"), b = n.querySelector(".ps-toggle");
-  function set(open) { n.classList.toggle("ps-open", open); b.setAttribute("aria-expanded", open); }
-  n.classList.add("ps-js");
-  b.addEventListener("click", function () { set(!n.classList.contains("ps-open")); });
-  n.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
-  n.addEventListener("keydown", function (e) { if (e.key === "Escape") { set(false); b.focus(); } });
-})();
 
 ### The Normative Integration Regime: How Differential Expectations Shape Immigrant Societies
 Ongoing · 2026–2027
@@ -516,8 +477,6 @@ Team & collaborators: Caroline Schultz, Stephan Simon
 
 Much of my research relies on original data on policies and public opinion. The datasets are available here with codebooks and documentation. If you use them or want to collaborate on extending them, I'd be glad to [hear from you](mailto:p.lutz@vu.nl).
 
-Jump to[Policy datasets](https://philipplutz.org/#policy-datasets)[Dataset explorers](https://philipplutz.org/#dataset-explorers)[Survey data](https://philipplutz.org/#survey-data)[Self-tests](https://philipplutz.org/#self-tests)[Replication files](https://philipplutz.org/#replication)
-
 ### Policy datasets
 
 #### UN Refugee Agencies Funding (URAF) Dataset
@@ -529,11 +488,11 @@ Questions to study with the dataWhich states carry the funding of international 
 
 Coverage: 193 UN member states and the European Union, 1990–2025
 
-Files: CSV, Excel, codebook (PDF) · version 1.0 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Access: Free to download and reuse with attribution (CC BY 4.0)
 
 Downloads: 256 on Zenodo, all versions (November 2026)
 
-[Data (csv)](https://zenodo.org/records/17983862/files/URAF_1.0_data.csv?download=1) · [Codebook](https://zenodo.org/records/17983862/files/URAF_1.0_codebook.pdf?download=1) · [DOI](https://doi.org/10.5281/zenodo.17983862) · [Report an error](mailto:p.lutz@vu.nl?subject=UN%20Refugee%20Agencies%20Funding%20%28URAF%29%20Dataset%3A%20possible%20error)
+[Data (csv, version 1.0)](https://zenodo.org/records/17983862/files/URAF_1.0_data.csv?download=1) · [Codebook](https://zenodo.org/records/17983862/files/URAF_1.0_codebook.pdf?download=1) · [DOI](https://doi.org/10.5281/zenodo.17983862) · [Report an error](mailto:p.lutz@vu.nl?subject=UN%20Refugee%20Agencies%20Funding%20%28URAF%29%20Dataset%3A%20possible%20error)
 
 Publications using the data (1)
 
@@ -548,11 +507,11 @@ Questions to study with the dataWhich countries grant labour mobility in their t
 
 Coverage: Preferential trade agreements signed worldwide, 1960–2024
 
-Files: Stata (.dta), codebook (PDF) · version 2 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Access: Free to download and reuse with attribution (CC BY 4.0)
 
 Downloads: 1,552 on Zenodo, all versions (November 2026)
 
-[Data (dta)](https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1) · [Codebook](https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1) · [Dataset article](https://doi.org/10.1007/s11558-023-09493-5) · [MITA Explorer](https://philipplutz.org/#mita-explorer) · [DOI](https://doi.org/10.5281/zenodo.20692494) · [Report an error](mailto:p.lutz@vu.nl?subject=Migration%20Provisions%20in%20Preferential%20Trade%20Agreements%20%28MITA%29%20Dataset%3A%20possible%20error)
+[Data (dta, version 2)](https://zenodo.org/records/20692494/files/Migration_Provisions_in_Preferential_Trade_Agreements_Dataset_v2.dta?download=1) · [Codebook](https://zenodo.org/records/20692494/files/codebook_v2.pdf?download=1) · [Dataset article](https://doi.org/10.1007/s11558-023-09493-5) · [MITA Explorer](https://philipplutz.org/#mita-explorer) · [DOI](https://doi.org/10.5281/zenodo.20692494) · [Report an error](mailto:p.lutz@vu.nl?subject=Migration%20Provisions%20in%20Preferential%20Trade%20Agreements%20%28MITA%29%20Dataset%3A%20possible%20error)
 
 Publications using the data (7)
 
@@ -573,7 +532,7 @@ Questions to study with the dataWhy do European countries differ in how they sha
 
 Coverage: 32 European countries, 2020
 
-Files: CSV, technical report (PDF), replication code · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Access: Free to download and reuse with attribution (CC BY 4.0)
 
 Downloads: 560 file downloads on SADAR, all files combined (November 2026)
 
@@ -592,11 +551,11 @@ Questions to study with the dataWhy do some OECD countries resettle refugees whi
 
 Coverage: OECD countries, 1980–2019
 
-Files: Stata (.dta), codebook (PDF) · version 1 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+Access: Free to download and reuse with attribution (CC BY 4.0)
 
 Downloads: 384 on Zenodo, all versions (November 2026)
 
-[Data (dta)](https://zenodo.org/records/5762158/files/RESET_OECD.dta?download=1) · [Codebook](https://zenodo.org/records/5762158/files/codebook_RESET_OECD.pdf?download=1) · [Dataset article](https://doi.org/10.1080/1369183X.2021.1999222) · [DOI](https://doi.org/10.5281/zenodo.5762158) · [Report an error](mailto:p.lutz@vu.nl?subject=RESET-OECD%20Dataset%3A%20possible%20error)
+[Data (dta, version 1)](https://zenodo.org/records/5762158/files/RESET_OECD.dta?download=1) · [Codebook](https://zenodo.org/records/5762158/files/codebook_RESET_OECD.pdf?download=1) · [Dataset article](https://doi.org/10.1080/1369183X.2021.1999222) · [DOI](https://doi.org/10.5281/zenodo.5762158) · [Report an error](mailto:p.lutz@vu.nl?subject=RESET-OECD%20Dataset%3A%20possible%20error)
 
 Publications using the data (1)
 
@@ -698,7 +657,7 @@ Based on [Lutz & Does (2026)](https://philipplutz.org/publications/seeing-divide
 
 ### Replication files
 
-Replication packages for 15 publications are linked from their entries on the [publications page](https://philipplutz.org/publications.html). Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
+[Replication packages for 15 publications](https://philipplutz.org/publications.html#files=replication) are linked from their entries on the publications page. Eleven of them build on original data we collected: surveys and survey experiments in Europe and the United States, and new policy datasets.
 
 ## Teaching
 
@@ -740,6 +699,13 @@ University of Bern
 
 - Vergleichende Migrationspolitik in Europa (2016–2018). BA seminar on comparative migration policy in Europe (in German)
 - Europäische Demokratie in der Krise? (2017). BA seminar on European democracy in crisis (in German), with David Weisstanner
+
+#### Interactive tools for the classroom
+
+- [Self-test: facts about immigration](https://philipplutz.org/immigration-facts/?lang=en)
+- [Self-test: public opinion on immigration](https://philipplutz.org/public-opinion/?lang=en)
+- [Explore asylum seeker transfers in Europe](https://philipplutz.org/dublin/)
+- [Explore migration in trade agreements](https://philipplutz.org/mita/)
 
 ### Workshops and guest lectures
 
@@ -986,7 +952,7 @@ Dutch Research Council. Principal investigator. “The Normative Integration Reg
 Diferential Expectations Shape Immigrant Societies” (2026–2027). EUR 50’000.
 nccr – on the move collaborative project grant (SNSF)   2024
 “Migration, Trade and Technology: Responsibility Attribution in a Global Economy”, with
-Juliana Chueri, Anna‑Lena Nadler and Mia Gandelberger. EUR 17’000.
+Juliana Chueri, Anna‑Lena Nadler and Mia Gandenberger. EUR 17’000.
 MOSAiCH survey module (in‑kind)   2023
 FORS Swiss Centre of Expertise in the Social Sciences. Survey space and services, awarded in a
 competitive call, with Marco Bitschnau.
@@ -1288,6 +1254,6 @@ Languages and skills
 
 Languages: German (native); English, French (fluent); Dutch (intermediate); Slovenian, Albanian (basic).
 Sofware: R (incl. Shiny), Stata, Qualtrics, Git/GitHub, Quarto, LATEX.
-Last updated: 30 December 2026
+Last updated: 1 January 2027
    10/10
 ```

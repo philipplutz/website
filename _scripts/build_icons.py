@@ -40,6 +40,11 @@ def main():
     out = io.BytesIO()
     font.save(out)
     FONT.write_bytes(out.getvalue())
+    # Quarto's own style sheet loads its full copy of the font (176 KB) on some pages: point it to the cut one
+    text = css.read_text(encoding="utf-8")
+    text, n = re.subn(r'url\("\./bootstrap-icons\.woff[^"]*"\)\s*format\("woff"\)', 'url("../../fonts/bootstrap-icons.woff2") format("woff2")', text)
+    css.write_text(text, encoding="utf-8")
+    print(f"Icon font: {n} link(s) in Quarto's style sheet changed")
     print(f"Icon font: {len(used)} icons, {before // 1024} KB -> {len(out.getvalue()) / 1024:.1f} KB")
 
 
