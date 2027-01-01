@@ -819,6 +819,16 @@ def load_datasets():
     return out
 
 
+# Figures of chapters, which have no abstract in publications.qmd to hold them: shown on the chapter's own page only
+PAGE_FIGURES = {
+    "the-radical-right-in-power":
+        '<figure class="pub-fig"><figcaption>Differentiated estimates of RRPPs’ policy influence</figcaption>'
+        '<a class="fig-zoom" href="figures/lutz2019_radical.webp"><img src="figures/lutz2019_radical.webp" alt="Estimated difference between '
+        'governments with radical right parties and mainstream-right governments, for liberalisations and restrictions in admission, integration '
+        'and control policy. Only the estimate for restrictions in integration policy is statistically significant; it points to more restrictions." '
+        'loading="lazy" width="1400" height="730"></a><p class="fig-note">RRPPs: radical right populist parties. Comparison with mainstream-right governments; negative estimates mean more restrictions or fewer liberalisations. '
+        'Figure 12.3 in the chapter.</p></figure>',
+}
 COVER_CARD = {"muddling-between-responsiveness-and-responsibility"}      # cards with the journal cover, where the figure says little at this size
 
 
@@ -966,6 +976,7 @@ def main():
         if kind == "article" and (e["doi"] or "").lower() not in pubmeta:
             no_meta.append(e["title"])
         slug = slug_for(e["title"], used)
+        e["abstract"] = e["abstract"] or PAGE_FIGURES.get(slug, "")
         m = metadata(e, cit, manual)
         if kind == "policy":
             e["behind"] = behind(e, done)
