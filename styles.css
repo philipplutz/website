@@ -1644,6 +1644,15 @@ body.quarto-dark { --pic: #263554; }   /* one ground for all small pictures; the
 /* Upcoming: what I present there, in even lines */
 .side-talk { display: block; text-wrap: balance; }
 
+/* Engagement: short films, three cards in one line (a list on phones); the play sign marks them as films */
+.rel-grid.film-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; margin: 0.9rem 0 1.6rem; }
+.film-cards .rel-card { padding: 0.65rem; font-size: 0.92rem; }
+.film-cards .rel-fig { position: relative; height: auto; aspect-ratio: 16 / 9; margin: 0 0 0.55rem; }
+.film-cards .rel-fig::after { content: ""; position: absolute; left: 0.5rem; bottom: 0.5rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: #1f3a5f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.2 7v10l8-5z' fill='%23fff'/%3E%3C/svg%3E") center / 100%; }
+.quarto-dark .film-cards .rel-fig img { filter: brightness(.93); mix-blend-mode: normal; }
+#film { scroll-margin-top: 5rem; }
+@media (max-width: 575.98px) { .rel-grid.film-cards { grid-template-columns: 1fr; } .film-cards .rel-card { display: grid; grid-template-columns: 8.4rem minmax(0, 1fr); align-items: center; } .film-cards .rel-fig { grid-row: auto; margin: 0; } }
+
 /* Teaching: tools for the classroom, four small cards in one line (two by two on phones) */
 .rel-grid.teach-tools { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; margin: 0.7rem 0 0; }
 .teach-tools .rel-card { display: flex; padding: 0.6rem; font-size: 0.86rem; line-height: 1.35; }

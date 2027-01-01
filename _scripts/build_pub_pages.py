@@ -415,7 +415,7 @@ def split_abstract(a):
     f = re.sub(r"\.(\s*</figcaption>)", r"\1", f, count=1)
     f = re.sub(r'^(<figure[^>]*style=")max-width:', r"\1--fig:", f)          # limits the picture; the frame keeps the full width
     if film:
-        f += "\n\n```{=html}\n" + re.sub(r"\.(\s*</figcaption>)", r"\1", film.group(1), count=1) + "\n```"      # raw, or Pandoc misreads the video element
+        f += "\n\n```{=html}\n" + re.sub(r"\.(\s*</figcaption>)", r"\1", film.group(1).replace("<figure ", '<figure id="film" ', 1), count=1) + "\n```"      # raw, or Pandoc misreads the video element
     return a, f, fund.group(1).rstrip(".") if fund else ""
 
 

@@ -17,7 +17,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 ::: {#eng-filter .agenda-filter}
 :::
 
-<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-papers">Policy papers</a><a href="#book">Book &amp; book chapters</a><a href="#public-events">Public events</a><a href="#short-articles-blog-posts">Short articles</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a></nav>
+<nav class="pub-sections" aria-label="Sections of this page"><span class="ps-lead" aria-hidden="true">Jump to</span><a href="#policy-papers">Policy papers</a><a href="#book">Book &amp; book chapters</a><a href="#public-events">Events</a><a href="#short-films">Films</a><a href="#short-articles-blog-posts">Short articles</a><a href="#recent-media">Recent media</a><a href="#policy-uptake">Policy uptake</a></nav>
 :::::
 
 ## Policy papers {#policy-papers}
@@ -199,6 +199,14 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 </div>
 </div>
 :::
+
+## Research in short films {#short-films}
+
+<div class="eng-event rel-grid film-cards">
+<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_perceptions.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/seeing-divides.html#film">Why do people misjudge public opinion on immigration?</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_dublin.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/towards-more-fairness-among-states.html#film">Do asylum transfers make the distribution across Europe fairer?</a></div>
+<div class="rel-card"><span class="rel-fig rel-fill"><img src="figures/film_trade.webp" alt="" width="800" height="450" loading="lazy"></span><a href="publications/trading-migration.html#film">Why do more and more trade agreements ease business mobility?</a></div>
+</div>
 
 ## Short articles & blog posts
 
