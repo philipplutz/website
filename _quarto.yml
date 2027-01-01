@@ -23,6 +23,7 @@ project:
     - mita/                 # MITA Explorer, web version
     - dublin/               # Dublin Explorer, web version
     - immigration-facts/    # self-test: What do you know about immigration?
+    - public-opinion/       # self-test: How well do you know public opinion on immigration?
     - citations.json
     - publications.bib
     - datasets.bib
