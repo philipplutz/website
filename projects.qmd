@@ -81,7 +81,7 @@ The project traces contributions at three levels: domestic legislation, particip
 <dl class="proj-meta">
 <dt>Funding</dt><dd>Swiss National Science Foundation, Ambizione grant (2023–2027)</dd>
 <dt>Role</dt><dd>Principal investigator, University of Geneva</dd>
-<dt>Team &amp; collaborators</dt><dd>Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz</dd>
+<dt>Team &amp; collaborators</dt><dd>Maud Bachelet, Frowin Rausis, Walter Bartl, Ben Crum, Diego Caballero-Vélez, Florian Trauner, Philipp Stutz, Natascha Zaun, Tanja Schweinberger</dd>
 <dt>Organised events</dt><dd class="pm-list"><span>Symposium “Governing Migration: Between National Sovereignty and Global Interdependence”, Danube University Krems, June 2026</span><span>Research workshop and keynote lecture “The Politics of Responsibility-Sharing”, University of Geneva, March 2025</span></dd>
 </dl>
 
