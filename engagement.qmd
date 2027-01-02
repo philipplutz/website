@@ -117,7 +117,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 [Editor and co-author of three chapters]{.book-role}
 
-[Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn}  
+[Order e-book](https://www.nzz-libro.ch/produkt/neuland-9783038102991-t-13621){.pub-btn} · [Book review (SRF)](https://www.srf.ch/kultur/gesellschaft-religion/migranten-sind-keine-stoerung-der-helvetischen-gemuetlichkeit){.pub-btn hreflang="de"} · [Interview about the book (Swissinfo) [EN[ (English)]{.visually-hidden}](https://www.swissinfo.ch/eng/business/newland-_reframing-the-swiss-immigration-debate/43396238){hreflang="en" title="English"} [DE[ (German)]{.visually-hidden}](https://www.swissinfo.ch/ger/politik/schweizer-einwanderungspolitik_migration-ist-eine-realitaet-also-sollten-wir-darueber-sprechen/43410932){hreflang="de" title="German"} [FR[ (French)]{.visually-hidden}](https://www.swissinfo.ch/fre/economie/identit%C3%A9s-en-mouvement_comment-renouveler-le-d%C3%A9bat-sur-l-immigration/43410952){hreflang="fr" title="French"}]{.pub-btn .pub-multi}  
   
 <details>
 <summary>Chapters and authors</summary>
@@ -147,7 +147,7 @@ A [short bio and portrait photo](cv.html#bio) are ready to use for programmes an
 
 - []{.cite data-key="Lutz2026warum"}[]{.ag data-ag="policy"} **Lutz, P.** (2026) [Warum das Migrationsland Schweiz eine (neue) Erzählung braucht]{lang="de"}. In S. Ameti, L. Mazzone, N. Mosimann, C. Wermuth, & P. Zwicky (Eds.), [*Migrationsland Schweiz – Mythen, Realitäten und Perspektiven*]{lang="de"}. Zurich: edition 8, pp. 39–50. [In German]  
 <span class="pub-takeaway">Without an alternative, the threat narrative dominates Swiss migration politics; a new narrative would make migration part of Swiss identity and shift the debate from numbers to rights and participation.</span>
-[PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Publisher's website](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn}
+[PDF](publications/narrative.pdf){.pub-btn} · [Entire book](https://www.denknetz.ch/migration/){.pub-btn} · [Publisher's website](https://www.denknetz.ch/migrationsland_schweiz/){.pub-btn} · [Book review (work)](https://www.workzeitung.ch/2026/04/ohne-migration-keine-schweiz/){.pub-btn hreflang="de"}
 
 - []{.cite data-key="Schlegel2016gebuehr"}[]{.ag data-ag="policy"} Schlegel, S., **Lutz, P.**, & Kaufmann, D. (2016) [Migration mit einer Gebühr schrittweise liberalisieren]{lang="de"}. In C. Abbt & J. Rochel (Eds.), [*Migrationsland Schweiz: 15 Vorschläge für die Zukunft*]{lang="de"}. Baden: Hier und Jetzt, pp. 149–162. [In German]  
 <span class="pub-takeaway">An immigration fee could liberalise migration step by step towards regulated openness, with adjustable rates that keep political control and generate fiscal revenue.</span>
