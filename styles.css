@@ -1598,6 +1598,7 @@ body.quarto-dark.pub-page .pp-next { border-left-color: #e3aa45; background: rgb
   .agenda-row .agenda-body > h2:first-child { align-self: start; display: flex; flex-wrap: wrap; align-items: center; min-height: 44px; margin: 0 !important; }
   .agenda-tile { align-self: start; }
   .agenda-row .agenda-body > details.proj-pubs { margin-top: 0; margin-bottom: 0.6rem; }
+  .agenda-row .agenda-body > .agenda-links:has(+ details.proj-pubs) { margin-bottom: 0.8rem; }   /* space between the links and the first button */
 }
 @media (max-width: 991.98px) {
   .home-grid { margin-top: 0.3rem; }
