@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1564,6 +1564,34 @@ document.addEventListener("click", function (e) {
 </script>
 
 <script>
+/* Visitor statistics (GoatCounter, no cookies): besides page visits, count how often a film is played, a PDF opened
+   or a data or replication file downloaded. Only the name of the file is sent, nothing about the visitor. */
+(function () {
+  function count(kind, name) {
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: kind + ": " + name, title: kind + ": " + name, event: true });
+  }
+  function onLink(e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    var u; try { u = new URL(a.href); } catch (x) { return; }
+    var f = decodeURIComponent(u.pathname.split("/").pop()), ext = (f.match(/\.(pdf|zip|csv|dta|xlsx)$/i) || [])[1];
+    if (ext) { count(/pdf/i.test(ext) ? "PDF" : "Data", f); return; }
+    if (/archive-ouverte\.unige\.ch$/.test(u.hostname) && f === "download") {   // PDFs in the Geneva archive have no file name: use the short name of the entry
+      var li = a.closest("li"), t = li && li.querySelector('[id^="pub-"]');
+      count("PDF", t ? t.id.slice(4) : location.pathname.split("/").pop().replace(".html", ""));
+    }
+  }
+  document.addEventListener("click", onLink, true);
+  document.addEventListener("auxclick", onLink, true);
+  var played = {}, NAMES = { lutz_does2026: "Seeing divides", lutz_et_al2026: "Dublin transfers", lutz_et_al2026_rio: "Trading migration" };
+  document.addEventListener("play", function (e) {   // once per film and page visit
+    var src = e.target.currentSrc || "", f = decodeURIComponent(src.split("/").pop()).replace(/_film\.mp4$/, "");
+    if (/_film\.mp4$/.test(src) && !played[f]) { played[f] = 1; count("Film", NAMES[f] || f); }
+  }, true);
+})();
+</script>
+
+<script>
 /* Short films (Engagement): a card plays its film in a window on the same page, with the finding and a link to the article.
    Without scripts, or opened in a new tab, the card leads to the film on the article page. The back button closes the window. */
 document.addEventListener("click", function (e) {
@@ -2774,7 +2802,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Philipp Lutz. Built with <a href="https://quarto.org">Quarto</a>. This cookie-free site counts visits anonymously.</p>
+<p>© 2026 Philipp Lutz. Built with <a href="https://quarto.org">Quarto</a>. This cookie-free site counts visits and downloads anonymously.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

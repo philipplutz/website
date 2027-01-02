@@ -1018,7 +1018,10 @@ function tryNext(from, to) {
       if (sl) userEstimates[g.key] = parseInt(sl.value);
     });
   }
-  if (to === 5) showResults();
+  if (to === 5) {
+    if (!window.testCounted && window.goatcounter && goatcounter.count) { window.testCounted = true; goatcounter.count({ path: 'Self-test finished: public opinion', title: 'Self-test finished: public opinion', event: true }); }   // statistics: one more finished test, without any answers
+    showResults();
+  }
   else goStep(to);
 }
 

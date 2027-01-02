@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-13b2a0c2b2883800518011e6d9017518.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-47a8dd43318d44d6a32bfbea3175e848.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-20fa6bd8e924721e2d6c38487abf3424.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-40ffa7ca2a0949d987ac88e18f79c45f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -185,7 +185,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:site_name" content="Philipp Lutz">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:alt" content="Responsive and responsible discourse before and after Brexit.">
+<meta property="og:image:alt" content="Share of responsive and responsible discourse: 76 and 24 per cent before the Brexit vote, 26 and 74 per cent after it.">
 <link rel="canonical" href="https://philipplutz.org/publications/muddling-between-responsiveness-and-responsibility.html">
 </head>
 
@@ -520,13 +520,13 @@ Statements in four Swiss newspapers, 2014–2016, and opinion surveys
 <section id="in-one-figure" class="level2">
 <h2 data-anchor-id="in-one-figure">In one figure</h2>
 <div class="pp-figure">
-<figure class="pub-fig figure">
+<figure class="pub-fig fig-narrow figure" style="--fig:640px">
 <figcaption>
 Responsive and responsible discourse before and after Brexit
 </figcaption>
-<a class="fig-zoom" href="../figures/armingeon_lutz_2020_preprint.webp"><img src="../figures/armingeon_lutz_2020_preprint.webp" alt="Responsive and responsible discourse before and after Brexit." loading="lazy" width="1400" height="858" class="figure-img"></a>
+<a class="fig-zoom" href="../figures/armingeon_lutz_2020_preprint.webp"><img src="../figures/armingeon_lutz_2020_preprint.webp" alt="Share of responsive and responsible discourse: 76 and 24 per cent before the Brexit vote, 26 and 74 per cent after it." loading="lazy" width="1878" height="850" class="figure-img"></a>
 <p class="fig-note">
-Figure 5 in the article.
+Responsive: closure in policy and options in the negotiations. Responsible: opening and constraints. N = 252. Redrawn for this website. Figure 5 in the article.
 </p>
 </figure>
 </div>
@@ -1541,6 +1541,34 @@ document.addEventListener("click", function (e) {
   document.body.appendChild(box);
   box.querySelector(".fig-close").focus();
 });
+</script>
+
+<script>
+/* Visitor statistics (GoatCounter, no cookies): besides page visits, count how often a film is played, a PDF opened
+   or a data or replication file downloaded. Only the name of the file is sent, nothing about the visitor. */
+(function () {
+  function count(kind, name) {
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: kind + ": " + name, title: kind + ": " + name, event: true });
+  }
+  function onLink(e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || (e.type === "auxclick" && e.button !== 1)) return;
+    var u; try { u = new URL(a.href); } catch (x) { return; }
+    var f = decodeURIComponent(u.pathname.split("/").pop()), ext = (f.match(/\.(pdf|zip|csv|dta|xlsx)$/i) || [])[1];
+    if (ext) { count(/pdf/i.test(ext) ? "PDF" : "Data", f); return; }
+    if (/archive-ouverte\.unige\.ch$/.test(u.hostname) && f === "download") {   // PDFs in the Geneva archive have no file name: use the short name of the entry
+      var li = a.closest("li"), t = li && li.querySelector('[id^="pub-"]');
+      count("PDF", t ? t.id.slice(4) : location.pathname.split("/").pop().replace(".html", ""));
+    }
+  }
+  document.addEventListener("click", onLink, true);
+  document.addEventListener("auxclick", onLink, true);
+  var played = {}, NAMES = { lutz_does2026: "Seeing divides", lutz_et_al2026: "Dublin transfers", lutz_et_al2026_rio: "Trading migration" };
+  document.addEventListener("play", function (e) {   // once per film and page visit
+    var src = e.target.currentSrc || "", f = decodeURIComponent(src.split("/").pop()).replace(/_film\.mp4$/, "");
+    if (/_film\.mp4$/.test(src) && !played[f]) { played[f] = 1; count("Film", NAMES[f] || f); }
+  }, true);
+})();
 </script>
 
 <script>
@@ -2754,7 +2782,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Philipp Lutz. Built with <a href="https://quarto.org">Quarto</a>. This cookie-free site counts visits anonymously.</p>
+<p>© 2026 Philipp Lutz. Built with <a href="https://quarto.org">Quarto</a>. This cookie-free site counts visits and downloads anonymously.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
