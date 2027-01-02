@@ -141,7 +141,7 @@ The European Union has progressively communitarised its migration policy. The fo
   <p class="pub-funding">Funding: Swiss National Science Foundation (grant 208858).</p>
   </details>
 - []{.ag data-ag="policy"} **Lutz, P.** (2024) Allowing mobility and preventing migration? The combination of entry and stay in immigration policies. *West European Politics*, 47(4): 840–866.  
-<span class="pub-takeaway">Most liberal democracies allow labour mobility while preventing permanent settlement, a preference that fades as countries become used to large-scale immigration.</span>
+<span class="pub-takeaway">Most liberal democracies allow labour mobility while restricting permanent settlement, a preference that fades as countries become used to large-scale immigration.</span>
 [PDF](publications/lutz2023.pdf){.pub-btn} · [DOI](https://doi.org/10.1080/01402382.2023.2185852){.pub-btn} · [Supplementary material](publications/lutz2023_supplementary.pdf){.pub-btn} · [Replication files](publications/lutz2023_replication.zip){.pub-btn}
 <details>
     <summary>Abstract</summary>
