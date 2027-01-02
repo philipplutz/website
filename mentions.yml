@@ -29,6 +29,7 @@
   label: "Interview on the Swiss vote on a population cap"
   url: "https://www.euractiv.com/news/swiss-vote-on-migration-cap-threatens-eu-ties/"
   lang: "en"
+  description: "Also picked up by [Informat.ro](https://informat.ro/en/international/switzerland-is-voting-on-an-initiative-to-limit-the-population-to-10-million-125854)."
 
 - date: "2025-12-04"
   section: "media"
@@ -116,6 +117,18 @@
   lang: "de"
   doi: "10.1177/1354068819840776"
   work: "Lutz (2021), Party Politics"
+
+- date: "2026-02-09"
+  section: "policy"
+  kind: "cited"
+  body: "thinktank"
+  source: "Denktank Minerva, Belgium"
+  short: "Denktank Minerva"
+  title: "De migratieparadox: hoe we onszelf economisch en demografisch in de voet schieten met het strengste asiel- en migratiebeleid ooit"
+  url: "https://www.denktankminerva.be/onderzoek/2026/2/9/de-migratieparadox"
+  lang: "nl"
+  doi: "10.1111/1475-6765.12422"
+  work: "Schultz, Lutz & Simon (2021)"
 
 - date: "2026-01-15"
   section: "policy"
