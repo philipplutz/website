@@ -610,7 +610,9 @@ function views(M, G) {      // optional card: attitude index as in the article, 
   if (!open) $('op').onclick = function () { open = true; views(M, G); };
   else { box.querySelectorAll('input').forEach(function (e) { e.addEventListener('change', function () { var first = !$('cv').innerHTML; V[+e.name.slice(1)] = +e.value; show(); if (first && $('cv').innerHTML && $('cv').getBoundingClientRect().bottom > innerHeight) $('cv').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }); }); show(); }
 }
+var counted = false;   // statistics: one more finished test, without any answers
 function result() {
+  if (!counted && window.goatcounter && goatcounter.count) { counted = true; goatcounter.count({ path: 'Self-test finished: immigration facts', title: 'Self-test finished: immigration facts', event: true }); }
   var d = A.map(function (a, k) { return Math.abs(a.e - Q[k].v); }), M = 0, G = 0;      // article, section 3.2: raw scores
   A.forEach(function (a, k) { M += d[k] * a.s / 10 / Q.length; G += d[k] * (1 - a.s / 10) / Q.length; });
   var say = M + G === 0 ? t('ex') : t('off', { x: num(M + G) }) + ' ' + t(Math.abs(M - G) < .1 * (M + G) ? 'mix' : M > G ? 'mm' : 'gg');
