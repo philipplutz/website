@@ -18,7 +18,8 @@ def stats(rid):
     req = urllib.request.Request(f"https://zenodo.org/api/records/{rid}",
                                  headers={"Accept": "application/json", "User-Agent": "philipplutz.org site build"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        s = (json.load(r).get("stats") or {}).get("all_versions") or {}
+        s = json.load(r).get("stats") or {}
+    s = s.get("all_versions") or s   # Zenodo's standard answer gives the counts for all versions directly ("version_..." is this version only)
     dl = s.get("unique_downloads", s.get("downloads"))
     vw = s.get("unique_views", s.get("views"))
     if dl is None: raise ValueError("no download statistics")
